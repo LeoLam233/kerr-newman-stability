@@ -1,0 +1,307 @@
+
+\section{Null propagation and trapping on Kerr--Newman}
+\label{sec:reader-trapping}
+\subsection{Normally hyperbolic trapping throughout the strict family}
+\label{analytic-trapping}
+
+At large frequency, forced estimates depend on null rays that remain
+in a compact part of the exterior. We locate these rays, compare the
+expansion normal to the trapped set with the motion along it, and then
+follow the other rays to the horizon, infinity or the interior exit.
+The subsequent bundle estimate needs the normal expansion measured in
+the same clock as transport of the field.
+
+
+Write $E=-\xi_t$, $L=\xi_\phi$ in Boyer--Lindquist coordinates.
+On the null characteristic set multiplication of the Hamiltonian
+by $\Sigma$ is a positive change of speed. The rescaled Hamiltonian is
+\[
+ \begin{aligned}
+ G&=\Delta p_r^2+\Phi, &\Phi&=C-P^2/\Delta,\\
+ P&=(r^2+a^2)E-aL, &C&=p_\theta^2+(L/\sin\theta-aE\sin\theta)^2 .
+ \end{aligned}
+\]
+The quantities $E,L,C$ are conserved. Every radial derivative of
+$\Phi$ and $R=P^2-\Delta C$ below is taken with $E,L,C$ fixed
+before evaluating it at the critical radius. Set $\kappa^2=M^2-a^2-q^2>0$.
+At a critical point of $\Phi$ with $\Phi\le0$, $P$ cannot vanish:
+then $C=0$ and $P-a(aE\sin^2\theta-L)=E\Sigma$ would force
+the entire covector to vanish. Substitution of
+$4rE\Delta=P\Delta'$ gives
+\[
+ \Phi''=-\frac{2P^2}{r\Delta^3}
+                   \big((r-M)^3+M\kappa^2\big)<0 .
+\]
+There is therefore no nonpositive local minimum. The radial
+energy curve $\Delta p_r^2=-\Phi$ has no bounded oscillatory
+component, and its two-sided trapped points have
+$\Phi=\Phi'=p_r=0$. Writing $R=P^2-\Delta C$ gives there
+\[
+ P=\frac{2rE\Delta}{r-M},\quad
+ C=\frac{4r^2E^2\Delta}{(r-M)^2},\quad
+ R''=8rE^2\left(r-M+\frac{M\kappa^2}{(r-M)^2}\right).
+\]
+In particular $E\ne0$. The rescaled time velocity satisfies
+\[
+ \frac{H_Gt}{2E}
+ =\frac{(r^2+a^2)P}{E\Delta}
+            +a\big(L/E-a\sin^2\theta\big)
+ =\Sigma+\frac{2r(2Mr-q^2)}{r-M}>0 .
+\]
+The future component has $E>0$ and can be normalized by $E=1$.
+
+The trapped radii form a compact subset of $(r_+,\infty)$ for each
+strict parameter. Indeed
+$d_\theta=L/\sin\theta-a\sin\theta$ obeys
+$|d_\theta|\le 2r\sqrt\Delta/(r-M)$ and
+$\Sigma=2r\Delta/(r-M)+a\sin\theta\,d_\theta$. The latter right
+side tends to zero as $r\downarrow r_+$, and divided by $r^2$
+tends to two as $r\to\infty$, whereas the left side is bounded
+below by $r_+^2$ at the horizon and has limiting ratio one at
+infinity. These bounds extend to the poles by continuity. The
+angular momenta are then bounded. For $a\ne0$ the critical-radius
+equation is
+\[
+ aL=r^2+a^2-\frac{2r\Delta}{r-M},\qquad
+ \partial_r\left(r^2+a^2-\frac{2r\Delta}{r-M}\right)
+   =-2\,\frac{(r-M)^3+M\kappa^2}{(r-M)^2}.
+\]
+It defines $r=r_c(L)$ smoothly on the admissible trapped interval.
+At $a=0$ one has the fixed exterior photon radius
+$(3M+\sqrt{9M^2-8q^2})/2$. The same smooth critical-radius
+function also follows without division by $a$ from the nonzero
+radial second derivative. The two characteristic tails through
+the trapped set are smooth. In the radial energy equation their
+defining functions are $p_r$ minus either smooth signed square
+root of $-\Phi/\Delta$ at the double turning point, with the
+conserved quantities restricted to their critical energy relation.
+Equivalently set $F=P^2/\Delta$, and, near the admissible
+critical set, put
+\[
+ d(r,E,L)=(r-r_c)\left(\frac{F(r,E,L)-F(r_c,E,L)}
+                         {\Delta(r)(r-r_c)^2}\right)^{1/2}.
+\]
+The square root is smooth and positive. Even off the characteristic
+surface $\{p_r=0,r=r_c(E,L)\}$ is invariant for $G$ and, at fixed
+energy on the spatial cotangent bundle, is symplectic because
+$|\{p_r,r-r_c\}|=1$. The two tails $p_r\pm d=0$ have independent
+normals there. For a full operator the rescaling can be realized
+near this set by the symmetric congruence
+$P\mapsto\Sigma^{1/2}P\Sigma^{1/2}$, using a positive cutoff
+extension of the factor. It scales the subprincipal transport and
+normal expansion on the characteristic set by the same factor.
+
+To bound the tangential dynamics use one angular return.
+Orient the axis so $a\ge0$ and use the time $s$ of $H_G/2$.
+On the stationary trapped quotient put $z=\cos\theta$ and
+$\eta=C-(L-a)^2$. The angular equation gives
+\[
+ \begin{gathered}
+ (z')^2=\eta+(a^2-\eta-L^2)z^2-a^2z^4
+               =(A-z^2)(B+a^2z^2),\\
+ c=\eta+L^2-a^2,\quad
+ B=\tfrac12(c+\sqrt{c^2+4a^2\eta}),\qquad A=\eta/B .
+ \end{gathered}
+\]
+Here $B>0$ at every trapped point. For $|L|>a$,
+$\eta=p_\theta^2+z^2(L^2/\sin^2\theta-a^2)\ge0$,
+and equality forces the equatorial orbit with $c>0$.
+For $|L|\le a$ write $u=a-L\in[0,2a]$. Then
+$P=r^2+au>u\sqrt\Delta$: when $\sqrt\Delta>a$ one uses
+$u(\sqrt\Delta-a)\le2a(r-a)<r^2$.
+Thus $\eta=P^2/\Delta-u^2>0$. At $a=0$ the formula gives
+$B=C>0$. These expressions extend across the axis; in particular
+$L=0$ on an orbit reaching it and $A=1$. The period of $(z,z')$,
+with its smooth limiting value when $A=0$, follows by setting
+$z=\sqrt A\sin\nu$:
+\[
+ \mathcal T=4\int_0^{\pi/2}(B+a^2A\sin^2\nu)^{-1/2}\,d\nu .
+\]
+It is a positive smooth invariant. After $\mathcal T$ the angular
+point and covector differ by a unique axial rotation $g(x)$:
+off the poles, $z,z',L$ determine both modulo this rotation,
+and at a pole the nonzero horizontal covector has its norm
+determined by $C$. The circle action is free there as well.
+The division map for this free compact action is smooth by a
+local transverse slice, hence $g$ is smooth through the poles
+and equatorial endpoints. The flow commutes with rotations and
+$\mathcal T$ is invariant, so $g$ is constant along each orbit.
+In stationary time the same return has period
+$\mathcal T_t=\int_0^{\mathcal T}(H_Gt/2)(\Phi^s x)\,ds$.
+Its positive integrand is axial-invariant and periodic; hence
+$\mathcal T_t$ is smooth, invariant and bounded away from zero.
+For any $t=n\mathcal T_t(x)+u$, $n\in\mathbb Z$, $|u|$ bounded,
+the stationary-time flow is $g(x)^n\Psi^u(x)$, writing $\Psi$ for that flow.
+Differentiating at $x$ with $n$ fixed costs $O(1+|n|)$:
+the rotation power and the derivative of $u$ each cost $O(|n|)$,
+and the bounded-time flow has bounded derivative. Thus
+$\|D\Psi^t|_{T\Gamma}\|\le C(1+|t|)$.
+The constants are uniform through $a=0$ by rotation covariance
+and compactness; no differentiation of an axis choice is required.
+For the normal lines at the same time parameter put
+$\phi_\pm=p_r\pm d$. Since $F=F(r_c)+\Delta d^2$ and $E,L$ are
+integrals of motion, their exact equations, also off the null level, are
+\[
+ \begin{split}
+ H_G\phi_-&=-\bigl(\Delta'\phi_++2\Delta\,\partial_rd\bigr)\phi_-,\\
+ H_G\phi_+&=\bigl(-\Delta'\phi_-+2\Delta\,\partial_rd\bigr)\phi_+ .
+ \end{split}
+\]
+At the trap $\partial_rd>0$ and
+$\{\phi_-,\phi_+\}=2\partial_rd>0$ in the spatial cotangent variables
+at fixed $E$. The null level there is regular: by fiber homogeneity
+$\xi\cdot\partial_\xi G=-E\partial_EG=E H_Gt\ne0$ on $G=0$.
+These identities supply the fixed-energy defining functions and
+rates in \cite[Theorem~9.28]{HintzWaves}.
+
+For the future flow at stationary time $t$, solve $G=0$ for
+$E=e(x,\xi)$, using $-\partial_EG=H_Gt>0$. Its time-parametrized
+spatial flow is the canonical Hamilton flow of $e$, by implicit
+differentiation. Evaluate $\phi_\pm$ at this energy to get
+$\widehat\phi_\pm$ on the spatial cotangent bundle. Their transport
+rates are the two displayed rates divided by $H_Gt$. At the trap
+the implicit-energy terms in their bracket vanish since
+$H_e\widehat\phi_\pm=0$ there. Thus the two independent
+$H_{\widehat\phi_\pm}$ are symplectically normal to their common
+zero set and tangent to $e=1$. The identity
+$[H_e,H_{\widehat\phi_\pm}]=H_{H_e\widehat\phi_\pm}$ on it gives
+the respective rates $\pm2\Delta(\partial_rd)/(H_Gt)$ for these
+lines, with opposite signs for forward transport of the vectors.
+Their absolute rates have a positive common lower bound. A change
+$t\mapsto t+f(r)$ to the compact evolution clock translates the
+spatial momentum by $E\,df$ at fixed energy, preserving its
+bracket; the same implicit argument uses $H_G(t+f)>0$ and the
+trapped return has the same period. Identifying the projective
+future characteristic set with $e=1$, write $\nu_0>0$ for the
+local normal lower bound. For every prescribed finite order $j$,
+$e^{-\nu_0|t|}(1+|t|)^j\to0$: the exponential normal rates
+dominate that power of the tangent bound. Homogeneity and
+time reversal give the other energy normalization and sign.
+These estimates use the fixed strictly subextremal background
+and its smaller parameter neighborhood.
+
+
+The geometry used away from trapping also admits a direct check.
+At fixed stationary frequency its ordinary spatial homogeneous
+principal symbol in ingoing coordinates is
+\[
+ p=\Delta\xi^2+2a\xi L+C_0,\qquad C_0=|\eta|_{\mathbb S^2}^2,
+\]
+where $L$ is the axial component of $\eta$. Since $|L|^2\le C_0$,
+completing the square in $|\eta|$ excludes $r>2M$ on $p=0$.
+There $C_0\le C\xi^2$, and $H_p\xi=-2(r-M)\xi^2$ while
+$L,C_0$ are conserved. On each sign component of $\xi$, the
+rescaled field $|\xi|^{-1}H_p$ has
+$|\xi|^{-1}H_p(C_0/\xi^2)=4\operatorname{sgn}(\xi)(r-M)C_0/\xi^2$.
+On $r\ge r_c$, where $\max(M,r_d)<r_c<r_+$, a nonradial orbit
+therefore approaches the horizon radial set in one direction and
+crosses $r_c$ toward the future in the other. Indeed the ratio
+is bounded and strictly grows at a uniform exponential rate in
+that latter direction while the orbit remains above $r_c$. As
+the ratio approaches zero in the other direction, $p/\xi^2=0$
+forces $\Delta\to0$, hence $r\to r_+$. If $C_0=0$ the equation
+itself gives $r=r_+$. In the remaining compact slab
+$r_d\le r\le r_c$, $dr$ is uniformly timelike. Every future
+null direction has strictly negative $dr$, uniformly after
+normalization on that compact slab, and reaches the prescribed
+outflow boundary. The additional interior region thus introduces
+no trapped or radial set.
+
+The full horizon source can be checked in ingoing coordinates.
+With $\xi$ the ingoing radial momentum,
+$G=\Delta\xi^2-2P\xi+C$. The normalized future horizon normal
+has $r=r_+$, $E=0$, $C=0$, $\xi>0$. Put $H=\xi^{-1}H_G$.
+Conservation of $E,C$ gives the exact identity
+\[
+ H\bigl((E^2+C)/\xi^2\bigr)
+   =2(\Delta'-4rE/\xi)(E^2+C)/\xi^2 .
+\]
+The factor at the horizon is $2\Delta'(r_+)>0$.
+The quantity being differentiated defines the radial set
+quadratically within the characteristic surface: there
+$\partial_r(G/\xi^2)=\Delta'(r_+)$, and $E^2+C$ is positive
+definite in the remaining normal momenta. Moreover
+$H(\xi^{-1})/\xi^{-1}=\Delta'(r_+)$ there. These are the
+horizon source and fiber signs in the propagation estimates.
+
+At infinity, use Boyer--Lindquist angles, and let
+$\tau=t-r_*(r)-c/r$, $r_*'=(r^2+a^2)/\Delta$, $2c>a^2$.
+A direct contraction gives
+\[
+ \Sigma g^{-1}(d\tau,d\tau)
+ =a^2\sin^2\theta-\frac{2c(r^2+a^2)}{r^2}
+                    +\frac{c^2\Delta}{r^4}<0
+\]
+for sufficiently large $r$. Join its radial derivative to that
+of a smooth future-horizon-penetrating spacelike time using the
+open interval of timelike radial derivatives. Thus $g^{\tau\tau}
+\in\rho^2C^\infty$, $g^{\tau r}=-1+O(\rho^2)$, and the mixed
+angular inverse coefficients in the normalized angular frame are
+$O(\rho^2)$. In the asymptotically Cartesian field frame the
+stationary pencils consequently have the exact structure
+\[
+ P=-2\partial_\tau\rho(\rho\partial_\rho-1-S)
+       +P_0+Q_1\partial_\tau-g^{\tau\tau}\partial_\tau^2,
+ \quad P_0\in\rho^2\mathrm{Diff}_b^2,
+ \quad Q_1\in\rho^3\mathrm{Diff}_b^1 .
+\]
+Here $S$ is smooth to $\rho=0$; lower-order smooth multiplication
+in the mixed time coefficient is incorporated in $S$.
+\paragraph{Stationary propagation for the charged principal symbol.}
+\label{sec:charged-graph-transfer}
+The stationary admissible family in the global formulation of
+\cite[\S9]{HintzWaves} has the Kerr principal symbol. We use
+the local estimates and propagation coverings of its
+\S\S9.2--9.3 on the actual Kerr--Newman symbol, as follows.
+At bounded nonzero frequency the transport of $C_0/\xi^2$ above
+takes each nonradial fiber-infinity orbit to the horizon source
+or the compact spacelike outflow. The positive
+$\Delta'(r_+)$ and the normalized time sign give the direct
+horizon radial estimate; reversing the inequalities gives its
+supported dual. In the strictly interior slab $-\dd r$ is
+timelike. At infinity the displayed $\tau$-normal form gives the
+incoming and outgoing scattering radial estimates with the
+respective thresholds of the actual radiation matrix. In the
+upper half-plane away from the real rays the sign of the
+imaginary principal part gives the outgoing-only estimate.
+Real-principal-type propagation between these neighborhoods and
+elliptic control off the characteristic set give the ordinary
+compact-error estimate on each fixed strict graph and its
+opposite supported estimate.
+
+At normalized nonzero real energy the radial equations for
+$P,C,R$ leave only the two normally hyperbolic tails and the
+escaping or crossing rays. At a synchronous horizon with
+$P(r_+)=0$, $C>0$, one has $R'(r_+)=-\Delta'(r_+)C<0$;
+$C=P(r_+)=0$ would force $E=0$. At infinity $R/r^4\to E^2$.
+Thus the horizon, trapping, scattering and outflow neighborhoods
+give the semiclassical covering as well. The invariant return
+period and normal rates above give normal hyperbolicity to
+every prescribed finite order on each fixed strict neighborhood.
+For a system insert its bundle transport on these neighborhoods:
+the physical screen and the two triangular quotients are treated
+in \S\ref{analytic-transport}, and the scalar case uses scalar
+transport. This proves the direct and opposite high-frequency
+estimates by the local argument leading to
+\cite[Theorem~9.16]{HintzWaves}, with the outgoing and incoming
+orders chosen on their own radial sets. It supplies an invertible
+high point. At any punctured ordinary point take a compact
+finite augmentation of its Fredholm graph to an isomorphism.
+Both local compact-error estimates persist with the same rows and
+columns nearby. A normalized sequence contradicting either lower
+bound would have a weak ambient limit in the limiting graph and
+a strong compact-error limit. Testing the equation identifies
+that limit with zero. The two lower bounds imply the augmented
+isomorphism nearby and preserve the original index. Connectedness
+in the punctured closed upper half-plane therefore gives index
+zero at the other ordinary points. This argument also permits
+the graph domains to change with the metric.
+
+Below, references to the estimates of Theorems~9.5 and 9.16
+of \cite{HintzWaves} use this construction. At zero the static and
+the full signed transition inverses for the particular pencil
+are additional hypotheses. The two-cutoff comparison in the proof of
+Lemma~\ref{lem:pure-b-low-reference} uses both normals, whereas the
+index calculation at zero uses only the static graph.
+All geometric and symbol margins used in this transfer persist
+on a sufficiently small compact strict parameter neighborhood.

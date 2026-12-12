@@ -1,0 +1,145 @@
+\subsection{Real and stationary neutral radiation on Kerr}\label{sec:neutral-real}
+
+The charged change of variables divides by the background charge.
+Here we work directly with the neutral fields. On the real axis
+the current applies first to negative spin. To recover positive
+spin one must allow a smooth horizon branch with zero horizon value
+at a synchronous frequency.
+
+
+At $q=0$ the equations split into vacuum gravity and source-free Maxwell. Orient the axis so that $a\ge0$, using any fixed axis at $a=0$, and take $\sigma\in\R$.
+
+Fix an azimuth $m$, let $s\in\{-2,-1,1,2\}$, $k=(r^2+a^2)\sigma-am$, and use $H=\exp(-i\int k/\Delta\,\dd r)$ as above. For the Boyer--Lindquist Teukolsky field $R_s$, the regular ingoing field is $B_s=H^{-1}\Delta^sR_s$. At infinity $HR_s$ has all its Euler and angular derivatives of a single finite polynomial order at $\sigma\ne0$, by finite differential extraction from the stated physical outgoing class. The real angular operator at this azimuth is
+\[
+ A_s=-\frac1{\sin\theta}\partial_\theta(\sin\theta\,\partial_\theta)
+ +\frac{(m+s\cos\theta)^2}{\sin^2\theta}
+ +2as\sigma\cos\theta-a^2\sigma^2\cos^2\theta .
+\]
+The smooth zeroth-order potential preserves the self-adjoint elliptic spin-section domain on the sphere, so the eigenfunctions form an orthonormal basis. In the polar trivialization a smooth axial coefficient is the pole distance to the power $|m+s|$ at the north pole and $|m-s|$ at the south, times a smooth even factor.
+
+For $s<0$ and $\sigma\ne0$, restrict $A_s$ to a bounded spectral band.
+In the variables of Lemma~\ref{lem:real-radial-current} take
+$\omega=\sigma$ and $h=2am\sigma-a^2\sigma^2-A_s$ on its range.
+The radial-angular Teukolsky equation
+\cite[eqs.~(4.7)--(4.10)]{Teukolsky} reads
+\[
+ pR_s''+(s+1)p'R_s'
+ +\left[(K^2-is p'K)/p+2isK'+h+s\right]R_s=0.
+\]
+Here $H'/H=-iK/p$ in the variable $y$. Conjugating by $f=HR_s$
+cancels the two terms proportional to $is p'K/p$ and gives
+\eqref{eq:common-real-radial}. Since $f=H^2\Delta^{-s}B_s$,
+it has the horizon exponent $-s-2iK(1)$ with smooth coefficient.
+The physical outgoing conormal bound is exactly that needed by
+the lemma. Passing from each vanishing band to the strong limit gives $R_s=0$ for both real frequency signs, including $\sigma=m\Omega_H$. In the normalization of \cite[\S II.A.3]{AMPW}, the
+radial unknown is $\mathfrak R_s=\Delta^{s/2}R_s$. Its outgoing
+normal solution in arXiv:1607.02759v2, Definition~3, eq.~(24), is
+$e^{i\sigma r}r^{2iM\sigma-s-1}$, equivalently
+$e^{i\sigma r_*}r^{-s-1}$ in Remark~5(3), eq.~(30), up to a
+nonzero constant and a classical factor tending to one. The
+unrescaled $R_s$ consequently has power $r^{-2s-1}$ after removal
+of its outgoing phase. Lemma~\ref{lem:real-radial-current}
+uses the conormal bound on $HR_s$ and the sign of the conserved
+transformed current for each real $\sigma\ne0$.
+
+At $\sigma=0$ the two extreme Maxwell components are
+$S^{-1-\beta}$ and the extreme Weyl components are
+$S^{-2-\beta}$. In Teukolsky's normalization the positive fields
+are $\phi_0,\dot\Psi_0$ and the negative fields are
+$w^2\phi_2,w^4\dot\Psi_4$, $w=r-ia\cos\theta$
+\cite[Table~1 and eqs.~(4.7)--(4.10)]{Teukolsky}.
+The phase $H$ is smooth and nonzero in $1/r$, giving
+\begin{equation}\label{eq:neutral-static-weight}
+                 R_{-j},\ B_j\ \in S^{j-\beta},\qquad j=1,2 .
+\end{equation}
+
+At zero frequency the ingoing equations for $B_{-j}$ and $B_j$
+are respectively $P_j(A_{-j}(0)+j^2I)B_{-j}=0$ and
+$P_{-j}(A_j(0)+j^2I)B_j=0$, $j=1,2$, by the conjugated
+equation below. Both angular operators $A_{\pm j}(0)$ have
+nonnegative form. The weak end gives $B_{-j}=O(r^{-j-\beta})$
+with its Euler derivatives since $B_{-j}=H^{-1}\Delta^{-j}R_{-j}$.
+Thus Lemma~\ref{lem:static-band-current} gives $B_{-j}=0$. For $B_j$ each
+of $j$ ordinary differentiations raises the index by one in
+\eqref{eq:joint-static-signed} and reaches $P_0$ with end order
+$-\beta$. Its first derivative has order $-1-\beta$ as required.
+Descend in reverse: if $U'=0$ at a preceding index $-j\le n<0$,
+its equation gives $[A_j(0)+j^2I-n(n+1)I]U=0$. This coefficient
+is at least $jI$. Hence both signs vanish on the whole angular
+space, including $am=0$.
+
+The sharper local separated weight also follows before imposing
+horizon regularity: for an $A_{-j}(0)$ eigenvalue $\lambda\ge0$
+the original $R_{-j}$ has indicial polynomial
+$k(k+1-2j)-(\lambda+j)$. Its values at $0,j$ are negative,
+so $k_<<0<j<k_>$. The analytic radial observation in
+\S\ref{sec:stationary-weak-end} gives $R_{-j}=O(r^{k_<})$
+with differentiated bounds for the given weak input.
+
+In fact $\lambda_\ell=\ell(\ell+1)-j^2$ in the canonical angular
+convention, so the smaller root equals $j-\ell-1$.
+
+For $s=1,2$ put $j=-s$. The spin-reflection identity supplies a separate
+one-ended normalization. At signed spin $\varsigma\in\{s,j\}$, direct
+conjugation of the Teukolsky equation gives $E_\varsigma B_\varsigma=0$,
+where
+\begin{align*}
+ E_\varsigma&=\Delta\partial_r^2+P_\varsigma^\sharp\partial_r+C_\varsigma, &
+ P_\varsigma^\sharp&=(1-\varsigma)\Delta'-2ik,\\
+ C_\varsigma&=2i(2\varsigma-1)\sigma r-\varsigma-A_\varsigma-a^2\sigma^2+2am\sigma .
+\end{align*}
+Put $Ju(\theta)=u(\pi-\theta)$ at fixed $m$. It interchanges the smooth
+pole conditions and satisfies $JA_s=A_jJ$. For $n=2s$ the three
+coefficients below $\partial_r^{n+2}$ in $\partial_r^n E_s$ are
+$n\Delta'+P_s^\sharp$, $\binom n2\Delta''+n(P_s^\sharp)'+C_s$, and
+$\binom n2(P_s^\sharp)''+nC_s'=2i\sigma n(2s-n)=0$.
+After reflection the first two are $P_j^\sharp,C_j$. Hence
+$\widetilde B_j=J\partial_r^{2s}B_s$ is smooth at the horizon and
+$\widetilde R_j=H\Delta^{-j}\widetilde B_j$ solves the negative-spin
+equation. At nonzero frequency
+\[
+ H\widetilde R_j=\Delta^{-j}J(\partial_r-2H'/H)^{2s}(\Delta^sHR_s)
+\]
+is of common conormal order on the real rays, and of polynomial
+order for each fixed word in the open upper half-plane, by the
+ordered product rule and the order-zero symbol $H'/H$. At zero
+frequency the $2s$ derivatives compensate the radial weights.
+For nonzero frequency an identically zero image makes $B_s$ a
+polynomial of degree $d<2s$. Then $HR_s=H^2\Delta^{-s}B_s$ has
+a nonzero incoming leading term: on a real ray its $k$-th Euler
+derivative has order $d-2s+k$ with leading factor $(-2i\sigma)^k$,
+and on a nonreal upper ray its norm grows exponentially on an
+angular open set. Thus the reversal has nonzero image for every
+nonzero one-ended outgoing solution and preserves the full pole
+conditions. The separated leading coefficients and their derivatives
+are given by the one-ended expansion in \S\ref{analytic-scalar}.
+For a fixed separated spin-$j$ channel with $\Im\sigma>0$, put
+$t=r-r_+$, $D=\Delta'(r_+)$ and $k_+=k(r_+)=(r_+^2+a^2)\sigma-am$.
+The indicial polynomial of $E_j$ is $D\lambda(\lambda-j-2ik_+/D)$.
+Its roots are $0$ and $j+2ik_+/D$; the latter has real part
+$j-2(r_+^2+a^2)\Im\sigma/D<0$. The analytic root-zero recursion is
+invertible at every positive integer, with quadratic growth of its
+denominators, and converges by a geometric majorant. For smooth
+uniqueness write $\Delta=t(D+t)$ and divide $E_j B_j=0$ by
+$D+t$. It has the Banach endpoint normal form in
+\S\ref{analytic-scalar}, with
+$\kappa=1-j-2ik_+/D$ and
+$\Re\kappa=1-j+2(r_+^2+a^2)\Im\sigma/D>0$ for $j=-1,-2$.
+Both remaining coefficients are bounded at zero. Hence the
+initial constant determines every smooth channel, including at
+integral root differences. Since $R_j=H\Delta^{-j}B_j$,
+a nonzero local ingoing channel has $R_j=c_1t^{-j-ik_+/D}(1+O(t))$,
+$c_1\ne0$, including integral root differences.
+
+This proves the extreme-field vanishing for the vacuum branch
+of the aligned reconstruction, also at $a=0$. At a rotating
+member it includes the enlarged physical horizon class. Indeed at $\sigma=m\Omega_H\ne0$, $x=r-r_+$, the
+indicial polynomial of $E_s$ on the regular ingoing field is
+$(r_+-r_-)\lambda(\lambda-s)$. For $s=1,2$ its larger Frobenius branch
+$x^s(1+O(x))$ is smooth and has zero horizon value. In the radial
+normalization of \cite[Definition~3, (25), Lemma~4]{AMPW}
+it has exponent $+s/2$, while the selected ingoing branch there has
+exponent $-s/2$. Compare the horizon-coefficient argument in
+\cite[Prop.~4.4, pp.~3945--3946]{AHW}. The differential reversal
+above applies to every smooth ingoing solution, using its outgoing
+end also when its horizon value vanishes.

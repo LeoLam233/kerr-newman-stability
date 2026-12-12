@@ -1,0 +1,337 @@
+% P50 author brick, to be included before the Bondi hierarchy.
+% It does not construct the terminal optical map or assume peeling.
+\section{The paired Maxwell input on the ordinary null collar}
+\label{sec:phys:paired-null-input}
+
+Use the source-free physical solution recovered in
+Theorem~\ref{thm:mounted-physical-branch}, with \(F,H=*_gF\) in the
+original real duality class. The following local calculation supplies
+the physical input for the terminal optical construction. It
+distinguishes the leading radial null terms from the dependence of
+their coefficients on retarded time.
+
+\subsection{Fixed finite comparison at null infinity}
+
+Use \(u=T-r-2M\log r+O(1)\) with the smooth correction,
+\(T_f=u+r\) and \(x=rn\). The sharp stationary expansion in
+the outgoing Boyer--Lindquist angles is the common coframe
+calculation of Section~\ref{sec:geom-finite-preferred-early}:
+\[
+ g_b=m+2M r^{-1}du^2+O_{\rm frame}(r^{-2}),\qquad
+ A_b=-Qr^{-1}dT_f+O_{\rm frame}(r^{-2}).                           \tag{phys-2}
+\]
+The finite pulled differences are \eqref{eq:geom-finite-leading}.
+In particular \(dT_f(L)=1\), while the charge-matched relative
+leading potential kills \(L=\partial_r|_u\). This is neither a
+claim about an absolute Coulomb gauge nor a change of radiating
+gauge. For magnetic charge use fixed physical duality on the
+actual metric; it does not give another global absolute potential.
+
+\subsection{Actual field-strength algebra on a dyadic strip}
+
+Fix \(S\gg1\) in one retarded tail, put \(u=Sv,\ r=Sz\), and
+work on \(1/2<|v|<3\), \(z\ge z_0>1\), with fixed buffers.
+Use \(v,z,n\) derivatives \(\partial_v,z\partial_z\) and actual
+sphere derivatives. Put \(\Phi(v,z,n)=(Sv,Sz,n)\). The scaled
+geometric fields are
+\[
+       g_S=S^{-2}\Phi^*g,\quad F_S=S^{-1}\Phi^*F,\quad
+       H_S=S^{-1}\Phi^*H,\qquad H_S=*_{g_S}F_S.                    \tag{phys-3}
+\]
+The last identity is exact by four-dimensional conformal
+invariance of the Hodge star on two-forms. Let \(g_{c,S},F_{c,S},H_{c,S}\)
+denote the \emph{whole actual stationary} comparator in the same
+labels, possibly a finite Lorentz image on the early end. We
+never subtract an interpolation that is not a physical closed
+two-form. A fixed finite comparison contribution at a different
+weight is first subtracted in these same labels using (phys-2).
+In particular the incoming Coulomb field of the early tail
+cannot be put in a spatial remainder with \(S\)-weight
+strictly greater than one.
+
+\begin{lemma}[Paired good rows and physical radiative coefficients]
+\label{lem:phys:paired-null-input}
+Assume the actual wave split on the dyadic null collar with
+spatial-tail weight \(h\) and transverse margin \(b_0>0\).
+In the normalized frame \(dv,dz,z\vartheta^A\), take a stationary
+comparator as in (phys-3), whose metric is flat plus \(O(S^{-1}z^{-1})\),
+whose good \(vv,v\widehat A\) inverse entries are
+\(O(S^{-1}z^{-2})\), and whose physical two-forms have size
+\(O(S^{-1}z^{-2})\).
+The leading relative metric \(z^{-1}q_g(v,n)\) is in the true
+TT and \(dv^2\) slots, and the leading relative potential in the
+angular and \(dv\) slots; in particular their evaluations on
+\((L,L),(L,e_A)\), and respectively on \(L=\partial_z|_v\), vanish.
+Their coefficient sizes on the buffered strip are \(O(S^{-h'})\),
+\(h'<h\). The true joint metric and potential remainders in the
+normalized frame are \(O_b(S^{-h'}z^{-1-b'})\) for a strict
+\(0<b'<\min(b_0,1)\), through the required finite grades.
+These are the weak split hypotheses, not consequences of merely
+bounding a wave operator without its actual radiation slots.
+
+For each \(K_S=F_S,H_S\) there is a genuine limiting angular
+two-form \(\mathcal B_{K,S}\) and news one-form
+\(\mathcal N_{K,S}\), for the relative rows, with
+\[
+ \begin{array}{rlrl}
+ (\Delta K_S)_{vA}-\mathcal N_{K,S,A}
+        &=O_b(S^{-h'}z^{-b'}),&
+ (\Delta K_S)_{zA}&=O_b(S^{-h'}z^{-1-b'}),\\
+ \Delta K_S|_{\{v,z\}}-\mathcal B_{K,S}
+        &=O_b(S^{-h'}z^{-b'}),&
+ (\Delta K_S)_{vz}&=O_b(S^{-h'}z^{-1-b'}).
+ \end{array}                                                       \tag{phys-4}
+\]
+Here \(\Delta K_S=K_S-K_{c,S}\) and the last estimate before
+normalizing to exact Bondi coordinates is deliberately coarse.
+The two news satisfy \(\mathcal N_{H,S}=-\star_\sigma\mathcal N_{F,S}\),
+and closure gives \(d_S\mathcal N_{K,S}=\partial_v\mathcal B_{K,S}\).
+The two aspect means are exactly the two constant relative
+charges, zero in the matched charge setting.
+\end{lemma}
+
+\begin{proof}
+We give the comparison with separate sizes, also used on the
+signed branch below. Write \(w\) for the wave radius in the
+scaled chart. In \(dv,dw,w\vartheta^A\) let the reference
+metric be flat plus \(O(c/w)\), with good inverse entries
+\(g_c^{vv},w g_c^{vA}=O(c/w^2)\), and let its closed pair
+\(F_c,H_c=*_{g_c}F_c\) have size \(O(q/w^2)\).
+Assume uniform nondegeneracy and the same relative metric
+split, of size \(\alpha/w\) in the good leading slots and
+\(O(\alpha w^{-1-b})\) in the remainder, \(0<b<1\) strict.
+In particular the leading relative metric vanishes on
+\((L,L),(L,e_A)\). Take
+\[
+ F=F_c+d a_{\rm rel},\qquad
+ a_{\rm rel}=\ell(v,n)w^{-1}dv+a_A(v,n)dn^A+E ,
+\]
+with \(\ell,a=O(j)\) and \(E=O(jw^{-1-b})\) in the
+normalized frame. All sizes are bounded at the stipulated
+finite conormal grades. The actual \(F,H=*_{g}F\) and the
+comparator pair are closed. This description uses a
+relative potential (or the electric representative);
+it does not construct an absolute magnetic potential.
+
+These hypotheses give both relative comparisons (phys-4)
+with size \(J_{\rm M}=j+\alpha q\) and radial margin \(b\).
+Indeed the stationary good inverse follows from (phys-2)
+and the finite comparison in the application of the lemma.
+In the relative inversion the linear flat terms test the
+two good slots just described. The products involving the
+reference error and the quadratic inverse terms cost
+\(O((c\alpha+\alpha^2)/w^2)\). Thus
+\[
+ \begin{split}
+ g^{vv},\,w g^{vA}&=O(cw^{-2}+\alpha w^{-1-b}),\\
+ g^{vw}&=-1+O((c+\alpha)/w),\qquad g^{ww}=O(1),\\
+ g^{wA}&=O((c+\alpha)/w^2),\qquad
+ w^2g^{AB}=\sigma^{AB}+O((c+\alpha)/w).
+ \end{split}
+\]
+The volume is \(w^2(1+O((c+\alpha)/w))\,dv\,dw\,\omega\).
+For \(f=F-F_c\) exterior differentiation gives, with size
+\(j\) already,
+\[
+ \begin{array}{ll}
+ f_{vA}-\partial_v a_A=O(jw^{-b}),&
+ f_{wA}=O(jw^{-1-b}),\\
+ f_{AB}-(d_S a)_{AB}=O(jw^{-b}),&
+ f_{vw}=O(jw^{-1-b}).
+ \end{array}
+\]
+In the last row \(\partial_v E_w\) has only the stated
+coarse order; there is no wave Coulomb estimate
+obtained by discarding it.
+
+Use the full relative dual identity
+\[
+ H-H_c=*_{g}f+(*_{g}-*_{g_c})F_c.
+\]
+The second term has size \(O(\alpha q w^{-3})\) in
+normalized frame. Converting one angular leg in the
+mixed rows and two in the angular rows retains the needed
+radial gains. In the first term the \(wA\) row uses \(w^2\)
+times the raised \(vB\) rows with the bounded volume factor.
+A contribution of the sphere-time row carries a good
+\(g^{vv}\) or \(g^{vA}\). The \(wB\) input is already
+good and the coarse \(vw\) input also has a good inverse
+entry. In the \(vA\) row the leading product of
+\(g^{wv}=-1+o(1)\) and \(w^2g^{AB}\to\sigma^{AB}\)
+gives exactly \(-\star_\sigma\partial_v a\), and all
+other terms gain \(w^{-b}\). The \(vw\) row uses two
+raised angular indices; the mixed inputs there also
+gain inverse angular powers. These products give the
+claimed \(J_{\rm M}\) mixed and coarse radial-time bounds,
+since the metric sizes are bounded.
+
+At a fixed finite wave radius the dual angular entry is
+\(O(J_{\rm M})\). For its limit use the exact closure
+\(\partial_w((H-H_c)|_{S^2})=d_S(H-H_c)_{w\cdot}\);
+this gives a bounded face and \(O(J_{\rm M}w^{-b})\)
+remainder, not a direct \(w^2f_{vw}\) bound. For the
+first form its angular limit is \(d_Sa\). The tangential
+closure identities now pass to the limit, with
+\(\mathcal N_H=-\star_\sigma\mathcal N_F\);
+the two means are the exact relative Gauss fluxes on
+homologous spheres. All derivatives here are the same
+ones as in differentiating the potential, the component
+products and the one spherical derivative in closure.
+The exact Coulomb normalization of the radial-time row
+still requires the actual terminal chart.
+
+For Lemma~\ref{lem:phys:paired-null-input} take
+\(w=z\), \(c,q=O(S^{-1})\), and
+\(\alpha,j=O(S^{-h'})\), at any of its strict
+transverse margins. Then \(J_{\rm M}=O(S^{-h'})\);
+this is (phys-4) with its stated grades. The full
+finite stationary comparator, including a boost where
+present, is not replaced by a flat reference in this
+application.
+\end{proof}
+
+For clarity, the input pointwise \(O_b\) statements of this lemma
+are obtained from the actual weighted Sobolev split, not assumed
+at an equality weight: use the fixed scale buffered rectangles
+in \(v,\log z,n\), Sobolev at one strict stronger spatial and
+transverse line, and reserve finitely many derivatives for
+exterior differentiation and the one spherical derivative in the
+radial transport. For example, \(j+5\) local split derivatives
+suffice for the displayed pointwise differentiated consequences
+at order \(j\) on these four-dimensional local charts; this
+is a convenient reserve, not a claim of optimal Sobolev loss.
+The leading face coefficient is measured on the face, not in
+a joint \(L^2(d\log z)\) space.
+
+\subsection{Use in the true terminal optical maps}
+
+The transfer to a real terminal \(U,s,n_{\!B}\) chart uses the
+geometric map, not the declaration that the wave retarded time
+is exactly eikonal. Here is the needed quantitative interface
+on a fixed scaled strip. Its boundary time and angles have a
+common normalized smooth limit (possibly with the one genuine
+finite Lorentz change). The radial scale and inverse are
+comparable to \(z\), the rescaled tangential derivatives of the
+coordinate functions have their indicated limits, and
+\[
+ \partial_{\bar z}
+   =O_b(1)\partial_z+O_b(z^{-1-b'})\partial_v
+                        +O_b(z^{-1-b'})\partial_n,\qquad
+ \partial_{\bar v},\partial_{\bar n}
+   =O_b(1)(\partial_v,\partial_n)+O_b(z)\partial_z .                \tag{phys-5}
+\]
+Here \(\bar v=U/S,\bar z=s/S\); the needed convergence rate of
+the tangential Jacobians is \(O_b(z^{-b'})\), after a strict
+weakening if necessary. In a single fixed normalized terminal
+chart the delayed optical corrections give precisely this
+one-extra-power radial row. The finite Lorentz component has the
+\(O_b(z^{-2})\) radial time and angle derivatives of
+\eqref{eq:geom-retarded-lorentz}.
+The phase estimate and areal/angle transport needed for the
+nonstationary part are geometric inputs to the terminal
+construction, not inferred from (phys-4).
+
+Write $x=(v,n)$ and use the coframe $(dx,d\log w)$. For each of
+the two physical forms (phys-4) says exactly
+\[
+ \Delta K_S=\kappa(x)+O_b(J_{\rm M}w^{-b_0}),\qquad
+ \kappa=\mathcal B\,\omega+dv\wedge\mathcal N .
+\]
+Indeed $dw=w\,d\log w$, so the ordinary mixed coefficient
+$O_b(J_{\rm M}w^{-1-b_0})$ becomes $O_b(J_{\rm M}w^{-b_0})$
+in this coframe; only the coarse wave $vw$ estimate is needed.
+For the actual inverse map $\mathcal P$, $w\asymp z$ and (phys-5)
+gives $\mathcal P^*dx=d\psi+O_b(z^{-b_0})$,
+$\mathcal P^*d\log w=O_b(1)$ in $(d\bar x,d\log z)$.
+This includes $w=zD(n)+O(1)$ with a nonconstant Lorentz factor.
+The exterior-square matrix of that same b-differential acts on both
+legs. Evaluating the leading coefficient at $\psi$ costs one paid
+tangential derivative. Therefore the horizontal pullback is
+$\psi^*\kappa+O_b(J_{\rm M}z^{-b_0})$ and its ordinary $z$-mixed row
+is $O_b(J_{\rm M}z^{-1-b_0})$, dividing the b-entry by $z$.
+In a finite Lorentz change $\psi^*$ acts on the complete
+two-form, so \(U'=U/D(n)\) contributes
+\(d_S(U/D)\wedge\mathcal N'\), not a scalar substitution
+for a charge aspect. The common angular Jacobian of
+Section~\ref{sec:geom-finite-preferred-early} gives the
+stationary aspects \((Q_m,Q_e)D^{-2}\omega\) and zero news.
+Undo the fixed electric duality by the actual metric star.
+
+For distinct terminal-normalized maps, in the same labels
+use
+\[
+ \mathcal P^*(K_S-K_{c,S})
+       +(\mathcal P^*-\mathcal P_c^*)K_{c,S}.
+\]
+Use these matched identity-terminal charts after any common
+finite Lorentz component has been put in the wave comparator.
+The difference of clock, radius and angle is
+\(O(d z^{-b_0}),O(d z^{-b_0}),O(d z^{-1-b_0})\),
+respectively, with one radial derivative gaining one
+power. The full comparator and its measured b-derivatives are
+$O_b(q)$ in $(dx,d\log w)$ (coordinate components with two, one,
+zero angular legs are respectively $O(q),O(q/w),O(q/w^2)$).
+The two true maps have bounded b-Jacobians differing by
+$O_b(dz^{-b_0})$ in matched, commonly normalized charts.
+Their evaluation points differ by that order in $(x,\log w)$.
+Subtract first the two coefficient values and then the two
+exterior-square Jacobians on the same value: the two errors are
+$O_b(qd z^{-b_0})$, not $O_b(q)$. An ordinary mixed row gains
+$z^{-1}$. This compares two actual pullbacks without a homotopy.
+The undifferenced true stationary comparator itself has bounded
+angular density and good
+radial mixed row: for a finite Lorentz image of a Coulomb
+form the scaled labels satisfy \(v'=v/D+O(w^{-1})\),
+\(w'=Dw+O(1)\), \(n'=\Phi(n)+O(w^{-1})\).
+Thus the radial/angular entry of
+\(q(w')^{-2}\dd v'\wedge\dd w'\) has order \(q w^{-2}\),
+since \(\partial_w v'=O(w^{-2})\),
+\(\partial_A w'=O(w)\), and \(\partial_A v'=O(1)\).
+For its angular dual use \(\partial_w n'=O(w^{-2})\).
+Lower stationary terms and the identity-terminal
+corrections retain the good row at the strict exponent.
+Their undifferenced sizes are used for the total metric
+bound, not for the two-field differences.
+
+In the weak comparison \(q=O(S^{-1})\) and
+\(d,j,\alpha=O(S^{-h'})\). In the signed late comparison
+the reference may be the classified resting flat Coulomb
+pair, with \(q=O(S^{-1})\), \(\alpha,d=O(e_S)\) and
+\(j=O(j_S)\). Then \(J_{\rm M}+qd=O(j_S+e_S/S)\).
+At each actual luminosity cut, in particular the one fixed
+\(z=L\) in the radial metric argument, the formulas
+estimate the true densities in the actual cut area form
+\(\omega\). They also give their \(z^{-b_0}\) remainders
+to the measured faces without integrating the radial
+closure a second time. This does not identify the wave
+sphere at \(w=L\) with that cut. The exact periods and the
+signed angular closure and news laws still use the two
+actual closed forms. The fourth row uses the actual
+terminal star and the metric estimates, not a sharper
+wave \(vw\) estimate.
+
+The physical dyadic norms are worth recording. On the two tails
+take \(1<w_-<\alpha_0\) on the actual early exponent and
+\(1/2<w_+<c\) on the initial late weak exponent, using a strict
+transverse line \(0<b<b'\), with the finite geometry margin
+used by the terminal map. Then, writing \(T=|U|\), \(z=s/T\),
+the corresponding physical mixed null norms are
+\(T^w z^{1+b}\Delta K_{sA}\) and
+\(T^w z^b(\Delta K_{UA}-\mathcal N_{K,A})\); the angular
+remainder is \(T^{w-1}z^b(\Delta K|_S-\mathcal B_K)\).
+They lie in the ordinary joint \(H_b^j(dT/T\,dz/z\,d\omega)\)
+on the indicated strips and the null face trace weights are
+\(T^w\mathcal N_K,T^{w-1}\mathcal B_K\).
+Indeed \((K_S)_{vA}=K_{UA}\), \((K_S)_{zA}=K_{sA}\),
+and \((K_S)|_S=S^{-1}K|_S\) in the matched scaled chart.
+The strict intermediate \(h'>w\), \(b'>b\) yield summable
+dyadic factors \(S^{-2(h'-w)}\) and \(z^{-2(b'-b)}\);
+there is no assertion of endpoint summability from a bare
+pointwise estimate. Bounded retarded strips use the same
+finite buffer proof with a fixed unit scale. Subsequent
+superunit future face estimates or finite shallow incoming
+indices are additional conclusions, not implicit in this
+algebra. In particular this interface does not assert peeling
+or remove the incoming transverse Maxwell remainder from the
+analytic construction.
+

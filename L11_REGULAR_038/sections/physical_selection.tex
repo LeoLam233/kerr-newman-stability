@@ -1,0 +1,1205 @@
+\section{Finite physical parameters and the last equation source}
+\label{sec:physical-selection}
+
+The diagnostic source used to invert the centered equation is
+not a physical freedom. We seek a zero of its eight actual
+coefficients. One additional scalar equation coefficient remains
+after this finite choice; it is removed by the physical electric
+flux, not by a stationary source projection. We work in the
+single electric-cohomology representative until that step.
+
+\begin{lemma}[Finite Lorentz comparison at the outgoing face]
+\label{lem:finite-boost}
+Use the common asymptotically inertial variables \(T_f=t_*+r\)
+and \(x=rn\), and write \(u=T_f-r\) on the far end. For a small
+proper orthochronous Lorentz transformation \(\Lambda\) put
+\(D(n)=(\Lambda(1,n))^0>0\), \(T'=(\Lambda(T_f,x))^0\),
+\(r'=|(\Lambda(T_f,x))^{\mathrm{space}}|\).
+For charge-matched stationary members with parameters \(p,b\),
+the relative far metric and potential are
+\begin{align}
+ \Lambda^*g_p-g_b
+ &=2r^{-1}\bigl(M_pD^{-3}-M_b\bigr)\dd u^2
+                              +O_b(r^{-1}J+r^{-2}), \notag\\
+ \Lambda^*A_p-A_b
+ &=-Qr^{-1}\bigl(D^{-1}\dd T'-\dd T_f\bigr)
+                              +O_b(r^{-1}J+r^{-2}),
+                       \qquad J=u/r . \label{sel:finite-jets}
+\end{align}
+The pure leading forms annihilate the outgoing vector
+\(L=\partial_{T_f}+n\cdot\partial_x\) in their metric
+contraction and potential component, respectively.
+The face coefficients have zero retarded derivative. These
+statements hold with the finite common parameter and symbol
+grades on the chosen end, including both signs of the stationary
+outgoing frequency where used.
+\end{lemma}
+
+\begin{proof}
+Apply the common stationary coframe calculation
+\eqref{eq:geom-retarded-lorentz}--\eqref{eq:geom-finite-leading}
+on the genuine uncut Lorentz plateau. It gives the sharp
+\(r^{-2}\) order in the outgoing stationary angles and the
+stated finite symbol bounds, with \(|J|\) in errors on a
+signed collar. The leading relative cancellations follow from
+\(du(L)=0\) and \(dT'(L)=D\).
+
+\emph{The distributional flat front.}
+\phantomsection\label{sec:finite-flat-front-covariance}
+Work away from either worldline, on the buffered sector of the
+actual flat comparison. Write $k=du$, $L=-k^\sharp_m$ and
+$H_-=\mathbf 1_{u<0}$. A proper orthochronous Lorentz map
+preserves the future cone and its interior, so it preserves this
+cut as a distribution. At $u=0$ we have $r'=Dr$,
+$du'=D^{-1}du$ and $\delta(u')=D\,\delta(u)$,
+from the smooth positive clock factor in
+\eqref{eq:geom-retarded-lorentz}. The exact pullbacks are
+\[
+ \Lambda^*((r')^{-1}\delta(u'))=r^{-1}\delta(u),\qquad
+ \Lambda^*((r')^{-2}\delta(u')(du')^2)
+                       =D^{-3}r^{-2}\delta(u)k^2 .
+\]
+
+In the rest frame put $\mathfrak h=2M r^{-1}k^2$,
+$\mathfrak a=-Q r^{-1}dT_f$. Away from its rest worldline they
+solve the flat physical linearizations (outgoing
+Schwarzschild mass variation and flat Coulomb potential).
+In Cartesian components $(L+r^{-1})\mathfrak h
+=(L+r^{-1})\mathfrak a=0$. In the wave cut, the conormal
+square cancels the delta prime, and $(L+r^{-1})$ cancels
+the delta term; hence the wave commutator vanishes for each
+profile separately. The flat trace of $\mathfrak h$ and
+its contraction with $L$ are zero. With
+$\operatorname{div}_m=\nabla^\mu$ its divergence is
+$-2Mr^{-2}k$ by $\operatorname{div}_m k^\sharp=-2/r$.
+There is no delta in the first divergence of its cut;
+differentiating it in the two symmetric slots gives
+\[
+  2\operatorname{Ric}'_m[H_-\mathfrak h]
+                    =4M r^{-2}\delta(u)k^2 .
+\]
+Here $\Box=-\nabla^\mu\nabla_\mu$, so the cut contributes
+zero in the wave term of this Ricci convention. The
+\emph{absolute} electric cut has scalar Lorenz defect
+$\operatorname{div}_m(H_-\mathfrak a)=-Qr^{-1}\delta(u)$;
+the Maxwell front can only be its gradient (with the
+sign of the chosen divergence convention).
+
+The physical flat operators, the flat wave and the Lorenz
+scalar commute with Lorentz pullback. Subtract the two
+absolute cut profiles with the actual matching charge.
+The scalar deltas cancel, so the relative potential cut has
+both flat wave and Lorenz rows zero. The relative physical
+metric and Maxwell front is exactly
+\[
+       \big(4(M_pD^{-3}-M_b)r^{-2}\delta(u)k^2,\ 0\big).
+\]
+The complementary cut to $u>0$ reverses the defect signs,
+so its relative potential also has both rows zero. All
+identities are on the fixed buffered sector $r'\asymp r$;
+parameter derivatives act on the same smooth Lorentz factors
+and distributions, with the finite reserve of the actual
+chart. This is an identity for the actual degree-one
+profiles, not for the true curved equation or a finite boost
+on the timelike cutoff.
+\end{proof}
+
+\subsection{The common finite reference and its seven geometric columns}
+Fix the incoming electric reference \(p\) and its actual proper
+mount. A finite variable \(b\) changes mass and the three
+Cartesian spin parameters locally, but has the same fixed
+electric charge \(Q\). Let \(c_B\in\R^3\) mark the relative
+finite boost, and put
+\[
+                  \xi=(b-p,c_B,-\theta_Q)\in\R^8 .
+\]
+The last coordinate is the signed coefficient of the closed-current
+Maxwell equation probe; it is not a second choice of charge.
+All estimates below use the fixed strict common parameter
+patch and its genuine two-sided spacelike collar.
+
+To specify the finite diffeomorphism, cut the flat boost
+generator in a smooth fixed radial collar so that it is
+zero near the compact outflow. In the far ratio variable
+take its cutoff equal to one on a buffered neighborhood
+of the original asymptotic spacelike graph, the outgoing
+null collar, and the full outer support of the reference
+interpolation. A fixed finite enlargement suffices:
+the original end has a strict limiting spacelike tilt,
+and the relevant range of \(T_f/r\) is bounded. For
+sufficiently small \(c_B\) the whole time-one trajectories
+on the smaller region stay in the constant-one region;
+there the map is exactly the finite flat Lorentz
+transformation. It extends smoothly through the compact
+transition and is the identity near the exit.
+Write it as \(\phi_{-c_B}\) for the negative generator
+convention below. Hold the common retarded evolution clock
+fixed on the late coordinates. In the initial coordinates
+pull back the complete stationary reference, both connections
+and the data; on the initial collar use the pulled-back
+gauges, with the allowed metric modification dormant there.
+The subsequent smooth interpolation of the prescribed
+connections has their tensorial difference, with one
+additional physical radial power per stationary derivative.
+On the outgoing end the leading flat connection and
+damping choices agree in the common chart.
+
+We denote the raw pair of reduction gauges by
+\(\mathcal B(X;X^0)\), and the fixed-parameter equation by
+\(\mathcal F_{\xi}(X;\Lambda)=
+ \mathcal E(X)-\mathcal J_{\xi}(\mathcal B(X;X^0)-\Lambda)\).
+Here \(\mathcal E\) uses both full physical fields and
+\(\mathcal J_{\xi}\) uses only prescribed data, with the
+relative Maxwell sign fixed in the wave normalization.
+In particular the scalar Lorenz slot uses the same
+metric inverse as the physical Maxwell principal part.
+Use the positive infinitesimal gauge notation
+\[
+ K_b(V,\pi)=(\mathcal L_Vg_b,\iota_VF_b+\dd\pi).
+\]
+The natural physical lift of a diffeomorphism has
+\(\pi=A_b(V)\) by Cartan's identity; every corrected
+boost and parameter field below includes its true scalar
+partner. When normalizing a separate finite closed phase
+\(\psi\), with the same prescribed connection in both
+operators \(B_q a=-q^{ij}\overline\nabla_i a_j\), the exact
+replacement is
+\begin{equation}\label{eq:reference-scalar-phase}
+          A_{\mathrm{n}}=A-\dd\psi,\qquad
+          \sigma_{\mathrm{n}}=\sigma-B_{g^0}\dd\psi .
+\end{equation}
+It changes no physical field and changes the reduced Maxwell
+residual by \(-D_M(B_g-B_{g^0})\dd\psi\), which must be
+kept when this normalization is used. The extra phase is
+zero on the past collar. The weak reference construction
+below does not need to add any independent closed phase.
+
+\begin{lemma}[The true finite comparison family]
+\label{lem:reference-family}
+There is a common weak finite reference \(X_f\) with actual
+prescription \(\Lambda_{\mathrm{fin}}\), equal to the finite
+pullback on the outer/initial region and to \(X_b\)
+on the late deep plateau. Its entire pure reference
+residual there and on the outgoing collar is zero,
+and on its unbounded positive-ratio transition is
+\(O_b(r^{-3+\epsilon})\) with the finite derivative
+bounds used below. In the same wave normalization, the
+first seven pure finite residual derivatives at
+\(b=p,c_B=0\) are exactly
+\[
+            P_p(\chi p_\ell)\quad(1\leq\ell\leq4),
+      \qquad P_p(\chi H_i)\quad(1\leq i\leq3),
+            \qquad H_i=t k_i+\breve k_i .
+\]
+Here \(p_\ell\) are the true fixed-charge stationary
+parameter fields and \(H_i\) the whole corrected affine
+boosts, with the signs corresponding to \(\phi_{-c_B}\).
+\end{lemma}
+
+\begin{proof}
+Choose the fixed reference selector \(\chi\) zero in
+the outer and initial collars, one on the late deep
+plateau, with its unbounded transition in a compact
+positive ratio interval. Choose the lag cutoff for the
+centered restore strictly later than the supports of all
+these finite departures, with the same separation
+on the bounded start. In particular both physical Cauchy
+traces are earlier than the independent correction
+sources. Put
+\[
+             X^0=(1-\chi)\phi_{-c_B}^*X_p+\chi X_b .
+\]
+Here the flat leading terms agree identically wherever
+interpolated; the full finite boost is used, not the
+first boost jet. Write \(B_b=\mathcal B'_{X_b}(\cdot;X_b)\).
+Use the stationary fixed-gauge parameter correction
+\(p_\ell=\partial_{b_\ell}X_b+K_b Z_\ell\), and the
+actual calibrated boost
+\(H_i=K_b W_i\) with \(W_i=tW_{0i}+W_{1i}\)
+from the stationary construction. They have \(B_bp_\ell=
+B_bH_i=0\). In the active outer region let \(W_{L,i}\)
+be the natural flat Lorentz generator with scalar
+phase \(A_b(V_{L,i})\); use its actual bounded
+cut extension where needed. Then on the unbounded belt
+\(Z_\ell=O_b(\log^N r)\) and
+\(W_i-W_{L,i}=O_b(\log^N r)\), with the needed derivative
+estimates. The latter includes the actual retarded
+offset in the linked partner; cutting the size-\(r\)
+boost by itself would give the wrong order of field.
+
+Define, with \(\delta b_\ell=b_\ell-p_\ell^{\mathrm{par}}\)
+denoting the finite coordinate change,
+\begin{align}
+ C_{\mathrm{fin}}
+   &=-\sum_\ell\delta b_\ell[K_b,\chi]Z_\ell
+            +\sum_i(c_B)_i[K_b,\chi](W_{L,i}-W_i),\notag\\
+ \Lambda_{\mathrm{bare}}
+   &=-\sum_\ell\delta b_\ell B_b(\chi p_\ell)
+            -\sum_i(c_B)_i B_b(\chi H_i), \notag\\
+ X_f&=X^0+C_{\mathrm{fin}},\qquad
+ \Lambda_{\mathrm{fin}}=\Lambda_{\mathrm{bare}}
+       +\mathcal B(X_f;X^0)-\mathcal B(X^0;X^0).
+                                                   \label{sel:reference}
+\end{align}
+The actual gauges at this reference are therefore
+\(\mathcal B(X^0;X^0)-\Lambda_{\mathrm{bare}}\).
+All quantities in \eqref{sel:reference} are finite fields;
+the formula prescribes their nonlinear dependence, and
+agrees with the calibrated tangents at the diagonal.
+The commutators gain \(r^{-1}\) on the only unbounded
+belt. \(C_{\mathrm{fin}}\) is \(O(r^{-1+\epsilon})\),
+and \(\Lambda_{\mathrm{bare}}\) is \(O(r^{-2+\epsilon})\)
+there, and both vanish on the neighboring collars.
+Physical derivatives on the belt gain their respective
+radial powers. The same statements hold for the required
+finite parameter derivatives; they follow from the
+differentiated stationary constructions and the actual
+finite Lorentz formulas. The physical equations and the
+common reduction applied to these fields are therefore
+\(O(r^{-3+\epsilon})\) on the belt with these differentiated
+bounds. The curvature, stress, potential derivatives
+and the cutoff terms all enter this estimate. There is
+no assumption that the interpolated reference solves
+the physical equations on the belt. On the initial and
+outer collars it is the exact finite stationary pullback,
+and on the deep collar it is the exact \(b\).
+
+At the diagonal, differentiation of \(X_f\) minus
+\(\chi p_\ell\) is \(-K_b(\chi Z_\ell)\).
+In a boost direction its derivative minus \(\chi H_i\)
+is
+\[
+             -K_b((1-\chi)W_{L,i}+\chi W_i).
+\]
+Both are full metric--Maxwell physical gauge variations
+and hence annihilated by \(\mathcal E'_b\).
+Differentiating the actual two gauge functions gives
+\(B_b C_{\mathrm{fin}}'\) before \(\Lambda_{\mathrm{fin}}\),
+because the baseline reference gauge is zero along
+the diagonal pair \(X^0,X^0\).
+The derivative of the finite prescription is
+\(B_b C_{\mathrm{fin}}'-B_b(\chi p_\ell)\) or
+\(B_b C_{\mathrm{fin}}'-B_b(\chi H_i)\), respectively.
+This leaves precisely the stated reduced columns.
+It uses the simultaneous variation of both prescribed
+gauges, not a dynamical change of clock of the unknown.
+\end{proof}
+
+Let \(X_{\mathrm{in},\xi}=\phi_{-c_B}^*X_p\) be the exact
+incoming stationary comparison. For the early relative field
+\(e_\xi\) use Proposition~\ref{prop:geom-finite-preferred-early},
+which applies the two-trace early section of
+Proposition~\ref{prop:regular-early-section} to the actual finite
+reference in the \emph{common preferred} outgoing damping.
+Pull back the spatial metric, second form, both flux forms and the
+reference on the same graph, lifting both position and true normal
+velocity. The constraints are tensorial, and the two-sided collar and
+cut boost preserve the compact and asymptotic spacelike margins.
+One does not transport the slots of an already gauge-fixed radiative
+field: the old solution may be pulled back on the noncharacteristic
+Cauchy collar, but the outgoing solution is obtained afresh in the
+preferred prescription. On the exact pulled stationary reference
+the relative gauges vanish also in the connection-blending region,
+since the same affine connection is used in both contractions and
+the potential difference is zero.
+
+For clarity, let \(\delta=|b-p|+|c_B|\) and use the early
+\(\rho_0,J_-\) (negative retarded clock after the fixed finite shift).
+Relative to the common unboosted form, after \(r^{-1}\) conjugation
+and division by \(\rho_0^2J_-\), the bad--bad addition is bounded by
+\[
+ C\delta(\rho_0J_-+\rho_0^{2-\zeta}J_-^{1-\zeta}),
+\]
+the worst bad--angular term by \(C\delta\rho_0\sqrt{J_-}\), and the
+first and zeroth additions by \(C\delta\rho_0^{1-\zeta}J_-^{1-\zeta}\)
+and \(C\delta\rho_0^{1-\zeta}J_-^{2-\zeta}\), respectively.
+These are the normalized coefficients in
+Proposition~\ref{prop:geom-finite-preferred-early}; they use the
+pure \(r^{-1}\dd u^2\) form in \eqref{sel:finite-jets}, not a
+stationary \(O(r^{-2})\) estimate for the whole tilted error
+before contraction. In terms containing the weak early field,
+a bad physical derivative costs \(\rho_0\), a good one
+carries in addition \(J_-\), and the same bounds retain its
+extra weak-field factor. Fixed small \(\zeta>0\) gives more than
+the required \(J_-^{\nu-1}\) gain and no loss in the spatial
+\(\alpha\) line. Away from the cone use the genuinely spacelike
+scaled collar where \(J_-\) is bounded below. At fixed bounded
+retarded scale the exact ratio
+\(u'/u=(T_f+r)/(T'+r')\) is smooth and uniformly positive.
+The first two finite-coordinate differences in the actual
+two-trace equation use only a fixed reserve of scaled generator
+and trace words. In particular no unmeasured \(r\partial_u\)
+acts on the new radiation.
+
+Choose the one common cap of
+Proposition~\ref{prop:geom-common-cap} after
+\(\sup_\Sigma u+2\), with \(0<\ell<b_e\).
+The start \(s=s_0\) satisfies \(s_0\le u\le s_0/c_*\) by
+\eqref{eq:geom-cap-clock}. Choose a fixed \(a>s_0/c_*+1\)
+and run the early solution through an enlarged common cap
+containing \(u\le a+2\) on the overlap.
+Use \(\chi_-(u)=1\) for \(u\le a\) and zero for \(u\ge a+1\)
+on the entire far end; the compact extension has the same
+support separation. This physical cutoff is not \(\chi_-(s)\):
+that would introduce an \(r^{-1}J^\ell\) term from a nonzero
+leading \(q_-\). Choose the bounded reference and gauge onsets
+beyond the unbounded pre-splice and the proper start, with
+all the required open buffers to the lag and the observations.
+Concretely the unbounded finite-reference belt has \(J\)
+bounded below, so for \(r\) large its entire support has
+\(u>a+2\); the remaining finite-radius switch can start
+after the bounded overlap. This retains the original reference
+and both gauge prescriptions \emph{identically} throughout the
+pre-splice region, not just their leading powers. The late
+correction has both zero traces on the common start; the early
+field retains the two actual original traces. Its genuine
+preferred split is \eqref{eq:regular-early-handoff} with
+\(1+b_e<\nu\).
+
+\subsection{The actual fixed-parameter equation and its inverse}
+Set \(E_{*,b}=E_{{\mathrm{act}},b}C_{0,b}^{-1}\); thus
+\(C_bE_{*,b}=I\). Fix a smooth physical-time unit-mass
+pulse \(\rho\) strictly after the full two-trace support
+buffer on the compact actuators.
+For the one \emph{physical} equation probe use
+\eqref{eq:phys:closed-probe}, and write
+\(\mathbf j(g)=(0,j_g)\) in the same field-equation rows. In this
+wave normalization only the Ricci rows have an extra factor of
+two; the potential block has the physical source
+\(+\theta_Q j_g\) on its right. This probe is not any of the eight
+compact columns in \(E_{\mathrm{act},b}\) or \(E_{*,b}\rho\).
+Keep their supports, normalization and delay unchanged.
+The time \(t_0\) is chosen past the whole early splice in the
+common retarded variable. Choose the far ratio interval
+\([v_1,v_2]\) in the finite-reference belt, before the restore-gauge
+birth there. On the genuinely unbounded part \(t_0/r\) is as small
+as desired; enlarge the ratio interval by a fixed buffer and
+treat the remaining bounded-radius part in finite time.
+Thus the probe misses the small-null collar at large \(r\),
+the late deep plateau and the real neighborhood of both initial
+traces. No absence of the restore gauge on a bounded-radius
+pulse is needed.
+
+Here is its full source decomposition. In the flat far frame
+\(T_f=t_*+r\), put \(v=t/r\) (with the fixed bounded time shift
+in \(t\)). From \eqref{eq:phys:densitized-probe} and \(D_m=r^2\),
+the flat covector is exactly
+\[
+ r^{-3} f'((t-t_0)/r)
+       \bigl[(1+(t-t_0)/r)\dd T_f-\dd r\bigr]
+\]
+at large \(r\). Replacing \((t-t_0)/r\) by \(v\) costs
+\(O_b(r^{-4})\) on the same buffered band. The entire smooth
+vector-valued profile
+\(f'(v)[(1+v)\dd T_f-\dd r]\), with the standard far cutoff of
+\eqref{eq:ratio-tags}, is one ratio tag in \(\mathbf j(g_f)\).
+It is not replaced by its time integral. The actual stationary
+or interpolated reference differs from flat space by
+\(O_b(r^{-1+\zeta})\) on this band, with its required parameter
+and scaled derivatives. Equation~\eqref{eq:phys:densitized-probe}
+then leaves an elementary \(O_b(r^{-4+\zeta})\) remainder, plus
+a finite-radius smooth pulse. Indeed \(R^{H+2}\) (or
+\(r^{2+b_e}t^{H-b_e}\) on the outer part) leaves
+\(t^{H-2+\zeta}\) at \(R\asymp t\); the logarithmic radial width
+is bounded. The whole curved source has all eight weak spatial
+readings bounded in \(Z_{1+d,k}\):
+the factor \(R^{1+\eta_*}\) leaves \(t^{-2+\eta_*+\zeta}\),
+with \(d+\eta_*+\zeta<1\). This also proves absolute time
+integrability before taking the linear electric reading.
+
+On each raw line the tag itself costs \(t^{h_i-1}\) in
+\(Y^i_{s,k}\) and also at \(s-2\). Its complete signed response
+is the ratio construction of Proposition~\ref{prop:stationary-signed-core}:
+for the Laplace parameter \(D\) the temporal symbol of
+\(r^{-3}A(t/r,n)\) has the full factor
+\(r^{-2}\int e^{-Dr v}A(v,n)\,\dd v\), on both sides.
+Use its actual cutoff, true stationary correction and measured
+history even before fitting. Neither the stationary unit row
+nor the band's support identifies this forced solution from a
+single coefficient. The radial cutoff is only a decomposition
+of the source norm; no cutoff multiplies \(\mathscr J_{\mathrm{el}}\).
+
+Denote by \(\mathcal P_{-,\xi}(e)\) the full nonlinear early
+reduced residual at \(X_{\mathrm{in},\xi}+e\), in the same
+wave row normalization and with the true early reference and
+both gauge prescriptions just specified. In particular
+\(\mathcal P_{-,\xi}(e_\xi)=0\) on the enlarged early domain.
+The known source is the exact combined expression
+\begin{equation}\label{sel:known-source}
+ f_\xi=\bigl[\mathcal F_\xi(X_f+e_{\xi,-};\Lambda_{\mathrm{fin}})
+                 -\chi_-\,\mathcal P_{-,\xi}(e_\xi)\bigr]
+                     -\theta_Q\mathbf j(g_f),
+ \qquad e_{\xi,-}=\chi_-e_\xi .
+\end{equation}
+The second product extends by zero beyond the enlarged early
+overlap. Before the switch \(X_f=X_{\mathrm{in},\xi}\), the
+full references and prescriptions agree, and \(\chi_-=1\);
+the \emph{whole bracket} is then identically zero, including
+at unbounded radii and through the actual common start.
+Neither summand is assigned a separate supported sharp estimate
+there. Both terms in the bracket must be combined before taking
+the leading amplitude or using the supported source space.
+On the far switch let \(q=q_-\). In physical Ricci row
+units the \(r^{-2}\) coefficient is
+\[
+  \mathcal D_{11}(\chi_-q)-\chi_-\mathcal D_{11}(q),\qquad
+  \mathcal D_{11}(q)=2\gamma^\Upsilon\partial_u q_{11}
+            -\tfrac14|\partial_u q^{\rm TF}|^2
+            -2|\partial_u q_A^M|^2 .
+\]
+Multiply this whole bracket by two in our wave-normalized
+metric rows, as in Section~\ref{sec:centered-main}.
+The pure stationary finite leaders have zero retarded derivative.
+
+To see why the second-order cutoff adds no other \(r^{-2}\)
+coefficient, use \(L_g=g^{\mu\nu}\overline\nabla_\mu
+\overline\nabla_\nu\) for the principal wave expression in the
+fixed comparison connection. Its sign in the normalized metric
+row is \(-L_g\). In \(L_g\), the two terms
+\[
+  2g^{ur}\chi_-'\overline\nabla_{\partial_r|_u}e_\xi,
+  \qquad (L_gu)\chi_-'e_\xi
+\]
+must be combined. Indeed \(u=T_f-r\), the flat Cartesian
+Hessian gives \(L_m u=-2/r\), and the actual metric differs
+from \(m\) by \(O_b(r^{-1+\zeta})\) in the physical frame,
+with \(\overline\nabla-\nabla_m=O_b(r^{-2+\zeta})\).
+Thus \(L_g u=-2/r+O_b(r^{-2+\zeta})\) and
+\(g^{ur}=-1+O_b(r^{-1+\zeta})\).
+The two leading terms are \(+2\chi_-'q/r^2\) and
+\(-2\chi_-'q/r^2\), respectively. Their sum lies in the
+\(r^{-1-\nu}\) and \(r^{-3+\zeta}\) remainder lines at the
+paid grades. The angular cross term has
+\(g^{uA}=O_b(r^{-1+\zeta})\) and a good \(r^{-1}\) derivative
+in the physical angular frame. The two-bad terms
+\(g^{uu}(2\chi_-'\overline\nabla_{\partial_u}e_\xi+\chi_-''e_\xi)\)
+use the actual \(g^{uu}=O_b(r^{-\nu}+r^{-2+\zeta})\) on this
+bounded strip; there is no assumed exact eikonal identity for
+the working \(u\). On this fixed strip \(\nu>1+b_e\) and
+\(1-\zeta>b_e\) give strict surplus over \(r^{-2-b_e}\)
+in the joint source norm. The remaining lower terms and the
+narrow \(11\) row are those of
+Proposition~\ref{prop:geom-finite-preferred-early}.
+This calculation does not set the true bounded-retarded
+\(11\) amplitude to zero.
+Use the ordinary source plus
+full compact-positive-ratio waveforms, with genuinely
+supported smooth realization \(i_b\). Then
+\(f_\xi=i_b\widehat f_\xi\); the early part is the actual
+bounded-retarded \(r^{-2}d_{11}\) and strict joint
+remainder, and the finite part contains its whole
+\(r^{-3}\log^j r\) ratio profile, not only its signed
+moment. Its strict curved remainder is elementary:
+the far comparison has an additional radial power with
+fixed small log allowances, and choose \(A,H>1\) below
+that gap. Its projected time weight is \(1+d\):
+an \(r^{-3+\epsilon}\) positive-ratio term has weak
+spatial weight \(O(t^{-2+\eta_*+\epsilon})\) and
+\(d+\eta_*+\epsilon<1\).
+Bounded-retarded terms use the true \(r^{1+\eta_*}\)
+weak source line, including the legitimate pure \(11\)
+time-dependent term. A fixed local Cauchy derivative
+reserve gives
+\(\|\widehat f_\xi\|_{\#,j}\lesssim_j
+|\xi|+\|i_0\|_{j+D_e}\) at the needed grades.
+
+At a fixed parameter use the genuine centered variables
+\begin{align*}
+ \mu_b(x)&=C_{0,b}^{-1}\int C_b i_bx\,\dd t=0,\qquad
+             w=S_{0,b}i_b x,\quad y=\mathcal O_b w,\\
+ U_b(x)&=w+E_b^g*y,\qquad \Theta_b(x)=G_b^g*y .
+\end{align*}
+The exact restore identity is
+\(P_b U_b(x)+\mathcal J_b\Theta_b(x)=i_bx\).
+On the support of \(\Theta_b(x)\) the finite reference
+insertion is exactly \(\mathcal J_b\), by the lag separation
+in Lemma~\ref{lem:reference-family}.
+Put
+\[
+ \begin{gathered}
+ X_{\xi,x}=X_f+e_{\xi,-}+U_b(x),\qquad
+     g_{\xi,x}=(X_{\xi,x})_g,\qquad g_f=(X_f)_g,\\
+ n_\xi^{\mathrm{red}}(x)=
+    \mathcal F_\xi(X_{\xi,x};\Lambda_{\mathrm{fin}}+\Theta_b(x))
+   -\mathcal F_\xi(X_f+e_{\xi,-};\Lambda_{\mathrm{fin}})
+   -P_bU_b(x)-\mathcal J_b\Theta_b(x),\\
+ n_\xi(x)=n_\xi^{\mathrm{red}}(x)
+          -\theta_Q\{\mathbf j(g_{\xi,x})-\mathbf j(g_f)\}.
+ \end{gathered}
+\]
+On the probe support \(e_{\xi,-}=0\)
+by the chosen common time buffer, hence \(n_\xi(0)=0\).
+This defines a combined elementary source, with the known
+whole ratio tag kept as part of \(f_\xi\). The exact identity in
+the fixed-\(\xi\) chart is
+\begin{equation}\label{sel:physical-realization}
+ \begin{aligned}
+ &\mathcal F_\xi(X_{\xi,x};\Lambda_{\mathrm{fin}}+\Theta_b(x))
+                         -\theta_Q\mathbf j(g_{\xi,x})\\
+ &\hspace{30mm}=i_b\{x+\widehat f_\xi+j\,n_\xi(x)\},
+ \end{aligned}
+\end{equation}
+where \(j\) on the right is the inclusion of ordinary sources in
+the source chart. No compact delay force survives this identity.
+On the plane \(\theta_Q=0\) the revised residual is the original
+one for \emph{every} trial \(x\) and every other finite parameter.
+
+For completeness, the two derivatives of the new source in its
+actual grades can be computed without differentiating a coordinate
+gauge. Let \(V_g=(j_g)^\sharp\). At fixed \(S,\Omega\),
+\begin{equation}
+ D j_g[K]_\mu= K_{\mu a} V_g^a
+                   -\tfrac12(\operatorname{tr}_g K)(j_g)_\mu .
+ \label{sel:probe-variation}
+\end{equation}
+This follows by lowering the fixed densitized vector
+in \eqref{eq:phys:densitized-probe} and differentiating its volume
+factor. A second derivative is a sum of products of two
+variations contracted by \(g^{-1}\) and the same volume factor.
+In normalized physical frames these are bounded by
+\(O_b(r^{-3})\) times one or two varied metrics, respectively,
+on the ratio support. At the required \(b\) grades the coefficients
+are smooth functions of the metric in the low nondegenerate
+ball. Differentiating them uses the usual tame product with just
+one high factor; no derivatives of \(K\) enter the algebraic map.
+On the ratio band the centered field has its measured
+\(t^c\) field norm by the split and
+\eqref{eq:sharp-tape}. Thus the multiplier for its first
+increment after elementary normalization is
+\(|\theta_Q|t^{H-1-c}\) times its measured norm;
+the eight spatial tests cost
+\(|\theta_Q|t^{-2+\eta_*-c}\) before multiplication by
+\(t^{1+d}\). Both are strict. The derivative and polarized
+quadratic estimates use the same powers, with an additional
+small low field factor for the second. The baseline
+\(\mathbf j(g_f)\) depends on the finite geometric
+parameters only through its \(O_b(r^{-4+\zeta})\)
+elementary remainder and its smooth finite start. These facts
+retain \eqref{sel:finite-tame}, with the already paid fixed
+multiplication and spatial testing reserve.
+
+We detail the finite-reference error relevant to the
+right section. Let \(\Delta_\xi L\) be the true
+held-field differential difference due to the
+prescribed finite reference and its field/connection
+departure, relative to the dynamic fixed-\(b\) comparison.
+It is zero late on the deep plateau. On the finite-ratio
+belt its physical second-, first- and zero-order
+coefficients have sizes \(O(|\xi|r^{-1+\epsilon})\),
+\(O(|\xi|r^{-2+\epsilon})\) and
+\(O(|\xi|r^{-3+\epsilon})\). These follow by differentiating
+the common full metric, the fixed connection difference
+and the damping forms of the comparison, not by applying
+a flat principal form to the changed fields alone.
+On the small-\(J\) collar \eqref{sel:finite-jets} shows that
+the new two-bad inverse coefficient is
+\[
+ O\bigl(|\xi|(r^{-1}J+r^{-2+\epsilon}+r^{-1}|V|)\bigr),
+\]
+where \(V\) is the actual dynamic trial field.
+Indeed the leading \(r^{-1}\dd u^2\) contracts to
+zero on the two outgoing vectors; changing either
+inverse factor contributes the extra \(r^{-1}\) or
+the dynamic field. Other principal corrections have
+a good derivative; changes of the leading lower forms
+give one extra physical power. The transverse flux has
+no new exceptional \(11\) term from this comparison:
+both leading forms in \eqref{sel:finite-jets} are
+retarded-time independent, and their critical good
+contractions vanish. This does not remove the actual
+dynamic transverse flux. Proposition~\ref{alt:good-slot}
+gives the true joint coefficient and cap estimates for
+the total trial in this very family, including the finite
+early pieces. In particular a square-root testing window
+does not define its background.
+
+For a known split field of outer rate \(u_1>0\),
+these comparisons give the pure envelope
+\(O(|\xi|r^{-3+\epsilon}t^{-u_1+\epsilon})\);
+its joint terms keep their radial surplus. At the
+elementary source multiplier the pure envelope is
+\(J^{1-b_e-O(\epsilon)}t^{H-1-u_1+O(\epsilon)}\);
+we choose \(H<1+u_1\) in its uses. The weak full
+spatial projection costs time
+\(t^{-2-u_1+\eta_*+O(\epsilon)}\).
+The belt estimate follows by putting \(r\asymp t\),
+where all physical derivatives of a known split field
+have their ratio scale. This verifies the finite
+contribution in the sharp direct and polarized
+estimates. With \(n_\xi(0)=0\) one obtains
+\begin{equation}\label{sel:finite-tame}
+ \|j n_\xi(x)\|_{\#,k}
+ \lesssim_k
+ (\|i_0\|_{\mathrm{lo}}+|\xi|+\|x\|_{\#,\mathrm{lo}})
+           \|x\|_{\#,k+D_0}
+ +(\|i_0\|_{k+D_0}+|\xi|+\|x\|_{\#,k+D_0})
+           \|x\|_{\#,\mathrm{lo}} .
+\end{equation}
+Here and below a fixed additional data grade for the
+early transfer is included. At a fixed low grade this
+is the quadratic low bound. The dynamic part uses its
+actual signed quadratic source calculation, including
+the stationary physical/static cancellations in the
+projected rows; it is not inferred from \(2c>1+d\).
+
+There is one separate check before the moving history
+has a fitted mean. On the support of \(\Delta_\xi L\),
+\(E^g*\eta=H*\eta\) exactly; its lag gauge has not
+been born. For \(\alpha_0=1-s_*\) of the subunit
+solve, Lemma~\ref{alt:lag-mixed} gives its one-spare
+ordinary estimate with inner weight just below
+\(e=\alpha_0-1\). The finite coefficient improves this
+raw estimate by \(R^{-1+\epsilon}\) on the ratio
+belt and by the true normalized good-slot bound
+near null. Expensive prompt derivatives are paid at
+the actual negative retarded-temporal ordinary order,
+not by extra Euler derivatives of the history.
+In the \(k\)-grade projected estimate, on ratios
+\(R^2\) times the two differentiated impulse field is
+at worst \(t^{1-\alpha_0+O(\epsilon)}\); together
+with the finite coefficient the weak bound is
+\(t^{-1-\alpha_0+\eta_*+O(\epsilon)}\).
+Far near null even the crude
+\(O(r^{-1+\epsilon})\partial_t^2(H*\eta)\), with the
+actual old/recent kernel estimate, gives this bound.
+The new relative coefficient is absent from the
+late square-root window. For the full post-solve
+weak reading of \(\Delta_\xi L v\) use the already
+paid raw \(b\) reserve: on \(r\gtrsim t\) the worst
+crude finite term has weak bound
+\(t^{-2-h_i+\eta_*+O(\epsilon)}\) at either
+unshifted line. These are all strict improvements
+for the chosen exponents. In particular
+Proposition~\ref{alt:prefit} applies before fitting
+on this family without a shifted trapped estimate.
+The later small-null improving transport is unchanged
+by the finite-reference surplus and is applied to
+the fitted solution only.
+
+
+\paragraph{The probe term in the unfitted and fitted right sections.}
+The differential on the held-field slot uses the original
+\(Q_{\xi,V}\) plus the order-zero operator
+\[
+    Z_{\xi,V} U=-\theta_Q\,D\mathbf j_{g_{\xi,x}}[U_g] .
+\]
+There is no term on the independently prescribed gauge slot.
+In particular the actual same-parameter derivative, not a
+spacetime conjugation or a different observation, contains this
+term at \emph{every} occurrence of \(Q\) in the right section.
+We give the estimates that allow this substitution in
+Theorems~\ref{thm:moving-controlled} and
+\ref{thm:centered-source-section} and in the unfitted return
+of Section~\ref{sec:native-prefit}.
+
+At large \(R\) its support has \(R\asymp t\), and
+\(R^2 Z_{\xi,V}\) and \(rt Z_{\xi,V}\) have size
+\(O(|\theta_Q|t^{-1})\), with the corresponding tame grades.
+The finite caps control its smooth bounded-start part.
+It has the strict normalized coefficient weights of
+\eqref{eq:high-coeff}, no new null matrix, and no principal
+or trapped subprincipal term. The same support is empty in
+the square-root window \(R\le2\sqrt T\), \(t\sim T\), for all
+large \(T\), also when the times are averaged over the finite
+lag window of width \(\sqrt T\). Stationarization of the moving
+operator therefore does not change any leading normal.
+The raw estimates continue at both \(s,s-2\) and \(\beta_i\).
+In a projected test use the fixed extra \(b\) reserve of
+Proposition~\ref{alt:prefit}: for the raw field \(v\),
+\(t^{h_i}v\) is controlled on this band. On it \(C_b Z_{\xi,V}v\)
+has time weight \(2+h_i-\eta_*\), already beyond \(1+d\).
+Its elementary multiplier relative to the same raw norm
+is \(t^{H-1-h_i}\), also strict. These calculations apply as
+well to the known near-unit ratio comparison, with its stronger
+ratio grade. No null-face slot of a raw variation has been
+assumed here.
+
+For the actual lag field \(E_\eta=E^g*\eta\), the primitive
+proof of Lemma~\ref{alt:lag-mixed} gives on a fixed positive
+ratio band \(t^{\alpha-1-\zeta}E_\eta\) in the measured
+\(k+1\) Euler grades and every fixed testing spatial reserve
+from \(\eta\in Z_{\alpha,k}\); use its centered version if
+\(\alpha>1\). Consequently
+\[
+ \begin{array}{ll}
+ t^\gamma Z_{\xi,V}E_\eta\in Y^i_{s,k+1},
+          &0<\gamma<\alpha-h_i-O(\zeta),\\
+ C_b Z_{\xi,V}E_\eta\in Z_{\alpha+\kappa,k},
+          &0<\kappa<1-\eta_*-O(\zeta).
+ \end{array}
+\]
+Indeed the respective remaining weights on the band are
+\(t^{h_i-\alpha+\gamma+O(\zeta)}\) and
+\(t^{-1+\eta_*+\kappa+O(\zeta)}\), in the same logarithmic
+time and spatial densities. Coefficient and history
+derivatives are distributed with one high factor as in that
+lemma; the ordinary norm uses its fixed spatial reserve
+(the new term needs no scaled time derivative). The start
+\(\alpha_0=1-s_*\) already satisfies
+\(1+\alpha_0-\eta_*-O(\zeta)>1+d\).
+The coefficient \(|\theta_Q|\) makes both estimates small
+at the low grade. The actual uncentered subunit return
+therefore applies before any mean-zero fit, although no
+elementary \(\mathcal R\) inference is made for the raw
+uncentered history. Its exterior envelope on this band is
+\(Z_{\xi,V}E_\eta=O_H(|\theta_Q|t^{-2-\alpha+O(\zeta)})\).
+
+In the static step \eqref{eq:stage-annulus} the new terms
+are measured in \(t^{A_s}R^{2-\nu}\). On this band the raw
+factor leaves \(t^{A_s-1-\nu-h_i}\); the known lag factor
+leaves \(t^{\ell_s-\alpha+O(\zeta)}\). These are strict by
+\(A_s<1+\nu\), \(\ell_s<h_i<\alpha\) at the corresponding
+step. Thus the new terms need no static Hessian cancellation
+or correction to the whole-slice endpoint. At the last
+centered step, \(\alpha=1+d\) and the lag term also belongs
+to the ordinary source since \(H<1+d\). Both new terms
+have the full \(1+d\) projected time grade, so that the
+actual differential section returns the original tag of its
+input and an elementary increment, exactly as in the proof
+of Theorem~\ref{thm:centered-source-section}. The finite fit
+still uses only the original eight compact diagnostic columns.
+This verifies the new term in the same graded construction,
+without a derivative-losing perturbative inverse or a
+change in the support lags.
+
+Thus the centered right section of
+Theorem~\ref{thm:centered-source-section}, with the
+actual common supported realizations, applies
+uniformly to the differential of
+\begin{equation}\label{sel:aux-map}
+ {\mathcal{G}}_{\xi}(x,\lambda)
+          =x+\widehat f_\xi+
+                 j\{n_\xi(x)-E_{*,b}\rho\lambda\}.
+\end{equation}
+Here \(\lambda\in\R^8\) is the diagnostic source
+coordinate, not the physical probe coefficient
+and not an incoming datum. The differentiation is
+at fixed \(\xi\). No strong differentiability in \(b\)
+of a decontrolled inverse, and no positive mixed
+time-shift uniform in the high grade, is being assumed.
+
+\subsection{A continuous diagnostic obtained from local limits}
+For a right-hand side \(f\) of the actual fixed-parameter
+differential, let \(w,\eta\) be its \emph{unfitted} causal
+solution in the subunit line and write \(U=w+E^g*\eta\)
+in the held-reference field slot. The integrated
+stationary identity of Proposition~\ref{alt:prefit} is
+\begin{equation}\label{eq:eight-source-constants}
+     \mathcal I_{\xi,V}(f)
+       :=C_b\int(f-Q_{\xi,V}U)\,\dd t=C_{0,b}\int\eta\,\dd t .
+\end{equation}
+Here \(Q_{\xi,V}\) denotes the entire true difference from
+the fixed stationary differential, now including \(Z_{\xi,V}\). The stationary boundary
+term vanishes at both endpoints for this supported correction
+and all integrals are actual ordinary-time integrals.
+At low grade
+\(\mathcal I_{\xi,V}(f)=C_b\int f\,\dd t+
+ O(\|(V,\xi)\|_{\mathrm{lo}}\|f\|_{\#,D_0})\)
+by the same full projected bounds.
+In particular the eight unfitted right columns for
+\(E_{*,b}\rho\) define an invertible uniformly bounded
+matrix near its stationary value; the history matrix in
+\(\int\eta\) coordinates has leading \(C_{0,b}^{-1}\).
+Fitting at the linear stage means solving with these
+actual eight columns, with their compact support and
+time lag, and only then applying the stronger centered
+history estimates. It does not mean imposing a future
+condition on a causal wave.
+Equation \eqref{eq:eight-source-constants} is not a claim
+about the endpoint of an uncontrolled moving realization.
+
+Set \(\varepsilon=\|i_0\|_D\) at a sufficiently large
+fixed physical input grade. Let \(K\) be a fixed constant,
+to be selected by the finite rank calculation, and
+restrict \(|\xi|\leq K\varepsilon\).
+For \(\varepsilon>0\) choose \(s=N(1+K)\varepsilon\)
+and set \(x=s\bar x,\ \lambda=s\bar\lambda\).
+The scaled map \(s^{-1}{\mathcal{G}}_\xi(s\bar x,s\bar\lambda)\)
+has the same first differential at the actual unscaled
+point, and an extra \(s\) on the nonlinear second differential.
+Its constant term is uniformly small in the requisite
+fixed initial/high-control grades by choosing \(N\) once,
+then choosing the physical threshold small.
+This rescales neither the underlying physical data nor
+the chosen prescriptions. For \(\varepsilon=0\) take the
+stationary diagonal itself.
+
+Use the deterministic iteration from Lemma~\ref{lem:regular-nm}
+with the fixed common coefficient constants,
+and the supported centered-source retraction of
+Section~\ref{sec:centered-main}. Smooth the whole
+ordinary source with its marked ratio functions and
+reconstructed waveform, and the measured history in
+its own temporal scale. The retraction restores the
+center by the real late compact insertion with
+coefficient \(C_{0,b}\mu_b\) of the intermediate
+source. No independent trace or realized metric is
+smoothed through the support wall.
+Take the identity on the eight finite coordinates.
+Let \(D_0\) dominate the actual fixed losses for
+the early/relative source comparisons, the good-slot and
+moving source bounds, the fitted history ladder and the
+local/weak observation grades. The iteration needs
+only a fixed finite control stack through \(19D_0\),
+with the higher finite smooth data available at any
+requested output grade; a sufficient physical smallness
+order is \(22D_0+D_e\) after enlarging these fixed reserves.
+Indeed with smoothing scales
+\(\theta_{j+1}=L\theta_j^{4/3}\), the residual bound
+\(O(\theta_j^{-6D_0})\) at \(2D_0\) gives increments
+\(O(\theta_j^{-4D_0})\) at \(3D_0\).
+The \(17D_0\) smoothing tail and the \(19D_0\)
+control give the strict residual improvement; the
+high estimates spend a fixed loss, not a new angular
+loss at every grade. Thus the chosen zeros of
+\eqref{sel:aux-map} obey
+\begin{equation}\label{sel:branch-size}
+                 \|x_\xi\|_{\#,k_*}+|\lambda_\xi|
+                         \lesssim_K\varepsilon
+\end{equation}
+for the fixed grade \(k_*\) used in the weak projected
+source estimate. Choose \(3D_0\) above that grade.
+The summable increment tail for \(\lambda\) is
+uniform on this finite parameter ball, and the usual
+higher estimates give smooth realized fields at each
+parameter. Mere solvability on a fixed small unscaled
+ball would not give \eqref{sel:branch-size}.
+
+We verify continuity of the \emph{specific} finite diagnostic
+\(\xi\mapsto\lambda_\xi\). We do not assume a differentiable
+selection of nonlinear solutions or strong parameter
+continuity of the main inverse at infinity.
+Say that an input is convergent on bounded tests if
+its ordinary physical components on finite dependence
+sets, its finite angular/ratio coefficients on those sets,
+and its true extracted face profiles on compact retarded
+time intervals converge in slightly lower ordinary
+grades. At any fixed iteration there are the actual
+uniform higher bounds needed for those tests.
+The exact common reference coefficients, phase and
+all sources and two early traces have this convergence:
+on precompact Cauchy dependence regions use ordinary
+difference energy in the true common spacelike graph;
+on a bounded retarded interval approximate the face
+coefficient by a large dyadic radial annulus.
+The strict \(b_e\) joint remainder bounds the error
+by \(O(R^{-b'})\), \(0<b'<b_e\), in the lower grade
+using its weighted \(\dd r/r\) norm (and a fixed trace
+reserve if taking a point rather than an annular average).
+This applies separately to \(rU\) and \(r^2f\), with
+the correct \(11\) slot for the source. For the electric
+probe, the three-form and the entire flat ratio tag are fixed;
+the varying elementary contribution and its algebraic
+coefficient in the true unknown converge by the same local
+metric comparison. The strong band weights above dominate
+their weak projected tails uniformly. No derivative
+of a formal radial expansion is used.
+
+The true causal fields and observables for convergent
+known inputs converge on each fixed compact dependence
+set. On finite common spacelike caps the compact delay
+terms are first absent and then known from previous caps,
+and the local differential estimate for the difference
+uses the common finite geometry with higher reserve.
+The actual outgoing support and a proper far spacelike
+time keep the causal past of such a fixed compact
+test inside bounded dependence sets after the common
+start. Equivalently one may exhaust by these finite
+proper caps and use the uniform raw bounds and
+causal uniqueness; one cannot add an incoming homogeneous
+solution based on local convergence alone.
+The same argument gives continuity of the smooth
+stationary impulse kernels and of the unfitted joint
+solutions and their compact readouts. Their positive
+return lag is the one on the common spacelike clock,
+not an instantaneous spatial observation. When passing
+to the actual fitted sources and columns, the uniform
+pre-fit bound supplies, in physical time,
+\[
+  \int_T^\infty |\eta(t)|\,\dd t
+       \leq (2\delta')^{-1/2}T^{-\delta'}
+                  \|\eta\|_{Z_{1+\delta',0}}
+\]
+with one true positive \(\delta'\) on the fixed finite
+stack of this family. Consequently the eight integrals,
+and the finite fitted inverse matrix, are continuous:
+on bounded time use the just-proved convergence and
+on the tail use this estimate. The matrix inverse
+has a uniform positive determinant margin.
+Linear superposition with these now-determined scalars
+gives continuity on bounded tests of the fitted response,
+using its existing finite-grade bounds for the
+face extractions. No boundary observation on infinity
+has been reset during this step.
+
+At each fixed scale the ordinary and scalar supported
+smoothers in the retraction preserve convergence on
+bounded tests. Their kernels have fixed coordinate
+margins in logarithmic variables and sphere, and the
+ratio templates have common compact ratio support.
+For the noncompact weak reading \(W_b y=C_b i_b(y)\)
+of the smoothed ordinary source, first truncate at a
+large radius. The map \(b\mapsto C_b\) is continuous
+on the common weak spatial graph with the fixed extra
+ordinary reserve: difference the stationary subsidiary
+solutions before forming the adjoint tests. On the end
+the operator difference is second order of size
+\(R^{-2}\mathrm{Diff}_b^2\), paid by one higher ordinary
+grade in the locally uniform static estimate and the
+smooth normalized cutoff tests. On bounded retarded
+intervals the weak spatial tails are still
+\(O(R^{\eta_*-p_i})\) on the raw source line or
+\(O(R^{-1+\eta_*+\epsilon})\) in the elementary chart.
+The past cutoff and compact unit bump of the retraction
+are fixed on the actual common support patch. After
+the cutoff transition its centering integrand is the
+strong scalar smoothed history alone, so its ordinary
+time tail is uniformly \(O(T^{-d})\) by the sharp
+measured norm. On bounded time the ordinary reading
+and scalar smoothing have the convergence just proved.
+The compact insertion and the true finite calibration
+matrices are continuous there. These facts prove
+bounded-test continuity of the retraction and smoother.
+Every finite deterministic
+iterate and its scalar coordinate are therefore
+continuous by induction. Their finite scalar coordinates
+converge uniformly by the summable increments.
+This proves the asserted ordinary Euclidean continuity
+of \(\lambda_\xi\), without any strong derivative of the
+moving decontrolled solution with respect to its reference.
+
+\subsection{Stationary calibration and the finite zero}
+At the selected auxiliary zero for each \(\xi\), integrate
+\eqref{sel:aux-map} with the actual normalized stationary
+row \(C_b\). The ordinary integral of \(C_b i_bx_\xi\)
+is zero by centering, \(C_bE_{*,b}=I\), and
+\(\int\rho\,\dd t=1\). Thus
+\begin{equation}\label{sel:diagnostic-value}
+  \lambda_\xi=\int C_b f_\xi\,\dd t
+                       +\int C_b n_\xi(x_\xi)\,\dd t .
+\end{equation}
+There is no \(C_{0,b}^{-1}\) in these equation coordinates.
+The last integral is \(O_K(\varepsilon^2)\) by
+\eqref{sel:finite-tame} and \eqref{sel:branch-size}.
+This is a simultaneous nonlinear estimate on the chosen
+branches, not a differentiation of the terminal solution.
+
+Split off the pure finite family residual including the
+signed probe, called \(f_\xi^{\mathrm{fin}}\). At the matched
+diagonal it vanishes. The weak signed reading of its
+linear part is a real matrix \(L\) whose first seven
+columns are the stationary integrals of the sources of
+Lemma~\ref{lem:reference-family} and whose last column
+is the actual \(+\mathbf j(g_p)\) in the \(-\theta_Q\)
+coordinate. A geometric derivative of the metric in
+\(\theta_Q\mathbf j(g)\) has an additional factor \(\theta_Q\);
+its other part is the new signed column itself. The first derivative of \(C_b\) acts on a
+zero pure finite source at the diagonal, and the
+bounds \(O(r^{-3+\epsilon})\) on the full finite
+Taylor remainder give ordinary absolute time integrability
+in \(Y(1+\eta_*)\). Thus
+\(\int C_b f_\xi^{\mathrm{fin}}\,\dd t=L\xi+O(|\xi|^2)\).
+Continuity with a bound linear in \(|b-p|\) of
+\(C_b\) on the paid weak domain is sufficient here;
+it follows from the same difference estimate for its
+stationary subsidiary construction.
+
+We give the rank and its physical normalization explicitly.
+For a cut stationary column \(p_\ell\) and a cut linked
+column \(H_i=tk_i+\breve k_i\), the stationary Green
+identity gives respectively the exact linear readouts
+\begin{equation}\label{sel:seven-cut}
+          C_pP_{1,p}p_\ell,\qquad
+          C_p(P_{1,p}\breve k_i+P_{2,p}k_i).
+\end{equation}
+Indeed \(CP_0=0\) on the weak extendible slice so one
+integrates the time derivative of
+\(C(P_1v+P_2\partial_t v)\) for the actual supported
+cut field \(v\). The past boundary is zero.
+The \(tP_1k_i\) term cancels on the complete late
+slice since \(P_1k_i=-P_0\breve k_i\). The omitted
+outer \(tP_1k_i\) is \(t\,O(r^{-3+\epsilon})\)
+on \(r\gtrsim t\), and the omitted
+\(P_1p_\ell,P_1\breve k_i\) are
+\(O(r^{-2+\epsilon})\) there. With the weak multiplier
+their norms are \(O(t^{-1+\eta_*+\epsilon})\).
+The actual derivatives of the finite-ratio cutoff in
+these products have the same or better bound, and the
+\(P_2\) corrections have a further radial or temporal
+gain. No noncompact end term has been set to zero
+before testing its weight.
+
+These are the raw source coefficients $B_{\ell}=P_{1,p}p_\ell$
+and $B_i=P_{1,p}\breve k_i+P_{2,p}k_i$ tested by the same weak
+row $C_p=(\ell_p\widehat F_p(0))^{-1}\ell_p$ of
+Section~\ref{sec:refined-forward}. By
+Section~\ref{analytic-low-frequency}, the augmented column in
+each of these same seven directions is
+$\widehat F_j(0)=B_j+P_{0,p}w_j$ with $w_j=O_{\rm con}(r^\xi)$
+for arbitrarily small $\xi>0$; the linked logarithmic
+cancellation is included in that construction. The difference
+belongs to the weak spatial range: on the end the field weight
+is $-1+\eta_*$, the source weight is $1+\eta_*$, and
+$\eta_*+\xi<1$. The regular inner domain is the same
+extendible domain. Thus $\ell_pP_{0,p}w_j=0$ and
+\eqref{sel:seven-cut} gives the corresponding coordinate unit
+vectors in the existing calibration, or $\ell_p\widehat
+F_j(0)$ in the raw rows. This is equality of readings, not
+equality of the causal fields.
+
+The raw coefficient and directed surface calculation of
+Section~\ref{analytic-threshold} with the
+\hyperref[sec:linear-physical-calibration]{common linear surface
+calibration} thus applies without another subsidiary reduction.
+The entries are $+\delta M$, raw $-d\cdot\delta(M\mathbf a)$
+with the physical rotation adapter, and $+Mc\cdot d$ on the
+positive affine boost (whose ADM momentum is $-Mc$).
+The positive boost sign follows from the late $\chi H_i$ column
+of Lemma~\ref{lem:reference-family}, despite $\phi_{-c_B}$ on
+the incoming side of \eqref{sel:reference}. The electric row
+vanishes on all seven fixed-charge or full pullback directions.
+The time flux uses the \emph{complete} affine partner, including
+$P_{2,p}k_i$; it is not a measurement of an independently
+translated field.
+
+At the diagonal the inversion \(x\mapsto -x\) preserves
+the stationary coupled operator and tests,
+interchanges neither the electric normalization nor the
+spin convention, and separates even stationary
+parameter rows from odd boosts. We assume no parity of
+the moving state.
+
+The last column is the complete \(+\mathbf j(g_p)\) in the
+\(-\theta_Q\) coordinate. Its actual electric entry is one, not
+merely a coefficient of its model tag. In the stationary
+normalization of Lemma~\ref{lem:normalized-electric-source},
+\[
+ \Lambda_{Q,p}(g)=-\int_{r_+}^{\infty}
+                       \overline{\Sigma_p(g_M)^r}\,\dd\nu_p,
+                          \qquad \int\dd\nu_p=1 .
+\]
+At the diagonal the oriented spacetime volume is
+\(\Sigma_p\,\dd t\wedge\dd r\wedge\Omega\), since stationary
+radial time shifts and radial round rotations leave this volume
+unchanged. Formula~\eqref{eq:phys:densitized-probe} gives
+\(-\Sigma_p (j_{g_p})^r=S_t\). In every fixed radius
+\(\int S_t\,\dd t=1\) with this sign and the ordinary time measure.
+Tonelli on \(S_t\ge0\) therefore proves
+\(\int\Lambda_{Q,p}(\mathbf j(g_p))\,\dd t=1\).
+The whole source, including its compact start and curved
+remainder, was shown integrable in the weak spatial graph,
+so this computes the true stationary raw row.
+The first seven geometric columns have zero electric row.
+Their other seven entries have the rank just proved.
+No vanishing of the other entries of this new eighth column
+is required. The resulting real matrix in the natural rows
+has absolute determinant \(M_p^6\); multiplying on the left
+by the fixed invertible calibration to \(C_b\) does not change
+invertibility. No feedback columns, charge parameter, or
+stationary observer have been added or redefined.
+
+The rest of \(\int C_b f_\xi\) is at most
+\(C_{\mathrm{in}}\varepsilon\) uniformly on a fixed small
+parameter patch, by the actual early lifted relative
+solution and its source bound. We need no second
+parameter derivative of that rough early piece for
+the degree:
+\[
+ |\lambda_\xi-L\xi|
+      \leq C_{\mathrm{in}}\varepsilon+
+                            O_K(\varepsilon^2+|\xi|^2)
+                    \qquad (|\xi|\leq K\varepsilon).
+\]
+Choose \(K>2\|L^{-1}\|(1+C_{\mathrm{in}})\) first and then
+the physical data threshold small enough that the
+quadratic remainder is \(<\varepsilon\) on the ball.
+Continuity just proved implies that the homotopy from
+\(L\xi\) to \(\lambda_\xi\) is nonzero on its
+boundary. Brouwer degree, or equivalently the fixed-point
+argument for \(\xi-L^{-1}\lambda_\xi\) on the closed ball,
+gives a parameter \(\xi_\bullet\) with
+\(\lambda_{\xi_\bullet}=0\).
+This is existence, not uniqueness or smooth dependence
+of a selected set of final parameters.
+
+\begin{theorem}[Source-free branch on the compatible mounted exterior]
+\label{thm:mounted-physical-branch}
+Fix any strict member and a datum in Definition~\ref{def:mount}
+and \eqref{eq:regular-data}, including the full constrained physical
+Cauchy pair. There is one finite input order and a positive
+smallness threshold in that norm, local at the fixed member,
+mount and index parameters, such that whenever the datum is
+sufficiently small,
+the constructed branch solves the actual source-free
+Einstein--Maxwell equations on the common future exterior, with
+both original physical Cauchy traces. Its terminal member is
+strictly subextremal with the fixed incoming charges and with
+the selected nearby mass, spin and relative frame.
+The relative solution has the demonstrated joint weak
+field/optical weights and converges to the terminal member
+on compact sets at every strict order \(c'<c\) in the
+constructed marking and its paid finite differentiated orders.
+The stronger compact and causal end conclusions require
+the separate arguments that follow.
+\end{theorem}
+
+\begin{proof}
+The stationary and moving controlled estimates used above are
+Theorems~\ref{thm:stationary-controlled} and
+\ref{thm:moving-controlled}, on their declared native graphs.
+The off-shell good-slot and common cap needed for the latter
+are verified for this particular realized source family by
+Propositions~\ref{alt:good-slot} and
+\ref{prop:geom-finite-preferred-early} and the coefficient
+estimates above. These are steps of the proof, not additional
+hypotheses on the initial data. The early section, pre-fit
+return and centered-source section give the fixed-loss
+estimates and the common finite parameter family used in the
+degree argument. At \(\xi_\bullet\) equations \eqref{sel:aux-map}
+and \eqref{sel:physical-realization} give a true reduced
+solution whose entire remaining equation source is
+\(\theta_Q\mathbf j(g_{\xi_\bullet,x_{\xi_\bullet}})\).
+The original compact delay force and the eight diagnostic columns
+are gone. The finite and history-dependent gauges are the actual
+spacetime prescriptions in this common chart, not extra right-hand
+sides. On the physical initial region the metric and potential lifts
+have their actual zero relative gauge values by
+Lemma~\ref{lem:phys:two-trace-lift}, and the new source is dormant
+on the whole collar. On a fixed genuine compact testing cylinder
+the actual metric and potential converge in \(C^1\) to \(X_b\) by
+the centered field rates and the exact deep stationary plateau.
+Hence its real electric flux tends to \(Q_b\). On its initial cut
+the true constrained Gauss flux is \(Q_{\rm in}=Q_b\) by the
+charge-fixed family, not by a conservation law imposed on a
+possibly forced solution.
+
+Apply Lemma~\ref{lem:phys:remove-conserved-probe}. The scalar
+subsidiary is first homogeneous by exact co-closure of
+\(j_g\) in the current metric; its two zero traces and the
+actual finite common caps imply its vanishing. Stokes on the
+cylinder then gives \(Q_b-Q_{\rm in}=\theta_Q\) in the original
+units. Thus \(\theta_Q=0\) and the Einstein subsidiary is
+homogeneous with the original two constrained traces. No
+stationary averaging of a moving forced scalar, tail limit
+of a correction to the probe, or compact test continuity
+of such an impulse is used. Neither recovery step imposes
+a boundary condition on a future event horizon.
+Undo the true finite pullback and its authorized
+relative phase at the initial marking. This returns
+the given metric, second form and both physical
+Maxwell constraints and traces, not only a pulled-back
+position. Finally, for a nonzero pair of dyonic
+charges the initial constant duality rotation chose the
+electric cohomology representative. Rotate
+\(F,*_gF\) together back only on this solved metric.
+The two physical forms are closed, preserve their
+separate normalized fluxes on homologous cuts,
+and no global magnetic potential was used.
+At zero charge choose the identity. Compact decay
+in the current mark follows from the actual centered
+field rates and the exact deep stationary reference,
+with one additional derivative to pass from \(A\)
+to \(F\). This establishes the assertion on the given
+future exterior through its strict outflow; it is
+not a statement about the inner Cauchy horizon.
+\end{proof}

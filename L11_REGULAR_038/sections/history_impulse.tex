@@ -1,0 +1,698 @@
+\subsection{The true compact impulse, its observer, and the lag strain}
+\label{sec:history-impulse}
+
+We use the unmodified fixed-reference retarded differential
+inverse \(R_b\), not the inverse of the equation with the
+compact controller. The notation \(K^{\rm aug}=(K_j)\) denotes
+the eight complete supported calibration fields of
+Section~\ref{analytic-low-frequency}, and \(F_j=P_bK_j\)
+their entire sources. Retarded time is \(u\) in an impulse
+and \(t\) for an output. The source columns
+\(A_i^{(1)}(u)=E_i\phi_1(u)\) are smooth and compact in
+space and time, where \(E,\phi_1,\phi_2,T\) are those of
+\eqref{eq:actual-controller}; in particular \(\int\phi_1\,\dd u=1\).
+Let
+\[
+ H_i=R_b A_i^{(1)},\qquad C_0=C_*E,\qquad c_i=\Pi_o C_0 e_i .
+\]
+Here \(C_*=(\ell\widehat F(0))^{-1}\ell\) is the actual
+normalized stationary source row and \(\Pi_o\) selects
+the three translation/boost entries. We write
+\(T=(T_p,T_k)\), with \(T_k\) the three compact selectors,
+not a derivative index. Take the natural inversion-equivariant
+choice of the stationary probes and cutoff when using
+even/odd separation. This is a symmetry of the reference
+and its calibration, not of later moving fields.
+
+\paragraph{The common two-scale augmented comparison.}
+Write \(D=-i\sigma\), \(\widehat f(D)=\int e^{-Du}f(u)\,\dd u\),
+\(k=|D|\), and \(x=kr\). On the punctured closed right half-disc,
+let \((v,a)\) solve the actual regular augmentation for
+\((\widehat f,0)\) and let \((u_0,a_0)\) solve its static equation
+for \((f_0,0)\), \(f_0=\widehat f(0)\). Thus
+\[
+ (P_0+DP_1+D^2P_2)v+\widehat F(D)a=\widehat f,\qquad
+ P_0u_0+F_0a_0=f_0,\qquad Tv=Tu_0=0,\quad a_0=C_*f_0 .
+\]
+Use strict static lines \(\beta_h>\beta_l>\eta>0\) in the
+same indicial gap, \(u_0\) at weight \(\beta_h\). Choose
+\(\chi(x)=1\) for \(x\le1\), zero for \(x\ge2\); at small \(k\)
+it is one on a neighborhood of the compact tests. The residual of
+\((v-\chi u_0,a-a_0)\) has zero bottom entry and top entry
+\[
+ \widehat f-\chi f_0-(\widehat F(D)-\chi F_0)a_0
+           -[P_0,\chi]u_0-(DP_1+D^2P_2)(\chi u_0).
+\]
+After the density conversion the source multipliers at \(\beta_l\)
+are \(r^{2+\beta_l}\) for \(x\le1\) and
+\(k^{-2-\beta_l}x^{1+b_o}\) for \(x\ge1\) at the outgoing zero
+covector, with \(\beta_l<b_o<1\). Use the regular compact weights
+at finite radius and, off this covector, the fixed scattering powers
+paid by the spatial b-module in Section~\ref{analytic-low-frequency}.
+
+The commutator has size \(r^{-2}\) times one spatial b-word on
+the shell, and costs \(k^{\beta_h-\beta_l}\).
+The \(DP_1\) term on \(x\le2\) costs
+\(k r^{1+\beta_l-\beta_h}\), since
+\(P_1=O(r^{-1})\operatorname{Diff}_{b,\mathrm{sp}}^1\);
+\(D^2P_2\), \(P_2=O(r^{-2})\), is better. These errors are bounded
+at any strict power below \(\min(1,\beta_h-\beta_l)\).
+For the whole eight columns, \eqref{eq:aug-column-moment} gives
+\(r^{-2-d}\) and \(r^{-2-d}\min(1,x^{d_c})\) for
+\(\widehat F\) and \(\widehat F-F_0\) respectively, with
+\(d,d_c>0\). The region \(x\le1\) permits any power strictly below
+\(\min(d-\beta_l,d_c)\); on \(x\ge1\) the bound is
+\(k^{d-\beta_l}x^{b_o-1-d}\), integrable in \(L^2(\dd x/x)\).
+This includes the cutoff of \(F_0\) itself.
+
+If \(\widehat f-\chi f_0\) costs \(O_{\rm con}(k^\kappa)\)
+in that source graph with \(\kappa>0\) strictly within these
+margins, the uniform augmented inverse gives
+\[
+ \|R^\eta(v-u_0)\|_{H_b}+|a-a_0|=O_{\rm con}(k^\kappa).
+\]
+Indeed \(r^{\beta_l}\) and \(k^{-\beta_l}x^{b_o}\) in the
+field graph dominate \(r^\eta\), and the omitted static tail
+costs \(k^{\beta_h-\eta}\). This holds at the fixed finite grades:
+on each ray the frequency Euler words on the cutoff stay on the
+shell, and those on the actual pencil use the spatial b-grades
+in the inverse differentiation already proved there. The radial
+cutoff is an estimate, not an analytic change to the pencil.
+For a compact time-filtered column the source difference is
+\(O_{\rm con}(k)\) on its fixed support and zero outside, since
+\(\chi=1\) there. This applies to \(A_i^{(1)}\) and all eight
+actuators \(E\phi\) of \eqref{eq:raw-matrix}. The noncompact
+signed input will use a fractional source estimate instead.
+
+\paragraph{Signed nonpole Fourier shells.}
+Use the common signed Fourier variable \(\sigma\) with
+\(D=-i\sigma\). Let \(X\) be the receiving Hilbert space
+(or a finite coefficient space). On the two punctured rays
+suppose the regular part, after a common polynomial jet is
+removed, satisfies
+\(\|(\sigma\partial_\sigma)^h F\|_X\le M|\sigma|^{d_*}\)
+through the paid derivatives, \(d_*>-1\). A jet multiplied
+by the common smooth compact low-frequency cutoff contributes
+a Schwartz function. The part being summed must be the
+actual boundary distribution with no additional term at zero.
+Use differences of smooth rescaled even cutoffs to cover
+\(|\sigma|\asymp\lambda\) with bounded overlap, keeping both
+signs. After rescaling the Jacobian is \(\lambda\), \(j\)
+time derivatives cost \(\lambda^j\), and \(N\) ordinary
+derivatives of the product in the rescaled variable use the
+same \(N\) conormal derivatives. Direct integration and
+integration by parts give, together,
+\[
+ C M\lambda^{1+d_*+j}(1+|t|\lambda)^{-N}.
+\]
+Summation split at \(\lambda=|t|^{-1}\) gives
+\(O(\langle t\rangle^{-1-d_*-j})\) for \(N>1+d_*+j\).
+A weighted \(L^2(\dd t/t)\) estimate uses strict excess
+over its time line. A time Euler word acts as
+\(-1-\sigma\partial_\sigma\), so first apply the paid Euler
+words to the symbol and then use the common \(N\) derivatives.
+There are no boundary jets at nonzero interfaces because
+the low patch, its dyadic partition, and the complementary
+cutoff are smooth and sum to the original prescription.
+The small end of the sum is absolute in \(L^1_{\rm loc}\)
+after subtraction. Where an interior half-disc bound is
+available, a regular small arc is \(O(\epsilon^{1+d_*})\);
+otherwise use the actual causal-Laplace boundary
+identification, not a contour deformation from real bounds.
+The retarded \(1/D,1/D^2\) terms and their linked partners,
+and actual fractional or logarithmic parts, are not erased
+as Taylor jets. The complementary signed high rays and
+finite nonzero annuli still need their own estimates.
+
+\paragraph{Causal radiation extraction on a stationary collar.}
+On $J=t/r$ small set $a=rw$, $D_J=J\partial_J|_t$,
+$Y=t\partial_t|_r$, and use the joint norm
+\[
+ \mathcal H_{\mu,h}^k
+ =\{a:t^{h-1}J^{-\mu}a\in H_b^k(\dd t/t\,\dd J/J\,\dd\omega)\}.
+\]
+All fields use the actual stationary physical frame. The calculation of Section~\ref{sec:null-algebra} gives
+the normal equation
+\[
+ r^2tP_b(r^{-1}a)=-2(D_J-S)Ya+\mathcal E_ba,\qquad
+ \mathcal E_b\in J^{1-\epsilon}\operatorname{Diff}_b^2 .
+\]
+Indeed the remaining flat radial/angular expression comes with
+$J$, and the two-retarded correction is $O(Jt^{-2})(Y^2-Y)$
+since $g_b^{tt}=O(r^{-2})$. Beyond the leading stationary damping,
+once-bad coefficients cost $O(r^{-1+\epsilon})$; the other terms
+have a good derivative or the equivalent radial gain, including
+the Coulomb stress and Maxwell connection. Retain the full
+triangular $S$ of \eqref{eq:null-order}, including its nondiagonal
+entries. The $h_{AB}^{\mathrm{TF}},a_A,a_1$ columns of $S$ vanish,
+there is no zero-root Jordan block, and $e_{11}$ is the last
+row's eigenvector with $s_{11}=2\gamma^\Upsilon$. The remaining
+roots are strictly positive. Write
+$\mathcal V_I=\ker S\oplus\operatorname{span}\{e_{11}\}$,
+i.e.\ the slots $(h_{AB}^{\mathrm{TF}},h_{11},a_A,a_1)$.
+
+Suppose the actual solution is zero in the genuine open past,
+$a\in\mathcal H_{\mu,h}$ with the fixed extra conormal grades,
+and $r^2tf=t\,d(t,n)e_{11}+F$ on the collar, with
+$t^h d\in H_b^k$ and $F\in\mathcal H_{b,h}^k$.
+Let $\mu<0$, $0<b<\min(1-\epsilon+\mu,\text{first positive root})$,
+and $h<1+b$. The raw bound already puts $\mathcal E_ba$ in the
+improving norm at a cost of two b-words. Fix an interior seam
+$J=j_*$, with $Ya$ measured by one trace reserve on its
+neighborhood. At fixed $t$, $x=\log(j_*/J)$ turns the principal
+operator into $2(\partial_x+S)$. Subtract the constant particular
+$(td/2s_{11})e_{11}$. The positive block is solved forward from
+the seam: its weighted kernel $e^{bx}e^{-xS_+}$ is integrable
+by the strict root gap, including the polynomial factors for
+triangular entries and their angular derivatives. In the
+zero block the limit is the seam plus the integral of the
+improving source and its tail on the weight $e^{bx}$ has norm
+$1/b$. Thus $Ya=\ell(t,n)+E$, with $\ell\in\mathcal V_I$,
+$2s_{11}\ell_{11}=td$, $t^{h-1}\ell\in H_b^k$ and
+$E\in\mathcal H_{b,h}^k$.
+
+Take $q=\int_{\rm past}^t\ell(s,n)\,\dd s/s$ from the genuine
+zero interval. At fixed $r$ earlier points stay inside the
+collar, so $a-q$ is the forward integral of $E$ in log time at
+fixed $r$. Its multiplier is $r^b t^{h-1-b}$, and the kernel
+has norm $(1+b-h)^{-1}$. The logarithmic product density is
+unchanged by passing from $(t,J)$ to $(t,r)$, and the b-words
+are fixed linear combinations in the two charts. Hence
+$a-q\in\mathcal H_{b,h}^k$. To read $q$ itself, restrict $a$ and
+$a-q$ to any fixed annulus $0<j_1<J<j_2<j_*$. Their difference
+is $q$, independent of $J$, so the squared joint norm on this
+annulus at weight $t^{h-1}$ is the time--sphere norm squared
+times $\log(j_2/j_1)$. The same holds for each time/angle word.
+This proves $t^{h-1}q\in H_b^k$ at the exact radial order $b$
+of the remainder. No time Hardy bound on $\ell$ is used at or
+above $h=1$, and no terminal coefficient is prescribed. The
+free entries as well as the forced $11$ entry are causal.
+
+\begin{lemma}[Compact causal impulse and supported gauge subtraction]
+\label{lem:history-impulse}
+Each \(H_i\) is the entire real supported \(14\)-row response,
+with actual zero prior traces. At fixed order and for
+\(u\) sufficiently large its compact odd reading
+\(q_i=T_kH_i\) satisfies
+\begin{align}
+ q_i&=u c_i+\mathcal P(\log u)c_i+\Pi_o c_{1,i}+O(u^{-d}),\notag\\
+ q_i'&=c_i+u^{-1}\mathcal P'(\log u)c_i+O(u^{-1-d}),\notag\\
+ q_i''&=u^{-2}(\mathcal P''-\mathcal P')(\log u)c_i
+                         +O(u^{-2-d}).\label{eq:impulse-q-jets}
+\end{align}
+Here \(d>0\) is strict, the higher differentiated errors have
+the corresponding extra powers, \(\mathcal P\) is the real
+finite logarithmic polynomial of the actual calibrated
+odd columns, and \(c_{1,i}\) is a common signed first
+coefficient specified below. In particular \(\int q_i''\,\dd u=c_i\),
+without an assertion of a first absolute moment of \(q_i''\).
+
+Let \(W_0,W_1\) be the real coupled gauge pairs of the true
+stationary boost chain in the common retarded clock:
+\[
+ k=K_0W_0,\qquad \breve k=K_0W_1+K_1W_0,\qquad K_b=K_0+K_1\partial_u .
+\]
+They are linear in their three Cartesian inputs. Here the
+physical generator \(K_b(V,\pi)=(\mathcal L_Vg_b,\iota_VF_b+\dd\pi)\)
+has positive Lie sign; all field and gauge insertion signs
+below are in this convention. For the common smooth deep
+\emph{lag} cutoff \(\beta(u,r)\), let
+\begin{equation}
+ W_i=\beta(u,r)(W_0q_i+W_1q_i'),\qquad
+ E_i^g=H_i-K_b W_i,\qquad G_i^g=-\mathcal B'_bK_bW_i .
+ \label{eq:history-impulse-entire}
+\end{equation}
+The cutoff vanishes for \(u\le j_-r_\#\) and on a common
+past buffer, is one for \(u\ge j_+r_\#\) after onset, and
+has its derivative in the stipulated stationary prescription
+plateau; \(0<j_-<j_+\) are fixed. At infinity use the cutoff
+of \(u/r\). These fields satisfy
+\[
+ P_bE_i^g+J_bG_i^g=A_i^{(1)} ,
+\]
+and are kept with all their derivatives, not substituted
+for the unmodified \(H_i\).
+
+The only order-zero field on the fixed-ratio \emph{transition
+of this lag cutoff} is the explicit metric kernel
+\begin{equation}
+ B_c(u,r,n)=\big(-2\zeta(r)\dd\beta(u/r)\mathbin{\odot}
+                                  N_c^{\flat_m},\,0\big),\qquad
+ N_c=(c\cdot x)\partial_{T_f}+T_f c\cdot\partial_x,\quad T_f=u+r,
+ \label{eq:history-impulse-B}
+\end{equation}
+with \(c=c_i\), where \(m\) is the flat metric,
+\(\odot\) is half the symmetric tensor product, and
+\(\zeta=1\) far out and zero on the compact detector tube.
+The finite cutoff discrepancy is retained. If \(\ell_0\)
+is a smooth supported step equal to one at late time and
+\(p=(p_j)\) is the five simple stationary fields, write
+\[
+ I_i=E_i^g-\ell_0(u)p\,\Pi_sC_0e_i-B_{c_i}.
+\]
+For every strict small \(\xi>0\) and fixed finite orders
+write \(Z\) for the time Euler and scaled spatial
+differentiations (and ordinary derivatives on fixed
+compact charts). With \(C_1\) a fixed sufficiently deep ratio,
+\[
+ |Z^m I_i|\ \lesssim_{m,\xi}\
+ \begin{cases}
+ r_\#^{-1+\xi},&0\le u\le C_1r_\#,\\
+ r_\#^{\xi}u^{-1+\xi},&u\ge C_1r_\# .
+ \end{cases}                                                   \tag{H4}
+\]
+In the second region an additional ordinary
+\(\partial_u\) gains \(u^{-1}\). For a history \(y\) the
+actual reglued gauge and field are
+\(G^g*y\) and \(E^g*y\); in particular the full retained
+strain is \(B[z]\) with \(z=\Pi_o C_0y\).
+\end{lemma}
+
+\begin{proof}
+We first establish the reading directly at zero frequency.
+Let \(D=-i\sigma\), \(\Re D>0\), and
+\(\widehat f(D)=\int e^{-Du}f(u)\,\dd u\).
+On the punctured closed right half-disc let \((v_i,a_i)\)
+be the true augmented output for \((\widehat
+{A_i^{(1)}},0)\). Then
+\[
+ (P_0+DP_1+D^2P_2)v_i+\widehat F(D)a_i=\widehat{A_i^{(1)}},
+ \qquad Tv_i=0,\qquad
+ \widehat H_i=v_i+\widehat K^{\rm aug}a_i .
+\]
+The last identity first holds for \(\Re D>0\) by the actual
+outgoing graph and uniqueness, and then as a supported
+boundary value. In particular it does not identify the
+whole compactly forced impulse with a calibration column.
+
+For the compact \(A_i^{(1)}\), take its true static output
+\((v_i^{(0)},a_i^{(0)})\) for \(E_i\), with
+\(a_i^{(0)}=C_0e_i\). The two-scale comparison just proved gives
+\(R^\eta(v_i-v_i^{(0)})=O_{H_b,{\rm con}}(k^{d_4})\) for a
+strict \(d_4>0\). Only now take a first moment, on the fixed weak
+source line \(r^{1+\eta}f\in H_b\). For the calibration
+columns the two-cone bounds in Section~\ref{analytic-low-frequency}
+give \(O(u^{-2-d_2+\eta})\) on that line, where \(d_2>\eta\)
+is strictly below their surplus. Thus, for \(d_1<d_2-\eta\),
+\(\widehat F(D)=F_0+DF_1+O_{\rm con}(k^{1+d_1})\), with
+\(F_0=\int F\,\dd u\), \(F_1=-\int uF\,\dd u\). The compact
+source has first coefficient \(-E_i\int u\phi_1(u)\,\dd u\).
+On this line \(C_*P_0v_i=0\) and \(C_*F_0=I\);
+\(P_1\) maps the controlled field grades to that line and
+\(P_2\) is better. It follows, on the two real signs with the same
+polynomial and uniformly on the intervening half-disc, that
+\begin{align*}
+ a_i(D)&=a_i^{(0)}+D c_{1,i}
+                +O_{\rm con}(|D|^{1+\delta}),\\
+ c_{1,i}&=C_*\left(-E_i\int u\phi_1(u)\,\dd u
+                      -P_1v_i^{(0)}-F_1a_i^{(0)}\right),
+\end{align*}
+where \(0<\delta<\min(d_1,d_4)\). This is obtained by
+expanding the exact equation
+\((C_*\widehat F)a_i=C_*(\widehat A_i^{(1)}-DP_1v_i-D^2P_2v_i)\).
+The signs are conjugate, since the fields, sources,
+and all transformations are real. There is no distinct
+jet in \( |D| \) obtained by treating the two real signs
+as separate equations.
+
+The finite degree-one inner graft of a double column has
+affine field \(u k_j+\breve k_j\). Its exceptional polar
+degree-one correction has two time derivatives of size
+\(u^{-2}\) with finite logarithms; integrating twice
+with the specified zero affine constants gives a finite
+polynomial in \(\log u\) times the true translation
+states, with the linked differentiated boost partners of
+order \(u^{-1}\log^N u\).
+Here the degree-one normal is the \emph{full} flat normal
+at \(r/u=0\), where the mass, boost and Coulomb inputs have
+their actual scalar types; the regular flat curvature
+has no scalar-type zero or one contribution. Thus the
+negative-degree gauge parts lift by the stationary gauge
+recursion of Section~\ref{analytic-low-frequency}, not
+by claiming that the compact medium is flat. In particular
+on the compact selectors, \(T_k k=I,\ T_k\breve k=0\), and
+\[
+ T_k K_o=u I+\mathcal P(\log u)
+                         +O(u^{-1}\log^N u).
+\]
+The estimate differentiates termwise with the finite normal
+remainders of that construction. The five simple columns
+have fixed limit \(p_j\) with
+\(O(u^{-1}\log^N u)\) remainder on compacts and no affine
+term or undifferentiated logarithmic growth. They have zero
+odd reading in the inversion-equivariant realization.
+
+Now \(T_k v_i=0\) exactly. Subtract from the full \(H_i\)
+the \emph{complete supported} fields
+\(K^{\rm aug}a_i^{(0)}+\partial_u K^{\rm aug}c_{1,i}\);
+the subtracted fields are used only for estimates.
+At low frequency its compact reading has boundary order
+\(O_{\rm con}(|D|^{-1+\delta})\).
+Indeed \(D^2T_k\widehat K_o=T_k\widehat{\partial_u^2K_o}\)
+on \(\Re D>0\), and every fixed time Euler word on
+\(\partial_u^2 T_kK_o\) is absolutely integrable; this
+gives \(O_{\rm con}(|D|^{-2})\) for the odd calibration
+on the entire half-disc, not an estimate by \(1/\Re D\).
+For the simple readings use one derivative and \(D\)
+instead. There is no missing distribution supported
+at zero: the holomorphic remainder before taking boundary
+values obeys the same half-disc bound, whose restriction
+to \(\Re D=\epsilon\) is dominated by
+\(C|\Im D|^{-1+\delta}\). It converges locally in \(L^1\).
+The nonzero-frequency compact transfer and its derivatives
+are rapidly decreasing at high frequency for the smooth
+compact \(A_i^{(1)}\), by the signed resolvent bounds and
+the entire compact-time multiplier. The same is true off
+zero for the compact calibrating columns after integrating
+their differentiated finite affine/logarithmic jets by
+parts. For the entire post-jet compact odd reading use the
+signed nonpole estimate above with \(d_*=-1+\delta\);
+for the simple reading use \(d_*=\delta\). The smooth
+complement has just been bounded on both signs, including
+finite nonzero annuli. In particular the two errors are
+\(O(u^{-d-j})\) and \(O(u^{-1-d-j})\), respectively, at
+every strict \(0<d<\delta\) and the paid finite grades.
+This proves
+\eqref{eq:impulse-q-jets}, with the first-jet slope
+and sign fixed by the supported derivative. In particular
+\(q_i'(0^-)=0\) in the chosen support and its true late
+limit is \(c_i\). 
+
+We next check the spatial estimates on the \emph{uncontrolled}
+impulse. The controlled stationary estimate for \(S_0\)
+alone would not imply these bounds. Let \(H_i^\circ\)
+be the field after the two whole calibrated jets have
+been subtracted. Use a smooth real even frequency cutoff
+\(\chi\) equal to one on a common interval about the origin.
+If \(\psi=\chi^\vee\) and
+\(a=[\chi(a_i-a_i^{(0)}-Dc_{1,i})]^\vee\), then
+\[
+ H_i^\circ=(\chi v_i)^\vee+((1-\chi)\widehat H_i)^\vee
+       +K^{\rm aug}*a
+       +K^{\rm aug}*(\psi-\delta_0)a_i^{(0)}
+       +(\partial_u K^{\rm aug})*(\psi-\delta_0)c_{1,i}.
+ \tag{H5}
+\]
+All convolutions in (H5) are genuine time convolutions
+of the actual calibration kernels. For \(a\) the
+compactly cut symbol has the common jet removed and
+\(d_*=1+\delta\); it is locally integrable with no point
+term. The signed shell estimate gives
+\(O(\langle u\rangle^{-2-\delta'-j})\), \(0<\delta'<\delta\),
+for its ordinary derivatives on both time ends.
+Its first two signed moments vanish because its transform
+and first derivative vanish at zero, and both moments
+are absolute. The signed kernel \(\psi-\delta_0\), with
+its actual point part, has all moments zero.
+The two regular terms in (H5) have
+\(t^{1+d'}r_\#^\eta H_b\) bounds, \(0<d'<\delta'\):
+for \(\chi v_i\) remove the common regular static
+value and use the same signed estimate at the sampled
+strict \(\eta\) in \(r_\#^{-\eta}H_b\), \(d_*=\delta\).
+The half-disc comparison identifies this locally integrable
+regular boundary, without any additional atom. The signed
+complementary resolvent is rapidly decreasing in these
+norms for the fixed compact smooth source. Its finite spatial/time/Euler reserves are
+those of the true stationary graph. These estimates
+concern the sum (H5), which is supported; its frequency
+cutoff summands are not asserted individually causal.
+
+The calibrated kernels on \(u\le C r_\#\) have the
+true conormal bound \(r_\#^{-1+\xi}\langle
+u\rangle^{\xi}\), with one factor \(\langle u\rangle^{-1}\)
+per ordinary time derivative away from the finite start;
+on \(u\ge c r_\#\) they are bounded by
+\(r_\#^{-1+\xi}+r_\#^{-2+\xi}u\) with the corresponding
+differentiated orders. These are the actual degree-one
+profiles and their matched inner graft in
+Section~\ref{analytic-low-frequency}. Here and below
+one can begin with a smaller \(\xi\) to absorb
+any finite logarithms. For the outer estimate of
+\(K*a\) subtract \(K(t)-sK'(t)\) in the convolution.
+On \(|s|\le t/2\) its Taylor error is bounded by
+\(r_\#^{-1+\xi}t^{-2+\xi}s^2\) for \(t\le Cr_\#\);
+\(\int_{|s|\le t/2}s^2|a(s)|\,\dd s=O(t^{1-\delta'})\).
+For \(s\ge t/2\), the actual kernel support limits the
+recent lag to \(1\le t-s\le t/2\), so its integral is
+\(O(r_\#^{-1+\xi}t^{1+\xi})\).
+For \(s\le-t/2\) use the outer kernel bound until the
+lag reaches a fixed multiple of \(r_\#\), and the deep
+bound thereafter. In the latter region the affine part
+is bounded by
+\(Cr_\#^{-2+\xi}\int_{|s|\gtrsim r_\#}|s a(s)|\,\dd s
+ =O(r_\#^{-2-\delta'+\xi})\).
+The comparison terms have the same bounds by the
+absolute moment tails. This gives
+\(O(r_\#^{-1+\xi}t^{-1-\delta'+\xi})\) for \(K*a\)
+there, together with the corresponding Euler estimates.
+The terms with \(\psi-\delta_0\) are estimated by the same
+Taylor argument with arbitrarily many moments. This
+argument uses the entire actual \(K\), including its
+finite onset, rather than the polynomial at a compact
+radius.
+
+For the deep estimate one may write identically, on the
+whole time line,
+\[
+ K_j=p\,T_pK_j+k\,T_kK_j+\breve k\,\partial_uT_kK_j
+                               +H_*b_j g+R_j,\qquad
+ g(u)=\mathbf1_{u>0}(1-e^{-u})/u .
+ \tag{H6}
+\]
+Here \(H_*b_j\) denotes the bounded-degree stationary
+lifts of the inverse-time terms of the actual graft;
+their coefficients, not a new free compact constant,
+are fixed by that graft. For clarity, all undifferentiated
+logarithms on the odd column are stationary translation
+states \(k\), with their true derivative partners
+\(\breve k\); this follows by inserting the finite
+degree-one jet in \(P_bK_j=F_j\) and using
+\(P_0\breve k=-P_1k\). The coefficient of the remaining
+\(u^{-1}\) term is a degree-zero stationary lift modulo
+the direct modes. The actual mass and electric normals
+have the semisimple degree-zero lift, and the spin
+starts one radial power lower. Any inverse-time
+logarithmic terms can instead be left in the
+\(O(r_\#^\xi u^{-1+\xi})\) envelope. In particular only
+the following estimates are used: the remaining kernels
+after the \(p,k,\breve k\) subtractions have the deep
+bounds \(O(r_\#^\xi u^{-1+\xi-j})\) after
+\(\partial_u^j\), and absolute time integral up to
+\(u=T\) bounded by \(C_\xi r_\#^\xi T^\xi\).
+To see the integral on the earlier cone, use the
+outer bound for \(K_j\), \(T_kK_j=O(\langle u\rangle)\),
+\(T_pK_j,\partial_uT_kK_j=O(1)\), and the
+stationary orders \(k=O(r_\#^{-2+\xi})\),
+\(p,\breve k=O(r_\#^{-1+\xi})\).
+On the deep cone after the inverse-time lifts the
+next inner degree of the prescribed graft is positive,
+hence its remainder is integrable there after the
+same fixed b-differentiations. These observations also
+justify the use of (H6) with a mere inverse-time envelope.
+
+Convolving (H6) with \(a\) and using its two moments
+gives a \(O(t^{-1-\delta'+\xi})\) bound for its simple
+reading and \(O(r_\#^\xi t^{-2-\delta'+\xi})\) for
+the last two terms on \(t\ge C r_\#\) with \(C\) increased
+if necessary. Indeed on the old-input half Taylor's
+error uses \(r_\#^\xi t^{-3+\xi}\) for the last two
+kernels, and on the recent-input half use their
+\(O(r_\#^\xi t^\xi)\) absolute lag integral. The
+unbounded negative-input half is estimated by their
+deep derivative/envelope and the absolute moments,
+as in the outer estimate. Ordinary differentiated
+estimates follow by transferring derivatives to \(a\):
+its \(j\)-th derivative has zero signed moments through
+\(j+1\) and decay \(O(\langle s\rangle^{-2-\delta'-j})\).
+Euler words can also use the standard convolution
+identity. The same arguments with \(\psi-\delta_0\)
+give strict remainders after the corresponding
+readings are kept. With the two regular terms in (H5)
+this proves on \(t\ge C r_\#\) the strict compact/deep
+bound after subtraction of
+\(k q^\circ+\breve k\,\partial_t q^\circ\), where
+\(q^\circ=T_kH_i^\circ\) is the \emph{entire} reading.
+The complete linked gauge has additionally
+\(K_1W_1 (q^\circ)''=O(r_\#^{1+\xi}t^{-2-d})\), within
+the same strict deep range. A cutoff of this gauge can
+be placed above any specified fixed positive lag ratio.
+Changing its ratio only adds \(O(t^{-1-d+\xi})\)
+on the fixed belt, by the differentiated \(q^\circ\)
+estimate. In particular this is a strict \(a,h>1\)
+estimate with \(h-a<\eta\) and \(h<1+d\) after a small
+strict decrease of the indices.
+
+For the true joint null bound, choose the same small
+\(h>1\), \(\eta>h-1\) on the positive spatial line
+above, and put \(Z_0=rH_i^\circ,\ J=t/r\).
+The all-radii regular estimate and the outer estimate
+for \(K*a\) just proved give
+\(t^{h-1}J^{1-\eta}Z_0\in H_b\) on small \(J\).
+In this region the exact source for \(H_i^\circ\) is
+\(A_i^{(1)}-F a_i^{(0)}-\partial_tF c_{1,i}\).
+The compact source is absent and the latter two terms
+are the improving \(r^{-3}t^{-d_2}\) calibrated tails
+and their derivatives. Hence \(r^2t\) times this source
+is on the joint radial line
+\(t^{h-1}J^{-b}H_b\) for small \(b>h-1\) strictly below
+the first positive radiation root. There is no exceptional
+angular mean. Use \eqref{alt:normal-slot} on this actual
+uncontrolled equation with \(d=0\), raw
+\(\mu_0=\eta-1\), and the measured seam. Choose
+\(h-1<b_1<\min(b,\eta-\epsilon)\).
+The extraction at \(b_1\) gives \(Z_0=q_1+E_1\),
+\(E_1\in\mathcal H_{b_1,h}\), and the measured time norm
+of \(q_1\). Thus \(Z_0\in\mathcal H_{-e,h}\) for any
+small \(e>0\), since \(q_1\) is independent of \(J\) and
+\(J^e\in L^2(\dd J/J)\). Choose \(e\) with \(b+e<1-\epsilon\).
+Reapply the extraction to the \emph{same} equation and seam
+at the full \(b\). The two leading parts agree: their
+difference is \(J\)-independent and lies at positive
+transverse weight. At output grade \(k\) take the first
+pass through \(k+2\) to pay the improving second-order
+term of the second pass; both use the original seam
+trace and its fixed reserve, not derivatives of a newly
+inferred seam. The strict Hardy gap is \(1+b_i-h>0\)
+at each pass and is not a subunit assumption.
+Together with the actual two complete \(K,K'\) jets,
+it supplies \(H_i=O(r_\#^{-1+\xi}\langle
+u\rangle^\xi)\) on \(u\le C_1 r_\#\), with the needed
+finite derivatives. No compact detector assertion
+alone gives this radial bound.
+
+On the deep region where \(\beta=1\), use
+\(K_b(W_0q+W_1q')=kq+\breve k q'+K_1W_1q''\).
+The exact reading subtraction in (H6), its
+differentiated form for \(K'\), the preceding strict
+remainder and \eqref{eq:impulse-q-jets}
+give the second bound of (H4) after removing
+the five simple constants. In this step
+\(K_1W_1=O(r_\#^{1+\xi})\) and \(r_\#\lesssim u\);
+the logarithmic part of \(q_i''\) is allowed.
+This leaves the actual off-deep cutoff computation,
+not a cutoff on the projected compact reading alone.
+
+For clarity, the remaining cutoff computation is on the
+physical fields. On the far lag belt the vector part of
+\(W_0 c\) is \(c+O_b(r^{-1})\), and the vector part of
+\(uW_0c+W_1c\) agrees with \(N_c\) modulo
+\(O_b(\log^N r)\), including the \(T-u=r+O(\log r)\)
+conversion from stationary harmonic time. By the
+differentiated compact readings above, replacement
+of \(q_i,q_i'\) by \(uc_i,c_i\) in the \emph{generator}
+costs \(O_b(\log^N r)\), and one physical derivative
+gains \(r^{-1}\) there. The genuine phase and
+\(\iota_WF_b\) give potential size
+\(O_b(r^{-1}\log^N r)\); the phase has at most logarithmic
+size, since the phase of \(W_0\) is \(O_b(r^{-1})\).
+The difference between \(g_b\) and \(m\) in its Lie
+derivative is of this same better order. The flat boost
+is Killing, so its sole order-zero term is the derivative
+of the cutoff. The negative sign in \(H_i-K_bW_i\)
+therefore gives exactly \eqref{eq:history-impulse-B}.
+The fixed compact mismatch of \(\zeta\) is a genuinely
+bounded smooth term. This proves the first bound in (H4).
+The \(T_fT_f\) component on the far belt is
+\(2\beta'(u/r)(c\cdot n)\), an independent sign check.
+
+Finally \(P_b=\mathcal E'_b-J_b\mathcal B'_b\), where
+\(\mathcal E'_bK_b=0\) at the actual stationary electrovac.
+Thus \(P_bK_bW_i=-J_b\mathcal B'_bK_bW_i\), giving
+the exact joint equation in \eqref{eq:history-impulse-entire}.
+The cutoffs and their derivatives are zero on the two
+prior traces. In a convolution with the actual supported
+\(s\ge0\), the condition \(t-s>j_-r_\#\) implies
+\(t>j_-r_\#\); the full prescribed source remains on the
+common plateau as stipulated. None of this makes
+\(H_i\) or its outgoing radiation vanish on the small-\(J\)
+end, and a moving \(L\) cannot be moved through this
+convolution.
+\end{proof}
+
+\paragraph{The signed old-input lag estimate.}
+Let \(a(s)=\int_{\rm past}^s\eta\) for a genuinely supported
+history. For temporal weight \(\alpha<2,\ \alpha\ne1\),
+\(e=\alpha-1\), the one-sided weighted primitive gives
+\(\|a\|_{e,k+1}\lesssim\|\eta\|_{\alpha,k}\): for \(e<0\)
+use the past integral, and for \(e>0\) use its negative
+future-tail expression only when the actual mean vanishes.
+Indeed the conjugated log-time kernels have norm \(1/|e|\),
+and \(Ya=s\eta\). For a measured centered pointwise
+\(\eta=O(s^{-1-\gamma})\), \(0<\gamma<1\), use instead
+\(a=O(s^{-\gamma})\), with the corresponding paid words.
+
+Fix the spatial event. Let \(\chi(s/t)\) be one up to
+\(1/4\), zero above \(1/2\), and use its smooth adjacent
+recent piece. Since \(Y^j\eta=\partial_s((Y-1)^j a)\),
+the old-input piece of a kernel \(K\) equals
+\[
+ \int ((Y-1)^j a)(s)
+  \{\chi(s/t)\partial_u K(t-s)
+                  -t^{-1}\chi'(s/t)K(t-s)\}\,\dd s.
+\]
+There is no onset endpoint because the past is zero.
+On \(t\sim T\) let \(M\) bound \(|K|+T|\partial_u K|\)
+on these lags, with any already applied spatial and ordinary
+lag derivatives. The contribution is bounded by \(M T^{-e}\)
+times a square-summable history factor: the rescaled old
+integral \(T^{e-1}\int^{T/2}|(Y-1)^j a|\) has log-dyadic
+kernel \((S/T)^{1-e}\) for \(S\lesssim T\), summable for
+\(e<1\), with the fixed finite onset norms. For centered
+pointwise data the bound is \(O(MT^{-\gamma})\).
+This identity uses a lag derivative only on the old part;
+recent, prompt and finite-lag Young estimates are kept.
+It does not apply to the noncausal cut \(a\) in (H5) and
+requires no first absolute moment.
+
+For the smooth past-zero belt kernel $B$ and true ordinary mass
+$m=\int z(s)\,ds$ use, at the same spatial event, the exact identity
+\[
+ B[z](t)-B(t)m=\int [B(t-s)-B(t)]z(s)\,ds .
+\]
+This subtracts the full ordinary mass in the estimate, not in the
+evolution. For $t\asymp R$ the actual scaled kernel and spatial
+words are bounded and its lag derivative costs $R^{-1}$; thus the
+bracket is $O(\min(1,s/R))$ measuring $s$ from a common bounded
+past onset. For $\langle s\rangle^{-1-\gamma}$, $0<\gamma<1$,
+integration on $s\le R$ and $s>R$ gives $O(R^{-\gamma})$,
+even though the absolute $\gamma$-moment need not exist.
+For weighted Hilbert histories put $1<\alpha<2$; on the dyadic
+input $s\sim S$ Cauchy--Schwarz and output weight $R^{\alpha-1}$
+give $(S/R)^{2-\alpha}$ for $S<R$ and $(R/S)^{\alpha-1}$ for
+$S>R$. Both logarithmic sequences are summable. The same bounds
+apply after paid Euler words using the differentiated scaled kernels
+and their ordinary mass identities. The full noncentered pulse and
+both impulse components remain in the gauge and field equations.
+Without centering a real odd nonzero mass therefore leaves
+an actual possible order-zero tensor. With centering that
+constant leading mass term vanishes, but the \emph{whole}
+strain does not vanish: for \(t\ge2j_+r_\#\) one only
+gets in general \(O(r_\# t^{-1-\gamma})\), from the
+length \(O(r_\#)\) of its recent-lag support. This gives
+the prescribed finite kernel, not a new physical force
+or an affine measurement inferred from a raw history.
+
+More explicitly for \(t\ge2C_1r_\#\) the other centered
+field remainder obeys
+\[
+ E^g*y-p\big(\ell_0*(\Pi_s C_0 y)\big)-B[z]
+                         =O(r_\#^\xi t^{-1-d_*+\xi}),
+ \qquad 0<d_*<\gamma
+\]
+at the fixed actual grades. For the old input use the
+centered primitive estimate just proved with
+\(M=O(R^\xi T^{-1+\xi})\) from (H4) on the deep lags.
+For the adjacent recent part use the \(R^{-1+\xi}\)
+short-lag integral \(O(R^\xi)\) and the longer
+\(O(R^\xi T^\xi)\) integral. The cutoffs sum exactly to
+one; finite onset terms use their genuine smooth norms.
+For temporal Euler words distribute
+\(t\partial_t(I*y)=((1+u\partial_u)I)*y+I*(s\partial_s y)\)
+before cutting, or the equivalent formula with \(u\partial_u I\)
+and \((1+s\partial_s)y\); the scalar derivatives have the
+same zero mean. These estimates allow
+the observed compact first \emph{signed} coefficient of the
+calibration, without assuming an absolute first moment
+of the true \(q_i''\) or erasing the linked gauge on the
+noncompact belt.
+

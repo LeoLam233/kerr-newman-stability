@@ -1,0 +1,842 @@
+% Follow REGULAR_PAIR_COORDINATE_SLAB_PENCIL_PRIMITIVES_V2.tex.
+% Only the physical-slab proposition below is used by the compact fit.
+\subsection{A full spacetime unit-strip quotient}
+Let \(\ell_d=-3/2+d\) in physical spatial volume, so the norm at
+\(\ell_d\) has multiplier \(r^d\) in \(dr/r\,d\omega\).
+Set \(Y_d^s=\bar H_b^{s-1,\ell_d+2}\) and let \(X_d^s\) be the
+extendible static graph of \(P_0\) with field weight \(\ell_d\).
+For a fixed physical compact \(K\) (slightly buffered for regularity) write
+\(\mathrm{dist}_{m,T}(U)\) for the \(H^m\) distance on
+\([T-L_*,T]\times K\), \(L_*>0\) fixed, to the closure of the sum
+of the ranges of the true spacetime \(K_b\) and the constant KN
+parameter tangents. The overall sign of \(K_b\) has no effect on this
+space. Both output components, including the potential, use the same
+coupled gauge pair. This is not a projected spatial field norm.
+
+\begin{lemma}[One power in the unit-strip compact quotient]\label{lem:slab-unit-strip}
+Fix \(0<d<b'<1\) in the coordinate pencil's static gap, and put
+\(\delta'=b'-d\). For a smooth source \(f_N\) supported on a fixed-width
+strip about \(\tau=N\), any fixed \(m,j\) satisfy
+\begin{equation}\label{eq:slab-unit}
+ \mathrm{dist}_{m,T}(\partial_\tau^j R_c f_N)
+ \le C_{K,L_*,m,j}\langle T-N\rangle^{-2-\delta'-j}
+          \|f_N\|_{Y_{b'},\,m+j+D;\,\mathrm{strip}}
+\end{equation}
+for \(T\) after the strip starts, with a fixed additive reserve \(D\).
+The source norm is the joint time and spatial \(b\) norm, with genuine
+compact/horizon extensions and its physical density.
+Before causal arrival the field itself, not merely the quotient, is zero.
+The constants are invariant under translating the unit strip, and no
+Noether compatibility is required of an individual strip.
+\end{lemma}
+\begin{proof}
+At the weak static line \(d-1\), scalar end ellipticity gives a
+compact-error graph estimate. In \(\log r\), Fourier and spherical
+harmonics invert
+\(-[(r\partial_r)^2+r\partial_r+\Delta_{S^2}]\) on the nonindicial line,
+with two-order gain in the end variables. The \(O(r^{-1})\) coefficient
+error after multiplying \(P_0\) by \(r^2\) is absorbed outside a large
+radius. Its cutoff error is on a fixed elliptic annulus and is bounded
+using one lower there, or the local elliptic estimate on a larger
+annulus. Apply the compact part of Lemma~\ref{lem:slab-coordinate-static}
+to the interior piece; the weak and positive graph norms are equivalent
+on fixed supports. Compactness of the weaker error norm implies closed
+range on the full weak graph. For a homogeneous field the improved
+right side of the scalar end equation lies on a positive line
+\(0<d_0<d\). Shifting the end inverse crosses only its simple constant
+root on each of fourteen components; the particular cutoff and forcing
+terms remain in the common end graph. Thus the kernel has only a possible
+constant vector plus a positive-line remainder, not a free logarithmic
+leader.
+
+All fourteen constant leaders occur. In the exact harmonic frame take
+six spatial symmetric affine fields \(V=C\mathbf X\) and four fields
+\((b\cdot\mathbf X+cT)\partial_T\). Their metric gauge vanishes there;
+for the three mixed fields $W=U\partial_T$, $U=b\cdot\mathbf X$,
+use the phase $A^c(W)-U A_T^c/2$. In the positive convention its
+stationary potential is $(A_T^c\,dU-U\,d A_T^c)/2$. Its harmonic
+divergence is $(A_T^c\square U-U\square A_T^c)/2=O_{\rm con}(r^{-3})$:
+$U$ is harmonic and $A_T^c=-Q/R+O_{\rm con}(R^{-2})$, with flat
+harmonic $1/R$ and $\square A_T^c=O_{\rm con}(R^{-4})$.
+(The negative generator reverses both signs.) For the other seven
+affine fields $(\mathcal L_W\eta^{-1})^{iT}=0$, so
+\eqref{eq:slab-affine-compensated-column} already gives the same
+$O_{\rm con}(r^{-3})$ residual. One scalar static inverse on
+$0<d<1$ corrects all ten. The mixed added phase is bounded, its
+differential and the Lie potential are $O_{\rm con}(r^{-1})$, and
+no constant Maxwell leader is changed. The resulting ten
+stationary fields have the ten independent metric leaders. Add the four
+closed Maxwell forms \(dX^i,dT\), which are harmonic-gauge fields on this
+collar. The scalar/metric gauge systems are extended through the true
+outflow by Lemma~\ref{lem:inner-restriction}; in the time-affine cases
+extend the stationary coefficients of the true generator in order of
+degree. The gauge field follows by intertwining and uniqueness.
+After subtracting these fourteen fields the positive-line kernel is
+the eight fields \(p,k\) of \S\ref{sec:slab-coordinate-states}.
+In particular the weak kernel has dimension twenty-two.
+
+Write \(\mathcal K_w=\ker P_0\) on the weak graph. The
+closed range gives
+\[
+ \inf_{v\in\mathcal K_w}\|u-v\|_{X_{d-1}^s}
+                 \lesssim\|P_0u\|_{Y_{d-1}^s}.
+\]
+Indeed \(P_0\) on the graph-orthogonal complement of its
+kernel has bounded inverse onto its closed range. This
+is only a weak \emph{static} quotient estimate, with
+source weight \(\ell_d+1\); it asserts neither
+surjectivity nor a time-dependent inverse there.
+
+Use \(z=-i\sigma\), \(P=P_0+zP_1+z^2P_2\), and the eight compact tests
+\(\mathsf T\) and supported rows \(\mathsf N\) normalized in
+\S\ref{sec:slab-coordinate-states}. For the true retarded pencil let
+\[
+ \begin{alignedat}{2}
+ H&=(p/z,\ k/z^2+\breve k/z),\quad &
+ F&=(P_1p+zP_2p,\ P_2k+P_1\breve k+zP_2\breve k),\\
+ R_\flat&=(P+F\mathsf T)^{-1},&
+ w&=R_\flat\widehat f_N .
+ \end{alignedat}
+\]
+Here \(PH=F\), \(F,F'=O_{\rm con}(r^{-3+\xi})\) for any \(\xi>0\),
+and \(M(z)=\mathsf N F\) is invertible near zero by the true Green
+matrix. Only the \emph{compact} reference of
+Lemma~\ref{lem:slab-coordinate-low} is used at the two normals.
+Indeed, if \(R=(P+Y\mathsf T)^{-1}\) for the compact normalized \(Y\),
+the elementary finite matrix \(I+\mathsf T R(F-Y)\) tends to \(M(0)\);
+solve \(w=R\widehat f_N-R(F-Y)\mathsf T w\). This gives the regular
+\(R_\flat\) on each positive line with the same common weak zero limit.
+To use \(\mathsf N P_0w=0\), first cut \(w\) off at radius \(R\).
+The cut field is in the positive static graph and can be paired with
+the true supported row (take the compact order strictly above its
+order). The uncut \(P_0w\) has the weaker end order furnished by
+the exact equation: \(P_1\) gains one spatial power and \(P_2\)
+gains two. It is integrable against the supported row by
+Cauchy--Schwarz, using its \(O_{\rm con}(r^{-2+\xi})\) end with
+\(\xi<d\). The annular static commutator, in
+\(O(R^{-2})\mathrm{Diff}_b^1\), pairs to
+\(O(R^{-1-d+\xi})\|w\|_{\bar H_b^{s,\ell_d}}\).
+Thus the truncated identity converges to the asserted zero; in
+particular \(P_0w\) has not been presumed in the stronger source
+space of the original cokernel. Put
+\[
+ A=M^{-1}\langle(P_1+zP_2)^t \mathsf N,w\rangle,\qquad
+ a=M^{-1}\mathsf N\widehat f_N .
+\]
+Here the supported row acts in that stationary spatial density; on the
+end its square-integrable dual estimate at \(\ell_d\) is controlled by
+\(\int^\infty r^{-1-2d+2\xi}dr\), and any required finite compact order
+is obtained before testing. Then
+\begin{equation}\label{eq:slab-resolvent-split}
+ \widehat{R_cf_N}=w+H(a-zA),\qquad
+ P_0w=\widehat f_N-Fa+z(FA-P_1w-zP_2w).
+\end{equation}
+The equality on the punctured graph follows by \(PH=F\) and homogeneous
+uniqueness. The time strip makes \(a\) analytic at zero and supplies any
+fixed finite local frequency derivatives of the input (translate the
+strip to zero first).
+
+For clarity about the number of frequency derivatives, \(P_\flat'
+ R_\flat\) has endpoints
+\((s-1,\ell_x+1)\) at size one and \((s-2,\ell_x+2)\) at size
+\(|z|^{-1}\), from an input \((s-1,\ell_x+2)\).
+The latter follows from
+\(zP_\flat'R_\flat=I-(P_0+F(0)\mathsf T)R_\flat+z^2P_2R_\flat\).
+After interpolation with parameter \(\theta\) and a left inverse, one
+first insertion costs \(|z|^{-\theta}\) and changes the field pair
+\((s,x)\) to \((s-\theta,x-1+\theta)\). Second insertions \(2P_2\)
+gain two spatial weights without further loss. In a word with \(m_1>0\)
+first insertions use \(\theta=1-(b'-d)/m_1\) each time. The intermediate
+weights remain positive, and the total cost for a derivative of order
+\(q\ge1\) is at most \(|z|^{\delta'-q}\) after at most \(q\) ordinary
+orders. If there is no first insertion the coefficient is bounded on the
+strong line. The frequency-difference identity on the common weaker
+outgoing graph establishes these differentiated identities first on
+smooth inputs with spare grades and then on the stated finite grades
+by density and the fundamental theorem of calculus on each compact
+punctured interval. Thus \(w,A\) have a common value at zero and
+\(O_{\rm con}(|z|^{\delta'})\) remainders on both real rays, as well as
+the corresponding interior bounds. Integrate the first derivative to
+the common weak value to verify the zeroth remainder.
+In \eqref{eq:slab-resolvent-split}, \(P_1\) maps the positive
+field line to \(Y_{d-1}^s\) by one spatial power, and
+\(P_2\) gains more. Both \(F\) and \(F'\) belong to that
+target. Thus the equation puts \(w\) in the weak static
+graph and gives a common constant and linear jet for
+\(P_0w\) in the whole weak target, with
+\(O_{\rm con}(|z|^{1+\delta'})\) remainder. The same is
+true for \(zw\) in the positive field norm and for
+\(a-zA\) in the finite coefficient space. Only the
+analytic strip data and \(a,F\), and the common zeroth
+values of \(w,A\), are used for these jets.
+
+Use one real even smooth cutoff \(\chi\), compactly
+supported and equal to one near zero, and put
+\(w_L=\mathcal F^{-1}(\chi w)\),
+\(h=\mathcal F^{-1}(\chi(a-zA))\). The regular common jets of
+\(P_0w,zw,a-zA\) have remainders \(O(|z|^{1+\delta'})\)
+on the actual supported strip, including its interior
+bounds; local \(L^1\) convergence of these regular
+boundaries leaves no atom. Use the signed nonpole estimate
+of Section~\ref{sec:history-impulse} in the product of
+\(Y_{d-1}^s,\bar H_b^{s,\ell_d}\) and the finite space,
+with \(d_*=1+\delta'\) and \(N=j+3\), strictly enough by
+\(0<\delta'<1\). It gives
+\[
+ \|P_0\partial_t^j w_L\|_{Y_{d-1}^s}
+ +\|\partial_t^{j+1}w_L\|_{\bar H_b^{s,\ell_d}}
+ +|\partial_t^j h|\lesssim\langle t\rangle^{-2-\delta'-j}.
+\]
+The bound is times the stated strip norm at the paid
+grades. Multiplication by \(z\) gives the \(j+1\) field
+estimate, not an extra integration by parts on \(w_L\)
+at this grade.
+
+For the cutoff pole part, write \(s_p,g\) for the
+coefficient arrays from \(\chi(a_p-zA_p)/z\) and
+\(\chi(a_o-zA_o)/z^2\), where \(p,o\) denote the
+parameter and linked sectors. The genuine low field
+is \(w_L+p\,s_p+k\,g+\breve k\,g'\), and
+\(s_p'=h_p,\ g''=h_o\) distributionally with the retarded
+step and ramp of Lemma~\ref{lem:slab-coordinate-causal}:
+multiplication by \(z\) commutes with the cutoff.
+The divided difference \(-(A_o(z)-A_o(0))/z\) in \(g\)
+has exponent \(\delta'-1>-1\) on the actual half-disc
+and is locally integrable to the real boundary. It is
+not polynomial and supplies no extra distribution at zero.
+Neither a frequency-cut term nor a separately split primitive is
+asserted to have zero past.
+
+On the smooth complementary cutoff \(1-\chi\), apply
+Lemma~\ref{lem:slab-coordinate-real-high} on both signed
+high rays and the actual finite nonzero annuli. A first derivative
+of the pencil loses one ordinary scaled order,
+costs \(h^{-1}\) and gains one spatial weight; a second gains two.
+After \(q\) insertions this bounds the resolvent on a fixed compact
+\(H^s_x\) by its input semiclassical grade \(s+q\) with loss at most
+\(h^{-s+1-(q+1)\epsilon}\). On each signed annulus use the same
+difference argument as above on common weaker orders. For the finite
+number of derivatives take \(\epsilon<1/(j+4)\) and integrate by parts
+\(j+3\) times. For source support in the translated fixed strip, the
+resulting \(\lambda^{s+j}\|\widehat{t^u f_N}\|_{H^{s+j+3}_{b,\lambda^{-1}}}\)
+integrals are bounded by the single joint grade \(s+j+3\):
+\(\lambda^{s+j+3}\|\cdot\|_{H^{s+j+3}_{b,\lambda^{-1}}}\) is the
+joint Plancherel norm multiplier, and the surplus
+\(\lambda^{-3}\) is square integrable. Finite nonzero annuli obey
+the same integration by parts with bounded weights. This band is
+therefore \(O(\langle t\rangle^{-3-j})\) in compact \(H^s_x\).
+The proofs on compact spacetime slabs spend a fixed additive reserve
+in \(m+j\) by distributing the joint derivatives; no independent
+sum of the largest time and spatial orders is required.
+
+Make \emph{one} projection before fitting on the slab. The three
+companions \(\breve k_l\) are independent modulo the twenty-two
+true stationary fields: the \(TT\) coefficient of \(k_c\) has
+the nonzero \(2M(c\cdot n)r^{-2}\) leader up to the common gauge
+sign, and \(P_0\breve k_c=-P_1k_c\ne0\) for \(c\ne0\) by the
+coordinate calculation. On their real span choose twenty-five
+real compact smooth dual tests (compact tests separate these
+distributions; take a finite full-rank selection and invert its
+matrix). Denote the nineteen nonchain tests by \(L\), the three
+translation tests by \(\lambda\), the three companion tests by
+\(\nu\), and their basis reconstruction by \(\Pi\), so \(\Pi\)
+is identity on that span. All tests are continuous on the paid
+local field grade. After restriction to any required compact
+\(I-\Pi\), and also \(\nu\), kill the entire weak kernel; by
+the weak static quotient inequality both
+\((I-\Pi)\partial_t^j w_L\) there and \(\nu\partial_t^jw_L\)
+are \(O(\langle t\rangle^{-2-\delta'-j})\). This follows by
+applying the bounded map to \(w_L-v\) for any \(v\in\mathcal K_w\)
+and taking the static infimum, not by choosing a nearest field
+at the observation time. The bound on \(w_L'\) in the \emph{full
+positive} field space, not merely these tests, remains as above.
+
+The constant kernel combination is a genuine
+spacetime quotient representative. In addition to the
+stationary parameters and translations, twelve affine
+leaders (six spatial, three spatial-linear time and
+three spatial Maxwell) are \(K_0W_i\) for genuine
+stationary compensated pairs. The other two, the metric
+\(T\partial_T\) and the Maxwell \(dT\), have the form
+\(K_0W_{0i}+K_1V_{-i}\) with \(K_0V_{-i}=0\).
+A constant multiple is exactly
+\(K_b(cW_{0i}+c(t-T)V_{-i})\) on the slab. Neither
+time-affine mode has been replaced by a stationary
+generator or discarded.
+
+Write \(U=w_L+p\,s_p+k\,g+\breve k\,g'\) for the genuine
+low field. Its readouts \(c=LU,\ y=\lambda U,\ v=\nu U\)
+(in their respective real coordinate arrays) obey
+\[
+ c'=Lw_L'+h_{\rm nc},\quad v-y'=\nu w_L-\lambda w_L',
+ \quad y''=\lambda w_L''+h_o,\quad v'=\nu w_L'+h_o ,
+\]
+where \(h_{\rm nc}\) is \(h_p\) on the five parameter slots
+and zero on the fourteen affine slots. These are identities on
+the actual low cutoff, since the two linked entries use the same
+primitive and \(g''=h_o\). Each displayed difference or derivative
+has the fast bound and its additional time powers: any further
+power of \(z\) on the low cutoff is bounded at its outer edge
+and improves its jet at zero. In particular \(w_L''\) here uses
+no extra high-frequency time grade. On a unit observation slab
+subtract the nineteen stationary basis fields with coefficients
+\(c^{(j)}(T)\), and in the linked slots subtract
+\[
+ k\{y^{(j)}(T)+(t-T)v^{(j)}(T)\}+\breve k\,v^{(j)}(T).
+\]
+The slope is measured by the actual companion dual; it multiplies
+the genuine gauge \((t-T)k+\breve k=K_b((t-T)V+W)\), never a
+detached companion. Taylor's integral formula for \(y^{(j)}\)
+uses its second derivative and the measured \(v-y'\) at \(T\);
+integrating \(v'\) and \(c'\) controls the other differences.
+Higher time rows follow from the same identities; the complement
+of the reconstructed low field is exactly \((I-\Pi)w_L\).
+For a mixed row distribute its remaining spatial and time grades
+as in the preceding band estimate. The untouched high part uses
+the true short-time inverse and the \(j+3\) integrations with
+\(\epsilon<1/(j+4)\), not the differentiated low readouts as
+new input. Realness follows from the real, even cutoff and the
+signed conjugation of the true boundary. Bounded ages use the
+bounded true estimates. This proves \eqref{eq:slab-unit}. Restore
+the strip origin \(N\): only the unsplit local differential inverse
+of Lemma~\ref{lem:slab-coordinate-causal} is asserted zero
+before arrival.
+
+For the finite readings of the whole field, the high component
+adds just its short-time or signed fast-band bound at its own
+paid grades. Any fixed reading of \(\partial_t^j w_L\) is
+\(O(\langle t\rangle^{-1-\delta'-j})\) by its common constant
+and signed bands; its first derivative is fast in the positive
+space. The \(\breve k\) tests themselves kill the stationary
+kernel and already have the stronger bound. Thus the same
+measurements give the polynomial and nonpolynomial terms below;
+write \(y_{k_l},v_l\) for their full-field versions.
+For the measured linked pair write
+\(g_l^{\rm rem}=\mathcal F^{-1}[-\chi(A_{o,l}-A_{o,l}(0))/z]\).
+The analytic \(a_o\) part and \(A_o(0)\) give the same
+late step and ramp (up to Schwartz terms), hence
+\[
+ y_{k_l}=b_l t+a_l+g_l^{\rm rem}+O(t^{-1-\delta'}),\qquad
+ v_l=b_l+(g_l^{\rm rem})'+O(t^{-2-\delta'}) ,
+\]
+where \(b_l=a_{o,l}(0)\), \(a_l=a_{o,l}'(0)-A_{o,l}(0)\).
+Signed bands give
+\(\partial_t^j g_l^{\rm rem}=O(t^{-\delta'-j})\).
+Consequently \(y_{k_l}''\) and \(v_l-y_{k_l}'\) have
+the fast rate and its additional time powers, as do
+the first derivatives of the measured parameter and
+fourteen affine coefficients. This recovery uses the
+original finite grades of the measured outputs, not
+stronger measurement hypotheses for the slab estimate.
+\end{proof}
+
+For later use its travel bound is quantitative. If a stationary spatial
+dyad \(r\asymp R\) contains the source strip, there is no response on a
+fixed compact slab unless
+\begin{equation}\label{eq:slab-travel-gap}
+ T-N\ge c_0R-C_{K,L_*}\qquad(R\gg1).
+\end{equation}
+Indeed ordinary harmonic \(T_h=\tau+h_b(x)\) increases on all future
+causal curves and \(h_b=r+O(\log r)\) on the end, bounded on the
+target. The bound is applied to the actual causal source, before
+forming any auxiliary comparison or nonlocal projection.
+
+\subsection{The normalized physical null pulse}
+\begin{lemma}\label{lem:slab-physical-pulse}
+For a real smooth unit-strip coefficient \(e(u,n)\) on the sphere,
+there exists an actual smooth fixed-background comparison \(Z\),
+zero before that strip, for which \(E_bZ\) is supported in that strip
+in its stationary optical clock \(u=\tau+O_b(r^{-1})\), and
+\[
+    E_bZ=(r^{-2}e\,du^2,0)+O_b(r^{-3})
+\]
+on the far end in physical tensor components, with uniform finite
+joint source norms of the error at each fixed angular reserve.
+There are also bounded fixed-radius terms on the strip.
+At all post-strip times \(Z\) is exactly the sum of a constant KN
+parameter tangent and a genuine full spacetime gauge. No cutoff
+\(\chi(\tau/r)\) is asserted on this comparison.
+\end{lemma}
+\begin{proof}
+Use the terminal optical characteristics of
+Lemma~\ref{lem:regular-terminal-bondi-input} on this stationary
+far collar in $v=t_{\rm BL}-r_*$ and Boyer--Lindquist angles.
+Here $g^{vv}=O_b(r^{-2})$, $g^{rv}=-1+O_b(r^{-2})$,
+$g^{vA}=O_b(r^{-3})$ and $g^{rA}=0$. With $k=(1,-p)$
+the small root and its angular derivative are $O_b(r^{-2})$
+for $p=O_b(r^{-1})$; its momentum derivative is
+$O_b(r^{-3}+r^{-2}|p|)$. The same terminal integrals now give
+$B-v_0,p=O_b(r^{-1})$, angular change $O_b(r^{-2})$.
+Stationarity gives $G_v=0$, lapse $a=1$ and $\partial_u=\partial_{t_{\rm BL}}$
+at fixed carried derivatives; the affine radial speed is
+$1+O_b(r^{-2})$. In true angle labels the cut metric is
+$r^2\sigma+O_b(1)$: the angular Jacobian differs at $O_b(r^{-2})$
+and the clock tilt is $O_b(r^{-1})$. Thus its determinant radius
+$R=r+O_b(r^{-1})$ gives
+\[
+ \begin{gathered}
+ g_{RR}=g_{RA}=0,\qquad \det q=R^4\det\sigma,\qquad
+ q=R^2\sigma+O_b(1),\\
+ g_{uR}=-1+O_b(R^{-2}),\qquad
+ g_{uA}=O_b(R^{-1}),\qquad g_{uu}=-1+2M/R+O_b(R^{-2}).
+ \end{gathered}
+\]
+Extend only the labels on a compact overlap; the optical condition is
+not imposed at the horizon. In the same physical component frame write
+\(E_b=E_0+E_1\partial_u+E_2\partial_u^2\). For a stationary field \(H\)
+with \(H_{RR}=H_{RA}=q^{AB}H_{AB}=0\) and potential \(H_{M,R}=0\)
+on the end, the signed trace-reversal contraction gives \(B_{c,1}H=0\).
+Since \(g^{uu}=0\), \(P_{c,2}=0\). Thus
+\[
+ E_2H=0,\qquad
+ E_1H=P_{c,1}H-D_{c,1}B_{c,0}H,\qquad
+ D_{c,1}(\alpha,\psi)=(-2\,du\otimes_s\alpha,-du\,\psi).
+\]
+For a smooth \(R^{-1}\) leader, \(P_{c,1}H=O_b(R^{-3})\)
+by its scalar radial cancellation; the stationary height, angle and
+radius errors just computed preserve this leading cancellation.
+
+For the degree \(\ge2\) part set \(\Delta_s=\Delta_{\sphere}\le0\).
+For \(f=[\Delta_s(\Delta_s+2)]^{-1}m\) on these harmonics define
+\(V^u=f,\ \partial_R V^A=-g_{uR}q^{AB}\partial_B f\) with \(V^A(\infty)=0\),
+and \(V^R=-R(\operatorname{div}_{\sigma}V^A+
+q^{AB}g_{uA}\partial_Bf)/2\). Add the scalar
+\(\varphi=\int_R^\infty(\iota_VF_b)_{R'}\,dR'\) and cut off the entire
+generator on a fixed far annulus before forming \(H[m]=K_{b,0}(V,\varphi)\).
+The three metric conditions are precisely the radial and areal gauge
+identities; the Maxwell condition follows from the scalar integral.
+The harmonic Cartesian vector leader is
+\((f+\tfrac12\Delta_s f,\tfrac12\Delta_s f\, n-\nabla_{\sphere}f)\);
+its spherical Laplacian is \(\tfrac12\Delta_s(\Delta_s+2)f(1,n)\),
+using \(\Delta_s n_i=-2n_i,\ \nabla^2n_i=-\sigma n_i\).
+Thus \(B_{c,0}H=A_{c,0}(V,\varphi)\) has metric leader
+\(\tfrac12 R^{-2}\Delta_s(\Delta_s+2)f\,du\) after lowering and
+Maxwell row \(O_b(R^{-3})\). It follows that
+\(E_1H=(R^{-2}m\,du^2,0)+O_b(R^{-3})\).
+The angular inverse gains four derivatives on its stated
+domain. Physical covariance gives \(E_0H=0\) even on the
+radial generator cutoff; only the \(E_2\) equality was far.
+Use \(Z_{\ge2}=H[\int_{-\infty}^u e_{\ge2}\,ds]\).
+Both derivatives of its amplitude are confined to the original
+strip, and the fixed switch's terms are bounded there with no
+radial loss. After the strip it is a stationary full gauge.
+
+For the monopole use the true stationary mass tangent \(p_M\)
+at fixed \({\bf J},Q\), in the same outgoing optical and areal
+identification on the end and an actual smooth ingoing identification
+in the interior. Obtain the identification by cutting off the
+stationary parameter displacement, not the tangent field. Radialize
+the potential on the far collar; the difference of the logarithmic
+radializing primitives cancels because \(Q\) is fixed. The resulting
+tangent is \(2\,du^2/R+O_b(R^{-2})\) with strict potential
+remainder and satisfies the preceding radial and trace conditions.
+Its metric \(B_{c,0}\) coefficient is \(-2du/R^2\), so
+\(E_1p_M=(-4du^2/R^2,0)+O_b(R^{-3})\).
+Use \(mp_M\) with \(m'=-e_0/4\) and zero past.
+
+For a dipole \(w=v\cdot n\), define the affine generator
+\(W^u=-uw\), \(W^A=\nabla^Aw\) at infinity, integrate the same
+radial angular equation with this boundary value, and impose the
+same areal formula on \(W^R\). In the Maxwell compensator add
+\(\Lambda=-Qw\) to \(\int_R^\infty(\iota_WF_b)_{R'}dR'\);
+cut the entire affine pair off on a fixed far annulus.
+Write its exact spacetime gauge as \(uk+b\).
+Then \(E_0k=0,E_0b=-E_1k\) globally. Both fields satisfy the
+radial/trace conditions on the end. Here \(k=O_b(R^{-2})\),
+\(W^R=(R+u)w+O_b(R^{-1}+|u|R^{-2})\), and
+\(W^A=(1+u/R)\nabla^Aw+O_b(|u|R^{-3})\).
+At \(u=0\), the \(uu\) Lie terms of orders \(1,R^{-1}\) are
+\(-2Mw/R,\ 2w-4Mw/R,\ -2w\), giving for the negative
+\(K_b\) generator \(b_g=6Mw\,du^2/R+O_b(R^{-2})\).
+In \(uA\) the two order-\(R\) terms cancel, and in \(AB\)
+\(\mathcal L_{\nabla w}\sigma=-2w\sigma\) cancels the
+order-\(R^2\) term. The leading potential is
+\(-2Qw\,du/R-d\Lambda\). Its \((B_{c,0}b)_M\) coefficient is
+\((2Qw-\Delta_s\Lambda)/R^2=0\); this is the required charged
+angular phase, not a discarded Maxwell source. Hence
+\(E_1b=(-12Mw\,du^2/R^2,0)+O_b(R^{-3})\) and
+\(E_2k=E_2b=0\) on the end.
+For \(e_1(u)w\) use \(Z=k\,a+b\,c\) with
+\(a'=c,\ c'=-e_1/(12M)\) and both past constants zero.
+The exact source is \((E_2k+E_1b)c'+(E_2b)c''\):
+the remaining terms cancel globally, including the fixed switch.
+After the strip \(Z\) is one constant multiple of the entire
+spacetime boost \(uk+b\) plus a constant translation. Neither
+coefficient is required to vanish or be uniform in the strip
+center; it is an exact gauge in this compact quotient.
+The two low constructions and the high one prove the lemma.
+\end{proof}
+
+\subsection{The exact finite incoming front}
+We record the initial comparison needed to use this positive coordinate
+source line for an actual finite initial boost. Subtracting only the
+unboosted final KN member does not place the genuine initial traces
+on that line. The following comparison is a physical, fixed-background
+linear test; it is not a new nonlinear or dynamical gauge choice.
+
+In the common optical Cartesian frame
+\(X_f=(T_f,x)=(\tau+r,rn)\) use \(u_0=T_f-r\), with flat signature
+\((-+++)\). The actual constant far Lorentz map in the initial and
+outgoing collars is \(X_f'=\Lambda X_f=(T',x')\); put
+\(r'=|x'|, u_0'=T'-r'\), \(D(n)=(\Lambda(1,n))^0>0\).
+On a slightly buffered true prefront sector, strict mounting
+\(T_f/r>-v\), \(v<1\), and the small finite map give
+\(r'\asymp r\). With the single physical electric charge \(Q\) set
+\[
+ {\cal H}=2M_p(r')^{-1}(du_0')^2-2M_b r^{-1}(du_0)^2,\qquad
+ {\cal A}=-Q\big((r')^{-1}dT'-r^{-1}dT_f\big).
+\]
+These are the exact homogeneous degree \(-1\) differences of
+the finite incoming and target end fields in this frame, as
+follows from the actual Kerr--Newman mass/potential coefficients.
+An exact fixed radial potential change in the coordinate reference
+has strict order and is included in the initial error. The flat
+physical equation annihilates both profiles away from the worldlines:
+the first is a difference of outgoing Schwarzschild mass variations
+at the flat metric under a finite flat isometry, and the second
+consists of flat source-free Lorenz potentials.
+
+Put \({\cal M}=M_pD^{-3}-M_b\), \(k=du_0\), and
+\(L=-k^{\sharp_{\rm flat}}\). On the cone the two leading
+forms satisfy the vanishing radial contractions above,
+with \({\cal H}=2{\cal M}r^{-1}k^2\); their Cartesian
+components have the same radial homogeneity.
+The \hyperref[sec:finite-flat-front-covariance]{distributional
+flat front calculation} applies here to the actual relative
+pair cut to \(u_0<0\) on this buffered sector. Its physical
+source is precisely \((4{\cal M}r^{-2}\delta(u_0)k^2,0)\),
+and the relative flat Lorenz defect is zero.
+
+Translate the time vertex of the \emph{whole cut pair} before
+averaging by one smooth compact unit-mass function \(\varphi\).
+Then its front source is exactly \(4{\cal M}\varphi(u_0)r^{-2}k^2\).
+Multiply by a fixed spatial end cutoff and denote the pair by
+\(X_f^{\rm lin}\). It is zero for \(u_0>\sup\operatorname{supp}\varphi\),
+and on the actual early collar its two Cauchy traces agree with the
+finite reference difference up to \(O_b(r^{-2})\) in position,
+\(O_b(r^{-3})\) in physical velocity. Indeed translation of the
+homogeneous profiles gains a spatial power there; the true
+noncharacteristic graph conversion uses its bounded lapse and
+conormal derivative controls. Do not reset the normal trace.
+The fixed spatial cutoff only adds bounded spacetime terms
+after the genuine initial splice.
+
+For the curved linearization, outside the bounded front every
+physical derivative of the degree-one profiles gains \(r^{-1}\),
+so the difference from the flat equation is \(O_b(r^{-4})\).
+On the bounded front the \(r^{-1}\) inverse metric correction is
+\(-2M_br^{-1}L\otimes L\). In the principal difference applied
+to two bad derivatives, every \(k(L)\) contraction is zero,
+and the remaining \(H(L,L)\) contraction is zero on the leading
+front field. The Maxwell principal difference has the same good
+\(k(L)\) contraction. Background connection and curvature terms,
+as well as the fixed Coulomb cross terms, gain an additional
+spatial power. Thus the curved difference there is \(O_b(r^{-3})\);
+the true optical \(u-\tau=O_b(r^{-1})\) also costs a strict power.
+The leading front is the actual angular \(4{\cal M}\varphi\),
+not merely its first four spherical harmonics or its time integral.
+
+\subsection{The all-radius compact return on the physical branch}
+\begin{proposition}[A superquadratic physical compact slab quotient]
+\label{prop:all-radius-physical-slab}
+On the actual source-free branch of Theorem~\ref{thm:mounted-physical-branch},
+use the centered field and its first settling marking of
+Lemma~\ref{lem:compact-superunit-input}, retaining the same early
+and outgoing marks. On every fixed extended regular exterior compact
+\(K\) and every fixed translated past slab length \(L_*\) there
+is a single \(\epsilon_*>0\), independent of the finite grades,
+such that
+\begin{equation}\label{eq:slab-physical-final}
+ \mathrm{dist}_{m,T}\big(\partial_\tau^j(X-X_b)\big)
+         \le C_{K,L_*,m,j} \langle T\rangle^{-2-\epsilon_*-j}.
+\end{equation}
+The distance is the actual coupled metric/potential and spacetime
+gauge quotient used in Lemma~\ref{lem:slab-unit-strip}. This result
+does not choose a terminal parameter or one finite gauge. A
+strict artificial outflow may be chosen in the common regular
+region slightly below the event horizon; an assertion right up to
+a moved artificial exit instead uses two true radial Cauchy jets
+in its spacelike buffer.
+\end{proposition}
+\begin{proof}
+Write \(V=X-X_b,\ t=\langle\tau\rangle,\ R=r_\#\), with
+scaled derivatives as in the actual first marking.
+Use the dimensioned conclusion of
+Lemma~\ref{lem:compact-superunit-input}, in its proof after
+the fixed-cylinder scalar estimate, not just its fixed-compact
+conclusion. On the enlarged \(R\lesssim t^\kappa\),
+\(\kappa=.49\), it gives \(|V|_{\rm sc}=O(t^{-1-s})\)
+at the measured finite grades; it uses the \(\nu_0\)
+spatial line and the actual bounded profiles with their
+scalar histories at \(T_h\). On
+\(t^\kappa\lesssim R\lesssim Ct\),
+\eqref{eq:first-outer-budget} gives
+\begin{equation}\label{eq:slab-intermediate-field}
+ |V|_{\rm sc}\lesssim_\xi R^{C\xi}
+             (t^{-\ell}+R^{-1}t^{-d_0}+Rt^{-1-d_0}).
+\end{equation}
+The same marked Jacobians, cutoff and clock and both spin
+cases are already included there. In both regions physical
+spatial derivatives cost \(R^{-1}\) and separately applied
+\(\partial_\tau^j\) costs \(t^{-j}\), through the original
+fixed joint grades. The bounds concern the actual marked
+source-free field, not an arbitrary trial.
+
+On the strict far cone use the actual centered split
+\eqref{eq:split-class}, with the good slots of the branch
+and the finite optical boost comparison. The leading metric/potential
+is \(r^{-1}q\) with
+\(q_g(L,L)=q_g(L,e_A)=\operatorname{tr}_S q_g=0\),
+\(q_M(L)=0\), allowing the longitudinal metric and potential.
+The constant finite-reference leading coefficient has the same
+good slots and zero retarded derivative. Use strict
+\(1/2<c_+<c,\ 0<b<b_e\) for pointwise estimates through the
+fixed required joint Sobolev reserve:
+\(\partial_\tau^j q=O(t^{1-c_+-j})\), with the additional
+\(J^b=(t/r)^b\) on the genuine joint remainder. The weak early
+two-trace lift \eqref{eq:regular-early-handoff} likewise gives
+a \(c_->1/2\), \(c_-<1\), with the same envelope at the negative
+retarded end: its perturbation uses
+\(r^{-1}\langle\tau\rangle^{1-\alpha}\) and the joint
+\(r^{-1-b}\langle\tau\rangle^{1+b-\alpha}\), \(\alpha>1\).
+On bounded negative ratio the stationary comparison is
+\(O_b(r^{-1})\) and its perturbation is \(O_b(r^{-\alpha})\);
+the whole end derivatives are the actual measured ones.
+
+With the physical equation in the stated coordinate units,
+\(E_bV=-N_b^{\rm phys}(V)\) exactly on this source-free branch.
+Let \(\chi_C\) be a smooth spacelike cutoff in the actual
+two-sided early collar, zero on an open neighborhood of
+the original trace surface and one beyond a buffered future
+subcollar. On the unbounded splice choose its transition
+in a fixed small positive interval of
+\((T_h-f_\Sigma(x))/R\), where \(T_h=f_\Sigma(x)\) is the
+actual mounted graph in these stationary coordinates.
+Thus each physical derivative of the cutoff costs \(R^{-1}\).
+By the strict limiting tilt, the enlarged unbounded splice
+lies in a fixed negative ratio band with \(r\asymp|\tau|\);
+it contains no point of the bounded-retarded front. The true
+finite incoming reference and both Cauchy marks there are
+the ones in Proposition~\ref{prop:geom-finite-preferred-early};
+the late corrections and preliminary marking have not acted
+on that collar.
+
+Choose a separate \(1<\alpha_{\rm sp}<\min(\alpha,2)\).
+On this fixed negative ratio band the actual early relative
+solution from \eqref{eq:early-split} is \(O_b(r^{-\alpha})\):
+here \(\rho_0\asymp R^{-1}\), \(J_-\) is bounded above and
+away from zero, and the paid scaled derivatives give the
+pointwise estimate on enlarged annuli. Thus this is a bound
+on the solved collar, not just on its two initial traces.
+The full finite Lorentz image of the incoming stationary
+reference agrees with the homogeneous incoming front up
+to \(O_b(r^{-2+\zeta})\) there, with arbitrarily small
+strict \(\zeta>0\). Indeed all the terms other than its
+leading mass and potential are one spatial power lower,
+and the bounded time translations in the front average
+gain one power away from the front. The same expansions
+in the normalized Cartesian coframe may be differentiated
+on the entire fixed ratio band. The actual chart has
+\(r'/r\) uniformly positive there. Consequently
+\[
+ V-X_f^{\rm lin}=O_b(r^{-\alpha_{\rm sp}})
+                  \quad\text{on the splice},
+\]
+with an additional \(r^{-1}\) per physical derivative
+at the paid grades. This does not extend the accuracy
+of the incoming front past spatial order two.
+
+Set
+\[
+ \begin{split}
+ V_C&=\chi_C(V-X_f^{\rm lin}),\\
+ f=E_b V_C
+    &=-\chi_C N_b^{\rm phys}(V)-\chi_C E_bX_f^{\rm lin}
+                        +[E_b,\chi_C](V-X_f^{\rm lin}).
+ \end{split}
+\]
+Both traces of \(V_C\) are zero before this switch and it equals
+\(V\) on the large positive observation slabs. In the commutator
+a differentiated principal term is either \(\partial^2\chi_C\)
+times the field or \(\partial\chi_C\) times a first derivative
+of the field; a first-order coefficient on this band is already
+\(O_b(r^{-1})\) or better in physical frames. The commutator is
+therefore \(O_b(r^{-2-\alpha_{\rm sp}})\) in every paid grade.
+Its negative unit-strip \(Y_{b'}\) norm is
+\(O(\langle N\rangle^{-\alpha_{\rm sp}+b'})\): the weight is
+\(r^{2+b'}\) and the logarithmic radial width is bounded because
+\(r\asymp|N|\) on the transition. Fixed-radius switches are
+finite Cauchy operations with the true interior outflow; no
+data across that exit are made by the cutoff.
+The exact coordinate-gauge return of \(f\) differs from \(V_C\)
+by the true spacetime gauge \(-K_b R_{A_c}B_cV_C\):
+intertwining gives this equality by the two zero past traces and
+local finite-domain uniqueness. The actual past graph is allowed
+rather than a level \(\tau\) slice. For this purpose the sum over
+unit strips \(N\to-\infty\) is identified locally by ordinary
+\(T_h\)-exhaustion. On the far end speeds in \(T_h,x\) are at most
+\(1+o(1)\); the original fixed tilted support has \(T_h\ge-vR-C\)
+for some \(v<1\). By increasing the far radius, the required
+inward travel time from radius \(R\) to a fixed compact is
+strictly greater than \(vR\) up to a fixed constant. Hence on a
+bounded target spacetime its source footprint is bounded. The
+parts of the proof below also give summable norms where needed.
+This is spatial/time locality of an actual differential retarded
+equation, not a condition applied to a finite spectral projector.
+
+In the far wedge the only \(r^{-2}\) quadratic physical row
+is the metric \(du^2\) slot. To check this freeze the radial
+amplitude and angle when counting two retarded derivatives.
+The good slots give a plane metric
+\(-2a(u)\,du\,dv+2b_A(u)\,du\,dx^A+c(u)du^2+G_{AB}(u)dx^A dx^B\)
+with \(\operatorname{tr}(G-I)=0\) at the first radiative order.
+Use the physical plane calculation of
+\eqref{eq:null-plane-ricci}, with its differentiated
+\(\Upsilon\) term restored. It gives only the \(uu\) row
+\[
+ -\tfrac12\tr(G^{-1}G'')+
+ \tfrac14\tr(G^{-1}G'G^{-1}G')+
+ \tfrac{a'}{2a}\tr(G^{-1}G') .
+\]
+In the original clock the quadratic coefficient uses
+\(q q'',q'q'\); the trace in the last term vanishes
+at linear free order, not identically for the plane
+metric. For the leading Maxwell potential put \(k=du\)
+and \(F=k\wedge v\); \(a_v'=0\) gives \(v_v=0\), so
+\(g^{-1}(k,v)=0\) and \(F^{u\mu}=0\). Thus its stress
+is only in the \(uu\) row and
+\(\partial_\nu(\sqrt{|g|}F^{\nu\mu})=0\) for these
+plane coefficients. These are the true free slots of
+the source-free branch, not a restriction on off-shell
+variations. The coefficient is read at the same
+physical events and in the actual stationary labels
+of the source below, with the previously controlled
+difference between \(u\) and \(\tau\).
+All cubic terms, actual lower
+stationary couplings and angular/radial good derivatives improve
+a radial power or \(J^b\). Thus there is an exact split
+\[
+ f=\zeta_\infty\chi_I(\langle\tau\rangle/r)r^{-2}
+                 e(\tau,n)\,(du^2,0)+f_>,
+ \qquad |\partial_\tau^j e|\lesssim t^{-2c_\pm-j}.
+\]
+Use the exact signed coefficient, including the negative of the
+bounded front pulse. The strict far remainder has
+\(O_b(r^{-2-b}t^{b-2c_\pm})\), including true angular and time
+grades. On the negative fixed ratio the physical nonlinearity is
+\(O_b(r^{-4})\); the curved comparison is \(O_b(r^{-4})\)
+away from the bounded front and \(O_b(r^{-3})\) there.
+Thus the negative strict unit norms are bounded by
+\(C(\langle N\rangle^{-\alpha_{\rm sp}+b'}+
+\langle N\rangle^{-2c_-+b'}+\langle N\rangle^{-2+b'+\xi})\).
+Fix \(b'\) strictly below
+\(\min(\alpha_{\rm sp}-1,2c_--1,2c_+-1,1-\xi)\)
+as well as the existing positive spatial gap, and shrink it
+further for the positive-time estimates. All negative unit
+norms are then summable.
+
+To treat the entire critical history, use a smooth unit partition
+\(e_N=\phi_N e\), of fixed overlap, for \(N\in\mathbb Z\).
+Keep its actual masked source \(G_N\) supported on
+\(r\gtrsim\langle N\rangle\), and apply
+Lemma~\ref{lem:slab-physical-pulse} to its full coefficient.
+The auxiliary comparison \(Z_N\) uses the \emph{fixed} spatial
+switch, including the four genuine low angular components.
+Thus \(g_N=G_N-E_bZ_N\) belongs to the same positive source
+graph and
+\[
+ \|g_N\|_{Y_{b'},\,m+j+D;\mathrm{strip}}
+     \lesssim \langle N\rangle^{b'}D_N,\qquad
+ D_N\lesssim_{m,j}\langle N\rangle^{-2c_\pm}.
+\]
+Beyond the cutoff belt the comparison error is \(O_b(r^{-3})D_N\),
+including the change from \(u\) to the actual stationary clock.
+For fixed end start \(R_0\le R\lesssim \langle N\rangle\), the
+missing part of the true cutoff can cost the full \(r^{-2}e_N\);
+its \(r^{2+b'}L_b^2\) norm is \(O(\langle N\rangle^{b'}D_N)\)
+because \(b'>0\). Fixed-radius errors cost \(O(D_N)\).
+Unit partition derivatives cost bounded amounts only.
+After the source strip the quotient of \(R_cE_bZ_N\) is exactly
+zero, by the same causal gauge factorization and the postpulse
+description in the pulse lemma; this also holds upon every
+\(\partial_\tau^j\). This statement does not set that pulse's
+physical parameter or frame changes to zero.
+
+Before the true \(G_N\) travel gap its entire observed response
+is zero. Thus for all large positive \(T\) the contributing
+large-\(|N|\) pulses have age \(T-N\gtrsim T\), by
+\eqref{eq:slab-travel-gap} and their far mask; finitely many
+bounded \(N\) satisfy the same age comparison for large \(T\).
+Now use \eqref{eq:slab-unit} on \(g_N\) only after that comparison.
+For \(b'<\min(2c_+-1,2c_--1)\) this gives
+\[
+ \mathrm{dist}_{m,T}\big(\partial_\tau^j R_c\sum_NG_N\big)
+        \lesssim T^{-2-\delta'-j}\sum_N
+                          \langle N\rangle^{b'}D_N
+        \lesssim T^{-2-\delta'-j}.
+\]
+The triangle inequality is in the closed Hilbert quotient of
+the actual slab; no sum of independently unbounded gauge
+primitives or absolute first radiation moment is assumed.
+
+It remains to include every strict source. In the positive
+deep dyads \(1\le R\lesssim t^\kappa\) its unit \(Y_{b'}\) norm is
+\(\lesssim R^{b'+C\xi}t^{-2-2s}\); in the middle and positive-ratio
+dyads \(t^\kappa\lesssim R\lesssim Ct\) it is
+\[
+ \lesssim R^{b'+C\xi}
+                  (t^{-2\ell}+R^{-2}t^{-2d_0}+R^2t^{-2-2d_0}).
+\]
+Indeed \(V\partial^2V,(\partial V)^2\), the genuine Maxwell
+quadratic and reference cross terms there are
+\(O(R^{-2}|V|_{\rm sc}^2)\); the lower reference coefficients
+have the corresponding conormal decay. A true time derivative of
+this source before partitioning costs \(t^{-1}\). The far strict
+dyads \(R\gtrsim t\) give \(O(t^{-2c_++b'})\) after summing the
+strict radial \(b-b'>0\). Choose \(b'\) and \(\xi\) sufficiently
+small. Summing all the undifferentiated unit positive-line norms
+is then finite: the middle worst time powers are
+\(t^{-2\ell+b'+C\xi}\) and \(t^{-2d_0+b'+C\xi}\).
+Use \eqref{eq:slab-unit} at age \(\gtrsim T\) for the part
+with \(N\le T/2\), and also for the genuinely far strict sources
+which cannot reach before that age.
+
+For the remaining part take a broad smooth source cutoff
+\(1-\chi_{\rm E}(\tau/T)\) supported above \(T/3\), with its
+derivatives priced at scale \(T\). For this fixed observation
+\(T\), move \(\partial_\tau^j\) onto the broadly cut \emph{full
+source} before the unit partition, by stationarity of the
+differential retarded inverse. This gives \(T^{-j}\), not a
+factor from differentiating a unit partition. Use stationary
+radial dyads. On \(R\gg1\) summing the undifferentiated
+unit-response kernel over allowed late strips now costs at most
+\[
+       \sum_{T/3-O(1)\le N\le T-c_0 R+C_{K,L_*}}
+                    \langle T-N\rangle^{-2-\delta'}
+                         \lesssim R^{-1-\delta'} .
+\]
+On bounded radii the kernel is simply summable.
+In \(R\lesssim T^\kappa\) the estimate even without this
+radial gain is \(T^{-2-2s+\kappa(b'+C\xi)-j}\).
+In the remaining band the three terms to sum, apart from
+\(T^{-j}\), are
+\[
+ T^{-2\ell}R^{-1+d+C\xi},\qquad
+ T^{-2d_0}R^{-3+d+C\xi},\qquad
+ T^{-2-2d_0}R^{1+d+C\xi},
+ \qquad d=b'-\delta'.
+\]
+Their time exponents are at least
+\(2\ell+\kappa(1-d-C\xi)\),
+\(2d_0+\kappa(3-d-C\xi)\), and \(1+2d_0-d-C\xi\).
+All exceed two, using the genuine above-half history rate,
+\(\kappa=.49,\ell\) close to one, and the strict choices of
+\(d,\xi\). Choose one positive \(\epsilon_*\) below these
+three excesses, \(\delta'\), and \(2s-\kappa(b'+C\xi)\);
+the same fixed slack is valid through each finite grade for
+the actual symbol/polylog bounds. The finite-order constants
+may depend on the grade and on the fixed compact. This proves
+\eqref{eq:slab-physical-final}, using no infinite families of
+frequency moments and no extension past an unprovided
+interior trace.
+\end{proof}

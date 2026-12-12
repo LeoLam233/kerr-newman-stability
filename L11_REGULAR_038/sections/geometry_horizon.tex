@@ -1,0 +1,205 @@
+\section{The event horizon and its affine generators}\label{sec:geom-horizon}
+
+Let $b=(M,\mathbf a,Q_e,Q_m)$ be the fitted strict member; write
+$a=|\mathbf a|$, $r_\pm=M\pm\sqrt{M^2-a^2-Q_e^2-Q_m^2}$,
+$R_+=r_+^2+a^2$, $\Sigma=r^2+(\mathbf a\cdot\omega)^2$,
+$\Delta=(r-r_-)(r-r_+)$. Here $r$ is the stationary
+Boyer--Lindquist \emph{radius}, used in horizon-regular coordinates,
+not the norm of a Cartesian coordinate at the horizon. We prove this
+endpoint directly for the full metric of
+Theorem~\ref{thm:mounted-physical-branch}; the faster compact gauge
+of Theorem~\ref{thm:compact-settling} is not needed to identify the
+event horizon.
+
+\begin{theorem}[Physical event boundary]\label{thm:geom-event-horizon}
+In the designated future exterior there is a smooth event horizon.
+In the stationary horizon-penetrating compact comparison its graph
+settles to $r=r_+(b)$ in every supplied finite angular order,
+with a positive inverse-power rate. Each generator has infinite
+future affine length for the physical metric. This is a different
+affine assertion from that for the outgoing null end.
+\end{theorem}
+
+\begin{proof}
+We specify the geometric inputs. On a fixed compact collar of $r_+$
+and on each required finite exterior annulus use the late branch
+in its fixed stationary time $T$ and ingoing angles. On this compact
+the finite comparison is identically $b$ for large $T$, the early
+splice is absent, and the full measured return, including its compact
+histories, is included in the metric. The compact part of its weak
+estimate, after finite Sobolev embedding with strict slack, gives
+\begin{equation}\label{eq:geom-horizon-smallness}
+ \|g-g_b\|_{C_x^m(K)}\le C_{m,K}w(T),\qquad
+             w(T)=(1+T)^{-\eta},\quad 0<\eta<c ,
+\end{equation}
+after a fixed shift of the time origin; $c>0$ is the compact weak
+gain. At low $C^2$ order the constant is small. The finite earlier
+part is a compact Cauchy comparison with small unweighted low
+norm, from both physical traces and the proper finite evolution.
+The original surface need not be a constant-$T$ level. Extend the
+coefficients on this compact collar only as far as a common level
+below its intersection with the initial surface, using the smooth
+two-sided Cauchy germ and a cutoff to the close reference if necessary.
+Control of the reference-relative low norm is retained. This extension
+locates the graph; no escape path or causal comparison below uses
+an unphysical past. The far input in the proof is
+Lemma~\ref{lem:regular-alltime-outgoing-affine}: beyond a fixed
+cylinder every physical point can reach the \emph{designated} null
+end, including from finite early retarded times. Its proof uses the
+whole early/late bridge. A small compact error alone does not supply
+this input.
+
+Here are the three stationary inverse components needed near $r_+$,
+in fixed ingoing angular coordinates:
+\[
+ g_b^{rr}=\Delta/\Sigma,\qquad
+ g_b^{rT}=R_+/\Sigma,\qquad
+ g_b^{rA}\partial_A=(\mathbf a\times\omega)\cdot\partial_\omega/\Sigma .
+\]
+They follow by transforming $dt_{\rm BL}$ to
+$dT=dt_{\rm BL}+R_+\,dr/\Delta$ and the azimuth to its ingoing value;
+$g_b^{TT}<0$ on the collar. At a fixed point put
+$\alpha=dr-p_A d\omega^A$, $d=g^{-1}(dT,dT)<0$,
+$b_\alpha=g^{-1}(\alpha,dT)$, and $a_\alpha=g^{-1}(\alpha,\alpha)$.
+The positive spatial Schur complement gives
+$\sigma_\alpha=(b_\alpha^2-da_\alpha)^{1/2}>0$.
+For the root $c=(b_\alpha-\sigma_\alpha)/d$, the covector
+$k=\alpha-c\,dT$ is null and $(k^\sharp)T=\sigma_\alpha>0$.
+Thus $N=k^\sharp/\sigma_\alpha$ is future null, $NT=1$, and
+$\alpha(N)=c$. For any future causal $W$ with $WT=1$,
+$\alpha(W)-c=g(k^\sharp,W)\le0$. The same root is therefore
+the maximum outward speed. Near the stationary zero
+$b_\alpha>0$, so $c=a_\alpha/(b_\alpha+\sigma_\alpha)$.
+
+Put $\rho=r_++v$, $p=d_\omega v$ and require
+$\partial_T\rho=c(T,\rho,\omega,p)$.
+At the stationary zero, implicit differentiation gives
+$\partial_r c=\Delta'(r_+)/(2R_+)$ and
+$\partial_p c=-g_b^{rA}/g_b^{rT}$ as a sphere vector.
+Taylor expansion yields
+\begin{equation}\label{eq:geom-horizon-transport}
+ (\partial_T+X)v=\kappa v+Q(T,\omega,v,d_\omega v),\quad
+ X=\frac{(\mathbf a\times\omega)\cdot\partial_\omega}{R_+},
+ \qquad \kappa=\frac{\Delta'(r_+)}{2R_+}>0 .
+\end{equation}
+This uses no division by $a$, $Q_e$ or $Q_m$. The stationary part
+of $Q$ and all its pure horizontal derivatives are
+$O((|v|+|p|)^2)$; one fiber derivative costs one of these factors,
+and two are bounded. The difference of $Q$ from that stationary
+part, with each of its finite horizontal and fiber derivatives,
+is bounded by \eqref{eq:geom-horizon-smallness} at the requisite
+order. At low orders its bound is $O(\epsilon w)$.
+
+Solve the smooth equation backwards from $v(S,\cdot)=0$ at finite
+$S$. Pull the sphere back by the exact isometric rotation generated
+by $X$ when measuring spatial norms. Along the nonlinear angular
+characteristics, in backwards time the coefficient of the value
+and each highest angular derivative is $-\kappa$ plus a small error.
+More explicitly, one differentiation places
+$Q_p\cdot D(Dv)$ in the transport and leaves $Q_\omega+Q_v Dv$;
+a second places $Q_p\cdot D(D^2v)$ in the transport and leaves,
+in particular, $Q_{pp}(D^2v)^2$ and a sphere-curvature commutator
+$O(|Q_p||Dv|)$. Here $D$ is the round covariant derivative and the
+explicit horizontal derivatives use its natural frame. Writing
+$Z=\|v\|_\infty+\|Dv\|_\infty+\|D^2v\|_\infty$ gives the upper
+Dini inequality
+\[
+ D^+_{S-T}Z\le -\kappa Z+C(Z^2+\epsilon w+\epsilon wZ).
+\]
+Since $w$ is nondecreasing backwards, comparison at the first
+crossing of a sufficiently large multiple of $\epsilon w$ proves
+$Z\le C'\epsilon w$ uniformly in $S$. The angular velocity is
+Lipschitz as long as this bound holds, so its projected flow stays
+a diffeomorphism on each finite interval: projection cannot develop
+a caustic before continuation. This extends the finite terminal
+solution down the required time interval.
+
+For $m\ge3$, commuting $D^m$ leaves its $(m+1)$st derivative in
+transport. All other top-derivative coefficients apart from the
+damping are $O_m(\epsilon w)$, from $Q_v,D_\omega Q_p$,
+$Q_{pp}D^2v$ and the lower geometric commutators. Known lower
+derivatives and explicit derivatives of the coefficients give
+$C_m w$ by induction. Absorb the top error for $T\ge T_m$, then
+use finite-interval Gronwall on the earlier interval. This gives
+$\|D^m v\|_\infty=O_m(w)$ independently of terminal $S$, without
+smallness of all high norms. An input $C^{m+1}$ bound on the
+compact metric for $m\ge2$ more than covers the spatial derivatives
+at this step; keep two more baseline orders if taking the
+classical limit only at one fixed grade. Compactness on finite
+intervals and the equation for time derivatives give a smooth
+infinite-terminal graph for smooth data. The difference of any two
+small bounded solutions satisfies a linear transport with forward
+zeroth rate $\kappa+\int Q_v\ge\kappa/2$. Its earlier supremum is
+at most $e^{-\kappa(S-T)/2}$ times its bounded later supremum.
+Thus the graph is unique. This argument takes limits of graphs,
+not a limit of individually labeled angular characteristics.
+
+In particular $v_T=O(w)$ follows from the equation. If the
+corresponding weighted time derivatives of the full metric are
+available, $\partial_T^j(g-g_b)=O_{C_x^m}((1+T)^{-j}w)$, then
+$\partial_T^j v=O_{C_\omega^m}((1+T)^{-j}w)$. Indeed differentiate
+\eqref{eq:geom-horizon-transport} in its unrotated variables. For
+$v_T$ the inhomogeneity is the \emph{explicit} $\partial_T Q$
+at fixed $(\omega,v,p)$; the forward zeroth rate is $\kappa+Q_v$.
+Integrate backwards, allowing a bounded terminal term to decay
+exponentially. The equation first gives bounded terminal derivatives.
+Angular commutation and temporal induction give the claimed weights,
+each remaining temporal differentiation falling on the actual metric
+or a lower temporal jet. No integrability of $w$ and no convergence
+of corotating generator labels has been assumed.
+
+For identification in the physical development extend $\rho$
+independently of $r$ to the fixed annulus up to the far escape
+cylinder, put $h=r-\rho$, and set
+$F(T,r,\omega)=c(T,r,\omega,d_\omega\rho)-\rho_T$.
+On $h=0$ one has $F=0$. By the same stationary derivative
+and low norm closeness, $\partial_r F\ge\kappa/2$ on a
+smaller common collar; $F/h$ is positive and bounded there.
+Away from that collar the stationary $g_b^{rr}>0$ makes its
+outward speed positive, and compact closeness on the rest of
+the annulus, including the finite physical earlier part,
+and the low bounds on $d_\omega\rho,\rho_T$
+preserve a strict positive bound. Hence
+$F\ge c_1\min(h,1)$ for $h>0$ up to the far cylinder.
+For every future causal path, $dh/dT\le F\le C h_+$ near
+the graph. Gronwall forbids crossing outward from $h\le0$.
+
+The $T$-normalized null maximizer has $dh/dT=F$ and reaches
+the far cylinder in finite $T$, since $\rho$ is bounded on
+that annulus. For a timelike trajectory one can mix it
+with any bounded smooth future unit-$T$ timelike field,
+using a positive fraction at most
+$F/(2(F+\sup |dh(W)|+1))$, where $W$ is that timelike field.
+This keeps $dh/dT\ge F/2$ and reaches the same cylinder.
+These paths stay above the strict inner exit and cannot
+leave the physical future side through its spacelike Cauchy
+surface. Conversely the strictly interior exit supplies
+no return to this exterior. The independent far escape
+result therefore identifies the graph with
+$\partial J^-(\mathscr I^+_{\rm designated})$ from its transverse
+intersection with the actual initial surface onwards. There is
+no claim about another end or use of the extended coefficients
+for escape before the Cauchy surface.
+
+On the graph set $L=(dh)^\sharp$, $P=LT=\sigma_\alpha$.
+In the collar, $dh=k+F\,dT$, so
+\[
+ A=g^{-1}(dh,dh)=2\sigma_\alpha F+dF^2,\qquad
+ \partial_r A\big|_{h=0}=2P\,\partial_r c .
+\]
+Here $d$ is the scalar $g^{-1}(dT,dT)$ in the first formula.
+Since $A=0$ on the graph, $dA=(\partial_r A)dh$ there, and
+metric compatibility gives $\nabla_L L=P\partial_r c\,L$.
+Thus a physical affine parameter along each actual generator obeys
+\[
+ \frac{d\lambda}{dT}
+    =\frac{c_0}{P(T)}
+       \exp\left(\int_{T_0}^T\partial_r c\,ds\right),\qquad c_0>0 .
+\]
+The integrand is evaluated along that generator and is bounded
+below by $\kappa/2$; $P$ is bounded above and below.
+The smooth angular flow exists for all finite future $T$ on the
+compact cross-section. Thus every generator has infinite future
+affine length. Pullback of the whole metric, graph and generator
+by the final physical marking leaves this assertion unchanged.
+\end{proof}

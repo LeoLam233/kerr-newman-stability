@@ -1,0 +1,524 @@
+\section{The timelike normal equation and its boundary data}\label{sec:normal}
+
+In the region where radius and time grow together, freeze the leading
+coefficients after rescaling radius. A single spatial power then gives
+an equation in the ratio of retarded time to radius and the angular
+variables. This is the \emph{normal equation} below. Its moments
+detect obstructions to inversion; ignoring the contribution at the
+characteristic cone would give the wrong moment system. The calculation
+both identifies the possible poles and specifies which boundary data
+have to accompany a solution on the open face.
+Write $v=(T-r)/r$, $\rho=r^{-1}$ in the flat normal problem.
+On $\rho^\lambda u(v,n)$ the leading operator is $\rho^{\lambda+2}N(\lambda)$.
+It is the direct sum of the flat reduced metric and damped
+potential normals. The background field is $O(r^{-2})$
+and every mixed term contains an extra physical derivative or one more
+inverse power of $r$. In the wave normalization both blocks have
+the following single expression, with $S$ their joint radiation
+matrix and $I$ their direct-sum stationary indicial family:
+\begin{equation}\label{eq:sf-mom}
+ N(\lambda)=-2\partial_v(v\partial_v+\lambda-1-S)
+                         +I(v\partial_v+\lambda).
+\end{equation}
+The support condition below selects a retarded model solution.
+The ordinary Sobolev order at the cone and the weight at its
+infinite end are separate conditions: the first governs a
+characteristic crossing, the second which moments can be tested.
+
+The Hilbert space on $[-1,\infty)_v\times\mathbb S^2$ uses
+$\dd v/(2+v)\,\dd n$, with support in $v\ge-1$. Take ordinary order
+$h<3/2-\Rea\lambda$ across $v=0$, and end weight
+$\Rea\lambda-\epsilon_*<\mu<\Rea\lambda$ at $v=\infty$.
+Write $H^{h,\mu}$ for this space, with additional conormal orders
+measured by $v\partial_v$ and rotations. The domain is the graph for
+which $N(\lambda)u\in H^{h-1,\mu}$. Here $\epsilon_*>0$ lies
+in the common positive indicial gap of both true blocks.
+
+\begin{proposition}[Normal inversion by finite moments]\label{prop:normal-moments}
+On each fixed strip $0<a\le\Rea\lambda\le L$ the full supported
+normal has an index-zero Fredholm graph and a finite-meromorphic inverse.
+It has no poles for $\Rea\lambda<1+\epsilon_*$.  For a fixed
+admissible noninteger $\mu>0$, a pole occurs precisely at
+$\lambda=1+j+z$ for a stationary indicial root $z$ and some
+$0\le j<\mu-1$.  Its order is the pole order of the inverse
+of the triangular angular system \eqref{eq:moment-triangle}.
+At large $|\Im\lambda|$ its conormal estimates cost a fixed number of
+total derivatives, independently of the requested conormal order.
+\end{proposition}
+\begin{proof}
+The fixed-parameter Fredholm estimate follows from ellipticity at
+$v>0$, propagation from the spacelike slice over $v<0$ and the
+below-threshold radial estimate at $N^*\{v=0\}$. Indeed the roots there
+are $0$ and $1+\operatorname{spec}S-\lambda$, and $S$ is diagonalizable
+in a positive fiber metric, with minimum eigenvalue zero. At $v^{-1}=0$
+the stationary indicial argument is $\lambda-\mu$; the open indicial
+gap improves the compact-error norm in both its weight and its order.
+The opposite estimate uses the extendible adjoint domain. These are
+the fixed-parameter radial, elliptic and module estimates in the
+proof of \cite[Proposition 9.2]{HintzKerr}; they give arbitrary conormal
+regularity for kernel elements at every ordinary order below threshold.
+
+At $\lambda_0=1/2$ take $0<\beta<1/2$ in the joint positive
+indicial gap, $\mu=1/2-\beta$ and $h<\min(0,3/2-L)$.
+At $R=v^{-1}=0$ set $u=R^{1/2}w$. Then $w$ has weight
+$R^{-\beta}$ in $\dd R/R$ and the pencil is $I(-R\partial_R)$.
+On each rotation type Lemma~\ref{lem:joint-indicial-index}
+places half of its roots on the admissible side $\Rea z<\beta$.
+Lemma~\ref{lem:radial-index-matching}, applied to the supported
+graph with the direct and adjoint estimates just proved, gives
+index zero. In the deformed free collar at the characteristic
+sphere the regular trace is fixed by the solution from $v=-1$;
+the square-root branch supplies one free future germ per component.
+Vary $\lambda$ and the end weight with
+$\mu-\Rea\lambda$ fixed, conjugating by a power of
+$\langle v\rangle$ constant near zero. This changes the
+operator by ambient-to-target terms only. Radial regularity
+and the opposite adjoint estimate give the same index at
+every allowed ordinary order.
+
+Fix a real strip in the inner gap with an admissible
+nonintegral $\mu>0$ fixed. Put $k=\lfloor\mu\rfloor$ and
+$m_j u=\langle u,v^j\rangle$, $0\le j<k$. The moments use
+$\dd v$, including cone point terms. At infinity the
+weighted tests in $\log v$ decay as $e^{-(\mu-j-1)\log v}$;
+on bounded charts they are smooth distributional tests.
+Integration by parts with a growing cutoff gives
+\begin{equation}\label{eq:moment-triangle}
+ \begin{aligned}
+ m N(\lambda)u&=A(\lambda)m u,\\
+ (A(\lambda)a)_j&=I(\lambda-1-j)a_j+
+             2j(\lambda-1-j-S)a_{j-1}.
+ \end{aligned}
+\end{equation}
+Here $a_{-1}=0$. The source moments are in
+$(H^{h-1}(\mathbb S^2))^k$. Initially $mu$ has angular
+order $h$; ellipticity of the diagonals gives $h+1$
+and a bound in the field graph norm. Each diagonal
+has index zero by its angular Laplace principal symbol.
+The possible shifts in this strip are finite, since
+$0<\Rea\lambda-\mu<\Rea(\lambda-1-j)$ and the stationary
+angular family is parameter elliptic.
+
+First use both Fourier transition estimates at the
+\emph{original} $\lambda$ on fields and sources $G$
+with $mG=0$. At low Fourier frequency $s>0$ use
+\[
+ e^{\pm isv}-\sum_{j=0}^{k-1}(\pm isv)^j/j!
+\]
+in the whole supported pairing; the true transform is
+unchanged, because the subtractions are the full moments,
+not the integrals on $v>0$. When $k=0$ the sum is empty.
+On bounded charts this kernel and every fixed number of
+test derivatives are $O(s^k)$. Thus a compact distribution,
+including derivatives of deltas at the cone, obeys the
+same bound at its actual dual ordinary grades.
+
+For $v\sim R=2^n$, $s\sim S_0=2^{-l}$ with $s$ small,
+normalize $W_\pm=s^{1-\lambda}\widehat G(\pm s)$ at
+origin weight $\mu-\Rea\lambda$. The weight conversion
+gives $s^{1-\mu}$, and the measure and field weight on
+the $v$ band give $R^{1-\mu}$. The resulting kernel
+has factor $(S_0R)^{1-\mu}$. For $S_0R\le1$ the Taylor
+remainder improves this to $(S_0R)^{k+1-\mu}$.
+For $S_0R>1$ the exponential part costs
+$(S_0R)^{1-\mu-q}$ by $q$ integrations by parts on the
+unit annulus; each polynomial part costs
+$(S_0R)^{j+1-\mu}$, with largest exponent $k-\mu<0$.
+There are no polynomial parts for $k=0$.
+For the low-frequency inverse transform use the
+unsubtracted kernel; scale $\dd s$ and multiply by
+$R^\mu$ to get $(S_0R)^\mu$ at $S_0R\le1$ and
+$(S_0R)^{\mu-q}$ after integrations at $S_0R>1$.
+All the annular sums converge at the displayed weights.
+For a negative ordinary order, the fixed dual test
+derivatives on a rescaled annulus may cost a fixed
+extra power of $S_0R$ in the oscillatory regime;
+enlarge the number of integrations by that fixed
+amount. The small-argument and polynomial estimates
+hold with those test derivatives unchanged. These
+are estimates on the smooth conormal core with a
+fixed reserve, including its angular comparison to
+the ordinary norm, not an assumption of smoothness
+at the characteristic cone. Euler words transform
+to $-1-s\partial_s$ and preserve the zero-moment
+subspace; rotations commute. Thus the same fixed
+annular reserve applies after any prescribed number
+of these words.
+
+For the actual equation $N(\lambda)u=f$ the sign
+convention $e^{i\xi v}$ gives
+\[
+ N_{\rm tf}(\pm1)W_\pm=s^{-1-\lambda}\widehat f(\pm s),
+ \qquad s^2N_{\rm tf}(\pm1)
+     =I(-s\partial_s)\mp2is(s\partial_s+1+S).
+\]
+Here $W_\pm=s^{1-\lambda}\widehat u(\pm s)$.
+At high frequency ordinary Plancherel takes order $h$
+to decay $h+1/2$ of the transform in $\dd s/s$,
+including the allowed cone distributions. The field
+weight for $W_\pm$ at infinity is $1-\delta$, and
+the source weight for the equation multiplied by
+$s^2$ is $-\delta$, with $h=3/2-\Rea\lambda-\delta$.
+In geometric density the scattering weight is
+$h+\Rea\lambda-2=-1/2-\delta$ and the origin parameter
+is $3/2+\mu-\Rea\lambda$. Use the two signed inverses
+of Proposition~\ref{prop:metric-transition} and
+\cite[Theorem 9.38(4) and Corollary 9.39]{HintzWaves}.
+As in the ordinary Plancherel comparison, a fixed
+angular reserve and a fixed number of integrations
+control the far tail of the high-frequency inverse.
+Away from the zero scattering section, ellipticity
+pays $s^{-d}$ with $d$ extra b-orders; take $d$
+above the incoming weight range. Use the phase
+multipliers $s^{\pm i\Im\lambda}$ on the graded sums
+$\mathfrak B_l=\sum_{j=0}^l\langle\Im\lambda\rangle^{l-j}
+\|\cdot\|_j$. Each phase derivative spends one
+parameter factor with one fewer differentiated order
+on the input. Thus no additional reserve growing
+with $l$ is used.
+
+A homogeneous solution with $mu=0$ has the conormal
+regularity supplied by the radial and module estimates,
+so the two signed transforms lie in the stated
+transition graphs and vanish off $s=0$. Any
+remaining transform supported at zero represents
+a polynomial in $v$, excluded by the fixed past
+support. This uses the actual Fourier transform
+of one supported field, never two freely assigned
+half-line transforms.
+
+Let \(X,Y\) be the actual supported field and source graphs
+on this fixed interior band. Write \(m_X,m_Y\) for the moment
+maps into the angular products of orders \(h+1,h-1\);
+write \(E_X,E_Y\) for their right sections \(Ea=\sum_j\eta_j(v)a_j\).
+Here the same \(\eta_j\) are supported in \(1<v<2\) and dual
+to the printed polynomials in \(\dd v\). On the field graph
+\(NE_X\) costs at most two angular orders. We have
+\(m_Y N=A m_X\) by \eqref{eq:moment-triangle}, and the
+Fourier argument above proves \(\ker N\cap\ker m_X=0\)
+on the native graph at \emph{every} parameter of the band.
+At a regular \(A\) this gives injectivity, hence surjectivity
+by index zero of \(N\). Such parameters exist by angular
+parameter ellipticity at large imaginary height. The
+pencil differences are ambient-to-target on this band, so
+the graphs are locally fixed with equivalent norms.
+Analytic Fredholm theory gives a finite-meromorphic
+\(R=N^{-1}\) with finite-rank polar parts.
+
+Where the inverse exists, \(m_X R=A^{-1}m_Y\). If \(R\)
+has pole order \(p>0\) at \(\lambda_*\), take
+\(u=R_{-p}f\ne0\) from its leading coefficient. From
+\(NR=I\), \(N(\lambda_*)u=0\); thus \(m_Xu\ne0\).
+No pole of greater order than that of \(A^{-1}\) is
+therefore hidden from the moments. Conversely
+\(m_X R E_Y=A^{-1}\) gives the opposite inequality
+and also detects the same singular points. This
+assertion concerns pole order, not the equality of
+algebraic multiplicities.
+
+On \(Y_0=\ker m_Y\), the restriction \(R_0=R|_{Y_0}\)
+has no pole: its highest nonzero polar coefficient would
+give a homogeneous field with zero moments. It is
+holomorphic with values in \(X_0=\ker m_X\).
+Continuing both inverse identities gives a bounded
+two-sided inverse of \(N:X_0\to Y_0\) at every parameter,
+including angular poles. At a regular parameter reconstruct
+\[
+ a=A^{-1}m_Y f,\qquad u=E_Xa+R_0\{f-NE_Xa\}.
+\]
+This is the same supported solution with the same moment
+and ordinary grades. At \(k=0\) the zero-moment argument
+is already full injectivity, and the formula has no
+finite part. On overlapping admissible bands the inverses
+agree off poles on common data by uniqueness on the
+weaker native graph, and hence agree there meromorphically.
+The angular triangle is
+invertible exactly when all its diagonals are:
+a kernel vector of the last singular diagonal
+extends through the later invertible rows.
+In $\Rea\lambda<1+\epsilon_*$ the only possible
+accessible moment has $0<\Rea(\lambda-1)<\epsilon_*$,
+where the spatial pencil is invertible.
+
+For the high-parameter bound apply the two signed
+estimates to this very solution after removing $Ea$.
+First work with smooth conormal data and use the
+original radial/module regularity at these grades.
+The inverse Fourier sums reconstruct the two signs
+off zero; a difference supported at zero would be a
+polynomial, excluded also by the positive decay of
+both fields on the far end. The low-frequency
+reconstruction is locally integrable in frequency
+since $\mu>0$. Smooth compact moment corrections
+preserve the zero moments in the dense source
+approximation. Thus the original finite-grade
+estimate follows by continuity, without a smoother
+forcing assumption. At high $|\Im\lambda|$ the
+angular diagonal inverses are uniformly parameter
+elliptic and the triangle and $NE$ spend only
+a fixed number of graded orders. Together with the
+fixed Fourier and transition reserves this gives
+$\mathfrak B_l(u)\le C_l\mathfrak B_{l+d_*}(f)$
+with fixed $d_*$ on a fixed strip. Use finitely
+many admissible overlapping bands strictly inside
+their weight margins. No constants uniform up
+to an integer weight are asserted.
+
+For completeness the constructive primitive formula
+also follows, but is not needed for the pole or grade
+argument. For $k>0$ and $mG=0$, the $k$-fold ordinary
+past primitive $\mathcal I^kG$ on the end equals
+\[
+ \frac{(-1)^k}{(k-1)!}\int_v^\infty(s-v)^{k-1}G(s)\,\dd s,
+\]
+by expanding the degree-$(k-1)$ polynomial against
+all the whole moments. For $k=0$ use the identity.
+With input weight $\mu$ and output $\mu-k$, its
+logarithmic convolution is the product of the
+one-step terminal kernels preceding
+Lemma~\ref{lem:static-band-current}, with multiplier
+$\prod_{\ell=1}^k(i\xi-(\mu-\ell))^{-1}$.
+On bounded charts the cut-off past kernel has $k$-th
+derivative a delta plus smooth terms, so gains $k$
+longitudinal orders also across cone distributions.
+The fixed angular reserve of $k$ converts this to the
+ordinary isotropic grade when needed, and
+$[v\partial_v,\mathcal I^k]=k\mathcal I^k$.
+For $j<k-i$, the formula
+$m_j(\mathcal I^iG)=(-1)^i j!m_{j+i}(G)/(j+i)!$
+follows by testing its $i$-th derivative against the
+cut-off polynomial; the belt error is
+$O(R^{j+i+1-\mu})\to0$ at the fixed dual grades.
+
+Let $R(\lambda-k)$ be the already proved zero-moment-band
+inverse at $\mu'=\mu-k\in(0,1)$ and ordinary grade $h+k$.
+On smooth conormal data the constructive identity is
+\begin{equation}\label{eq:primitive-normal-reduction}
+ a=A(\lambda)^{-1}mf,\qquad
+ u=Ea+\partial_v^k R(\lambda-k)\mathcal I^k
+                   (f-N(\lambda)Ea).
+\end{equation}
+Indeed the argument of $\mathcal I^k$ has zero
+moments, and $\partial_v N(z)=N(z+1)\partial_v$.
+The differentiated field has the original ordinary
+grade and end weight by the longitudinal derivative
+formula in logarithmic variables. Its moments vanish
+by integration by parts, the last belt being
+$O(R^{j+1-k-\mu'})\to0$ for $j<k$. Thus it is the
+same supported zero-moment inverse on this core,
+not a second analytic construction.
+\end{proof}
+
+\begin{corollary}\label{cor:normal-null-trace}
+For a source supported in $v>0$ and vanishing near $v=0$,
+the outgoing ordinary face coefficient $H(v)=v^\lambda u(v)$
+at $v\downarrow0$ has the powers generated by
+$1+\operatorname{spec}S$ and the positive integer shifts from
+the equation. The free local root $v^\lambda$ contributes no
+additional term or logarithm. At a pole this assertion holds
+for the Laurent coefficients of the meromorphic solution.
+\end{corollary}
+\begin{proof}
+Write $D=v\partial_v$. The solution is supported in $v\ge0$ on this
+collar by its zero Cauchy data. Work on a small closed parameter disc,
+multiplying the meromorphic family by a sufficient power of
+$\lambda-\lambda_0$ until holomorphic. Choose a common ordinary order
+$h$, then one integer $m$ so large that $h+m>3/2$ and
+$\lambda'=\lambda-m$ has negative real part throughout the disc.
+Use the genuine past primitive $V=\mathcal I^m u$ locally (the kernel
+may be cut off outside the collar's domain of dependence).
+Since $\partial_v^m N(\lambda')V=N(\lambda)u$, the difference
+$N(\lambda')V-\mathcal I^m f$ is a polynomial in $v$ of degree $<m$
+with distributional angular coefficients. It vanishes on the past
+open side and is therefore identically zero. No global moment condition
+or end-weight shift is needed. The ordinary primitive gains $m$
+longitudinal orders; with the finite angular reserve, one-dimensional
+Sobolev embedding on the zero extension gives $V=O(v)$, also after
+the finitely many angular and $D$ derivatives used below (commute $D$
+past $\mathcal I$). In particular the same estimate holds for $DV$.
+
+Set $H'=v^{\lambda'}V$ and $F=(D-1-S)H'$. On the unforced open collar
+\[
+ (D-\lambda')F=\tfrac12 v I(D)H',\qquad
+ \lim_{v\downarrow0}v^{-\lambda'}F
+       =\lim_{v\downarrow0}(D+\lambda'-1-S)V=0 .
+\]
+Thus the first Euler inverse is the lower integral
+$v^{\lambda'}\int_0^v s^{-\lambda'}(\cdot)\,ds/s$, of norm at most
+$(b-\Rea\lambda')^{-1}$ on a power line $b>\Rea\lambda'$.
+Shrink the disc to take a common baseline
+$\max\Rea\lambda'<b_0<\min(\Rea\lambda'+1)$ below the fixed roots.
+The second equation $(D-1-S)H'=F$ has only the fixed indicial
+exponents $1+\operatorname{spec} S$. In each eigenspace integration
+from a fixed interior point retains the homogeneous coefficient;
+a resonant monomial $v^b(\log v)^j$ integrates to
+$v^b(\log v)^{j+1}/(j+1)$ in its matching factor. On a strict
+nonroot line the remainder inverse costs the reciprocal of its
+distance to that root after those coefficients have been removed.
+The right-hand factor $v$ now improves the line by any step less than
+one; iterate to the prescribed finite cutoff, paying the derivatives
+of $I(D)$ at each step. All coefficient extractions and integrals
+use these same strict lines locally in $\lambda$, so are holomorphic
+by uniform convergence (and meromorphic again on undoing the initial
+regularization).
+
+The exact return to the \emph{same} solution, not just to its permitted
+powers, is
+\[
+ H=v^\lambda\partial_v^m V=Q_m(D,\lambda)H',\qquad
+ Q_m(z,\lambda)=\prod_{j=0}^{m-1}(z-\lambda'-j).
+\]
+On $v^b p(\log v)$ the returned polynomial is
+$Q_m(b+\partial_L,\lambda)p(L)$. At $b=\lambda$ its top coefficient
+is multiplied by $m!$; at a descendant a vanishing scalar factor
+still differentiates the logarithmic polynomial. At a parameter pole
+take the Laurent coefficient of the \emph{product}, retaining all
+Taylor--Laurent cross terms. For example if \(m=2,\lambda=b+1\),
+the return on \(v^b L\), \(L=\log v\), is
+\(v^b\partial_L(1+\partial_L)L=v^b\); at \(\lambda=b\) it is
+\(v^b(2+\partial_L)(1+\partial_L)L=v^b(2L+3)\).
+For a coefficient \(h_n(\lambda)v_+^{1+n-\lambda}\) of a true
+cutoff solution (ordinary, not Gamma-normalized powers), its past
+primitive has open coefficient \(h_n/F_n\), where
+\(F_n=\prod_{j=1}^m(1+n-\lambda+j)\).
+The return multiplies by exactly \(F_n\). At its simple zero,
+with \(h_n\) regular, the returned finite coefficient is
+\(F'_n\,\operatorname{Res}(h_n/F_n)=h_n(\lambda_0)\), even when
+the supported field has a pure point residue. Both sides have
+source \(f=N(\lambda)u\); there has been no adjustment to its
+cutoff region, to its parameter derivatives, or to the radiation
+normalization. This calculation excludes a free moving
+root without suppressing fixed-root amplitudes at collisions. On
+cone-supported distributions taking the past primitive and differentiating
+returns the original distribution, not an open coefficient.
+
+For a fast remainder keep its primitive on the right: a radius-normalized
+$O_{\rm con}(v^2)$ forcing becomes $O_{\rm con}(v^{m+2})$, hence
+$O_{\rm con}(v^{3+\Rea\lambda})$ after multiplication by
+$v^{1+\lambda'}$ in the Euler equation. The same strict-line estimates
+apply to the paid cutoff, using density on a strictly weaker line.
+Subtract any prescribed boundary jet and its actual distributional
+jump before making this argument. No high-parameter bound is deduced
+from these local constants.
+\end{proof}
+
+\subsection{The critical boundary coefficient}
+We now compute what an outgoing source contributes at the cone.
+Its terms have the form $\rho^p\chi(v/\rho)q(v/\rho,n)$
+with $\chi$ smoothly supported after $u=1$. Suppose the $u\partial_u$
+and angular derivatives of $q$ are bounded by
+$\langle u\rangle^{-\beta}(1+\log\langle u\rangle)^l$.
+On a compact $v$-interval test against $H_v^m$ with $m>1/2$ and
+substitute $v=\rho u$. The bound is $\rho^{\Rea p+1}$ times
+$\int_1^{C/\rho}\langle u\rangle^{-\beta}(1+\log u)^l\dd u$.
+It has order $\min(\Rea p+1,\Rea p+\beta)$ with at most one
+additional logarithm. Radial b-differentiation replaces the
+profile by $(p-u\partial_u)^j(\chi q)$ and preserves this bound.
+For higher coefficients fix $J\ge0$ with $J+1<\beta$ and
+$0<\vartheta<\min(1,\beta-J-1)$. Test now in
+$H_v^m$ with $m>J+1/2+\vartheta$. Sobolev embedding, followed
+by Taylor's formula, bounds
+\[
+ \left|\phi(t)-\sum_{i=0}^J t^i\phi^{(i)}(0)/i!\right|
+       \le C|t|^{J+\vartheta}\|\phi\|_{H^m}
+\]
+also for $|t|\ge1$ when $\phi$ is extended with compact support.
+Inserting $t=\rho u$ and integrating the absolute
+$(J+\vartheta)$-moment gives in $H_v^{-m}$
+\[
+ \rho^p\chi(v/\rho)q(v/\rho)
+ =\sum_{i=0}^J
+   \frac{(-1)^i}{i!}\rho^{p+1+i}M_i(\chi q)\delta^{(i)}(v)
+    +O\big(\rho^{\Rea p+1+J+\vartheta}\big).
+\]
+The same proof with $\phi$ valued in the angular dual space
+controls every commuted angular order. Under $\rho\partial_\rho$
+each actual moment integrates by parts with vanishing endpoints;
+under $v\partial_v$ the distributions obey
+$v\partial_v\delta^{(i)}=-(i+1)\delta^{(i)}$. Thus the expansion
+and its strict remainder hold with the indicated conormal
+derivatives. We write $M_i(q)$ when the early cutoff is already
+included in $q$. In the normal source graph take $m=1-h$.
+There are only finitely many moments below the chosen cutoffs,
+so $h$ can be taken below both $3/2-\Rea\lambda$ on the finite
+contour strip and $1/2-J-\vartheta$ for all these moments. Lowering
+$h$ keeps the outgoing inequality strict in
+Proposition~\ref{prop:normal-moments}. It changes only the fixed
+baseline order in its transform estimates. If no zeroth moment
+exists, the preceding unsubtracted estimate still applies.
+For this stationary normal calculation the coefficient of homogeneity three is an explicitly given distribution in the metric row. The effective source of the nonlinear solve is not being classified from its first moment here. A compactly supported source and the early zero-extended pair of weights $z,z+1$, $\Re z>1$, have no critical spacelike source jet: the two distributional Cauchy terms have scaled degree $z+2>3$. The actual finite-ratio source and the full radiation pulse will be kept by the stationary calculation below.
+For the metric critical coefficient take its regular inner
+branch after removing the same geometric columns.
+Let $H$ be its open time-normalized profile. The maps
+\begin{equation}\label{eq:critical-angular-trace}
+ \mathcal T H=2s_{11}\lim_{v\downarrow0}v^{-1}H_{11},\qquad
+ \Gamma M=v\,[N(1)^{-1}(e_{11}M\delta_0)]_{v>0}
+\end{equation}
+are inverse on the permitted homogeneous profiles and angular
+functions, with $s_{11}=2\gamma^\Upsilon$. Indeed write $U=H/v$
+and $E U=\mathbf1_{v>0}U$ for a log-free profile. In the canonical
+class $U=U_0+O_{\rm con}(v^\nu)$, $\nu>0$, and
+$S U_0=s_{11}(U_0)_{11}e_{11}$, since the other leading radiation
+lies in $\ker S$. The Euler derivative of $EU$ creates no jump.
+The transverse derivative in \eqref{eq:sf-mom} gives exactly
+$N(1)EU=2S U_0\delta_0$. Use $0<h<1/2$ and the regular inner
+weight $\mu<1$ above. The pencil is invertible and no
+cone-supported field has positive ordinary order. For an arbitrary
+$M$ start with $c_0=e_{11}M/(2s_{11})$ and solve
+$2j(j-S)c_j=I(j)c_{j-1}$ for $j=1,2$. The strong eigenvalues
+exceed the retained line and the weak positive ones are below
+one. Cut off $\mathbf1_{v>0}\sum_{j=0}^2v^jc_j$ near the cone.
+After subtracting $e_{11}M\delta_0$ its source is $O(v^2)$
+there in radius normalization. The supported inverse on the
+remaining source has the outgoing powers through $\ell_I$ by
+Corollary~\ref{cor:normal-null-trace}. The regular inner expansion
+follows by the stationary indicial shift. The jump identity on
+the result gives $\mathcal T\Gamma M=M$. Finite positive
+logarithmic degrees cannot occur here. The leading coefficient
+$v c(L)$ in the time normalization satisfies $S\partial_Lc=0$
+by the two Euler factors. Its highest nonconstant log coefficient
+has zero trace in \eqref{eq:critical-angular-trace} and hence
+vanishes throughout. Descend in the log degree.
+
+For the true causal field write $B(t,n)$ for its $r^{-1}$
+metric-$11$ coefficient and $G$ for its stationary comparison
+source. At null order two the actual leading equation is
+$2s_{11}\partial_t B=G_{11}^{(2)}$. Forward support therefore
+gives $2s_{11}B(+\infty)=M_0(G_{11}^{(2)})$ whenever that
+source moment exists. This identity concerns the last metric row only, not the free transverse radiation or a spatially integrated source. The estimates below apply the actual two radial sweeps to obtain the field on the specified joint remainder lines.
+For a prescribed cutoff power $\rho^a\kappa(|t|)|t|^{-b}$ on
+$et>0$, $e=\pm1$, put $V_e(b)=\mathbf1_{ev>0}|v|^{-b}$ by
+meromorphic continuation, $v=\rho t$. The physical late cut uses
+$e=1$. With $\kappa=0$ near zero and $1$ at infinity, its finite
+expansion is
+\begin{equation}\label{eq:paired-retarded-cut}
+ \rho^{a+b}V_e(b)+
+ \sum_{j=0}^J\rho^{a+j+1}\frac{(-e)^j}{j!}C_j(b)\delta_0^{(j)},
+ \qquad
+ C_j(b)=\int_0^\infty (\kappa(s)-1)s^{j-b}\,\dd s .
+\end{equation}
+Continue $C_j$ from $\Rea b<j+1$. The cut difference tests
+$\phi(e\rho s)$ on the bounded support of $\kappa-1$, with Taylor
+remainder $O(\rho^{\Rea a+J+2})$ on fixed discs $\Rea b<J+2$.
+At $b=j+1$ the opposite residues cancel in the sum. Its finite
+part includes the actual cutoff constant and the additional
+$-\rho^{a+j+1}(-e)^jL_\rho\delta_0^{(j)}/j!$.
+For time logs differentiate the sum by
+$(-\partial_b)^h$ before specializing; $\log|v|=\log|t|+L_\rho$.
+Off the pole retain both terms, also when $\Rea b=j+1$.
+Only prescribed finite powers are continued in this calculation.
+
+For $a=b=1$ the degree-two coefficient is
+$\rho^2(Tc-L_\rho c\delta_0+c_*\delta_0)$, with
+$T=\operatorname{FP}v_+^{-1}$ and its actual cutoff constant $c_*$.
+Since $(D+1)T=\delta_0$, $D=v\partial_v$, its source apart
+from $N(2)c_*\delta_0$ is
+\[
+ 2Sc\,\partial_vT+I(1)cT
+       -L_\rho\big(2Sc\,\delta'_0+I(1)c\,\delta_0\big).
+\]
+The term $-N'(2)c\delta_0$ cancels the separate
+$-2c\delta'_0+I'(1)c\delta_0$ in $N(2)(Tc)$. Thus a
+transverse $c\in\ker S$ produces no spurious order-two
+Maxwell or tracefree source. Apply the log pencil at any
+later collision to the whole pair in \eqref{eq:paired-retarded-cut}.

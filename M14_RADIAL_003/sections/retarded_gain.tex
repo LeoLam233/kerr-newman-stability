@@ -1,0 +1,461 @@
+\section{Finite regularity and the stronger retarded estimate}
+\label{sec:reader-gain}
+A faster rate costs frequency derivatives of the outgoing inverse.
+At large real frequency the proof counts these derivatives against
+joint regularity of the source. Near zero it also needs spatial
+decay to control the pole-subtracted field. Corollary~\ref{cor:improved-retarded}
+uses both bounds at the available data regularity; it does not
+improve the retarded rate at every output order.
+
+\begin{lemma}\label{lem:coordinate-real-high}
+Let $R_c(\sigma)=\widehat P_c(\sigma)^{-1}$ be the two signed
+outgoing inverses in the extendible spatial problem. Put
+$h=|\sigma|^{-1}$ and $-3/2<L<-1/2$. For $p\ge3$, $\epsilon>0$
+and $j=0,1,2$ one has on $|\sigma|\ge1$
+\[
+ \|\partial_\sigma^j R_c(\sigma)g\|_{\bar H_{b,h}^{p,L}}
+ \le C_{\epsilon,p}h^{1-(j+1)\epsilon}
+               \|g\|_{\bar H_{b,h}^{p+j,L+1}} .
+\]
+For a source supported on a fixed compact $t_*$ strip take
+$q\ge3$, $0\le\gamma\le1$, $0\le A_h<3/2$ with
+$L+(A_h-1)_+<-1/2$, and set $q_*=\max(q,2+A_h)$.
+Its frequencies away from zero contribute
+$O(\langle t_*\rangle^{-1-\gamma})$ at field grade $q$ and at
+grade $q-1$ for one time or physical spatial derivative, at
+weight $L$, from joint strip grade $q_*+1+\gamma-A_h$ and
+weight $L+1+A_h$.
+\end{lemma}
+\begin{proof}
+Use $P_{h,z}=h^2\widehat P_c(h^{-1}z)$, $z=\pm1$. Use the local charged estimate of \S\ref{sec:local-charged-trap}
+at height zero. Choose $\mu$ and then the strict margin $\epsilon'$
+so that the real excess $(2\mu+4\epsilon')/n$ is less than
+$\epsilon$. This gives the sharp source and input exponents
+$h^{-1-\epsilon}$ and $h^{-\epsilon}$ on the actual charged
+tails, on both energy signs. The compact clock multiplier is
+one at the two radial ends.
+
+In asymptotically Cartesian components the spatial principal
+coefficients of $\widehat P_c(0)$ are scalar real, with correction
+$O(r^{-1})$ to the Euclidean coefficients and first derivatives
+$O(r^{-2})$. Its first-order coefficients, including the coordinate
+corrections, are $O(r^{-2})$. The geometric spatial density relative
+to Cartesian volume is $1+O(r^{-1})$ with derivative $O(r^{-2})$.
+Consequently the first $b$-symbol of
+$\rho^{-2}\operatorname{Im}\widehat P_c(0)$ at $\rho=0$ vanishes:
+an $O(r^{-2})\partial_{x^i}$ term becomes $O(\rho)$ times a
+$b$ derivative after division by $\rho^2$. The leading
+$2i\rho(\rho\partial_\rho-1)$ in $\partial_\sigma\widehat P_c(0)$
+is symmetric in $r^2\dd r\,\dd\omega$, and its radiation matrix
+is zero there. The two contributions to the incoming threshold
+in \cite[Proposition~9.26]{HintzWaves} therefore give $-1/2$.
+At the outgoing zero covector use $L<-1/2$.
+
+In this coordinate pencil $S_{\rm rad}=\rho S_1$, with smooth
+matrix $S_1$. The full spatial entries of $P_{h,z}$ on the end are
+\[
+ -2izh\rho(E+1)+h^2\rho^2 A_2
+ +zh\rho^2 S_2+zh\rho^3 A_1+z^2\rho^2 a,\qquad E=r\partial_r ,
+\]
+where $S_2$ includes the fixed constant factors, $a$ is smooth
+and $A_i\in\operatorname{Diff}_b^i$ are smooth to infinity.
+The metric first-order coefficients in Cartesian frame are
+$O(r^{-2})$, as are the Maxwell field couplings to first
+derivatives; their differentiated zeroth-order couplings are
+$O(r^{-3})$ or smaller. The coordinate gauge has the short-range
+sizes established in Lemma~\ref{lem:rough-coordinate-aux}.
+For $D=E+1$, $D_f=E+3$ one has $D(\rho A(\omega))=0$.
+Using $D_f P-PD=\rho^2[E,\rho^{-2}P]$ gives the shift
+$-2izh\rho D$ and errors in
+\[
+ h^2\rho^3\operatorname{Diff}_b^2+
+ zh\rho^3\operatorname{Diff}_b^1+(zh+z^2)\rho^3C^\infty .
+\]
+Indeed $E$ differentiating a smooth boundary coefficient gains
+$\rho$ and $[E,E]=[E,\partial_\omega]=0$. This checks the
+radial sign for both $z=\pm1$ on the full bundle.
+
+For integer $p\ge3$, off a small neighborhood of the outgoing
+zero covector the spatial $b$ target $(p,L)$ has ordinary scattering
+orders $(p,L+p)$; there $h\rho V_b$ spans scattering covectors.
+Choose $-1/2<r_0<L+p$ at incoming infinity. The compact horizon
+uses $3/2+2\eta<7/4<p-1$ with $\eta<1/8$. The charged covering
+of \S\ref{sec:charged-graph-transfer} meets the trap once, at cost
+$h^{-1-\epsilon}$ on forcing and $h^{-\epsilon}$ on input control.
+The other propagation, radial and spacelike exit estimates cost
+$h^{-1}$ on forcing and one on known solution.
+Microlocalize the weak incoming weight $r_0$ with a cutoff equal
+to one near all incoming commutant supports. Its disjoint complement
+is residual at arbitrary negative global orders; the localized
+term is controlled by the incoming target weight. The weak horizon
+term $h^N\|\chi u\|_{H^{7/4}}$ costs at most $h^{N-7/4}$ on the
+semiclassical target. Choose $N$ above all finite commutation
+losses and absorb. Compact inputs up to the exit are dense by
+large-radius cutoff, extension across the exit, smoothing and
+restriction. This is the local gluing of \cite[Theorem~9.16(4)]{HintzWaves}
+on the physical charged flow.
+
+Near the outgoing zero covector the ordinary scattering frequency
+is bounded. Use ordinary order zero, weight $L$ and the matched
+words of Lemma~\ref{lem:physical-outgoing-module}. At word length
+$i$ its commuted lower forcing has coefficients in
+$\rho\operatorname{Diff}_{\rm sc,h}^2$ on shorter words. The sink
+costs $h^{-1}$ on forcing and one on off-radial control.
+Weighting the $i$th level by $h^{i-p}$ gives a single $h^{-1}$
+on the extended forcing norm and no extra power on that control.
+Off the zero covector the control, after the common factor $h^{-p}$
+is removed, is just the ordinary norm at $(p,L+p)$ already obtained.
+The compact region has the same semiclassical spatial $b$ norm.
+Consequently $R_c$ maps $(p,L+1)$ to $h^{1-\epsilon}(p,L)$.
+With the same $p$ words and one ordinary scattering derivative
+at the sink, the off-sink orders are $(p+1,L+p)$ from
+$(p,L+p+1)$. The horizon and spacelike exit each gain one
+ordinary derivative, the large end covectors are elliptic, and
+ordinary orders are equivalent on the finite-fiber patch. Since
+$hV_{\rm sc}=h\rho V_b$ on the end, this also gives the mixed
+output $(p+1,L-1)$ from the same source.
+
+There is a second estimate at the original field weight:
+\begin{equation}\label{eq:finite-fiber-source-weight}
+ R_c:\bar H_{b,h}^{p,L+2}\longrightarrow
+         h^{1-\epsilon}\bar H_{b,h}^{p+1,L}.
+\end{equation}
+Use $p+1$ matched words at the outgoing covector. On its bounded
+semiclassical scattering fibers use \eqref{eq:paid-source-word}
+with $x=\rho$ and each generator multiplied by $h$. In particular
+$hV_b=\rho^{-1}hV_{\rm sc}$, and conjugating by the input weight
+changes $hV_{\rm sc}$ by $O(h\rho)$ multiplication. On the localized
+forcing this gives uniform ordinary order zero from the extra weight
+in $L+2$; negative ordinary orders in the local forcing estimate
+would also suffice. The remaining $p$ semiclassical $b$ words are
+in the assumed forcing norm. The matched shifts and cutoff
+commutators have shorter words or off-radial control. This includes
+the angular derivatives of the outgoing amplitude.
+Off the sink propagate ordinary target $(p+1,L+p+1)$ from
+$(p,L+p+2)$ on the forcing. The compact horizon and exit again
+gain one derivative and the finite covectors at trapping and
+incoming infinity have the same $h$ losses. These give precisely
+the control term in the $p+1$-word sink estimate. All incoming
+weak errors use the nested localization above. The known outgoing
+inverse identifies this estimate after density, also on a bounded
+nonzero annulus at unit scale. Interpolating first between adjacent
+integers $p$, then in source weight and target order on uniform
+log charts, gives
+\begin{equation}\label{eq:finite-fiber-interpolation}
+ R_c:\bar H_{b,h}^{p,L+1+u}\longrightarrow
+      h^{1-\epsilon}\bar H_{b,h}^{p+u,L},\qquad 0\le u\le1 .
+\end{equation}
+
+Here $P_c'\in\rho\operatorname{Diff}_b^1+\sigma\rho^2 C^\infty$
+on the end and $P_c''$ is $O(\rho^2)$ multiplication. The compact
+coefficients satisfy the corresponding unweighted bounds. A first
+insertion costs $h^{-1}$, one spatial derivative, and gains one
+weight. A second is bounded and gains at least one weight.
+For $R_c'=-R_cP_c'R_c$ and
+$R_c''=2R_cP_c'R_cP_c'R_c-R_cP_c''R_c$ apply the
+undifferentiated estimate at successive grades. More precisely,
+on each compact signed frequency interval the difference identity
+uses the common weaker outgoing graph. For smooth extendible
+spatial inputs it gives the two displayed derivatives and their
+strong continuity, using higher finite grades before passage to
+the limit. The bounds on their compositions are uniform on each
+such interval at the source and target grades in the statement.
+Approximate a fixed input by those smooth data and apply the
+fundamental theorem of calculus to its approximants for orders
+one and two. Uniform convergence of the corresponding fields
+and derivatives gives strong derivatives on that input.
+This argument requires no operator-norm differentiability at the
+minimal domain. Reality gives the opposite signed boundary value.
+
+For the high band set $u=\min(A_h,1)$, $v=(A_h-1)_+$ and
+$N_j=q_*+j-A_h$ ($j=1,2$), so $N_1\ge3$.
+Apply \eqref{eq:finite-fiber-interpolation} to the rightmost $R_c$
+in $R_c(P_c'R_c)^j$: its source is $(N_j,L+1+A_h)$ and its
+output $(N_j+u,L+v)$. Both this field line and $L$ are strictly
+between $-3/2$ and $-1/2$. After $P'_c$ the next $R_c$ increases
+order by $v$ at target weight $L$, giving $q_*+j-1$. The input
+of this inverse has order $N_j+u-1\ge3$. For $j=2$ one more
+$P'_c,R_c$ pair gives $q_*$; $R_cP_c''R_c$ has spare orders
+and weight. This bounds the signed derivatives by
+$C h^{1-(j+1)\epsilon}$ from $(N_j,L+1+A_h)$ to $(q_*,L)$.
+For zero derivatives on $R_c$ the same $N_1$ suffices: use
+\eqref{eq:finite-fiber-interpolation} with gain $v$ if $N_1<q_*$,
+and the ordinary bound otherwise.
+
+Integrate the two signed Fourier integrals with a smooth high
+cutoff by parts $j=1,2$ times. For ordinary field order $q_*$
+or one time derivative at $q_*-1$, the bound times $|t_*|^j$ is
+the sum over $k\le j$ of annulus terms and
+\[
+ C\int_{|\sigma|\ge1}\lambda^{q_*-1+(j+1)\epsilon}
+ \|\widehat{t_*^k f}(\sigma)\|_{\bar H_{b,\lambda^{-1}}^{N_j,L+1+A_h}}
+ \,\dd\sigma,\qquad \lambda=|\sigma|.
+\]
+One physical spatial derivative is bounded by the same two norms.
+Uniform spatial charts and the physical density turn the squared
+norm with multiplier $\lambda^{2N_j}$ into the joint $N_j$ input
+bound, since its symbol is $(\lambda^2+|\xi_b|^2)^{N_j}$.
+Cauchy--Schwarz needs $N_j>q_*-1/2+(j+1)\epsilon$.
+Choose $3\epsilon<1/2-v$; the undifferentiated integral on
+$N_1$ is controlled as well. A finite top cutoff can therefore
+be removed by density. At each fixed $t_*$ multiply unrestricted
+inputs by a compact time cutoff equal to one on the given strip.
+Interpolating the $j=1,2$ estimates at the same input weight gives
+grade $N_1+\gamma=q_*+1+\gamma-A_h$ with the stated rate.
+Bounded times use the undifferentiated integral. Taking the
+weaker output $q\le q_*$ proves the lemma.
+
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:improved-retarded}]
+Keep $t=t_*$, $L=-3/2+d$, $q=s_r+1$, the same full
+$f=[P_c,\chi]U$ and the same physical parameters and gauge.
+Let $B=\min(\alpha,1/2,1-\gamma-d)$. At weight $1/2+\beta$
+the same source has $Q+2$ joint orders by
+\eqref{eq:coordinate-strip-grades} with $\theta=0$.
+Apply Lemma~\ref{lem:coordinate-real-high} with $A_h=0$ at
+source weight $L+1<1/2+\beta$. Here $q_*=q$ and
+$Q+2-(q+1+\gamma)>1+d-B>0$. No change of intermediate
+field weight is needed.
+
+\smallskip\noindent\emph{Why the intermediate field weight is strict.}\enspace
+Take $u=\chi_\infty\rho A(\omega)$ with $A$ smooth and nonzero and
+$\chi_\infty$ zero in the compact interior. At fixed real
+$\sigma\ne0$ it is outgoing, and the leading Euler term annihilates
+$\rho A$. Since $S_{\rm rad}=O(\rho)$, $\widehat P_c(0)\in
+\rho^2\operatorname{Diff}_b^2$ and the remaining time terms have
+coefficients $O_\sigma(\rho^2)$ or shorter range, the forcing is
+$O_\sigma(r^{-3})$ plus compact error. Its squared radial integral
+at $1/2+\beta$ is bounded by $C_\sigma\int^\infty r^{-3+2\beta}\dd r$.
+At field weight $-1/2$ the norm of $u$ contains a nonzero multiple
+of $\int^\infty\dd r/r$. A compact smooth time profile times $u$,
+followed by $P_c$, realizes the same test on an unrestricted strip.
+This identifies the limiting weight for this intermediate full-field
+estimate. It is attained as an obstruction also by constrained
+Cauchy data. On Schwarzschild write $x=r_*$, $F_b=0$,
+$f_b=1-2M/r$ and take a co-closed round one-form $a$ with
+$\delta_{\mathbb S^2}\dd a=\lambda a$, $\lambda>0$. Set the metric
+variation to zero and the Maxwell potential to $p=\psi(t,x)a$ in
+Schwarzschild time. The Lorenz equation is automatic and the angular
+Maxwell equation, using the volume $r^2\dd t\,\dd r\,\dd\omega$,
+is
+\[
+ (\partial_t^2-\partial_x^2+V)\psi=0,\qquad
+ V=f_b\lambda/r^2 .
+\]
+The other Maxwell equations follow from $\delta_{\mathbb S^2}a=0$.
+The metric stress variation is zero. At $t=0$ take
+$(\psi,\psi_t)=(g(x-R),-g'(x-R))$, $g\in C_c^\infty((0,1))$
+with $\|g\|_\infty=1$. For $t\ge0$ finite propagation gives
+$\psi=0$ at $x>t+R+1$. In the strip $t+R\le x\le t+R+1$,
+the Duhamel cone meets the support at time $s$ only in
+$[s+R,s+R+1]$. The wave-kernel integral of $|V|$ is therefore
+$O(\int_0^\infty(s+R)^{-2}\dd s)=O(R^{-1})$.
+Taking finite-time suprema and absorbing this term gives
+$\psi(t,x)=g(x-t-R)+O(R^{-1})$ on the strip.
+
+More generally the conserved positive one-dimensional energy and
+the outer support edge give $|\psi(t,x)|\le C(t-x+B)_+^{1/2}$
+for a fixed $B$. On any compact retarded interval $u=t-x$ the
+Duhamel integral has an integrable tail: at time $s$ its spatial
+support is in $[s-u,s+B]$, where $V=O(s^{-2})$ as $s\to\infty$.
+Dominated convergence as $x\to\infty$ therefore gives a continuous
+radiation amplitude $G(u)=\lim\psi(x+u,x)$, nonzero for large $R$
+by the preceding estimate.
+
+Delay the entire compact pulse by a fixed $L>0$, i.e.\ prescribe
+these profiles at ordinary Schwarzschild time $t=L$.
+Take $B=R+1$ as the original support edge. On the far end
+$t_*=t-x+\kappa(x)$, where $\kappa(x)$ has a finite limit.
+Choose $L$ so that $L-B+\kappa(x)$ is past the plateau time
+$\chi=1$ for every sufficiently large $x$. For $t\ge L$ all
+nonzero values satisfy $t-x\ge L-B$, not only those in the
+leading pulse. For $0\le t\le L$, backward finite propagation
+puts the entire outer support in $x\le B+L$. Thus for
+$x>B+L+1$ sufficiently far out the coefficient of $a$ in the
+actual $\chi U$ equals exactly the ordinary causal wave
+$\boldsymbol1_{t\ge L}\psi(t-L,x)$, using the original $\psi$.
+This equality is for this witness alone. Smooth global data for
+it may be taken by extending the compact data on the two-ended
+Schwarzschild slice at $t=L$ by zero near the bifurcation sphere
+and on the other end, evolving smoothly, and restricting to
+the prescribed horizon-crossing slice. They are smooth and
+compact at the outer end; Maxwell closure and zero linearized
+stress give the constraints. Take the radial product along the
+round advanced rays; the end relabeling is trivial on Schwarzschild.
+The pulled-back potential has radial component zero, vanishes
+at infinity and hence is exactly the upper-end representative in
+\S\ref{sec:reader-source}, also on a tilted graph. Its stationary
+time component vanishes. The relative Maxwell divergence equals
+the Lorenz divergence on this angular field: even in the
+spherically extended compact frame its defect is radial and
+annihilated by $a$. The electric trace and remaining gauge trace
+are therefore precisely those of this wave, so the source still
+is the actual $[P_c,\chi]U$.
+
+Write $G_L(u)=G(u-L)$, $u=t-x$. For $\Im\sigma>0$ the energy bound and finite lower support
+allow dominated convergence in the demodulated ordinary
+transform: the limit at infinity is
+$\int e^{i\sigma u}G_L(u)\dd u$.
+
+Extract the same limit directly from the stationary solution,
+now also on a punctured compact upper half-annulus. On this
+witness's far homogeneous end let $A_\tau(x,\sigma)$ be the
+angular coefficient of the actual $t_*$ transform on $a$,
+before the orthonormal $1/r$ factor, and set
+$h(x,\sigma)=e^{-i\sigma\kappa(x)}A_\tau(x,\sigma)$.
+It satisfies $h''+2i\sigma h'=Vh$. This follows from the
+ordinary outer wave equation and the two clock changes; on
+the upper real boundary it also follows by compact testing.
+There the true source vanishes on the far end of this
+specimen because the entire causal edge is beyond the cutoff.
+In the outgoing graph use weight $-1$ and the finite matched
+words of Lemma~\ref{lem:physical-outgoing-module} on this
+annulus, on the actual smooth strip source (its every fixed grade
+at weight $1/2+\beta$ follows from \eqref{eq:coordinate-strip-grades}).
+Projecting onto $a$ and using $r\asymp x$, these bounds give
+\[
+ |(x\partial_x)^j h|\lesssim x^{1/2},\qquad 0\le j\le2 ,
+\]
+uniformly on the half-annulus. Indeed the orthonormal
+angular field is $r^{-1}A_\tau$; weight $-1$ in physical
+density therefore puts $r^{-1/2}A_\tau$ in log $L^2$,
+with the same bound after a fixed number of log derivatives.
+One-dimensional log Sobolev embedding (one further finite
+word for a pointwise bound) and the smooth clock factor give
+the estimate. This only uses the available finite words on
+this smooth specimen. Thus $h''=O(x^{-3/2})$, and the
+equation gives $h'=O(x^{-3/2})$ since $V=O(x^{-2})$ and
+$|\sigma|$ stays bounded below. There is a limit $D(\sigma)$
+with uniform error $O(x^{-1/2})$.
+Compact averages of $h$ at large $x$ have the continuous
+real boundary and upper holomorphy provided by the tested
+identity of \S\ref{sec:reader-source} (including the smooth
+holomorphic clock factor on each compact test). Their
+locally uniform limit gives the same properties for $D$,
+with no division by an observation. At positive height
+$D(\sigma)=\int e^{i\sigma u}G_L(u)\dd u$ by the time-domain
+limit just proved.
+
+For clarity the same one-ended normalization follows from
+a single Volterra equation even at $D=0$. Put
+$K_\sigma(s)=(e^{2i\sigma s}-1)/(2i\sigma)$, $s\ge0$.
+Integrate $h''+2i\sigma h'=Vh$ first to a finite $T>x$:
+\[
+ h(x)=h(T)-K_\sigma(T-x)h'(T)
+           +\int_x^T K_\sigma(y-x)V(y)h(y)\,\dd y .
+\]
+The kernel is bounded on each such half-annulus, $V\in L^1$,
+and $h(T)\to D$, $h'(T)\to0$. The limiting equation has a
+unique bounded solution on a sufficiently far tail by its
+small integral norm, and continues uniquely to each finite
+outer radius. Its unit solution is
+$m=1+O_K(\int_x^\infty |V(y)|\,\dd y)$ for the fixed compact
+annulus $K$, and $h=Dm$ also at zero coefficient.
+
+If $D$ vanished on an open
+interval of either ray, reflection there, the identity theorem
+and Fourier uniqueness on a damped horizontal line would force
+$G_L=0$, contrary to the delayed pulse. At a frequency with
+$D(\sigma)\ne0$ the physical orthonormal component is
+$r^{-1}(c\,a+o(1))$, with $c=e^{i\sigma\kappa(\infty)}D(\sigma)\ne0$.
+Its squared norm at field weight $-1/2$ diverges as $\int\dd r/r$.
+This obstruction concerns the intermediate full-field weight;
+the strict decay estimates use the admissible lines above.
+
+\smallskip\noindent\emph{Returning to the low frequencies.}\enspace
+For the low band choose
+\[
+ \max\{\gamma+d,q-Q+d\}<b<\alpha.
+\]
+This is possible since $\gamma+d<\alpha$ and
+$q-Q+d<B-\gamma\le\alpha$. The same physical strip source
+now has grade $N=Q+1$ at weight $1/2+b$, by
+\eqref{eq:coordinate-strip-grades} with $\theta=1$.
+
+Only the small-frequency graph is used with this last weight.
+For the actual field use the compact-reference reduction of
+Lemma~\ref{lem:rough-stationary-rows} with $s=N+1$, $d_0=d$,
+and $\delta_f=b-d$. Its three strict field lines are
+$\ell_b,\ell_{(b+d)/2},L$ (also for $b>1/2$).
+The regular terms differ from their common zero values by
+$O(\lambda^{\delta_f})$ at order $N+\delta_f$; their first
+and second derivatives are $O(\lambda^{-1+\delta_f})$
+and $O(\lambda^{-2+\delta_f})$ at orders $N+\delta_f$ and
+$N-1+\delta_f$, respectively. The latter grade is
+$Q+b-d>q$. Subtract a smooth cutoff times the zero values.
+The direct and twice integrated dyadic bounds at this last
+grade are $C\lambda^{1+\delta_f}\min(1,|\lambda t|^{-2})$.
+Time derivatives gain $\lambda$ and a physical spatial
+derivative costs at most one $b$ order. Since $0<\delta_f<1$,
+summing gives $O(\langle t\rangle^{-1-\delta_f})$, sufficient
+as $\delta_f>\gamma$.
+
+For the sole slow translation keep the same coefficient $A_t$
+but use $d_0=\eta$ with $0<\eta<\min(d,b-d-\gamma)$.
+This gives $\delta_a=b-\eta$ and the last field grade
+$Q+b-\eta>q>3$. The row testing margin is realized by
+$0<\nu<\min(\eta,1-b,1/2,Q+b-\eta-3)$.
+Uniqueness on the compatible graphs and the supported pairing
+give the same $A_t(0)$ on both lines.
+In the pole formula primes of $a(z)$ denote $z$ derivatives;
+the boundary estimates here use signed $\sigma$ derivatives.
+Localizing $-[A_t(z)-A_t(0)]/z$,
+its $j$th signed derivative is
+$O(\lambda^{-1+\delta_a-j})$ for $0\le j\le2$. Its actual
+upper boundary is locally integrable. Summing the twice
+integrated dyadic bounds gives
+\[
+ |g|=O(\langle t\rangle^{-\delta_a}),\quad
+ |g'|=O(\langle t\rangle^{-1-\delta_a}),\quad
+ |g''|=O(\langle t\rangle^{-2}).
+\]
+The real gauge correction $K(\Xi(r/\langle t\rangle)g(t)v_0)$
+has bounded stationary $v_0$ and $K_0v_0=k=O(r^{-2+\nu'})$.
+At the demanded output weight $L$ its inner-ball norm costs
+$\langle t\rangle^d$ for $v_0$; on the belt each cutoff
+derivative gains $\langle t\rangle^{-1}$. The outside norm
+of $k$ is $O(\langle t\rangle^{-2+\nu'+d})$.
+Consequently the corrected field and its physical derivative
+have the required rate for
+$\gamma<\min(\delta_f,\delta_a-d,1-d)$, which follows from
+the choice of $\eta$ above and $\alpha<1$.
+
+The Laplace anchor retains its original $Q$ input.
+On the whole original future the
+ordinary-time estimate follows from the original early and late
+bounds, including the part at bounded retarded time.
+\end{proof}
+
+The class of initial data here includes smooth constrained data
+without a finite power and logarithm expansion at a fixed strong
+spatial order. On Schwarzschild take only the spatial magnetic
+two-form nonzero and prescribe it as
+\[
+ \dd_\Sigma[\chi_\infty r^{2-\mu}\sin((\log r)^2)a(\omega)],
+ \qquad 2+\alpha<\mu<3,\quad \dd_{\mathbb S^2}a\ne0 .
+\]
+It is closed, has zero period and produces no linearized stress
+on the vacuum background. Put $y=\log r$. Outside the cutoff,
+in the round angular chart the tangential component is
+$r^{2-\mu}\sin(y^2)\dd_{\mathbb S^2}a$, while the radial--angular
+component is $r^{1-\mu}[(2-\mu)\sin(y^2)+2y\cos(y^2)]\dd r
+\wedge a$. After passage to an asymptotically orthonormal frame,
+a spatial $b$ word of length $j$ is thus
+$O_j(r^{-\mu}\langle y\rangle^{j+1})$. The extra power is already
+present at order zero along $y=\sqrt{2\pi n}$ where $a\ne0$.
+The squared norm at weight $1/2+\alpha$ has radial bound
+$C_j\int^\infty r^{3+2\alpha-2\mu}\langle y\rangle^{2j+2}\dd r$,
+finite because $\mu>2+\alpha$. The neighboring integer estimates
+give all finite real orders. In contrast a
+finite power/log expansion through any order greater than $\mu$
+would approximate $\sin(y^2)$, $y=\log r$, on unit intervals by
+a finite exponential polynomial after rescaling the angular
+component. A positive Gram lower bound on distinct fixed
+frequencies first rules out the growing real powers and positive
+log degrees at neutral real order. For each surviving frequency
+$\omega_0$, the pairing of $\sin(y^2)$ with $e^{i\omega_0 y}$
+over $[Y,Y+1]$ is $O(Y^{-1})$, whereas the squared norm tends
+to $1/2$. This rules out such an expansion. The independent
+Cauchy construction therefore includes directions not obtained
+by differentiation within a fixed finite-index strong spatial chart.

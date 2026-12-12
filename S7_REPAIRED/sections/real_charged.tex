@@ -1,0 +1,193 @@
+\subsection{The charged real rays and their synchronous endpoint}
+\label{sec:charged-real}
+On the real axis the energy identity of
+\S\ref{sec:full-complex-radiation} loses its positive imaginary-frequency
+factor. The same transformed equation still has a conserved current.
+Its values at the two ends have opposite signs unless the relevant
+amplitudes vanish. We keep track of which end supplies each sign
+for both real frequency rays.
+
+Fix $Q\ne0$, $\omega\in\mathbb R\setminus\{0\}$ and $m$.
+Project the ordered pair \eqref{eq:charged-ordered-pair} to any
+eigenspace of the real self-adjoint $B_\omega$. By
+\S\ref{sec:full-complex-radiation} these eigenspaces are finite
+dimensional and complete at fixed $m$. The orthogonal projections
+commute with the radial equations and preserve horizon smoothness
+and the common outgoing conormal order.
+
+Consider first any homogeneous supported pair of that equation
+whose exterior fields have the stated ends. Generically the
+horizon fields are $v=t_+^\alpha f$, $z=t_+^{\alpha+1}g$,
+$t=r-r_+$, as in \S\ref{sec:full-complex-radiation}.
+For $\alpha=1$ the ordinary zero extension works. At the positive
+synchronous point allow smooth steps plus terms supported at $t=0$
+of order at most one in $v$ and zero in $z$. We treat these pairs at the synchronous endpoint
+below, starting with their point matrix.
+
+Use the same un-conjugated transform $Y(x)=\widehat v(\omega x)$
+and $x<-h$ as on the complex ray. It is smooth through $-h$:
+the compact near-horizon part has entire transform, while the
+tail is $e^{-i\eta\omega r}$ times a symbol of one common order.
+Integrating by parts arbitrarily often on the latter gives smooth
+boundary values of the lower-half-plane transform away from
+$x=-\eta$. The polynomial equation on the band, multiplied by
+$\mu$, has derivative terms $(PY')'+2i\omega q_0Y'$ and
+zeroth-order imaginary term $i\omega q_0'Y$. The remaining
+zeroth-order operator is self-adjoint because it is a real
+polynomial in $B_\omega$. Thus
+\[
+  J=(P/\omega)\Im\langle Y,Y'\rangle+q_0\|Y\|^2
+\]
+is constant. At $-h$ it equals $q_0(-h)\|Y(-h)\|^2\ge0$,
+where $q_0(-h)>0$.
+
+Put $F=e^{i\omega r_+x}Y$, $\xi=\omega x$ and
+$\varepsilon=\operatorname{sgn}\xi$. For the generic exponents,
+including $\alpha=1$, let $G_\chi(\xi)=
+e^{-ir_+\xi}\widehat{\chi t_+^\alpha u}(\xi)$ denote the compact
+horizon part, with $\chi=1$ near zero. The signed cutoff
+calculation in Lemma~\ref{lem:real-radial-current} gives
+\[
+ e^{ir_+\xi}G_\chi(\xi)=|\xi|^{-1-\alpha}
+     \bigl(g_\varepsilon+O(|\xi|^{-1})\bigr),\qquad
+ g_\varepsilon=\Gamma(1+\alpha)e^{-i\varepsilon\pi(1+\alpha)/2}u(0).
+\]
+The differentiated expansion follows by insertion of $-it$.
+On this ray the dephased far part is $O(|x|^{-N})$ through two
+derivatives with the finite symbol bounds above, rapid with all
+orders. Thus $\|F^{(k)}\|=O(|x|^{-1-\Rea\alpha-k})$ for $k=0,1$.
+At the pole $\alpha=-2$ the smooth step plus the allowed point
+terms give these same bounds directly, without a Gamma factor.
+
+In the current
+\[
+ J=(P/\omega)\Im\langle F,F'\rangle+
+                  (q_0-r_+P)\|F\|^2
+\]
+the first term is $O(|x|^{-1})$, since $P\sim |x|^{1-3s}$.
+As $q_0/P\to M<r_+$, for the generic exponents the remote limit is
+$(M-r_+)|\omega|^{3s-1}\|g_{-\operatorname{sgn}\omega}\|^2$.
+In the unscaled $\xi$ coordinate the current is $|\omega|^{1-3s}J$.
+This coefficient uses one-end data only.
+
+For a fixed real angular value the common real part of $A_r,D_r$
+is $-2sQ(Mr-Q^2)\omega/(M^2-Q^2)\ne0$ up to the horizon.
+The local scalar operator
+$\mathcal L=\partial_r A_r^{-1}(\Delta\partial_r+L_r)-D_r$
+has roots $0,\alpha$. For the actual ingoing pair write
+$v=t^\alpha f$ and $z=t^{\alpha+1}g$. The ordered rows give
+\[
+ f'= -\frac{\alpha\Delta/t+L_r}{\Delta}\,f
+           +\frac{A_r}{\Delta/t}\,g,\qquad
+ t g'+(1+\alpha)g=D_rf .
+\]
+The coefficient of $f$ is smooth since
+$L_r(r_+)=-\alpha\Delta'(r_+)$. If $f(0)=0$ in the negative system,
+Lemma~\ref{lem:bounded-euler-volterra} applies with $q=0$
+because $\Rea\alpha=1$. In the positive system off the pole
+$\alpha=-2+i\nu$, $\nu\ne0$. The second row at $0$ gives
+$g(0)=0$, the first gives $f'(0)=0$, and differentiating the
+second gives $(2+\alpha)g'(0)=0$. Thus $(f,g)=O(t^2)$ and
+the same lemma applies with $q=2$. No scalar elimination is needed
+for either endpoint argument.
+
+The two computed currents decide the original horizon amplitude directly.
+At nonpole $\alpha$ (including $\alpha=1$), the Gamma factor in
+$g_{-\operatorname{sgn}\omega}$ is finite and nonzero.
+Constancy of $J$, nonnegativity at $-h$, and $M-r_+<0$ give
+$f(0)=0$ for $v=t^\alpha f(t)$. The endpoint argument kills both
+amplitudes locally; ordinary uniqueness of the ordered pair away
+from the horizon gives $v=z=0$. No value of either original
+horizon amplitude was imposed.
+
+\emph{The role of the point terms at synchronism.}
+Eliminating the coefficient of the most singular power alone would
+still leave a possible lower-order pole and a defect of the smooth
+step. The current will first be applied to pure point pairs, then
+to the extension of the exterior pair. Its first use determines
+whether the correction is unique; its second determines the trace.
+
+At $\alpha=-2$, the positive system is synchronous. Put
+$t=r-r_+$, $d_H=\Delta'(r_+)$, and write
+\[
+ \begin{aligned}
+ \Delta&=d_Ht+t^2,\qquad L_r=2d_H+L_1t+O(t^2),\\
+ A_r&=A_0+kt,\qquad D_r=D_0+kt,\qquad k=R_1'.
+ \end{aligned}
+\]
+For any homogeneous supported step-plus-point pair in these orders,
+let $c_1\delta'_0+c_0\delta_0$ be the point part of $v$.
+Then $F=i\omega x c_1+c_0+O(|x|^{-1})$ with differentiated
+remainder $O(|x|^{-2})$. Here $P\sim|x|^{-2}$, $q_0/P\to M$,
+and $q_0=M/[x(x+\eta)]$, so
+\[
+ J(-h)=\frac{M}{2h}|F(-h)|^2
+       =(M-r_+)\omega^2|c_1|^2 .
+\]
+The last expression is $(M-r_+)|c_1|^2$ in the $\xi=\omega x$
+normalization. The coefficient identity and the current hold for
+the scalar pencil at any real angular parameter $\lambda$, not just
+an eigenvalue of an actual angular field.
+
+Fix such a $\lambda$, and set $J_0=A_0D_0+L_1-2$,
+$C=D_0J_0-d_Hk$.
+For a point pair $v=c_1\delta'_0+c_0\delta_0$, $z=b_0\delta_0$,
+a prescribed first-row defect $\rho\delta_0$ gives
+\[
+ b_0=((2-L_1)c_1+d_Hc_0-\rho)/A_0.
+\]
+Indeed $t\delta_0''=-2\delta_0'$, $t^2\delta_0''=2\delta_0$;
+the derivative-of-delta term cancels. The second-row defect
+$z'-D_rv$ then has coordinates
+\[
+ N\binom{c_1}{c_0}-\binom{\rho/A_0}{0},\qquad
+ N=\begin{pmatrix}-J_0/A_0&d_H/A_0\\ k&-D_0\end{pmatrix},
+ \qquad \det N=C/A_0
+\]
+in $(\delta'_0,\delta_0)$, since $t\delta'_0=-\delta_0$.
+At $\rho=0$ this is also the action of $\mathcal L$ on the two point
+jets. A vector in $\ker N$ gives a homogeneous pure point pair.
+The use of the modified Wronskian on this pure point space is
+Hintz's argument \cite[\S4.2 and eq.~(19)]{HintzKNModes}.
+If $\mathcal W_{\rm H}$ is his current in the $\xi$ variable,
+then $J(x)=|\omega|^2\mathcal W_{\rm H}(\omega x)$ here, since $s=+1$.
+The identification $\delta_0^{(j)}\mapsto(i\omega x)^j$ intertwines
+$t,\partial_t$ with $(i/\omega)\partial_x,i\omega x$. Thus the dephased
+scalar equation holds for $F=c_0+i\omega x c_1$, with no exterior data.
+Clearing the denominator of its constant current gives
+\[
+ x(x+\eta)^2J=(x+h)\Im(\bar F F')/\omega+
+    [M(x+\eta)-r_+(x+h)]|F|^2 .
+\]
+The cubic coefficient and evaluation at $x=-h$ (using $h-\eta=2$) give
+$J=(M-r_+)\omega^2|c_1|^2=M|c_0-i\omega h c_1|^2/(2h)$.
+The strict opposite signs give $c_1=c_0=0$, so $C\ne0$ for every real $\lambda$.
+The point system solves every
+prescribed pair of defects of these orders. For an original ingoing pair, put
+$v=f t^{-2}+l t^{-1}+v_{\rm sm}$, $z=g_{-1}t^{-1}+z_{\rm sm}$.
+The negative powers in the ordered equations give
+$g_{-1}=-D_0f$, $D_0l=-kf$ and $d_Hl=-J_0f$.
+Equivalently $(-f,l)\in\ker N$, so $f=l=g_{-1}=0$.
+
+The smooth step now has defect $(0,G\delta_0)$ where
+$G=z(0)=2d_Hv(0)/A_0$. The unique correcting point pair has
+\[
+ (c_1,c_0,b_0)=\frac G C(d_H,J_0,d_HD_0).
+\]
+This formula also describes the point part of any homogeneous pair
+of smooth steps and point terms with the indicated orders: the step's
+first row has no point defect and its second has $G\delta_0$.
+The leading point coefficient is $c_1=d_HG/C$, so its remote
+current is $(M-r_+)\omega^2|d_HG/C|^2$ (without $\omega^2$
+in the $\xi$ normalization). The same comparison therefore forces
+$c_1=0$ and $G=0$.
+All point coefficients vanish and the smooth step has $v(0)=z(0)=0$.
+The ordered equations for $(u,w)=(z,v)$ now fit
+Lemma~\ref{lem:bounded-euler-volterra} directly with $a=2$ and
+$q=0$, since $L_r/(\Delta/t)=2+O(t)$. They give $v=z=0$.
+This proves both supported uniqueness and vanishing of the original
+pair.
+Exhaust the real angular eigenspaces and undo the
+invertible changes to recover both entire first-order systems at
+either real frequency sign, including synchronism. No nonreal
+angular eigenbasis or estimate uniform as $\omega\to0$ is used.

@@ -1,0 +1,367 @@
+\section{The causal return before terminal fitting}
+\label{sec:native-prefit}
+
+The return in this section uses the measured, already filtered history. No inverse to a time filter is taken. We first solve on a strictly subunit decay line, without a moment condition. A separate estimate for the same solution then makes all eight ordinary time integrals available for the finite fit.
+
+\subsection{Operators and norms}
+We use the proper supported realization on the fixed electrically normalized reference \(b\), including the common spacelike time, the two input traces and the extendible inner outflow. Write \(t=t_*\) for its fixed retarded coordinate, \(R=r_\#\geq1\), \(J=t/r\), \(Y=t\partial_t\) at fixed spatial point. In the end, the spatial \(b\)-derivatives \(Z\) are \(R\partial_R|_t\) and angular derivatives in the stationary Cartesian-size frames; at bounded radii they are regular stationary spatial derivatives. All time weights below use a smooth positive extension equal to \(t\) for large positive \(t\). Finite initial collars use regular norms. Write \(Z_{\alpha,k}\) for supported eight-vectors with norm
+\[
+ \|\eta\|_{\alpha,k}^2
+   =\sum_{j\leq k}\|t^\alpha Y^j\eta\|_{L^2(\dd t/t)}^2 .
+\]
+The \(b\)-density on the far spatial end is \(\dd R/R\,\dd\omega\).
+
+Use the first mixed line of \eqref{eq:positive-lines}: \(a_1=1/2\), \(h_1=1/2+\beta_1<p_1<1\). Abbreviate \(h=h_1\), \(p=p_1\), \(X_{s,k}=X_{s_1,k}\), \(Y_{s,k}=Y_{s_1,k}\); \(s\) is the native ordinary order, \(k\) the additional \(b\)-index, and the companion ordinary order is \(s-2\). Thus the field multipliers in the deep and null sectors are \(R^{\beta_1}t^{1/2}\) and \(r^pt^{h-p}\); the source multipliers are respectively \(R^2\) and \(rt\) times these. We use the same-index mixed estimate of Theorem~\ref{thm:moving-controlled}, with a fixed extra reserve on high coefficients, not the pure conormal estimate after conversion to an ordinary Sobolev norm. Define
+\begin{equation}\label{alt:controlled}
+ \begin{split}
+ P_b&=P_0+P_1\partial_t+P_2\partial_t^2,\qquad L_V=P_b+Q_V,\\
+ {\mathcal{O}}w&=\phi_2*\Psi(\partial_t)Tw,\qquad
+ {\mathcal{D}}w=E_{\mathrm{act}}(\phi_1*{\mathcal{O}}w),\qquad
+ S_V=(L_V+{\mathcal{D}})^{-1}_{\mathrm{ret}}.
+ \end{split}
+\end{equation}
+Here \(T\) consists of the actual compact spatial readings, both real smooth bumps have compact positive lag and ordinary integral one, and \(E_{\mathrm{act}}\) is the actual matrix of spatial actuator columns. In particular \({\mathcal{O}}:X_{s,k}\longrightarrow Z_{1/2,k}\). Time derivatives of a compact reading may be transferred to its smooth lag kernel; the same estimate shifts by \(\delta\) if the compact field weight does. The fixed ordinary orders are below \(-4\) in a uniform cone about both far pure retarded-time cotangent directions, with the required higher orders on incoming, trapped and compact sets.
+
+In the stationary normalization of Theorem~\ref{thm:stationary-controlled}, \(C=C_{*,b}\) is the full real eight-row spatial functional, continuous on the true weak source line with weight \(R^{1+\eta_*}\), \(0<\eta_*<\beta_1/10\), and a fixed number \(m\) of spatial testing derivatives. It is not spatially compact. On the actual extendible stationary graph \(CP_0=0\); the subsidiary gauge terms satisfy \(C{\mathcal{J}}_{b,0}=0\) on their weak static domain, with \({\mathcal{J}}_b=(D_E,-D_M)\) in the Ricci convention, or \((2D_E,-D_M)\) after wave normalization. The same factor multiplies the metric rows of \(P_b\) and the source; \(C\) is expressed in the corresponding dual units, as in Section~\ref{sec:centered-main}; the Green identity uses the same system throughout. The normalized actuator matrix is
+\begin{equation}\label{alt:receiver}
+ C_0=CE_{\mathrm{act}}\in {\mathrm{GL}}_8(\R).
+\end{equation}
+There is no change of row signs between these tests and \eqref{alt:controlled}. At infinity \(P_0\) has size \(R^{-2}{\mathrm{Diff}}_{Z}^{2}\), \(P_1\) has size \(R^{-1}{\mathrm{Diff}}_{Z}^{1}\), and \(P_2=O(R^{-2})\); on compact sets all use regular frames. Here \({\mathrm{Diff}}_{Z}^{j}\) denotes differential operators of order at most \(j\) in the indicated scaled directions with bounded coefficients.
+
+Use the structured background of \eqref{eq:sharp-tape}, on the small fixed low ball. In particular its normalized coefficients in \(R^2Q_V\) on \(R\lesssim t\) and in \(rtQ_V\) on \(t\lesssim r\) have weight \(t^{-c}\), \(c=1/2+7\vartheta\), in the respective ordinary frames. At small \(J\) these are \(Y,Z,\sqrt J\,\Omega\) with the angular words scaled by \(\sqrt J\). The allowed leading radiative perturbation is \(Jt^{-c}\) times a bounded coefficient, its joint remainder is \(J^{1+b_e}t^{-c}\), and the two bad derivatives use the good inverse slot or a quadratic coefficient. This absorbs the possible \(J^{-1}\); mixed angular terms lose at most \(J^{-1/2}\). The two genuinely triangular first- and zero-order metric--Maxwell matrices have \(t^{-c}\) with no additional \(J\) required. On a fixed sufficiently deep cone the structured decomposition is
+\begin{equation}\label{alt:deep}
+ \begin{split}
+ V&=\sum_j a_jp_j+\sum_\lambda q_\lambda\Phi_\lambda+v_s+V_B+V_D,\\
+ a_j&=O(t^{-d+\xi}),\quad q_\lambda=O(t^{-\ell+\xi}),\quad
+ v_s=O(R^{\nu_0}t^{-A_w}),\\
+ V_B&=O(Rt^{-1-d+\xi}),\qquad V_D=O(R^\xi t^{-1-d_1+\xi}).
+ \end{split}
+\end{equation}
+Here \(d=1/2+9\vartheta\), \(c<d_1<d\), \(A=H=1+4\vartheta\), \(A_w=1+2\vartheta\), \(\ell=1-2\vartheta/3\), \(\nu_0=8\vartheta/3\); \(\xi>0\) may be arbitrarily small at paid grades. The \(\nu=1/2-\beta_2/2\) line used in the later spatial-mode argument is not \(\nu_0\). These bounds are understood in their differentiated weighted norms: on deep cells time derivatives of these base profiles gain \(t^{-1}\), scaled spatial words preserve the indicated radial powers, and at the top place one high factor in its measured norm. In particular \(p_j=O(R^{-1+\xi})\) are the five true stationary mass, spin and electric variations; the ten \(\Phi_\lambda\) have size \(O(R^\xi)\) and include their true scalar/potential partners. No time modulation of \(b\) occurs in this section.
+
+Let \(H_i=R_b[\phi_1(E_{\mathrm{act}})_i]\) be the unrestricted stationary retarded response to the \(i\)-th genuine smooth column. In Lemma~\ref{lem:history-impulse} the exact lag impulse is \(E_i^g=H_i-K_bW_i\), with prescribed gauge \(G_i^g=-{\mathcal{B}}'_bK_bW_i\). Here \(K_b\) is the full metric--potential infinitesimal gauge action and \({\mathcal{B}}_b\) is the fixed reduction gauge. The cutoff in \(W_i\) is at \((t-s)/R\) for input time \(s\), not \(t/R\), and \(G_i^g\) is supported on the fixed stationary prescription plateau. Thus for \(E_\eta=E^g*\eta\), \(G_\eta=G^g*\eta\) one has
+\begin{equation}\label{alt:restore}
+ L_V E_\eta+{\mathcal{J}}G_\eta=E_{\mathrm{act}}(\phi_1*\eta)+Q_VE_\eta .
+\end{equation}
+All these corrections have the genuine zero pair on the input neighborhood. The actual noncompact fields need not separately belong to the positive source space in this identity. The gauges vanish on the small-null collar and the complete field still carries its radiation. The common late spacelike time is bounded below by \(c_b t-C_b\) globally and is \(c_b t+q(x)\), with \(q\) bounded, on the compact receivers. The fixed initial lag of the impulses and the compact lags in \eqref{alt:controlled} dominate those offsets. In particular for input supported in \(s\geq S\), the corresponding return measured by \({\mathcal{O}}\) vanishes for \(t<S+d_{\mathrm{lag}}\) for some fixed \(d_{\mathrm{lag}}>0\). This follows from forward support in the common spacelike time; constant \(t\) alone is not a global Cauchy time.
+
+\subsection{One extra Euler derivative and the weak projections}
+We record precisely the impulse estimates from Lemma~\ref{lem:history-impulse} used below. In the small lag collar \(u\leq c_0R\) one has \(E_i^g=H_i=r^{-1}q_i(u,\omega)+d_i(u,r,\omega)\), with the actual radiative slots and
+\begin{equation}\label{alt:kernel}
+ |\partial_u^j Z^a q_i|\lesssim\langle u\rangle^{\xi-j},
+ \qquad
+ |\partial_u^j Z^a d_i|\lesssim r^{-1-b_1}\langle u\rangle^{b_1+\xi-j}.
+\end{equation}
+Here \(0<b<b_1<1\) is inside the positive radial gap, and all needed fixed spatial and lag-Euler words are allowed. This is the full stationary radiation split including the charged components. The smooth impulse is zero in an open past neighborhood. On a fixed positive lag belt \(u\asymp R\), \(E_i^g=O(R^\xi)\) and its \(j\)-th lag derivative costs \(R^{-j}\). In the deep lag sector \(u>C_1R\), \(E_i^g=P_i+O(R^\xi u^{-1+\xi})\), with every strictly positive number of lag derivatives gaining its own inverse powers of \(u\). The \(P_i\) are true linear combinations of the five \(p_j\). More precisely one can write
+\[
+ E_i^g=\ell_0(u)P_i+B_i(u,x)+I_i(u,x),
+\]
+where \(\ell_0\) is a smooth step with compact derivative, \(B_i\) is the explicit retained degree-zero boost-cutoff field in the fixed belt, and \(I_i=O(R^{-1+\xi})\) for \(u\leq C_1R\), with the same deep lag bound as above for \(u>C_1R\). For example the far leading \(B_i\) is \(-2\zeta(R)\,\dd\beta(u/r)\odot N_i^{\flat_m}\) in the flat stationary time \(T_f=u+r\), where \(\odot\) is the half-symmetrized product, \(N_i\) is the flat boost given by the calibrated odd column, and \(\zeta\) vanishes on the receiver collar. Its fixed derivatives satisfy \(R^j\partial_u^j B_i=O(1)\); curved and charged corrections are retained in \(I_i\). For \(j=1,2\) the lag \(L^1\) norm of \(\partial_u^j I_i\) on \(0<u<C_1R\) is \(O(R^{-1+C\xi})\): use \eqref{alt:kernel} at small lag (take \(b_1+\xi<1\)), the supported derivatives of \(\ell_0\), and the improved \(R^{-1+\xi-j}\) remainder on the belt. The compact bounds use all required regular ordinary derivatives. None of these estimates applies the stationary inverse to the separated boost gauge terms.
+
+\begin{lemma}[Mixed source and projected return of the restore field]\label{alt:lag-mixed}
+Let \(1+h-c<\alpha<2\), \(\alpha\ne1\). For \(\alpha<1\) the history is unrestricted. For \(\alpha>1\) assume its ordinary time mean is zero; otherwise the whole mean pulse must be retained separately. For \(0<\gamma<\alpha-1+c-h\), there is a same-index mixed estimate
+\begin{equation}\label{alt:raw-lag}
+ \|t^\gamma Q_VE_\eta\|_{Y_{s,k+1}}
+ \lesssim_k
+  \epsilon_{\mathrm{lo}}\|\eta\|_{\alpha,k}
+   +\|V\|_{k+D}\|\eta\|_{\alpha,k_{\mathrm{lo}}}.
+\end{equation}
+Here and below \(\epsilon_{\mathrm{lo}}\) is the small measured low coefficient bound, \(D\) is one fixed additive high-coefficient reserve, and the fixed lower grades are those used for the Sobolev products. On the structured background \eqref{alt:deep} there is also a strict output gain \(\kappa>0\) at grade \(k\) in the full projected line:
+\begin{equation}\label{alt:row-lag}
+ \|C(Q_VE_\eta)\|_{\alpha+\kappa,k}
+ \lesssim_k
+  \epsilon_{\mathrm{lo}}\|\eta\|_{\alpha,k}
+   +\|V\|_{k+D}\|\eta\|_{\alpha,k_{\mathrm{lo}}}.
+\end{equation}
+For \(t\sim T\) dyadic, fix the spatial cutoff \(\chi_L=\chi(R/L)\) with \(\chi=1\) below one and \(\chi=0\) above two, \(L=\sqrt T\). Let \(k_L(u)=L^{-1}k(u/L)\) for a fixed smooth mass-one nonnegative bump in \(1<u/L<2\). With \(b_*>0\) sufficiently small, the same bound holds for
+\begin{equation}\label{alt:window-lag}
+ \left(\sum_T T^{2(\alpha+b_*)}
+ \|C(k_L*(\chi_L Q_VE_\eta))\|_{H_Y^k(t\sim T)}^2\right)^{1/2}.
+\end{equation}
+The constants in the exponents can be chosen on a fixed interior interval of subunit \(\alpha\)'s arbitrarily close to one; Hardy constants need not stay bounded as \(\alpha\to1\).
+\end{lemma}
+
+\begin{proof}
+Set \(e=\alpha-1\) and \(a(t)=\int_{-\infty}^t\eta\).
+The signed old-input estimate of
+Section~\ref{sec:history-impulse} supplies
+\(\|a\|_{e,k+1}\lesssim\|\eta\|_{\alpha,k}\) with the
+proper past or centered terminal choice. When a mean \(\mu\) is present above one they apply to \(\eta-\rho\mu\), with \(\rho\) a fixed supported smooth unit-mass pulse; the entire \(E^g*(\rho\mu)\) and its gauge, forcing and observations must then be kept.
+
+Integration by parts at the fixed spatial event gives \(E_\eta=\sum_i(\partial_u E_i^g)*a_i\), without any onset delta. Euler derivatives distribute by
+\[
+ Y(f*g)=((1+u\partial_u)f)*g+f*(s\partial_s g).
+\]
+In \(t\sim T,\ R\lesssim T\) use Young on \(u<t/2\): the \(L^1\) lag integral of \(\partial_uE_i^g\) is \(O(R^{C\xi})\), by the three impulse regions, and the sampled input times are comparable to \(T\). On \(u\geq t/2\) use \(\int^{T/2}|Y^j a|\,\dd s\lesssim T^{1-e}\|a\|_{e,k+1}\), valid for \(e<1\), and the respective kernel bounds \(O(R^{-1+C\xi})\) if \(R\asymp T\), \(O(R^\xi T^{-2+\xi})\) if \(R\ll T\) beyond the belt. Integration in \(\dd R/R\) and summation give, for any strict \(c'<e\),
+\[
+ t^{c'} Z^j E_\eta \in H_Y^{k+1}(\dd t/t\,\dd R/R\,\dd\omega)
+ \quad (R\lesssim t).
+\]
+Every fixed extra spatial word at fixed \(t\) is permitted. Extra unscaled ordinary \(\partial_t\) derivatives can go on the smooth kernel; this statement does not give an unlimited number of extra scaled \(R\partial_t\) derivatives. On \(t\leq c_0r\) the gauge is absent for every sampled lag. The two analogous recent/old estimates for the kernels of size \(\langle u\rangle^{-1+\lambda+\xi}\), \(\lambda=0,b_1\), give \(T^{\lambda-e+C\xi}\) in dyadic \(L^2(\dd t/t)\). In particular, writing \(E_\eta=r^{-1}q_\eta+v_\eta\) there, we have for any strict \(h'<\alpha\)
+\begin{equation}\label{alt:q-lag}
+ t^{h'-1}q_\eta,\qquad r^{1+b}t^{h'-1-b}v_\eta
+ \quad\text{in their respective }H_Y^{k+1}\text{ spaces}.
+\end{equation}
+For the remainder use the strictly integrable factor \(J^{b_1-b}\) in \(\dd r/r\). Enlarged time intervals overlap finitely, and strict inequalities absorb the factors \(T^{C\xi}\) and radial logarithms. Fixed intermediate ratio belts use the inner estimate, not the radiative presentation \eqref{alt:q-lag}.
+
+To obtain \eqref{alt:raw-lag} in the actual ordinary order, on a far rescaled cell a symbol with at most two normalized time derivatives followed by the order \(s\) has order \(\leq0\) on the pure-temporal tube. On its complement \(\langle\zeta\rangle\lesssim\langle\zeta_{\mathrm{sp}}\rangle\) and finitely many fixed spatial derivatives dominate the symbol, using strict slack for variable-order logarithms. The scaled unit-cell order-zero estimates and partitions give a uniform bound; the needed spatial words are exactly those available at fixed retarded time above. For a coefficient times a time derivative, first write it as derivatives of the full product plus lower terms involving derivatives of the coefficient. Those derivatives are paid by the fixed coefficient reserve; in the deep cells \(R/t\lesssim1\). On compact cells all fixed ordinary derivatives act on the smooth impulse, with no restriction on the high compact order. At grade \(k+1\) the highest temporal Euler word of the field is already supplied by \(a\). On the inner sector after removing \(R^{-2}\) choose \(\gamma+h-c<c'<e\), since \(R^{\beta_1}t^{1/2}\lesssim t^h\). On the null sector remove \((rt)^{-1}\). The pure leading factor in the raw radial norm is \(r^{p-1}=t^{p-1}J^{1-p}\); for the remainder it is \(J^{1+b-p}\) after \eqref{alt:q-lag}. Taking \(h'<\alpha\) close enough to \(\alpha\) gives the needed strict temporal factor \(t^{h-c+\gamma-h'}\). The true good-slot and triangular estimates stated above are used, including Maxwell terms, not an omission of the exceptional radiation source. These estimates use one high coefficient or one high history in the product; all other factors are bounded by fixed low Sobolev embeddings.
+
+For the projection we may put up to two ordinary time
+derivatives on the smooth kernel, at history grade \(k\).
+For \(\alpha<1\) retain the direct absolute old-input
+bound \(\int^{T/2}|Y^j\eta|\lesssim
+T^{1-\alpha}\|\eta\|_{\alpha,k}\), using smaller kernel
+grades. For \(1<\alpha<2\) apply the signed old-input
+estimate of Section~\ref{sec:history-impulse} to the
+already available centered primitive. After \(j\)
+ordinary lag derivatives its \(M\) is
+\[
+ \begin{cases}
+ O(r^{-1}T^{\xi-j}+r^{-1-b_1}T^{b_1+\xi-j}),
+                                  & t\lesssim r\ \text{near null},\\
+ O(R^{-j})\ \text{for the actual belt kernel}, & R\asymp T,\\
+ O(R^\xi T^{-1-j+\xi})\ \text{for }I_i, & t\ge2C_1R.
+ \end{cases}
+\]
+The same bounds with one extra old-lag derivative
+give the \(T\partial_u K\) contribution; the previous
+signed subtraction used that same derivative.
+Multiply by \(T^{-e}\) and retain the smooth recent
+piece with its prompt terms and spatial testing grades.
+At small \(J\), \eqref{alt:kernel} and local Young give the dyadic sizes \(r^{-1}T^{1-\alpha+C\xi}\) for the field and \(r^{-1}T^{-\alpha+C\xi}\) after one or two ordinary time derivatives. The full product in \(Q_VE_\eta\) is bounded there by \(r^{-2}T^{1-c-\alpha+C\xi}\); with \(R^{1+\eta_*}\) this has time exponent \(\alpha+c-\eta_*-C\xi\). On fixed positive ratio belts the same exponent follows using \(R^2\partial_t^2 E_\eta=O(T^{1-\alpha+C\xi})\), including the worst prompt term \(R^2r^{-1}T^{-\alpha+C\xi}\) and the differentiated boost-cutoff field.
+
+In the deep sector retain the exact three parts \(P_\eta=\sum_i P_i(\ell_0*\eta_i)\), \(B_\eta=\sum_i B_i*\eta_i\), \(I_\eta=\sum_i I_i*\eta_i\). Their dyadic bounds, with the fixed spatial testing words, are
+\[
+\begin{array}{c|cc}
+ &\text{undifferentiated}&\text{one or two ordinary time derivatives}\\ \hline
+ \ell_0*\eta_i&T^{-e+C\xi}&T^{-\alpha+C\xi}\\
+ B_\eta&RT^{-\alpha+C\xi}&R^{1-j}T^{-\alpha+C\xi},\quad j=1,2\\
+ I_\eta&R^{C\xi}T^{-\alpha+C\xi}&R^{-1+C\xi}T^{-\alpha+C\xi}.
+\end{array}
+\]
+For \(B_i\) its entire compact ratio belt lies on recent lags after enlarging the deep cutoff. For \(I_i\) the recorded short-lag \(L^1\) estimates and \(O(R^\xi u^{-1-j+\xi})\) at large lag prove the table by Young and the old-half estimates. For the step the ordinary derivatives act on \(\ell_0'\) and \(\ell_0''\); the second derivative is \emph{not} assigned another \(T^{-1}\) at this grade. Thus the full terms with \(B_\eta+I_\eta\) have worst size \(R^{-1+C\xi}T^{-\alpha-c+C\xi}\) before the weak spatial multiplier. This includes terms with differentiated base coefficients.
+
+Only two static Hessians paired with \(P_\eta\) require
+cancellation. With \(F_{\mathrm{stat}}=\mathcal F_{b,\rm stat}\),
+the whole-slice part of Lemma~\ref{lem:actual-static-hessians}
+gives, for \(u=p_j,\ v=p_k\) or \(\Phi_\lambda\),
+\begin{equation}\label{alt:static-proj}
+ C D^2 F_{\mathrm{stat}}[u,v]=0 .
+\end{equation}
+Here we use symmetry for the exchanged \(p,\Phi\) pair.
+This is the same fixed-reference stationary weak row
+with its prescribed metric/scalar normalization and true
+extendible horizon, not a physical flux law.
+Its cutoff estimate gives the spatial powers
+\(L^{-3+\eta_*+C'\xi}\) and \(L^{-2+\eta_*+C'\xi}\)
+for the two pairs, multiplied by \(T^{-e-d+C'\xi}\) and
+\(T^{-e-\ell+C'\xi}\), respectively, from their actual
+amplitudes. For the whole projected test use the deep
+cutoff \(L\asymp T\); for \eqref{alt:window-lag} use
+\(L=\sqrt T\) fixed on the enlarged interval. Relative
+to exponent \(\alpha\), the latter gives gains
+\(d+1/2\) and \(\ell\) before strict losses. These are
+signed discarded-tail bounds, not vanishing cutoff rows.
+The remaining temporal Hessian terms with these profiles gain \(\min(d,\ell)\) before the small spatial allowances. To see the count, differentiated step amplitudes cost \(T^{-\alpha}\), and a spatial \(R^{-1}\) from a two-derivative term can be lost for each ordinary time derivative; the worst deep term has spatial multiplier at most \(R^{\eta_*+C\xi}\) after the weak weighting. A derivative on the base amplitude instead gains \(T^{-1}\). For \(v_s\) the worst static term is \(R^{-3+\nu_0+C\xi}T^{-e-A_w+C\xi}\), giving \(A_w-1\); the other two remainder terms in \eqref{alt:deep} give \(d,d_1\). The Taylor terms containing two or more base factors are bounded by \(R^{-2+C\xi}T^{-2c-e+C\xi}\); in particular \(R^2P_i\partial_t^2(\ell_0*\eta_i)=O(RT^{-\alpha+C\xi})\leq O(T^{-e+C\xi})\). These estimates account for actual principal, first- and zero-order terms by the indicated derivative grading. Taking the small allowances inside the strict gaps gives any sufficiently small positive gain below \(A_w-1,2c-1,c,d,d_1,\ell\), and for the window also below the two tail gains. Only the two static products used a whole-slice identity; all other products were bounded locally before projection. Time averaging at width \(L\) preserves the dyadic bounds and \(k\) Euler words. This proves \eqref{alt:row-lag}--\eqref{alt:window-lag}.
+\end{proof}
+
+\subsection{A square-root Green window}
+For a true causal \(w=S_V f\), set \(y={\mathcal{O}}w\). In each enlarged late dyadic time interval \(t\sim T\) fix \(L=\sqrt T\) and the cutoffs \(\chi_L,k_L\) of Lemma~\ref{alt:lag-mixed}. The radius is held fixed throughout the differentiation on that interval. Take \(T\) large enough that \(\chi_L=1\) on the complete compact actuator and receiver support and a neighborhood of the physical horizon. The exact cutoff stationary Green identity, averaged in time, is
+\begin{align}
+ C_0 k_L*\phi_1*y
+ &=C k_L*(\chi_L f)-C k_L*(\chi_L Q_V w)
+      +C k_L*([P_0,\chi_L]w) \notag\\
+ &\quad-\partial_t C k_L*\big(\chi_L(P_1w+P_2\partial_t w)\big).
+ \label{alt:window-green}
+\end{align}
+Indeed \(CP_0(\chi_L w)=0\) gives \(C\chi_LP_0w=-C[P_0,\chi_L]w\). Because \(\chi_L\) is fixed on this interval, there is no time derivative on it, and no commutator with \(P_1\) when one keeps the displayed order. The pairings are made after this smoothing if needed on the native space. Compact pieces may be retained by density or direct regular finite-time testing. No condition is set on the surface \(R=L\) or on the incoming data.
+
+Here is the ordinary-order estimate that justifies the test. On an inner far cell \(R\sim \varrho\leq4L\) use scaled covectors \((\tau,\zeta_{\mathrm{sp}})\) for the derivatives \(\varrho\partial_t,Z\). On \(|\zeta_{\mathrm{sp}}|>C(1+|\tau|)\) the scalar principal is uniformly elliptic: its far spatial quadratic form is positive and the mixed/time terms are \(O(|\tau||\zeta_{\mathrm{sp}}|+\tau^2)\). The small \(V\) does not change this separation. Raise the chosen order there, on a slightly wider elliptic cone still separated from characteristic propagation, to pay \(m+4\) spatial derivatives. This prescription is compatible with the lower pure-time plateau used above and does not move any characteristic, radial or trapping order. One must realize these simultaneous orders in Theorem~\ref{thm:moving-controlled}. Elsewhere the order has some finite lower bound \(-S\). Since \(\langle\zeta_{\mathrm{sp}}\rangle\lesssim\langle\tau\rangle\) on the complementary cone, localized native regularity then implies \(H^{-M}_{t/\varrho}H_{\mathrm{sp}}^{m+2}\), for an integer \(M>m+S+8\), with uniform cell bounds. This follows by the order-zero estimate after dividing the anisotropic weight by the native symbol on each of the two cones; cutoff errors and variable-order logarithms use the unused margin. Compact regions use regular ordinary norms. The construction can be summed on enlarged cells with uniform overlap, or one can use the rapidly decaying \(t/\varrho\) Bessel kernel outside the unit diagonal to localize the negative time norm.
+
+An averaging derivative obeys
+\[
+ \sup_{\sigma\in\R}|\sigma|^j
+       |\widehat k(L\sigma)|\langle\varrho\sigma\rangle^M
+       \leq C_{j,M}L^{-j}\qquad(\varrho\leq4L).
+\]
+A smooth coefficient is a bounded multiplier on the indicated negative time norm at the fixed orders: commute the spatial derivatives and use the dual positive integer Sobolev product bound in \(t/\varrho\). A high coefficient uses the fixed high reserve and a low field factor. Before estimating a normalized time derivative of \(w\), integrate it onto the time kernel or the known coefficient, at costs \(\varrho/L\) or \(\varrho/T\), respectively. There is no extra Euler derivative of \(w\) in doing so. The formula for \(Y\) on a convolution used above changes \(k_L\) only to smooth kernels on the same scale and transfers the remaining Euler words to the input, preserving the \(L^{-j}\) derivative factor. Temporal cutoffs on the enlarged interval cost \(T^{-1}\) per derivative. Both input and output \(L^2(\dd t/t)\) are compared to \(L^2(\dd t)\) using the same \(T^{-1/2}\).
+
+Denote by \(W_{T,k}\) the weighted native field norm on the enlarged inner cells and time interval, with the \(k\) indicated Euler words and their fixed spatial testing reserves. Its square sum is bounded by the corresponding raw norm. With \(R^{\beta_1}T^{1/2}\) as its field multiplier the last three terms of \eqref{alt:window-green} satisfy the following \(H_Y^k(t\sim T)\) bounds; the \(P_1,P_2\) entries are listed separately:
+\begin{align*}
+ [P_0,\chi_L]w:\quad&
+ T^{-1/2}L^{-1+\eta_*-\beta_1}W_{T,k},\\
+ \partial_t(P_1w):\quad&
+ T^{-1/2}L^{-1}W_{T,k},\\
+ \partial_t(P_2\partial_t w):\quad&
+ T^{-1/2}L^{-2}(1+L^{1+\eta_*-\beta_1})W_{T,k},\\
+ \chi_L Q_Vw:\quad&
+ T^{-1/2-c}(\epsilon_{\mathrm{lo}}W_{T,k}+\|V\|_{k+D}W_{T,k_{\mathrm{lo}}}).
+\end{align*}
+All these entries refer to the corresponding projected, averaged terms of \eqref{alt:window-green}. The first estimate uses the shell commutator \(L^{-2}{\mathrm{Diff}}_{Z}^{1}\) and the ratio \(L^{1+\eta_*-\beta_1}\) of spatial weights. For the second \(P_1\) contributes \(R^{-1}\) and \(\eta_*<\beta_1\). The third uses only boundedness of \(P_2\) and puts two derivatives on the kernel. In the last estimate \(R^{-2}T^{-c}\) is the coefficient size, and the remaining radial ratio \(R^{-1+\eta_*-\beta_1}\) is bounded. The radial summation uses \(\dd R/R\), not a factor equal to the square root of the Euclidean extent. These are not claims of high positive unaveraged ordinary regularity for \(Q_Vw\).
+
+The actual compact output has
+\begin{equation}\label{alt:discrepancy}
+ \|y-k_L*\phi_1*y\|_{H_Y^k(t\sim T)}
+ \lesssim (L/T)\|y\|_{H_Y^{k+1}(t\sim T\ {\mathrm{enlarged}})}.
+\end{equation}
+This follows by integrating \(y(t)-y(t-u)\) over the support of the combined unit-mass bump, which has positive lag \(O(L+1)\), and using \(\partial_t=Y/t\) on the sampled interval. Commuting \(Y\) gives \(t/(t-u)=1+O(L/T)\), so all resulting lower terms are bounded in the same manner. The compact norm on the right has actual weight \(T^{1/2}\) from \(\phi_2*\Psi T w\), including its transfer of any compact ordinary derivative to the fixed smooth kernel. Thus putting \(L=\sqrt T\) balances \(L^{-1}\) with \(L/T\). Define the localized source norm
+\begin{equation}\label{alt:window-norm}
+ {\mathcal{W}}_{a,k}(f)^2=
+ \sum_{T\ {\mathrm{late}}}T^{2a}
+       \|C k_L*(\chi_L f)\|_{H_Y^k(t\sim T)}^2 .
+\end{equation}
+The early finite overlap is controlled in the ordinary supported norms. Invert the matrix \(C_0\) in \eqref{alt:window-green}, not its time filter. For every \(a<1\) this gives
+\begin{equation}\label{alt:green-bound}
+ \|{\mathcal{O}}S_Vf\|_{a,k}\lesssim_k
+ \|w\|_{X_{s,k+1}}+
+       \|V\|_{k+D}\|w\|_{X_{s,k_{\mathrm{lo}}+1}}+
+       {\mathcal{W}}_{a,k}(f)
+\end{equation}
+with the bounded-start terms understood. It is the true localized source on the right; a bound on \(Cf\) alone need not bound \({\mathcal{W}}_{a,k}(f)\).
+
+\begin{proposition}[Unrestricted subunit joint inverse]\label{alt:subunit}
+Fix \(1+h-c<\alpha<1\). Suppose \(f\) has the required supported \(Y_{s,k+1}\) and \({\mathcal{W}}_{\alpha,k}\) norms (or is treated by the measured tagged comparison below). The fixed-reference joint problem
+\begin{equation}\label{alt:joint}
+  w=S_V(f-Q_VE_\eta),\qquad
+  \eta={\mathcal{O}}w,\qquad
+  U=w+E_\eta,\quad \Theta=G_\eta
+\end{equation}
+has a unique causal solution on \(Z_{\alpha,k}\) with the tame bounds of \eqref{alt:green-bound} and the controlled inverse. It satisfies \(L_VU+{\mathcal{J}}\Theta=f\) with the true supported correction traces. Neither a mean nor a first absolute moment is imposed on \(\eta\).
+\end{proposition}
+\begin{proof}
+Put \(K={\mathcal O}S_V Q_V(E^g*\,\cdot)\), the return
+with the positive delay \(d_{\rm lag}\) established above
+for this impulse and these compact receivers. Choose one
+\(\alpha<a<\min(1,\alpha+b_*)\) and let \(\delta=a-\alpha>0\).
+Equations \eqref{alt:raw-lag}, \eqref{alt:window-lag} and
+\eqref{alt:green-bound} give \(K:Z_{\alpha,k}\to Z_{a,k}\)
+at the same history index; the extra observation word
+is earned by \eqref{alt:raw-lag}. The bound has its top
+history times fixed low coefficients and one high coefficient
+times fixed low history. For \(k\) above the fixed low stack
+\(\ell\), use the norm
+\[
+ \|u\|_{w,*}=\|u\|_{w,k}+(1+N_{k+D})\|u\|_{w,\ell}.
+\]
+The tame and low bounds then give
+\(\|Ku\|_{a,*}\le M_k\|u\|_{\alpha,*}\) with \(M_k\)
+independent of the high coefficient norm; the low stack
+uses its own estimate. For \(u\) born after \(S_0+n d_{\rm lag}\), the \emph{output}
+\(Ku\) is supported after \(S_0+(n+1)d_{\rm lag}\). The positive
+onset weight there is \(\gtrsim1+n\), and Euler words preserve
+support. Hence
+\[
+ \|Ku\|_{\alpha,*}\le C(1+n)^{-\delta}\|Ku\|_{a,*}
+       \le CM_k(1+n)^{-\delta}\|u\|_{\alpha,*}.
+\]
+Use the whole-norm series implication of
+Section~\ref{analytic-full-moving} with \(\Delta=d_{\rm lag}\):
+\(\|K^n h\|_{\alpha,*}\le(CM_k)^n(n!)^{-\delta}\|h\|_{\alpha,*}\).
+No better initial weight of \(h\) is used; the improved output
+here came from the actual window and extra word, not from strong
+coefficient weights.
+The series gives the two-sided supported inverse
+and solves \((I+K)\eta=h\).
+Here \(h={\mathcal O}S_V f\) for the direct source.
+In the tagged case below it is
+\({\mathcal O}w_{\rm tag}+{\mathcal O}S_V(f_{\rm ord}-Q_Vw_{\rm tag})\),
+with the true measured and window bounds there; the whole
+tag is not loaded into a bare unverified source graph.
+The finite causal prefixes use \(d_{\rm lag}\), not a
+delay of the noncompact stationary row. The low bound of \(h\) uses
+only the fixed low data and coefficients; removing
+the starred norm thus gives at most one high coefficient
+times low data. The small fixed low ball is still needed
+for \(S_V\); no iteration loses derivatives or repeatedly
+raises the input weight. Restore \(w=S_V(f-Q_VE_\eta)\)
+in the direct realization, or its measured tagged
+decomposition below. With \(U=w+E_\eta\) and
+\(\Theta=G_\eta\), equation \eqref{alt:restore} gives
+the joint equation and both actual supported correction
+traces. The windows enter the estimates, not the evolution.
+\end{proof}
+
+\subsection{Crossing the integrability line on the computed solution}
+\begin{proposition}[The eight pre-fit masses]\label{alt:prefit}
+Use the single-tier structured bounds \eqref{alt:deep}, in particular \(c>1/2\) on the actual low and high coefficients. Take \(1+h-c<\alpha<1\) sufficiently close to one that \(\alpha+\kappa>1\) in \eqref{alt:row-lag}, and use Proposition~\ref{alt:subunit} with the fixed extra post-solve grades specified below. In addition to its true raw and window bounds assume that the entire external source satisfies
+\begin{equation}\label{alt:external}
+           t^{1+\epsilon_f}Cf\in H_Y^k(\dd t/t),\qquad
+                       \epsilon_f>0 .
+\end{equation}
+Then the same causal solution has \(\eta\in Z_{1+\delta',k}\) for any
+\[
+ 0<\delta'<
+      \min\{1/2,\epsilon_f,\alpha+\kappa-1,c-1/2,\alpha\}.
+\]
+In particular all eight ordinary masses \(\int\eta\,\dd t\) and every strictly smaller absolute fractional moment of order \(0\leq b'<\delta'\) exist. There is one fixed additive post-solve reserve, not a positive temporal shift of the moving mixed inverse, and no hypothesis on the unknown mean.
+\end{proposition}
+
+\begin{proof}
+The cutoff window of Proposition~\ref{alt:subunit} gives a same-history-grade inverse at \(\alpha<1\). At this point the actual solution is already available on the requested finite stack, so it is possible to spend an additional fixed number of grades for the full spatial observation \emph{without feeding the cost back into that solve}. Let \(-S\) be a fixed integer strictly below the native ordinary order. In the ordinary and \(b\) coordinate cells, each scaled ordinary derivative is a bounded linear combination of the \(b\) derivatives, with the necessary fixed derivatives of the coefficients. For example in the inner cells \(R\partial_t=(R/t)Y\), and in the outgoing cells the ordinary angular fields \(\sqrt J\,\Omega\) have bounded coefficients. The common weighted density and regular horizon extension are retained in this comparison. Thus \(H_b^S\) controls the positive ordinary norm of order \(S\), and duality gives the embedding of the negative ordinary norm of order \(-S\) into \(H_b^{-S}\), using localized spaces on the same extended charts. Localize and apply it to the already controlled \(b\) derivatives of the weighted field, then use the integer \(b\)-Sobolev characterization on the scaled charts. After \(S+m+3\) additional \(b\) grades, and the fixed cutoff and coefficient reserves, the result at grade \(k\) is the pure norm
+\[
+ \begin{cases}
+       R^{\beta_1}t^{1/2}w\in H_b^{k+m+3},& R\lesssim t,\\
+       r^pt^{h-p}w\in H_b^{k+m+3},& r\gtrsim t .
+ \end{cases}
+\]
+Here \(m\) is the fixed ordinary spatial testing order of \(C\). The logarithmic derivatives of the weights are uniformly bounded. The ordinary order can remain negative at far outgoing temporal covectors, and no increased ordinary source order at trapping is assumed in this conversion. This estimate is not applied to an arbitrary native input lacking the extra grades.
+
+Use the full stationary Green reading of
+Section~\ref{sec:actual-trial-good-slot} on these post-solve
+pure norms, with \((a,b)=(1/2,\beta_1)\),
+\((p_o,h_o)=(p_1,1/2+\beta_1)\), \(a_y=\alpha\),
+and \(F=f-Q_Vw-Q_VE_\eta\). Since \(\eta_*<\beta_1\)
+the exact two-region minimum is \(\lambda=1/2\).
+With \(\mathfrak V(w)=C(P_1w+P_2\partial_tw)\), the
+measured equation there gives
+\begin{equation}\label{alt:prefit-green-full}
+ C_0(\phi_1*\eta)=Cf-CQ_VE_\eta-CQ_Vw-\partial_t\mathfrak V(w).
+\end{equation}
+In particular \(\mathfrak V(w)\in Z_{1/2,k+1}\) and
+\(\partial_t\mathfrak V(w)\in Z_{3/2,k}\) at the paid
+grades. This is not a same-index unwindowed argument
+for Proposition~\ref{alt:subunit}: the square-root
+window solve was completed first, and one used \(Y/t\)
+on the true pure norms, not an additional ordinary
+\(R\partial_t\) at the native index.
+
+For \(CQ_Vw\) use the full inner \(R^2Q_V\) and outer \(rtQ_V\) coefficient bounds and the same available \(b\) derivatives. In the inner part the weak multiplier is \(R^{-1+\eta_*-\beta_1}t^{-1/2-c}\). In the outer part it is \(R^{\eta_*-p}t^{p-h-1-c}\), bounded by \(t^{-1-h-c+\eta_*}\). Both are genuinely above time order one, since \(c>1/2\) and \(h>\eta_*\). All coefficient and component products are made with one high factor and the other paid low factors. Neither static cancellation nor extra decay of the moving field beyond its original graph is used for \(CQ_Vw\). For \(CQ_VE_\eta\) apply \eqref{alt:row-lag} with the \emph{uncentered} known subunit history. This is the full signed estimate with the two actual static cancellations and their true large-radius tails. It is not a replacement of the full projection by a cutoff reading.
+
+The external readout \eqref{alt:external} is independent of
+the two interaction estimates. The full Green implication
+therefore gives \(\eta\in Z_{1+\delta',k}\) on every strict
+line of the proposition: the margins are the \(1/2\) of
+the divergence, the supplied \(\epsilon_f\),
+\(\alpha+\kappa-1\) for the restore interaction,
+\(c-1/2\) for the moving interaction and
+\(\alpha\) for the measured lag discrepancy. It gives also
+the asserted strictly smaller fractional moments. This
+uses neither a first absolute moment nor a temporal
+shift of the moving inverse.
+\end{proof}
+
+Here are the relevant full-source checks. For an elementary source, by definition \(R^{H+2}(t/R)^A f\) has the deep source norm, and the outer split contains \(r^{-2}e_{11}d(t,\omega)\) with \(t^Hd\) bounded in its measured norm, plus a joint remainder weighted by \(r^{2+b_e}t^{H-b_e}\). In the deep sector the weak-to-elementary ratio is \(R^{A-H-1+\eta_*}t^{-A}\), with strict radial gap. In the outer sector \(R^{1+\eta_*}r^{-2}\) gives \(t^{-1+\eta_*}\) upon radial integration for \(r\gtrsim t\); the joint term has the same gain after its true \(J^{b_e}\) factor. Thus \eqref{alt:external} holds for a strict exponent below \(\min(A,1+H-\eta_*)\), and the window and raw comparisons hold since \(h<p<1<A,H\). Spatial testing uses the paid ordinary derivative reserves. A real smooth \(O(r^{-3}\log^N r)\) source supported in a fixed positive ratio annulus has projected weight strictly below \(2-\eta_*\), no late square-root window overlap, and passes the raw comparison since \(h<1\). A truly bounded-retarded source has no late time contribution but still must meet the actual raw and spatial source norms. Other genuine finite-source columns need their own full readouts; they are not inferred from the cutoff alone.
+
+For a separate genuine non-elementary tag, write \(S_0=S_V|_{V=0}\) and let \(w_{\mathrm{tag}}=S_0 f_{\mathrm{tag}}\) be its \emph{whole} given controlled stationary response in the same clock and normalization. Write \(f=f_{\mathrm{ord}}+f_{\mathrm{tag}}\) and solve for
+\[
+ v=S_V(f_{\mathrm{ord}}-Q_Vw_{\mathrm{tag}}-Q_VE_\eta),\qquad
+ \eta=\mathcal O v+\mathcal O w_{\mathrm{tag}},\qquad
+ w=v+w_{\mathrm{tag}}.
+\]
+This is the same differential. The stationary comparison for a tag in this presentation gives \(\mathcal O w_{\mathrm{tag}}\in Z_{1+d,k}\) and its complete field in the near-unit split, with actual weight \(c_w>\ell\) and its joint radial surplus. Apply the estimates to \(f_{\mathrm{ord}}-Q_Vw_{\mathrm{tag}}\), not to a tag forced into an unverified bare graph. Indeed in the deep sector \(R^2Q_V\) on that field has time weight \(c+c_w>1\), and the weak radial factor \(R^{-1+\eta_*}\) is integrable. In the outer sector \(rtQ_V\) carries the same coefficient bounds, and the leading \(r^{-1}t^{1-c_w}\) tag field gives a weak time weight \(1+c+c_w-\eta_*\); the joint term is no worse. These bounds at the true fixed reserves give both the localized and the full interaction tests before fitting. The extra measured \(\mathcal O w_{\mathrm{tag}}\) is retained in the scalar equation, including its actual mass. The signed formula for the total \(w\) uses the full external readout when asserted; alternatively apply it to \(v\) and add the known stationary tag reading. This comparison requires the stated stationary estimates of each such tag.
+
+The complete supported correction has both endpoint terms
+of \(\mathfrak V\) zero by the full Green reading. It gives
+the integrated equation below. For a tag, use the verified
+pure norms where they hold for the sum, or apply the
+reading to the verified ordinary part and add the separate
+stationary identity, including \(C_0\int\mathcal O w_{\rm tag}\).
+The two projected interactions are those of the full
+field. For an unsplit solution the physical endpoint
+and actual finite-interval filter boundary must still
+be kept as above. Thus on the complete supported history
+\begin{equation}\label{alt:prefit-green}
+ C_0\int\eta\,\dd t
+      =\int C\{f-Q_V(w+E_\eta)\}\,\dd t .
+\end{equation}
+At this fixed lower index it gives the linear mass functional with leading \(C_0^{-1}C\int f\,\dd t\) and a small coefficient error from the two \(Q_V\) terms. On the diagnostic input \(E_{\rm act}C_0^{-1}\rho(t)\lambda\) with a genuine late compact unit-mass pulse, the leading matrix is \(C_0^{-1}\). This is a diagnostic complement, not a substitute for the real finite-parameter and charge sources. The next step imposes an actual calibration rather than a terminal constraint on the causal solve. No off-shell spatial observation has been identified with a conserved physical charge.

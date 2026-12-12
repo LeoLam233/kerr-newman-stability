@@ -1,0 +1,141 @@
+\subsection{Rotation of the slow physical inner modes}\label{sec:rotation-division}
+Let $W_b$ be a prescribed stationary profile of polynomial growth $r^d\log^Lr$ with $d\leq3$, after the normalized lower-order particular solution has been subtracted. Thus $f_b=P_b(0)W_b$ lies in the decaying static source space. The subtraction uses zero coefficients in the freely growing homogeneous slots, so it preserves the given leading inner model. Denote the three physically normalized angular obstruction rows by $J(b;W)\in\R^3$. They are smooth in the stationary parameter $b$ and linear in the prescribed model $W$: the flat stationary indicial family is fixed, its finite particular operations are smooth, and the true remainder is in the decaying space on which the selected static inverse is smooth. The normalization matrix identifying the static coefficients with the physical charges is smooth as well.
+
+\begin{lemma}[Smooth division of the angular obstruction]\label{lem:smooth-rotation}
+The mass and electric rows of $f_b$ vanish, and there is a smooth choice of $v(b;W)\in\R^3$, linear in $W$, for which $J(b;W)=\mathbf a\times v(b;W)$. This includes $\mathbf a=0$.
+\end{lemma}
+\begin{proof}
+Use the exact-symmetry rows of \S\ref{analytic-threshold} on
+the spatial source line $-3$. The field $W_b$ belongs to
+the graph of weight $-5$ and $B_0W_b$ to the direct
+subsidiary graph at $-4$. Time translation, constant electric
+gauge and rotation about $\mathbf a$ with its natural
+compensator are exact symmetries. Thus the mass and electric
+rows vanish and $\mathbf a\cdot J(\mathbf a;W)=0$.
+
+Fix $M,Q,W$ in their common local trivializations. In a ball centered at zero spin, write $a=\mathbf a$. Differentiating $y_jJ_j(y)=0$ at $y=ta$ gives $t a_j\partial_iJ_j(ta)=-J_i(ta)$. Integrating the derivative of $tJ_i(ta)$ yields
+\[
+ J_i(a)=a_j\int_0^1t\big(\partial_jJ_i-\partial_iJ_j\big)(ta)\,\dd t .
+\]
+The skew matrix under this formula supplies a smooth axial vector $v$ with $J=a\times v$. The formula is linear in $W$ and costs just one additional parameter derivative. Near a nonzero fixed spin the local expression $v=-a\times J/|a|^2$ gives the same conclusion. The construction never divides by a spin approaching zero.
+\end{proof}
+
+The normalized row is $\delta J=M\,\delta\mathbf a+\mathbf a\,\delta M$. It follows that the slow spin coefficient is the infinitesimal rotation $\delta\mathbf a=M^{-1}\mathbf a\times v$. With the pullback convention $K(R_\omega,A(R_\omega))=-D_{\mathbf a}X_b(\omega\times\mathbf a)$, take $\omega=v/M$. The time-dependent gauge action trades its primitive for one derivative. For an electromagnetic degree-one profile at transition exponent $\lambda>1$ this leaves compact order $\lambda+1$; for a gravitational tidal term of degree two at $\lambda=1$ it leaves compact order three. The force channel simultaneously uses the full linked translation and boost partners.
+
+\begin{proposition}[Stationary fields with prescribed uniform Maxwell ends]\label{prop:stationary-applied-ends}
+On each strictly subextremal member every prescribed constant
+electric and magnetic end field $(E,B)\in\R^3\oplus\R^3$ occurs in
+a stationary horizon-regular electrovac perturbation with a global
+potential. In an asymptotically Cartesian rest frame its linear
+metric end can be chosen with scalar coefficient $G=-2QE/M$ and
+rotation $\Omega=-QB/M$, modulo stationary gauges. For
+$1-N\le\lambda\le1$, among the eight spatial Green rows precisely
+the true stationary symmetry rows extend continuously to $Y(\lambda)$.
+Their dimension is three at a rotating member and five at a spherical
+one.
+\end{proposition}
+\begin{proof}
+Put $\mathbf J=M\mathbf a$, $\boldsymbol\mu=Q\mathbf a$,
+$A_T=-Q/r+O(r^{-2})$, $F_{iT}=E_i$ and $F_{ij}=\epsilon_{ijk}B_k$
+for the applied fields. With $f=G\cdot x$ take a spatial cutoff
+of the following variation on the exterior end:
+\begin{gather*}
+ h_{TT}=f,\qquad h_{ij}=f\delta_{ij},\qquad h_{Ti}=(\Omega\times x)_i,\\
+ a_T=E\cdot x,\qquad a_i=(B\times x)_i/2 .
+\end{gather*}
+Its principal flat physical equations vanish, so its curved physical
+defect is $O(r^{-2})$. Evaluate its stationary variational Green
+pairing against $q_z$ of \S\ref{analytic-threshold}. Since
+$\mathcal E_0q_z=0$ and $q_z$ vanishes near the exit, only the
+outer flux remains, also for this off-shell test. The true time and
+electric tests have zero end field. Translation by $c$ varies the
+metric and electric monopoles by
+$f_c=-2M(c\cdot n)/r^2$ and $e_c=Q(c\cdot n)/r^2$. With the same
+orientation the scalar metric and electric radial Wronskians are
+\[
+ \int_{\mathbb S^2} r^2
+ \left[\frac{f\,\partial_r f_c-f_c\,\partial_r f}{16\pi}
+       +\frac{e_c\,\partial_r a_T-a_T\,\partial_r e_c}{4\pi}\right]\dd n
+       =\tfrac M2G\cdot c+Q E\cdot c .
+\]
+The quadratic densities are
+$-|\nabla f|^2/(32\pi)$ and $|\nabla a_T|^2/(8\pi)$.
+A rotation varies the shift and magnetic potential by
+$-2(\delta\mathbf J\times n)/r^2$ and
+$(\delta\boldsymbol\mu\times n)/r^2$, respectively, with
+$\delta\boldsymbol\mu=(Q/M)\delta\mathbf J$.
+The radial shift momenta of $\Omega\times x$ and of the varied shift
+are zero and $3\delta\mathbf J\times n/(8\pi r^3)$, respectively.
+The radial Maxwell momenta are $-B\times n/(4\pi)$ and
+$\delta\boldsymbol\mu\times n/(4\pi r^3)$. Since the integral of
+$(v\times n)\cdot(w\times n)$ is $8\pi v\cdot w/3$, the joint
+angular pairing is $-\Omega\cdot\delta\mathbf J-B\cdot
+\delta\boldsymbol\mu$. The two parity classes decouple.
+Terms with a background curvature of the potential or with a
+connection gain a radial power in these integrals. One can compute
+in the common stationary coordinates: a decaying generator change
+$Y=O(r^{-1})$ in a rotation contributes
+$O(r^2|Y|\,|\mathcal E_0(h,a)|)=o(1)$ by the stationary variational
+identity; the coordinate change of a translation is smaller.
+The stated choices of $G,\Omega$ kill all eight pairings.
+
+Write $e=e_E^\Upsilon$, $\gamma=\gamma_E^\Upsilon$. For all six applied
+fields the flat scalar gauge vanishes: $a_T$ is stationary and the
+spatial gradient of $B\times x$ is antisymmetric. The entire leading
+metric gauge is $2\gamma r^{-1}((1+e)(G\cdot x)\,dT+(\Omega\times x)\cdot dx)$.
+Use the true end-cut spatial gauge $K_0V$, where
+\[
+ V=-\frac{3(1+e)}{10e}\big((G\cdot x)x-r^2G/3\big)
+                 +\frac{\gamma}{2}r(\Omega\times x).
+\]
+The first bracket is harmonic with divergence $10G\cdot x/3$; the
+second factor $r(\Omega\times x)$ is solenoidal with Laplacian
+$4\Omega\times n$. Thus the rows $(2e\gamma r^{-1}\operatorname{div}V,-\Delta V)$
+cancel the leading gauge. The true Maxwell potential acquires
+$\iota_VF_b=O(1)$ up to the generator sign, with derivative
+$F_b\partial V+(\partial F_b)V=O(r^{-1})$; the physical curvature
+changes only at $O(r^{-1})$. Hence $B_0((h,a)+K_0V)=O(r^{-1})$
+and the full reduced defect is $O(r^{-2})$ up to finite logs.
+Remove that order using the stationary field pencil at degree zero
+and its finite logarithmic particular. The resulting $U_{\rm as}$
+has $f=P_0U_{\rm as}=O(r^{-3}\log^{J'}r)$ in the positive static
+target. Its gauge is on the direct $1/2$ graph, so $v_f=B_0U_{\rm as}$.
+The $K_0V$ contribution to $\mathcal E_0U_{\rm as}$ is zero, and
+the degree-zero correction has zero outer pairing by the shell
+estimate of \S\ref{analytic-threshold}. Hence $\ell f=0$.
+The actual positive spatial inverse supplies a decaying correction
+with source $-f$. The resulting homogeneous reduced field has zero
+gauge by the direct $1/2$ subsidiary inverse. This constructs the
+physical perturbation through the horizon for all six strengths.
+Any desired zero time, electric and exact rotational surface charges
+are obtained by subtracting stationary parameter fields, using
+$\delta\mathbf J=\mathbf a\,\delta M+M\,\delta\mathbf a$.
+On a round reduction use the same spacelike extension to the given exit.
+
+For sharpness let $W$ be the \emph{bare} end-cut trial above with
+$E=B=0$, arbitrary $G,\Omega$. The common corrected trial separately
+satisfies $B_0(W+K_0V)=O(r^{-1}\log^Jr)$ and the preceding direct
+graph identity identifies its subsidiary when needed. For the endpoint
+use the physical Hessian instead. With the section's row normalization set
+\[
+ f=S^{-1}\mathcal E_0 W,\qquad f_L=S^{-1}\mathcal E_0(\chi_L W),
+ \qquad g_L=f_L-\chi_L f.
+\]
+Here $W=O_{\rm con}(r)$, $f=O_{\rm con}(r^{-2})$, and $\chi_L$ is one for
+$\log(r/R_0)\le L$, zero beyond $2L$, with $j$-th Euler derivative
+$O(L^{-j})$. The Noether identity $K_0^*\mathcal E_0=0$ gives
+$v_f=v_{f_L}=0$ in the direct subsidiary graph. Hence the earlier
+physical pairing gives $\ell_z(f)=MG\cdot c/2-\Omega\cdot\delta\mathbf J$
+(raw rotation; the physical rotation reverses its summand).
+Compact integration by parts gives $\ell_z(f_L)=0$.
+Since $\chi_L f\to f$ in $Y(7/4)$,
+$\ell_z(g_L)\to-\ell_z(f)$; no assertion that $\chi_L f$ is projected
+was used. On the full log shell the true second-order commutator
+gives $g_L=O_{\rm con}(r^{-1}/L)$, so $\|g_L\|_{Y(1)}=O(L^{-1/2})$
+and likewise at every smaller stated weight. These are compact smooth
+sources in the original positive target. Choose $G=c,\Omega=0$ for a
+nonzero translation, and $G=0,\Omega=\delta\mathbf J$ for a nonexact
+rotation; the nonzero limiting reading rules out continuous extension.
+The exact-symmetry rows already extend by \S\ref{analytic-threshold};
+their dimensions are respectively three and five.
+\end{proof}

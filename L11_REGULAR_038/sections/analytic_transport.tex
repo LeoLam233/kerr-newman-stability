@@ -1,0 +1,166 @@
+\subsection{Variational transport on the physical polarizations}
+\label{analytic-transport}
+
+Trapping locates the high-frequency rays but does not by itself
+describe transport in the gravitational and electromagnetic fibers.
+Here we follow the physical polarizations and their coupling along a
+stationary null ray. The gauge and constraint estimates are supplied
+separately.
+
+At a physical stationary solution let
+\[
+ \begin{aligned}
+ E(h,b)&=\bigl(2D(\operatorname{Ric}-2T)(h,b),\,
+                    D(\delta F)(h,b)\bigr),\\
+ K(V,\varphi)&=-\bigl(\mathcal L_Vg,\,\iota_VF+d\varphi\bigr).
+ \end{aligned}
+\]
+Here $b$ is a perturbation of a relative potential. The trace reversal
+$G h=h-\tfrac12g\,\operatorname{tr}_g h$ and
+$S=\operatorname{diag}(G,8I)$ use the Lorentzian tensor pairings
+and the metric volume. For compactly supported variations of
+$\int(R-F_{\mu\nu}F^{\mu\nu})\,d\mathrm{vol}_g$, the first
+variation is the negative pairing of
+$(G(\operatorname{Ric}-2T),4\delta F)$ with $(h,b)$.
+Consequently $SE$ is formally self-adjoint: it is minus twice
+the Hessian at a solution. Variation of the multiplier and volume
+produces terms proportional to the vanishing equations. Gauge
+invariance gives $EK=0$ and hence $K^* SE=0$ as well.
+
+For the wave-normalized linearization of the actual nonlinear
+gauge write $B^{\rm raw}=(D\eta,D\chi)$ at the background and
+$D^{\rm raw}=\operatorname{diag}(-2D_E,D_M)$, using the signs of
+the reduced equations in the first section. In the following
+intertwinings use
+\[
+ \mathcal S=\operatorname{diag}(I_4,-1),\qquad
+ B=\mathcal S B^{\rm raw},\quad D=D^{\rm raw}\mathcal S,\qquad
+ P=E+DB=E+D^{\rm raw}B^{\rm raw}.
+\]
+The metric and Maxwell principal gauge rows are then $-\delta G$
+and $-\delta$, and the principal insertion rows are $-2\delta^*$
+and $-\dd$. Thus for the signed generator above
+\[
+ D=K+\mathrm{Diff}^0,\qquad B=J+\mathrm{Diff}^0,\qquad
+ J=L K^*S,\qquad L=\operatorname{diag}(\tfrac12 I,\tfrac18).
+\]
+In particular the scalar blocks of $BK$ and $JD$ are respectively
+$\mathcal B_b\dd$ and $\delta(\dd+2\gamma_M c_M)$, with
+$\mathcal B_b=-g_b^{\mu\nu}\bar\nabla_\mu$ contracted against the
+potential. These are exactly the coordinate and damped equations
+used below. The original physical gauge condition is $B^{\rm raw}=0$;
+its signed version has the same solutions. In a response to a
+nonzero gauge source its scalar coordinate changes sign on both
+the prescribed row and its insertion. The normalized field source,
+constraint propagation for the original $(\eta,\chi)$, and the
+causal operator $P$ are therefore the original ones. The wave
+operator $P_H=E+KJ$ is formally
+self-adjoint for the indefinite form $S$ and has the same
+scalar principal symbol as $P$. In particular its subprincipal
+transport on half-densities preserves $S$. In a local frame this
+follows by comparing the order-one symbols of $S P_H$ and
+$P_H^*S$; the derivative of $S$ in the Hamilton direction is
+precisely the term required to differentiate the fiber pairing.
+
+For a nonzero real null covector $\xi$ put
+$\mathcal G=\operatorname{ran}K_1(\xi)$ and
+$\mathcal C=\ker B_1(\xi)$, with subscripts denoting principal
+symbols. They have ranks five and nine. The relation
+$B_1=L K_1^*S$ identifies $\mathcal C=\mathcal G^{\perp_S}$,
+and nullity gives $\mathcal G\subset\mathcal C$. The identities
+\[
+ P K=D(BK),\qquad JP=(JD)B
+\]
+follow from $EK=JE=0$. Their next symbols on the characteristic set
+give invariance of $\mathcal G$ and $\mathcal C$ and identify the
+transport on $\mathcal G$ and on the quotient by $\mathcal C$ with
+those of $BK$ and $JD$. Indeed, replacing $D$ by $K$ in the first
+intertwining, or $B$ by $J$ in the second, changes the relevant
+symbol by a multiple of the vanishing scalar quadratic symbol.
+The same argument applies to $P_H$. Finally
+\[
+ P-P_H=(D-K)B+K(B-J).
+\]
+The order-one symbol of the first term vanishes on $\mathcal C$
+and that of the second takes values in $\mathcal G$. The actual
+transport and the variational transport thus agree on
+$\mathcal C/\mathcal G$.
+
+To evaluate its induced form choose a null frame $(l,n,e_1,e_2)$
+with $l=\xi^\sharp$ and $g(l,n)=-1$. On $\mathcal C$ the equations
+$h(l,\cdot)=\tfrac12\xi\,\operatorname{tr}_g h$ and $b(l)=0$
+give $h_{ll}=h_{lA}=0$ and $\sum_A h_{AA}=0$. The gauge image
+removes $h_{nn},h_{nA},h_{ln}$ and $b_n$. The descended $S$-form
+is therefore
+\[
+      |h^{\mathrm{TF}}_{AB}|^2+8|b_A|^2 .
+\]
+It is positive definite and is preserved for every value of the
+background Maxwell field. All these identifications are intrinsic
+to the null screen $l^\perp/\mathbb R l$.
+
+On the compact energy-normalized trapped set, the coordinate
+scalar-wave gauge blocks have unitary transport, with a triangular
+metric-to-scalar gauge coupling. On the constraint quotient the
+positive symmetrizer for the timelike one-form damping and the
+scalar damping metric give a favorable sign of size proportional
+to the damping strength. The smooth connection and derivative of
+the symmetrizers are bounded on this set independently of the
+damping strengths. Fixing them sufficiently large gives the
+one-sided dissipative estimate, including the scalar-to-vector
+triangular constraint coupling. To assemble these estimates, split
+the resulting finite filtration smoothly. Its off-diagonal maps,
+including derivatives of the splitting, are bounded. Rescale the
+metrics on successive blocks by constant successive powers of a
+small number in the triangular order. This makes all off-diagonal
+operator norms arbitrarily small without changing the diagonal
+estimates. Thus the normalized imaginary subprincipal symbol has
+arbitrarily small upper bound on the future trapped set, with the
+corresponding reversed-sign estimate on the past trapped set.
+
+Normalize future energy to one. On the trapped set the compact clock
+has $d\tau=dt+f'(r)\,dr$ and $H_{g^{-1}}r=0$. Hence the time
+velocity computed in \S\ref{analytic-trapping} gives
+\[
+ b=g^{-1}(-d\tau+\xi,d\tau)
+   =1+\frac{2r(2Mr-q^2)}{(r-M)\Sigma}.
+\]
+Choose a smooth positive stationary multiplier $w$ equal to the
+reciprocal of this base function near the trapped projection and
+one off a compact exterior neighborhood. Use the auxiliary operator
+$\widetilde P=w^{1/2}Pw^{1/2}$ for the stationary estimate.
+Its principal symbol is $w g^{-1}$; its null tails and their
+bracket are unchanged, and their Hamiltonian rates on the
+characteristic set are multiplied by $w$. Write $n>0$ for the
+minimum of these new rates at trapping. In a half-density frame
+the two multiplier Poisson brackets in the subprincipal symbol
+cancel. Differentiating the phase-dependent fiber form along
+$H_{w g^{-1}}$ on the null set likewise multiplies its transport
+term by $w$. Thus $\mu=\sup_\Gamma\lambda_{\max}(\widetilde p_0)$
+for the Hermitian real-energy transport symbol can be made
+arbitrarily small from above with the preceding fiber norms.
+
+Now $wb=1$ throughout $\Gamma$, and at
+$\eta=\operatorname{Im}\sigma$ the symbol there is
+$\widetilde p_0-2\eta I$. The two strip endpoints of
+\cite[(9.79)--(9.82)]{HintzWaves} are
+$\gamma_-=\mu/2-n/4$ and $\gamma_+=\mu/2$.
+The ordinary exponents $0,-1$ at the lower and upper lines
+interpolate to $-(\eta-\gamma_-)/(\gamma_+-\gamma_-)$ between
+them, with a strict margin. In particular the semiclassical loss
+at the real line with margin $\epsilon'>0$ is at most
+$\max(0,(2\mu+4\epsilon')/n)$. Take $\gamma_-<0$ and use
+$\beta=0$ in both parts of that theorem. Its proof constructs the
+output cutoff elliptic at $\Gamma$ in (9.99). For the bundle
+version the cutoffs act by scalar symbols. Applying the scalar
+measure construction to polarizations gives a positive matrix
+measure $dM$; in the positive commutator its Hermitian term obeys
+$\operatorname{tr}(\widetilde p_\eta\,dM)
+ \le\lambda_{\max}(\widetilde p_\eta)\operatorname{tr}(dM)$.
+The scalar principal transport and tail commutators are unchanged.
+For the supported adjoint use the dual norm and the reversed real
+flow, interchanging the two tails. Real coefficients give the
+opposite-energy estimate by conjugation. Multiplying input and
+output by the smooth elliptic factors restores the estimate for
+$P$ at every finite differentiated order; these factors are one
+at the horizon and infinity.

@@ -1,0 +1,222 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\DeclareMathOperator{\divg}{div}
+\begin{document}
+\title[Linear stability of Kerr--Newman]{Linear stability of the subextremal Kerr--Newman exterior for finite-regularity Cauchy data}
+\begin{abstract}
+We prove future linear stability for the coupled Einstein--Maxwell
+equations on every fixed strictly subextremal Kerr--Newman exterior
+with zero background magnetic charge. The constrained
+metric, second fundamental form, electric field and magnetic field
+determine both Cauchy traces in one variational coordinate gauge;
+the electric datum requires one fewer Sobolev derivative than the
+magnetic datum. Modulo an infinitesimal diffeomorphism and a
+stationary parameter variation, the resulting field decays through
+the future horizon. We obtain weighted decay for the metric, its
+first derivatives and the Maxwell field; a null transport estimate
+improves the retarded rate at the stated finite regularities.
+The proof classifies outgoing physical modes and resolves the pole
+of the outgoing inverse at zero frequency using eight stationary
+dual states. Alongside the affine boost terms, the expansion retains
+a constant translation in the simple pole. For fast data all three boost velocities
+vanish, the gauge generator is bounded on the entire future, and the
+stationary spin variation in fixed axes equals the initial angular
+momentum variation divided by the background mass.
+\end{abstract}
+\maketitle
+\section{The finite-regularity electric Cauchy problem}
+\label{sec:rough-coordinate-cauchy}
+
+A change of mass, spin or charge gives a stationary solution of the
+linearized equations. An infinitesimal change of coordinates gives another
+solution, which need not be bounded in time. The decay assertion concerns what remains after
+these two effects have been removed. The estimates below distinguish
+late retarded time from the whole future of the initial slice.
+
+Let $\Sigma_0=\{t_C=0\}$ be a smooth spacelike slice crossing the
+future horizon and agreeing with the stationary $t=0$ slice for
+large $r$. The time $t_C$ labels its stationary translates;
+$t_*$ is the regular retarded time. Use the extendible spacelike
+outflow of Lemma~\ref{lem:inner-restriction}. Spatial weights refer
+to $r^2\dd r\,\dd\omega$ in the asymptotically Cartesian frame. Write
+$\bar H_b^{s,w}=\rho^w\bar H_b^s$ relative to this density, with the bar
+denoting extendibility across the artificial inner boundary.
+Thus $\rho^\mu$ times a bounded conormal coefficient is square
+integrable at weight $w$ if $\mu>w+3/2$.
+
+\begin{theorem}\label{thm:rough-coordinate-cauchy}
+Fix $M>0$, $Q_m=0$ and $|\mathbf a|^2+Q_e^2<M^2$. Let $m\ge1$
+be an integer, $S_d>8+m$ and $0<\alpha<1$. Take constrained
+linearized initial data after separation of any prescribed stationary
+tails, with
+\[
+ h_\Sigma\in\bar H_b^{S_d,-1/2+\alpha},\quad
+ k_\Sigma,E_\Sigma\in\bar H_b^{S_d-1,1/2+\alpha},\quad
+ H_\Sigma\in\bar H_b^{S_d,1/2+\alpha}.
+\]
+For $0<\beta<\min(\alpha,1/2)$ put $d=\beta/8$ and $L_w=-3/2+d$.
+The data admit a global future solution obtained by imposing the
+coordinate wave gauge with the traces specified below.
+For this solution there exist a variation $\dot b\in\R^6$ of the six
+physical parameters, a regular vector field $V$, and a remainder such that
+\[
+ (h,f)=(\partial_b g\,\dot b,\partial_b F\,\dot b)
+       +(\mathcal L_V g,\mathcal L_V F)+(h_R,f_R).
+\]
+For $2<s_r<S_d-6-m$, the late sum of the
+$\bar H_b^{s_r+1,L_w}$, $\bar H_b^{s_r,L_w}$ and
+$\bar H_b^{s_r,L_w}$ norms of $h_R,\partial_{t_*}h_R,f_R$ is at
+most $C\langle t_*\rangle^{-1}$ times the displayed data norm. The
+same statement holds for every $2<s_r<S_d-7$. On the entire original
+future $t_C\ge0$ the positive-frame norm of
+$|h_R|+|\nabla h_R|+|f_R|$ is at most $C\langle t_C\rangle^{-d}$
+times that norm. On each bounded ordinary-time interval $V=O(r)$
+and $\nabla V=O(1)$. The estimates include the future horizon.
+\end{theorem}
+
+Here $\rho$ is a positive defining function for radial infinity,
+equal to $r^{-1}$ near that end. The $b$ derivatives are generated
+there by $r\partial_r$ and smooth angular vector fields. The norm
+of the data is the sum of the four displayed norms, after any
+specified stationary tails have been split off. The slice electric
+and magnetic vectors use the future unit normal and the perturbed
+induced Hodge star. In particular the magnetic period of data in
+the displayed fast class vanishes. A prescribed magnetic charging
+tail is restored in the six-dimensional physical family. The
+parameter and gauge decomposition need not be unique.
+
+\begin{corollary}\label{cor:improved-retarded}
+With the data and slice of Theorem~\ref{thm:rough-coordinate-cauchy},
+put $Q=S_d-4$, $d=\beta/8$. There exist six real parameter variations
+$\dot b$ and a regular infinitesimal diffeomorphism $V$ for which
+\[
+ (h_R,f_R)=(h,f)-(\partial_b g\,\dot b,\partial_b F\,\dot b)
+                    -(\mathcal L_Vg,\mathcal L_VF)
+\]
+has the three late weighted norms of that theorem bounded by
+$C\langle t_*\rangle^{-1-\gamma}$ times its data norm if
+\[
+ s_r>2,\quad 0\le\gamma<\alpha-d,\quad
+ Q>s_r+1+\gamma+d-\min\{\alpha,\tfrac12,1-\gamma-d\}.
+\]
+This includes $Q>s_r+1+\gamma+d$ and the sufficient grade
+$Q=s_r+2+\gamma$.
+\end{corollary}
+\begin{corollary}\label{cor:physical-surface-data}
+For the fast physical data the mass, both charges and all three
+affine boost coefficients vanish. In fixed asymptotically Cartesian
+axes the stationary spin is the vector of the three initial
+asymptotic angular momenta divided by $M$. Each is a bounded linear
+functional of the data, smooth in the background at fixed coordinates,
+including at zero spin and charge. The gauge generator can then be
+chosen bounded on the whole future. For some $\varepsilon>0$ and
+constant spatial translation $c$ one has, uniformly at the end,
+$V-c=O(r^{-\varepsilon})$ and $\nabla V=O(r^{-1-\varepsilon})$.
+The axial reading at nonzero spin, or all three at zero spin,
+can be measured on any fixed exterior sphere with the scalar
+compensation of the background Maxwell potential. At nonzero spin
+one may absorb the two transverse components in a final rigid
+rotation. All three fixed-frame spin values occur at these weights.
+For compact constrained data the stationary parameter term vanishes.
+Any separately prescribed stationary tail is restored in the
+original six-parameter family.
+\end{corollary}
+All estimates use the full spacetime source obtained from the specified
+Cauchy data. Their constants may depend on the fixed background, the slice
+and the strict margins in regularity and weight. The conclusions require
+neither small rotation nor small electric charge within the strict
+subextremal range. No bound uniform at extremality is asserted.
+
+\subsection*{From modes to the Cauchy estimate}
+There are two differences between classifying modes and proving decay for
+initial data. A solution invisible to the radiative variables can still
+change the black hole parameters. And excluding a homogeneous solution at
+each nonzero frequency gives no quantitative bound on a forced solution
+as its frequency varies. The proof addresses these questions in turn.
+
+\emph{Which fields survive mode exclusion?}
+Section~\ref{sec:reader-radiation} proves the radiative estimates and then
+reconstructs the metric and Maxwell field. In the open upper half-plane
+the charged estimate acts on whole angular fields; on the real axis it
+uses a conserved current on bounded self-adjoint spectral bands. The
+stationary problem is different: the end condition must leave room for
+mass, all three spin components and both charges. The result used in the
+evolution is Theorem~\ref{thm:physical-mode}, not radiative injectivity
+alone.
+
+\emph{What bounds the forced field?}
+Sections~\ref{sec:reader-frame}--\ref{sec:reader-transport} fix the gauge
+and control propagation at the horizon, at infinity and along the trapped
+null rays. At high frequency the propagation of polarizations along these
+rays matters as well as the geometry of the rays themselves. At zero
+frequency the inverse has poles instead: Section~\ref{sec:reader-threshold}
+separates the stationary columns and translation chains from the regular
+remainder.
+
+\emph{Which source enters the inverse?}
+In the proof of Theorem~\ref{thm:rough-coordinate-cauchy}
+(Section~\ref{sec:reader-source}), the two reduced traces determine a
+forward solution. Cutting it off in retarded time gives a source supported
+in a time strip, generally extending to spatial infinity. Its radial
+decay and differentiability must be proved from the data.
+For this \emph{same} source, Section~\ref{sec:reader-gain} uses more
+derivatives at a weaker spatial weight away from zero, and more spatial
+decay at a lower derivative order near zero.
+Section~\ref{sec:physical-surface-data} instead starts on the ordinary
+initial slice to calculate the coefficients of the poles. Those
+calculations recover the stationary tail; they do not replace the source
+in the evolution.
+
+
+\input{sections/physical_modes}
+\input{sections/scalar_spin}
+\input{sections/complex_radiation}
+\input{sections/real_charged}
+\input{sections/neutral_real}
+\input{sections/rigidity}
+\input{sections/coordinate_frame}
+\input{sections/trapping}
+\input{sections/transport}
+\input{sections/outgoing_module}
+\input{sections/zero_comparison}
+\input{sections/green_matrix}
+\input{sections/coordinate_cauchy}
+\input{sections/retarded_gain}
+\input{sections/physical_surface_data}
+
+\subsection*{Disclosure}
+OpenAI's GPT-6.2 Astra model generated the mathematical reconstruction and exposition.
+\begin{thebibliography}{99}
+\bibitem{AHW} L.~Andersson, D.~H\"afner and B.~F.~Whiting, \emph{Mode analysis for the linearized Einstein equations on the Kerr metric: the large $a$ case}, J.~Eur.~Math.~Soc., doi:10.4171/JEMS/1544.
+\bibitem{AMPW} L.~Andersson, S.~Ma, C.~Paganini and B.~F.~Whiting, \emph{Mode stability on the real axis}, J.~Math.~Phys. 58 (2017), 072501, doi:10.1063/1.4991656.
+\bibitem{Civin} D.~Civin, \emph{Quantitative mode stability for the wave equation on the Kerr--Newman spacetime}, arXiv:1405.3620.
+\bibitem{ColeVK} M.~J.~Cole and J.~A.~Valiente Kroon, \emph{Killing spinors as a characterisation of rotating black hole spacetimes}, arXiv:1601.04666v2.
+\bibitem{HeKN} L.~He, \emph{The linear stability of weakly charged and slowly rotating Kerr--Newman family of charged black holes}, arXiv:2301.08557v2.
+\bibitem{HintzKNModes} P.~Hintz, \emph{Perturbations of Kerr--Newman black holes: separation and mode stability}, arXiv:2609.33661v1.
+\bibitem{MotohashiRadiative} H.~Motohashi, \emph{Charge-regular formulation and radiative amplitudes of Kerr--Newman perturbations}, arXiv:2610.10529v1.
+\bibitem{HintzGluing} P.~Hintz, \emph{Gluing small black holes along timelike geodesics II: uniform analysis on glued spacetimes}, arXiv:2408.06712.
+\bibitem{HintzWaves} P.~Hintz, \emph{(Non-)linear waves on asymptotically flat spacetimes. II: Trapping, bound states, nonlinear applications}, arXiv:2606.28008v1.
+\bibitem{IyerWald} V.~Iyer and R.~M.~Wald, \emph{Some properties of Noether charge and a proposal for dynamical black hole entropy}, Phys.~Rev.~D 50 (1994), 846--864, doi:10.1103/PhysRevD.50.846.
+\bibitem{HintzVasyMinkowski} P.~Hintz and A.~Vasy, \emph{Stability of Minkowski space and polyhomogeneity of the metric}, arXiv:1711.00195v2.
+\bibitem{Teukolsky} S.~A.~Teukolsky, \emph{Perturbations of a rotating black hole. I. Fundamental equations for gravitational, electromagnetic, and neutrino-field perturbations}, Astrophys.~J. 185 (1973), 635--647, doi:10.1086/152444.
+
+\end{thebibliography}
+\end{document}

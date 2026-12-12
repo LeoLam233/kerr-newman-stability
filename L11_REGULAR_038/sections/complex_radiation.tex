@@ -1,0 +1,561 @@
+\subsection{The full charged angular system in the open upper half-plane}
+\label{sec:full-complex-radiation}
+
+\begin{theorem}[Radiative mode exclusion]\label{thm:full-radiative-uhp}
+Let $M>0$, $a^2+Q^2<M^2$, $m\in\mathbb Z$, and
+$\gamma=\Im\omega>0$. Take $e^{-i\omega t+im\phi}$ modes in the
+Boyer--Lindquist variables. An outgoing smooth linearized
+Einstein--Maxwell perturbation has vanishing gravitational and
+electromagnetic radiative data. When $Q\ne0$, each of the two
+entire regular four-component systems
+\cite[(1a)--(1d) and their negative-spin counterparts]{HintzKNModes}
+has zero kernel in its smooth-axis, future-ingoing,
+outgoing-conormal class. This stronger assertion applies to the
+first-order systems independently of lifting a solution to a metric.
+When $Q=0$, the corresponding assertion holds for the complete
+Kerr fields of spins $-2,-1,1,2$. An infinity estimate in this
+statement may have its own polynomial order for each fixed word
+of angular and Euler derivatives.
+\end{theorem}
+
+\begin{proof}
+First let $Q\ne0$. Write $s=\pm1$ for the system sign, $d=M^2-Q^2$,
+$\delta=(d-a^2)^{1/2}$, $r_\pm=M\pm\delta$, and
+\[
+\begin{gathered}
+ \eta=2Q^2/d,\qquad h=2+\eta,\qquad k_0=1+\eta,\\
+ c=2MQ/d,\qquad b=3M/(2Q),\\
+ K=-(r^2+a^2)\omega+am,\qquad K_t=K-\eta\omega\Delta .
+\end{gathered}
+\]
+Thus $bc=3h/2$, $k_0^2-c^2=1$ and
+$H=\exp(i\int_{2r_+}^r K/\Delta\,\dd r)$.
+Set $\rho_1=r+ia\cos\theta$, $\rho_2=r-ia\cos\theta$.
+With the Maxwell principal dyad, the field components are
+$\psi_2=\dot\Psi_0,\ \psi_1=\sqrt2\rho_2\dot\Psi_1,\
+\psi_{-1}=\rho_2^3\dot\Psi_3/\sqrt2,\
+\psi_{-2}=\rho_2^4\dot\Psi_4$. The coefficient $\Phi_1^{(0)}
+=Q/(2\rho_2^2)$ is nonzero at finite radius. Infinitesimal null
+rotations therefore set both extreme Maxwell coefficients to zero.
+In this dyad the two gravitational components are $\psi_{\pm2}$,
+and the two mixed electromagnetic radiative components are
+$Q\psi_1/(3\sqrt2 M)$ and $\sqrt2 Q\psi_{-1}/(3M)$.
+Indeed their invariant representatives before that dyad change
+are
+\[
+ \frac{\rho_2}{3M}(Q\dot\Psi_1-3\rho_2^2\Psi_2^{(0)}\dot\Phi_0),
+ \qquad
+ \frac{\rho_2^3}{3M}(Q\dot\Psi_3-3\rho_2^2\Psi_2^{(0)}\dot\Phi_2),
+\]
+using the common null-rotation laws for the Weyl and Maxwell
+scalars, in the normalization of \cite[(5.1)--(5.2)]{MotohashiRadiative}.
+These identities of fields require no complex-frequency flux.
+
+Use the invertible first-order change of variables
+\cite[(3)--(9)]{HintzKNModes}. For precision its two sum/difference
+columns in the positive system are $\Delta^{5/4}\sqrt{\sin\theta}$
+times
+$(\psi_2\pm i\Delta^{-1/2}\psi_1,
+ -2Q(k\pm i\Delta^{-1/2}s_{\rm NP}))^t$.
+In the negative system they are $\Delta^{-3/4}\sqrt{\sin\theta}$
+times
+$(\psi_{-2}\mp i\Delta^{1/2}\psi_{-1},
+   2Q(n\mp i\Delta^{1/2}\ell_{\rm NP}))^t$.
+Here $k,s_{\rm NP},n,\ell_{\rm NP}$ are the rescaled
+spin-coefficient variables of those first-order equations.
+Apply $\operatorname{adj}X$ to the plus column and $X^*$ to the
+minus column, where
+\[
+ X=\begin{pmatrix}
+ Q(\sqrt\Delta+a\sin\theta)/\rho_1&-i(M-Q^2/\rho_1)\\
+ i(M-Q^2/\rho_2)&Q(\sqrt\Delta-a\sin\theta)/\rho_2
+ \end{pmatrix},\qquad \det X=-d.
+\]
+The resulting four-vector $Z$ obeys
+\[
+\begin{gathered}
+ \sqrt\Delta\,\partial_r Z=(\mathcal A_\omega+R_0 I+R_1J)Z,\\
+ R_0=\frac{3\Delta'}{4\sqrt\Delta}-isK_t/\sqrt\Delta,\qquad
+ R_1=-s\,\frac{2Q(Mr-Q^2)}d\,\omega+ib .
+\end{gathered}
+\]
+Here $I,J$ are the constant Hermitian involutions of the same
+source, $IJ=-JI$ and $\mathcal A_\omega$ anticommutes with both.
+The $\pm1$ projections of $I$ have respective horizon powers
+$H(\Delta^{-1/4},\Delta^{-3/4})$ for $s=1$ and
+$H(\Delta^{3/4},\Delta^{5/4})$ for $s=-1$, each times a smooth
+coefficient. This follows directly by writing
+$\operatorname{adj}X=\sqrt\Delta X_1+X_2$,
+$X^*=\sqrt\Delta X_1-X_2$, where $X_1,X_2$ are smooth to the
+horizon, and using the ingoing boost powers of the original
+variables. The axis conditions are the smooth spin sections.
+At infinity $HZ$ and its required derivatives have polynomial
+bounds. All these changes are reversible in the open exterior.
+
+Let $\mathcal H=\ker(IJ-i)\subset L^2((0,\pi),\dd\theta;\mathbb C^4)$.
+In a constant unitary frame on this sector
+\[
+\begin{gathered}
+ B_\omega=B_0+\omega V,\\
+ B_0=i\sigma_3\partial_\theta+
+       (\tfrac32\cot\theta+sm\csc\theta)\sigma_2-b\sigma_1,\\
+ V=-sa(k_0\sin\theta\,\sigma_2+c\cos\theta\,\sigma_1),
+\end{gathered}
+\]
+where $\sigma_j$ denote Pauli matrices. Thus $V=V^*$ and
+\(V^2=a^2(c^2+\sin^2\theta)\). To find the actual graph and
+spectrum of \(B_0\), set \(n=sm\). A constant Hadamard rotation
+gives diagonal \((-b,b)\) and off-diagonal entries \(iA,-iA^\sharp\),
+where
+\[
+ A=\partial_\theta+g,\qquad A^\sharp=-\partial_\theta+g,\qquad
+ g=\frac{n+\frac32\cos\theta}{\sin\theta}.
+\]
+Set \(x=\cos\theta\), \(a_j=|n+j|\), \(b_j=|n-j|\),
+\(w_j=(1-x)^{a_j}(1+x)^{b_j}\), and
+\(h_j=(1-x^2)^{1/4}w_j^{1/2}\) for \(j=1,2\).
+Multiplication by \(h_j\) is unitary from \(L^2(w_j\,dx)\)
+to \(L^2(d\theta)\).
+Put \(L_1=AA^\sharp\), \(L_2=A^\sharp A\), initially as
+differential expressions. Their potentials are
+\[
+ -\partial_\theta^2+
+ \frac{n^2+j^2-\tfrac14+2nj\cos\theta}{\sin^2\theta}-\tfrac94 ,
+ \qquad j=1,2.
+\]
+With \(\ell_0=(a_j+b_j)/2=\max(|n|,j)\), their common
+polynomial identity is
+\[
+ h_j^{-1}L_j(h_j p)=
+ -w_j^{-1}\partial_x\big((1-x^2)w_j\partial_xp\big)
+                        +\big(\ell_0(\ell_0+1)-2\big)p .
+\]
+Indeed \(-\partial_\theta^2=-(1-x^2)\partial_x^2+x\partial_x\)
+and \(h_j'/h_j=-(a_j/2+1/4)/(1-x)+(b_j/2+1/4)/(1+x)\).
+In the zeroth-order term the two simple poles cancel by
+\(a_j^2=(n+j)^2,\ b_j^2=(n-j)^2\). Its constant is
+\((\ell_0+1/2)^2-9/4\), obtained from the leading rational
+terms. The right side preserves degree and is symmetric on
+polynomials because \((1-x^2)w_j\) vanishes at both ends.
+On a monic degree \(k\) polynomial its leading coefficient
+is \(k(k+a_j+b_j+1)+\ell_0(\ell_0+1)-2=(\ell-1)(\ell+2)\),
+where $\ell=k+\ell_0$. This also identifies the orthogonal Jacobi
+polynomial's differential eigenvalue. To construct both \emph{domains}
+use one ladder. In the $n$-mode put
+$E_j=-\partial_\theta+(n+(j+\tfrac12)\cos\theta)/\sin\theta$,
+$F_j=E_j^*$ in $d\theta$, $j=0,1$. These are the ordinary round
+spin covariant raising/lowering derivatives conjugated by
+$\sqrt{\sin\theta}$: before conjugation the raising derivative is
+$-\partial_\theta-i\csc\theta\,\partial_\phi+j\cot\theta$.
+It therefore sends regular spin sections to regular spin sections.
+Direct multiplication gives
+$F_jE_j=U A_j(0)U^{-1}-j$ and
+$E_jF_j=F_{j+1}E_{j+1}+2(j+1)$, where $U=\sqrt{\sin\theta}$ and
+$A_j(0)$ is the round spin expression. Begin with the scalar basis
+$U Y_{\ell n}$; at each step the squared norm of the raised unit
+vector is $(\ell-j)(\ell+j+1)$ by integration by parts, so omit
+only the zero level $\ell=j$. There are no missing modes:
+if $h$ annihilates the raised basis then $F_jh=0$ distributionally
+against compact smooth tests, whose previous-grade expansions
+converge in the first derivative norm by repeated application of the
+round elliptic eigenoperator. The only interior solution is a
+multiple of $(\sin\theta)^{-j-1/2}\tan(\theta/2)^{-n}$; square
+integrability at the two ends requires both $n<-j$ and $n>j$.
+Thus the resulting spin bases are complete. At each pole their
+powers are $|n\pm j|+1/2$ times an even analytic factor in polar
+distance by the regular-frame azimuths $n\pm j$. In the polynomial
+formula the numerator of $h_2^{-1}A^\sharp h_1$ is
+$(1-x^2)\partial_x+n+(b_1-a_1)/2+(1-(a_1+b_1)/2)x$; its
+denominator is $(1-x)^{(a_2-a_1+1)/2}(1+x)^{(b_2-b_1+1)/2}$.
+The possible simple poles are removable by these target powers.
+For $j=1$, $E_1=A^\sharp$, $F_1=A$. With
+\(\rho_\ell=\sqrt{(\ell-1)(\ell+2)}\) choose the lower
+basis phase by \(A^\sharp u_{1,\ell}=\rho_\ell u_{2,\ell}\);
+then \(Au_{2,\ell}=\rho_\ell u_{1,\ell}\). This covers
+every lower level and gives the two eigenvalues
+\(\pm\sqrt{b^2+\rho_\ell^2}\) for \(\ell\ge\max(|m|,2)\).
+The sole unpaired upper level is \(\ell=1\) for \(|m|\le1\),
+with \(A^\sharp u=0\), eigenvalue \(-b\), and amplitude
+proportional to \((\sin\theta)^{3/2}\tan(\theta/2)^n\).
+
+At either pole, \(h_j\) times a polynomial is
+\(t^{|n\pm j|+1/2}\) times an even analytic function of the
+polar distance \(t\). The north and south regular-frame
+azimuths are \(n+j,n-j\) because the polar frame winds with
+opposite signs. Removing \(\sqrt{\sin\theta}\) therefore gives
+the regular spin amplitude. The polynomial mapping preserves
+the opposite slot's regularity, including the critical
+\(t^{1/2}\) input. At either critical pole the leading
+differentiated term on \(t^{1/2}\) cancels, but a
+\(t^{1/2}\log t\) partner produces a nonintegrable
+\(t^{-1/2}\) term.
+
+In particular every first-order block eigenvector \(v\)
+and its image \(\lambda v\) are \(O(\sqrt t)\) at both poles.
+Cut \(v\) off by a smooth function zero for
+\(t\le\varepsilon^2\) and one for \(t\ge\varepsilon\),
+with derivative \(O((t|\log\varepsilon|)^{-1})\). The
+squared commutator cost at each end is bounded by
+\(C|\log\varepsilon|^{-2}\int_{\varepsilon^2}^{\varepsilon}\dd t/t\);
+the graph tails tend to zero. Thus the complete orthonormal
+block eigenbasis is in the closed minimal first-order
+operator. The real diagonal operator on its finite span
+is essentially self-adjoint by componentwise testing.
+Any closed symmetric extension is its closure, so the
+minimal operator is this self-adjoint diagonal operator
+and equals the maximal distributional realization by
+taking the adjoint. Finite block sums form a graph core,
+and each single-slot basis vector belongs to the square
+by its finite block expansion. Eigenvalue growth gives
+compact graph embedding at fixed \(m\). The bounded $V$ gives
+$B_\omega^*=B_{\bar\omega}$ on the same domain. For real
+$\omega$ this self-adjoint operator has compact resolvent
+and an orthonormal eigenbasis.
+
+The spectral gap above the possible unpaired level is
+$B_0^2-b^2\ge4$ there. For $x<-h$ this proves, in form sense,
+\[
+ \mathcal{K}_s(x)=B_0^2-b^2+(c/x)(B_0-sb)\ \ge0 .
+\]
+On the unpaired level the form equals zero for $s=-1$ and
+$-2bc/x=-3h/x>0$ for $s=1$. Elsewhere put $v=\operatorname{sgn}(b)\lambda$
+and $t=|c/x|\le p=|Q|/M$. Write $B=|b|=3/(2p)$ and
+$\nu=(B^2+4)^{1/2}>B+p$ since $p<1$.
+On the paired levels $|v|\ge\nu$ the form is
+$(v^2-B^2)(1-t/(v+sB))$. For negative $v$ the second factor is
+at least one; for positive $v$ it is at least $1-p/(\nu+sB)>0$.
+Thus the uniform lower bound is $4-p(\nu-sB)$, namely
+$(5-\sqrt{9+16p^2})/2$ for $s=-1$ and
+$(11-\sqrt{9+16p^2})/2$ for $s=1$. Both are positive.
+This argument applies on this charged block only.
+
+For angular completeness we use the following elementary observation.
+Let $A\ge0$ be self-adjoint with compact resolvent and distinct
+eigenvalues $\mu_n$ with gaps tending to infinity, and let $W$ be
+bounded. Put $R_n=(\mu_n+\mu_{n+1})/2$ and $d_n=(\mu_{n+1}-\mu_n)/2$.
+On the square with vertices $\pm R_n\pm iR_n$, Neumann inversion gives
+compact resolvent for $A+W$. The resolvent identity bounds the
+difference for $A+W,A$ by
+$2\|W\|/\operatorname{dist}(z,\operatorname{spec}A)^2$ for large $n$.
+On the right edge the distance is $(d_n^2+(\Im z)^2)^{1/2}$,
+and on the other three it is at least $R_n$. Integration shows that
+the finite Riesz projections inside the square differ in norm by at
+most $\|W\|/d_n+6\|W\|/(\pi R_n)$. The projections for $A$ converge
+strongly to the identity, hence so do those for $A+W$. Replacing $W$
+by $W^*$ gives the adjoint assertion.
+
+For the charged operator write
+$U_0=(\tfrac32\cot\theta+sm\csc\theta)\sigma_2-b\sigma_1$.
+The anticommutation of $V$ with $\sigma_3$ gives
+\[
+ B_0(Vu)=-VB_0u+C_Vu,\qquad C_V=i\sigma_3V'+U_0V+VU_0 .
+\]
+The singular coefficient of $U_0$ pairs only with the
+$\sin\theta\,\sigma_2$ term of $V$, so $C_V$ is bounded. For
+$u\in D(B_0)$ this identity holds distributionally with right-hand
+side in $L^2$, so the maximal first-order domain gives
+$Vu\in D(B_0)$. Thus $D(B_\omega^2)=D(B_0^2)$ and
+$B_\omega^2=B_0^2+\omega C_V+\omega^2V^2$ on this domain.
+The distinct eigenvalues $b^2+\ell(\ell+1)-2$ of $B_0^2$ have
+widening gaps, so the observation applies to the square. The
+resolvent of $B_\omega$ is compact at a high imaginary point by
+bounded perturbation of $B_0$. Write $B=B_\omega$. For a contour
+$\Gamma$ bounding one of the square packets, let $\gamma$ be the
+entire positively oriented boundary of its preimage by $z\mapsto z^2$.
+On the proved square domain $(z-B)^{-1}=(z+B)(z^2-B^2)^{-1}$:
+multiplication on both sides gives identity, with bounded graph
+norm by closedness. In the integral around $\gamma$ the part with
+$B$ cancels under $z\mapsto-z$; the part with $z$ uses $dw=2z\,dz$
+and covers $\Gamma$ twice. Hence $P_B(\gamma)=P_{B^2}(\Gamma)$,
+also when zero is enclosed or a root has Jordan chains. Apply the
+preceding norm comparison to the orthogonal reference packets and
+its adjoint on conjugated contours. The finite sums converge strongly
+to identity on both sides; annihilation by all finite projections
+implies zero. The chiral involution transfers this to the other $IJ$
+sector up to sign. No eigenvector basis for a nonreal pencil is asserted.
+
+For neutral $s=\pm1,\pm2$, use $j=|s|$, $n=\operatorname{sgn}(s)m$.
+The same raised vectors before multiplication by $U$ are smooth
+spin sections on the closed sphere. Direct conjugation gives
+$U A_s(0)U^{-1}=L_j+2-j^2$, so the normalized eigenvalues are
+$\ell(\ell+1)-s^2$, $\ell\ge\max(|m|,j)$, on the complete
+basis just constructed. The two physical polar powers are
+$|m+s|,|m-s|$, irrespective of the choice of $n$. The complete diagonal span
+determines this canonical realization. At a zero pole power
+the logarithmic partner has infinite form norm; there is
+no identification of punctured second-order minimal and maximal
+domains. The gaps widen,
+so the observation applies directly to the bounded
+potential perturbations \(A_s(\omega)\) and \(A_s(\bar\omega)\). At fixed $m$ the charged resolvents belong
+to $\mathcal S_p$ for every $p>1$ and the neutral ones are trace
+class, by the static eigenvalue growth and the resolvent identity.
+For either static self-adjoint operator $D_0$ and any bounded
+perturbation $W_1$ the Neumann estimate remains
+$\|(z-D_0-W_1)^{-1}\|\le(|\Im z|-\|W_1\|)^{-1}$ when
+$|\Im z|>\|W_1\|$. In this generality the eight rays
+$\arg z=\pi/8+k\pi/4$ and the indicated Schatten bounds give the
+alternative completeness criterion \cite[Theorem~2.2]{MityaginSiegl}.
+The growing-gap proof for the actual angular pencils does not
+require that theorem or assert a Riesz basis.
+At $\gamma=\Im\omega>0$ a genuine neutral angular eigenpair
+$A_s(\omega)v=\lambda v$, $s=\pm1,\pm2$, satisfies
+\[
+ \Im(\bar\omega\lambda)\|v\|^2=
+ -\gamma\big(\langle A_s(0)v,v\rangle+
+ a^2|\omega|^2\|\cos\theta\,v\|^2\big)<0 .
+\]
+This follows from its canonical angular equation; the linear
+real multiplication term drops out and $A_s(0)\ge |s|I$.
+
+The map
+$(z_1,z_2)\mapsto(1+I)z_1-i(1-I)z_2$ from
+$\mathcal H\oplus\mathcal H$ onto the whole angular space
+is a constant isomorphism. This follows by the two $I$ projections
+and the fact that $I$ exchanges the $+i,-i$ sectors of $IJ$.
+In these variables the two equations are
+\[
+ (\partial_r\mp\Delta^{-1/2}R_0)z_{1/2}
+   =\Delta^{-1/2}(R_1\mp iB_\omega)z_{2/1}.
+\]
+Put $E=H^{-1}e^{i\eta\omega r}$. For $s=1$ use
+$(w,w_\sharp)=E(\Delta^{3/4}z_2,\Delta^{1/4}z_1)$, and for
+$s=-1$ use $E(\Delta^{-3/4}z_1,\Delta^{-5/4}z_2)$. Both are
+smooth at $r_+$ as functions into $\mathcal H$. Set
+$A_r=R_1+isB_\omega$, $D_r=R_1-isB_\omega$. Then
+\[
+ w'=A_rw_\sharp,\qquad
+ \Delta w_\sharp'+\big((1-3s)\Delta'/2+2iK_t\big)w_\sharp=D_rw .
+\]
+In particular $B_\omega w$ and $B_\omega w_\sharp$ are expressed
+through radial jets without division by $\Delta$. At interior
+radii the first-order maximal domains follow from the equation
+and smooth spin-pole data. Applying it successively to radial jets
+and using graph closure up to $r_+$ gives every fixed angular
+graph power used below, smoothly there. The far end estimates
+persist for these finitely many graph powers with some polynomial
+growth after the indicated phase is removed.
+
+Set
+\[
+ p=\Delta^{-(1+3s)/2}H^2e^{-2i\eta\omega r},\quad
+ v=pw,\quad z=\Delta p w_\sharp,\quad
+ L_r=(1+3s)\Delta'/2-2iK_t .
+\]
+Since $p'/p=-L_r/\Delta$ the ordered equations become
+\begin{equation}\label{eq:charged-ordered-pair}
+ (\Delta\partial_r+L_r)v=A_rz,\qquad z'=D_rv .
+\end{equation}
+Now $A_r'=D_r'=R_1'$ is scalar and constant in $r$.
+Differentiating the first equation twice gives
+\begin{equation}\label{eq:charged-polynomial-pencil}
+ \big[\partial_r^2(\Delta\partial_r+L_r)
+ -(R_1^2+B_\omega^2)\partial_r
+ -(3R_1-isB_\omega)R_1'\big]v=0 .
+\end{equation}
+Indeed $(A_rz)''=2R_1'D_rv+A_rR_1'v+A_rD_rv'$.
+No zero of either affine angular pencil at an interior radius
+changes these equations or loses a solution.
+
+For the horizon put $t=r-r_+$, $d_H=2\delta$ and
+$\alpha=-(1+3s)/2+2iK(r_+)/d_H$. The two fields are
+$v=t^\alpha f$, $z=t^{\alpha+1}g$, with angularly regular
+smooth $f,g$. For $s=-1$, $\Re\alpha>1$ and extension by zero
+satisfies \eqref{eq:charged-ordered-pair}. For $s=1$,
+$\Re\alpha>-2$. Outside $\alpha=-1$ extend using the canonical
+$t_+^\alpha f,t_+^{\alpha+1}g$. The distribution identities for
+$t\partial_t(t_+^\alpha f)$ and $\partial_t(t_+^{\alpha+1}g)$
+follow by continuation of the power distribution and the product
+rule. The coefficients of the two residuals in the common
+powers vanish identically for $t>0$, hence at the endpoint by
+smoothness. Thus this extension solves the pair at the given
+frequency, without varying any solution in $\omega$.
+
+The remaining case is $s=1$,
+$\omega=(am+i\delta)/(r_+^2+a^2)$, so $\alpha=-1$ and
+$L_r(r_+)=d_H=\Delta'(r_+)$. We use uniqueness on the radial
+line first. Consider any supported solution $(v_e,z_e)$ of
+\eqref{eq:charged-ordered-pair} with the preceding horizon and
+outgoing bounds. At $\alpha=-1$ allow $v_e$ to be a smooth
+step plus an angularly regular multiple of $\delta_{r_+}$ and
+$z_e$ a smooth step. The ordered differentiation giving
+\eqref{eq:charged-polynomial-pencil} holds for these distributions.
+
+At infinity $v_e=e^{-i\eta\omega r}O_{\rm con}(r^C)$ for each
+fixed required word. Its Fourier--Laplace transform $F(\xi)$
+with kernel $e^{-i\xi r}$ is holomorphic for
+$\Im\xi<-\eta\gamma$. Restrict it to $Y(x)=F(\omega x)$,
+$x<-h$. To fix the ordering and signs in the computation,
+in \eqref{eq:charged-polynomial-pencil} substitute
+$\partial_r\mapsto i\xi$ and $r\mapsto i\partial_\xi$ in
+the displayed order, then $\xi=\omega x$. One obtains
+\[
+ a_0Y''+(b_0+i\omega c_0)Y'
+ +(d_0+\omega d_1+\omega^2d_2+i\omega e_0)Y=0,
+\]
+where
+\[
+\begin{aligned}
+ a_0&=x(x+\eta)(x+h),&
+ b_0&=x^2-\eta h-3sx(x+h),\\
+ c_0&=2Mx(x+\eta)^2,&
+ e_0&=M(x+\eta)(x-\eta-3sx),\\
+ d_0&=(b^2-B_\omega^2)x+3sh/2-c B_\omega,&
+ d_1&=2amx^2,\\
+ d_2&=-[2a^2+(a^2+Q^2)(x+2\eta)]x^2-Q^2\eta^2x .
+\end{aligned}
+\]
+Here $B_\omega$ is the same fixed angular operator at all $x$.
+For $\mu=x^{-2}(x+\eta)^{-3s}$, put
+\[
+ P=\mu a_0=\frac{x+h}{x(x+\eta)^{3s-1}},\quad
+ W=(x+\eta)^{-3s}/x,\quad q_0=\mu c_0/2 .
+\]
+One has $P,W>0$, $P'=\mu b_0$, $q_0'=\mu e_0$ and
+$q_0/P=M(x+\eta)/(x+h)$. Set $U=e^{i\omega S}Y$,
+$S=M[x-2\log(-x-h)]$. Thus $S'=q_0/P$ cancels the
+imaginary first derivative. Dividing the surviving bracket
+by $W$ gives, before expanding the angular coefficients,
+\[
+ b^2-B_\omega^2+\frac{3sh/2-cB_\omega}{x}
+                   +2am\omega x+\omega^2 R,\qquad
+ R=(x+\eta)^2\left(\delta^2-\frac{2M^2}{x+h}\right)
+                                +a^2\eta^2-2a^2x .
+\]
+Consequently the conjugated equation in angular form sense is
+\[
+ (PU')'+W[-\mathcal{K}_s(x)+\omega L_s(x)
+                         +\omega^2(R-V^2)]U=0 .
+\]
+For $u$ in the first-order domain the form of $L_s$ is
+$2amx\|u\|^2-2\Re\langle B_0u,Vu\rangle-(c/x)\langle u,Vu\rangle$.
+It is real. This calculation interprets the square by
+$\langle B_\omega u,B_{\bar\omega}u\rangle$ and requires
+no unstated preservation of a second-order domain by $V$.
+Writing $y=-x-\eta>2$ yields pointwise
+\[
+ R-V^2=y^2\left(\delta^2+\frac{2M^2}{y-2}\right)
+                           +2a^2y-a^2\sin^2\theta>0 .
+\]
+
+Apply the transformed form current of
+Section~\ref{analytic-scalar} with \(A=W\mathcal K_s(x)\)
+and \(C=W(R-V^2)\), retaining the same first angular
+form domain. At \(x\uparrow-h\) the transform is
+analytic because \(-\gamma h<-\gamma\eta\); the factor
+\(e^{i\omega S}\) supplies the two powers for its
+finite-end calculation at \(d=-x-h\), also in the paid
+angular norms. Here \(P\asymp d\), \(W\) is bounded
+and \(R-V^2=O(d^{-1})\). At the remote end put \(Z=i\omega x\).
+The front at \(r_+\) gives \(e^{\gamma r_+x}\) times a polynomial
+also after one radius insertion; at \(\alpha=-1\) its point
+polynomial and smooth step are separate. On the remaining
+\(r\ge r_++\epsilon\) the physical phase yields
+\(e^{\gamma(x+\eta)r}\) against a polynomial: as \(x\to-\infty\)
+this gains a strict exponential margin over \(e^{\gamma r_+x}\).
+The same estimates hold on the first angular graph by the radial
+jet identities. Conjugation by \(e^{i\omega S}\) therefore
+gives \(e^{\gamma(r_+-M)x}=e^{\gamma\delta x}\) times a polynomial
+for the conjugated field and derivative, hence zero remote flux.
+
+Integrating the current derivative, with the two zero
+endpoints just checked, gives
+\[
+ 0=\gamma\int_{-\infty}^{-h}
+ \left(P\|U'\|^2+W\langle\mathcal{K}_s(x)U,U\rangle
+             +|\omega|^2 W\langle(R-V^2)U,U\rangle\right)\dd x .
+\]
+Hence $U=0$. Scalar testing of the holomorphic transform on the
+interior ray, the identity theorem and Fourier uniqueness on a
+lower horizontal line give $v_e=0$ as an angular distribution.
+The second equation of \eqref{eq:charged-ordered-pair} gives
+$z_e'=0$ on the entire line. Its support is in $[r_+,\infty)$,
+so this constant distribution vanishes.
+
+At the charged exceptional $\alpha=-1$ put
+$\mathcal B=r_+^2+a^2$, $G_H=2Q(Mr_+-Q^2)/d$ and
+$\lambda_H=b+iG_H\omega$, so
+$D_{r_+}=i(\lambda_H-B_\omega)$ and
+$A_{r_+}=i(\lambda_H+B_\omega)$.
+On the common square domain we have
+$B_\omega^2=B_0^2+\omega C_V+\omega^2 V^2$.
+The bounded $C_V=B_0V+VB_0$ is self-adjoint by symmetry on
+$D(B_0)$, since $V$ is self-adjoint and preserves that domain.
+For a normalized angular eigenvector $v$ the square in particular
+gives $\lambda^2=b^2+T+\omega L+\omega^2 U$, where
+$T=\|B_0v\|^2-b^2\ge0$, $L=2\Re\langle B_0v,Vv\rangle$, and
+$U=\|Vv\|^2\le a^2 k_0^2$.
+The scalar horizon identities are
+\[
+ \begin{split}
+ G_H^2+a^2 k_0^2&=a^2+4Q^2\mathcal B/d,\\
+ \Delta_H:=2bG_H-\gamma(G_H^2+a^2 k_0^2)
+  &=6M+\delta\big((6M^2-4Q^2)/d-a^2/\mathcal B\big)>0 .
+ \end{split}
+\]
+Indeed $Mr_+-Q^2=d+M\delta$, $\mathcal B=M^2+2M\delta+d$,
+and $\gamma=\delta/\mathcal B$. In the second line the ratio
+$(6M^2-4Q^2)/d=6+2Q^2/d$ and $a^2/\mathcal B<1$.
+
+Use the square on the entire angular domain, not just on
+eigenvectors. For $K=B_\omega^2-\lambda_H^2$ and inner products
+linear in the first argument,
+\[
+\begin{aligned}
+ -\Im\big(\bar\omega\langle Ku,u\rangle\big)
+ ={}&\gamma(\|B_0u\|^2-b^2\|u\|^2)\\
+    &+|\omega|^2\big(2bG_H\|u\|^2
+                  -\gamma(\|Vu\|^2+G_H^2\|u\|^2)\big)\\
+ \ge{}&|\omega|^2\Delta_H\|u\|^2 .
+\end{aligned}
+\]
+The real linear form of $C_V$ drops out; the unpaired $-b$
+state has zero first summand. Thus
+$\|Ku\|\ge|\omega|\Delta_H\|u\|$.
+As a bounded perturbation of $B_0^2$, $K$ is closed and
+$D(K^*)=D(K)=D(B_0^2)$. On this domain
+$\langle K^*u,u\rangle=\overline{\langle Ku,u\rangle}$, so the
+same lower norm bound holds for $K^*$. The range of $K$ is
+closed by the bound and dense by $\ker K^*=0$; hence $K$ is
+onto. Its inverse is bounded into the square graph by
+$B_0^2u=Ku-(K-B_0^2)u$.
+
+On this common square domain, $(B_\omega\mp\lambda_H)
+(B_\omega\pm\lambda_H)=K$. Therefore
+$(B_\omega\pm\lambda_H)K^{-1}$ is a bounded right inverse into
+$D(B_\omega)$ for $B_\omega\mp\lambda_H$. Any null vector of
+either factor is in the square domain and is killed by $K$.
+This proves both true inverses. The equation
+$B_\omega u=f\pm\lambda_Hu$ gives one extra graph power at
+each paid input power by induction. The argument is at fixed
+$m$, with no uniform estimate in $m$ asserted.
+
+For $v=t^{-1}f$, $z=g$ with the actual smooth ingoing
+amplitudes in these graph norms, $tz'=D_rf$ gives
+$D_{r_+}f(0)=0$, hence $f(0)=0$ and both entries are smooth.
+The step has only the second-row defect $(0,z(0)\delta_0)$.
+On $(u\delta_0,0)$ the first row cancels since
+$\Delta\delta'_0=-d_H\delta_0$ and $L_r(r_+)=d_H$;
+the second row gives $(0,-D_{r_+}u\delta_0)$ in the ordered
+target. With these one-slot assemblies the right inverse in the
+common correction of \S\ref{analytic-scalar} is
+\(-D_{r_+}^{-1}\) on the measured defect. It adds
+\((D_{r_+}^{-1}z(0)\delta_0,0)\), with the required graph powers
+for the polynomial and form identities. The whole-angular
+supported argument already proved applies to this pair and gives
+exterior zero. This uses the separate graph resolvent above and
+is not an inverse claim for the neutral point algebra.
+
+Invert the smooth
+nonzero rescalings in the open exterior and the constant angular
+isomorphism. Both entire four-component systems vanish. The
+proof covers $a=0$ and either nonzero sign of $Q$ without taking
+a singular $Q\to0$ limit.
+
+For $Q=0$ the scalar and neutral transforms of \S\ref{analytic-scalar}
+give vanishing for all four spins on full angular sections. The
+sphere realization exchanges the regular powers $|m+s|$ and $|m-s|$
+under polar reflection, including at a critical zero power. The
+positive-spin point argument covers every smooth physical horizon
+branch. The independent differential reflection and its exact
+one-ended amplitudes are computed in \S\ref{sec:neutral-real}.
+\end{proof}

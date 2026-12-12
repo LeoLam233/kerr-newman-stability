@@ -1,0 +1,744 @@
+\subsection{The differential coefficient class and positive-lag continuation}
+The following spacetime class is used for coefficients, not asserted for an arbitrary element of $X_{s,k}$. Write $B\in\mathcal R_j(h_B,a_B,\nu_B)$ when on $r_\#\lesssim t$,
+$r_\#^{h_B}(t/r_\#)^{a_B}B$ has $j$ joint b-derivatives in $L^2_b$ with the smooth ordinary charts on the compact interior, and when on $1\le t\lesssim r$ there is a genuine decomposition
+\begin{equation}
+ B=r^{-1}q(t,\omega)+v,\quad t^{h_B-1}q\in H_b^j(\dd t/t\,\dd\omega),\quad
+ r^{\nu_B}t^{h_B-\nu_B}v\in H_b^j(\dd t/t\,\dd r/r\,\dd\omega).
+ \label{eq:split-class}
+\end{equation}
+The face $q$ has slots only $(h_{AB}^{\rm TF},h_{11},a_A,a_1)$ in \eqref{eq:null-order}. A fixed ratio cutoff of the face is understood on the overlap and both formulas concern the \emph{same} field. At the finite start use the actual solution and its prescribed two data. We require $h_B,a_B>0,\nu_B>1$ and the fixed low and high derivative reserves entering the estimates. For finite reference parameters the actual difference of the reduced coefficients must obey the same normalized inequalities, or be returned as an explicit source term. The branch verification for that purpose is separate. Changing the clock of \eqref{eq:actual-controller} would not give the same operator.
+
+\begin{theorem}[Simultaneous moving controlled right inverse]\label{thm:moving-controlled}
+Suppose $B$ has the actual split \eqref{eq:split-class} in a common strictly spacelike finite start and future outflow geometry, with small fixed low norm and bounded high norm, and that $L=P_b+Q$ is the corresponding reduced differential at the fixed reference. More generally it suffices that its coefficients obey the verified high differential class \eqref{eq:high-coeff}, with the same characteristic, support and clock margins. Then $L^\natural=L+\mathcal D$ has a unique supported right inverse on both native lines:
+\begin{equation}
+ \|(L^\natural)_{\rm ret}^{-1} f\|_{X^i_{s,k}}\le C_k\bigl(\|f\|_{Y^i_{s,k}}+
+       N_{k+d}\|f\|_{Y^i_{s,d}}\bigr),\qquad i=1,2 .
+ \label{eq:moving-tame}
+\end{equation}
+Here $N_j$ is the full coefficient norm of \eqref{eq:high-coeff}, $d$ fixed independently of $k$. On the intersection the two inverses are one operator. The same estimate with a fixed additive loss holds on converting the ordinary variable order to pure b-derivatives. It does not invert the unmodified $L$ on this zero-pole-loss graph.
+\end{theorem}
+\begin{proof}
+The split-class verification of (H1) in the proof of
+Lemma~\ref{lem:charged-offshell-high-propagation} applies
+to \eqref{eq:split-class}. In the divided wave basis the
+double-bad loss \(J^{-1}\) leaves
+\(J^{\nu_B-1}t^{-h_B}+Jt^{-2h_B}\), with the additional
+stationary-vector correction \(O(r^{-1}t^{-h_B})\);
+the mixed angular loss is at most \(J^{-1/2}\) on a
+factor \(Jt^{-h_B}\). The two lower-order triangular terms
+retain the differentiated varied Maxwell term and the
+wave-normalized \(11\) stress. The calculation uses the full
+fixed-connection relative potential and two paid background
+derivatives. In particular
+\[
+ 0<w_I<\min(\nu_B-1,1/2),\qquad
+ 0<w_+<\min(h_B,1),\qquad 0<w_K<a_B
+\]
+give \eqref{eq:high-coeff}, with the additional restriction
+\(w_+<1-\epsilon_f\) in the actual finite-reference comparison
+there. This is a test on the stipulated split field, not an
+inclusion of an arbitrary \(X_{s,k}\) field in that class.
+
+\emph{Supported-cap completion at two ordinary orders.}
+Write \(s_0=s-2\). This argument constructs the native
+controlled inverse. Denote the forcing space
+of the lower stationary inverse by \(Y_{\rm in}\), the
+high differential target by \(Y_{\rm out}\), and the field
+space by \(X_{\rm out}\), with \(Y_{\rm in,s,k}\) embedded in
+\(Y_{\rm out,s,k}\). The lower inverse
+\(G_0=(P_b+D_{\rm lag})_{\rm ret,s_0}^{-1}\)
+is bounded from \(Y_{\rm in,s_0,k}\) to \(X_{\rm out,s_0,k}\);
+\(D_{\rm lag}\) is zero or maps \(X_{\rm out,s_0,k}\) to
+\(Y_{\rm out,s,k}\) by compact spatial and smooth positive-lag
+testing. The exact lower estimate is
+\begin{equation}\label{eq:lower-controlled}
+ \|v\|_{X_{\rm out,s_0,k}}\lesssim_k
+            \|f\|_{Y_{\rm in,s_0,k}}+\|Qv\|_{Y_{\rm in,s_0,k}} .
+\end{equation}
+Use the strong supported-graph propagation and regularization
+for the \emph{differential} \(P_b+Q\) on the output graph,
+with source \(f-D_{\rm lag}v\), lower-ordinary remainder,
+and one-high coefficient terms with fixed low norms.
+The compact trapping source order is \(s\), not \(s-1\).
+The separate late product required on the input line is
+\[
+ \|\chi_T Qv\|_{Y_{\rm in,s_0,k}}\lesssim_k
+ T^{-\theta}N_\ell\|v\|_{X_{\rm out,s,k}}+
+         N_{k+D_0}\|v\|_{X_{\rm out,s,\ell}} .
+\]
+This uses exactly \(s_0+2=s\), not two further b-words.
+The commuted order-zero products in scaled ordinary charts
+use bounded fixed seminorms, and if one high word lands on
+the coefficient use the paid low Sobolev norm of the field.
+On the fixed low stack keep \(T^{-\theta}\) on the whole
+low product. On the preceding bounded interval, use the
+true buffered finite-cap tame estimate of
+Section~\ref{sec:finite-cap-differential}: the ordinary
+gain there pays this product without a global hyperbolic
+gain. This bounds the early part by the data and one high
+coefficient times low data. Absorb first on the fixed low
+stack, then take \(T_k\) from the constants and fixed low
+bounds to absorb the top late term. The high coefficient
+need not be small. This bound is uniform for true terminal
+truncations of \(Q\).
+
+For existence truncate \emph{only} the differential \(Q\)
+in the common bent time, using the normalized cutoff and
+convex interpolation of inverse metrics to keep the same
+scalar principal, (H1), and strict cap inequalities.
+For smooth supported data solve
+\((P_b+Q_L+D_{\rm lag})v_L=f\) on a buffered true cap past
+the time \(2L\) where \(Q_L\) vanishes; for nonzero lag use
+positive-lag steps. The finite-cap bound and the same
+two-order product put
+\(h_L=\operatorname{ext}_0(Q_Lv_L)\) on \(Y_{\rm in,s_0,k}\).
+Only this source is extended across the artificial top,
+where it is already zero on a neighborhood. Set
+\(u_L=G_0(f-h_L)\). The difference with \(v_L\) on the cap
+solves the homogeneous stationary equation with the same
+zero past; supported local uniqueness, by steps in the lag
+case, identifies them on the lower graph. Thus
+\(Q_Lu_L=h_L\) and \((P_b+Q_L)u_L=f-D_{\rm lag}u_L\)
+globally. This high source has the correct output forcing
+grade by smoothing of the lag or because it is \(f\).
+The strong graph regularization, first at the low stack
+then at grade \(k\), upgrades \(u_L\) to \(X_{\rm out,s,k}\).
+Apply the uniform bound and pass weakly on that graph.
+On each finite time interval the coefficients are eventually
+those of \(Q\); the lag is continuous in distributions,
+and local uniqueness identifies the supported limit. At
+finite regularity approximate the separate face, remainder
+and compact coefficients on a buffered collar in their
+measured norms, then the data on the supported/extendible
+completion; the fixed low multiplication grades converge
+locally and the finite bounds persist. This argument
+neither splices a state through a lag nor takes a future
+trace.
+
+Here \(Y_{\rm in}=Y_{\rm out}=Y^i\), \(X_{\rm out}=X^i\)
+on each of the two native \((p_i,h_i)\) lines.
+\(G_0\) is Theorem~\ref{thm:stationary-controlled} at
+\(s_0\), \(D_{\rm lag}=\mathcal D\) is its actual compact
+controller with the same support offsets, and the high
+estimate is Lemma~\ref{lem:charged-offshell-high-propagation}.
+In the late product the actual wave factors cancel with
+those of \(Y^i/X^i\); \(\rho_+^{w_+}\rho_K^{w_K}\)
+gives \(0<\theta<\min(w_+,w_K)\) on both cones.
+No extra \(x_I\) gain is needed for the exceptional matrices.
+This gives \eqref{eq:moving-tame}. Uniqueness on the common
+spacelike caps makes both realizations agree on their
+intersection. The fixed ordinary-to-b conversion costs
+only a constant reserve depending on the orders and geometry.
+Nothing here inverts the unmodified operator on the native
+zero-pole-loss lines.
+\end{proof}
+
+\subsection{Stationary return at the two-pole weights}
+\label{sec:stationary-two-pole-edge}
+Use the strong-weight notation
+\[
+ p=\tfrac34,\quad h_\pm=\tfrac12\pm\beta,\quad
+ \alpha_I=p-\tfrac32,\quad \alpha_+=h_+-2,\quad \delta=2\beta,
+\]
+with \(\beta\) in the positive stationary interval and below the
+causal-column surplus of Section~\ref{analytic-low-frequency}.
+Write \(Y_{+,\sigma,k}\), \(X_{-,\sigma,k}\) for the mixed
+edge--3b spaces of Section~\ref{sec:two-lines}, with physical
+b-density triples \((p+1,h_++2,1/2)\), \((p,h_-,-3/2)\).
+Equivalently the geometric weights are
+\[
+ W_f=(2\alpha_I+2,\alpha_++2,0),\qquad
+ W=(2\alpha_I,\alpha_+-\delta,-2).
+\]
+For \(h_+<p\) the stationary supported solution satisfies
+\begin{equation}\label{eq:stationary-two-pole-edge}
+ \|P_{b,{\rm ret}}^{-1}f\|_{X_{-,\sigma,k}}
+   \le C_k\|f\|_{Y_{+,\sigma,k}}.
+\end{equation}
+Here \(\sigma\) and \(\sigma+1\) are taken with the retained stationary
+margin in the two geometric compact weights \(-2,0\). The real
+frequency and time estimates used here are stationary, with no
+derivative of a moving coefficient or motion of its trapped set.
+
+Indeed the estimate of Section~\ref{analytic-low-frequency}
+gives the loss \((\delta,2)\) on the stationary three-body graph,
+at the same ordinary order and \(k\). The signed direct/resolvent
+and supported adjoint graphs, with the true horizon convention,
+are those already used in its stationary augmented inverse;
+nothing is inferred from a direct null-kernel count alone.
+Its Hardy condition is
+\(\delta>\alpha_++3/2=\beta\). On the exterior cone use the actual
+differential comparison \(P_+\) and its signed normal described in
+Section~\ref{sec:raw-control}. The Mellin and tip weights are
+\[
+ \gamma_I=p<1,\quad
+ \gamma_+=h_+<\min(p,1+\beta^+),\quad
+ \gamma_{\rm cf}=-\alpha_+-3/2=-\beta.
+\]
+For the outer repair below only \(\gamma_+\) is lowered to \(h_-\);
+the original interior tip weight is unchanged. Both tests use
+the same stationary transition inverse and the true minimum
+radiation eigenvalue zero. The stationary cutoff and cone normal
+give one ordinary order from the source at the indicated line and
+do not change the \(k\) Mellin/time--Euler grades, as in
+\cite[Propositions~10.12 and 10.14, \S10.3]{HintzWaves}.
+The observer and actuator play no role in this comparison.
+
+By the bounded-cap estimate of Section~\ref{sec:finite-cap-differential}
+it suffices to take a late input. Precisely, cut away the finite
+initial solution \(v_{\rm loc}\) by a rising cutoff \(\vartheta\)
+in the common spacelike time on a bounded overlap, solving
+beyond it first. The exact residual is
+\(\vartheta f+[P_b,\vartheta]v_{\rm loc}\).
+Its differential commutator is first-order with the wave factor;
+the one-order finite estimate supplies the full \((\sigma;k),W_f\)
+source there, including the unbounded null portion of that slab. Choose the overlap late
+enough that the remaining source is supported in \(t\ge T_0\)
+for the cone comparison. Apply the late differential cone repair
+of Section~\ref{sec:raw-control} with \(\mathcal D=0\)
+and the unmodified stationary two-pole 3b inverse as \(G\).
+The null index is \(p=3/4\), \(h_{\rm in}=h_+<p\),
+\(h_{\rm out}=h_-\) and the tip stays \(-\beta\) on
+both passes. The stationary input has height \(\alpha_++2\)
+and compact order \(0\); the returned 3b field has side
+weight \(\alpha_+-\delta\) and compact order \(-2\).
+Here \(\delta=2\beta>\beta\) is the two-pole loss, not
+a zero-loss estimate. On \(4\le r/t\le5\) the intrinsic
+wave factor of the commutator converts that field side
+weight to the source height for \(h_-\), at
+\(\sigma_3-1=\sigma-1\) on the whole cotangent belt.
+All shifted orders have the same belt equality and
+\(k\) is unchanged. This proves
+\eqref{eq:stationary-two-pole-edge} for the late source.
+On a finite earlier slab
+all non-null weights are bounded and the cap estimate already
+gives the stated norm. The constructed field has true zero past
+and is unique on the common caps by differential forward
+uniqueness. Thus the stationary inverse propagates the support of
+an input lying beyond any later common cap, not just its original
+half-space support. The inner convention is the same extendible
+one; restriction from a slightly larger stationary outflow collar
+does not require a new boundary condition.
+
+\subsection{The weak causal estimate for the moving field system}
+\label{analytic-full-moving}
+
+\begin{proposition}[The weak forward estimate at moving coefficients]\label{prop:analytic-full-moving}
+Hold the finite parameters and prescribed gauge sources fixed in
+the reduced differential \(L_U=P_b+Q_U\). In this proposition
+impose a \emph{strong coefficient} hypothesis on \(Q_U\):
+use the common forward spacelike caps and extendible interior
+outflow above, the scalar metric principal symbol, and the
+triangular radiation normal of Section~\ref{sec:null-algebra}
+with real diagonal of \(p_1\) of minimum zero and strictly
+lower triangular \(p_0\). Take the finite coefficient norms
+described below, small in one fixed low norm.
+
+Use the unweighted b-density. Let
+\(0<\beta<\min(d_{\mathrm{st}},1/4,\varepsilon/8)\)
+lie in the positive stationary gap, where \(d_{\mathrm{st}}\)
+is the surplus \(d\) of Section~\ref{analytic-low-frequency}.
+Set \(\delta=2\beta,\ \beta_+=1/2+\beta,\ \beta_I=3/4\). Put
+\[
+ Y^j=H_b^{j,(\beta_I+1,\beta_++2,1/2)},\qquad
+ X^j=H_b^{j,(\beta_I,\beta_+-\delta,-3/2)} .
+\]
+Use the same spaces in all fourteen rows, with support to the
+future of the common spacelike slice and with the stated
+extendible inner boundary. Then \(L_Uv=f\) has its unique
+forward solution and for some finite \(d\) independent of \(k\),
+\[
+  \|v\|_{X^k}\le C_k\bigl(\|f\|_{Y^{k+d}}
+                       +\mathcal N_{k+d}(Q_U)\|f\|_{Y^d}\bigr).
+\]
+Here \(\mathcal N_j\) measures the two exceptional coefficients
+\(\widetilde p_1,p_0\) at \(\rho_+\) weight \(w_+=3/4\).
+After subtracting their fixed-collar extension it measures the
+coefficients of \(x_I^{-2}\rho_+^{-2}Q_U\) in the edge--3b
+second-order operator basis at weights \((2w_I,w_+,w_K)\)
+with \(j\) b-differentiations, where \(w_K=2+\varepsilon\)
+and \(0<w_I<\min(1/2,8\eta_g)\). Use the intrinsic wave
+factor \(r_\#^{-2}\) on the inner cone, and include the fixed
+ordinary coefficient reserve and regular start charts.
+On an unbounded spatial end of any bounded retarded start
+slab the same null split and weights still apply.
+In particular on fixed compact spatial sets it measures decay
+at \(t^{-w_K}\), not the compact order of \(X^j\).
+The small low norm and the higher norms in the estimate are
+these actual coefficient norms. They are not assumed to follow
+from the weaker centered source chart of Section~\ref{sec:centered-main}.
+\end{proposition}
+
+\paragraph{One sufficient quantitative field hypothesis.}
+This is only a way to verify the coefficient condition, not
+a modification of the inverse under that condition.
+At a fixed stationary reference with its fixed insertions
+and no changing prescriptions, choose
+\[
+ w_+<h_{\rm s}<1,\qquad a_{\rm s}>w_K,\qquad
+                         \nu_{\rm s}>1+w_I .
+\]
+For a test field \(B=(h,a)\) take the norm
+\(\|B\|_{{\rm test},m}\) to be the weighted \(H_b^m\) norm of
+\(R^{h_{\rm s}}(t/R)^{a_{\rm s}}B\) in the inner
+chart (\(R=r_\#\)), together with the two norms in the
+actual null split \(B=r^{-1}q+v\), namely
+\[
+ \big\|t^{h_{\rm s}-1}q\big\|_{H_b^m(\dd t/t\,\dd\omega)}
+ +\big\|r^{\nu_{\rm s}}t^{h_{\rm s}-\nu_{\rm s}}v
+                       \big\|_{H_b^m(\dd t/t\,\dd r/r\,\dd\omega)} .
+\]
+A fixed ratio cutoff and enlarged overlap are understood.
+The ordinary start charts supplement this split; they do not
+replace it on the unbounded part of a bounded retarded slab. The null
+coefficient has only the \(h^{\rm TF}_{AB},h_{11},a_A,a_1\)
+slots. This is a strong test-field norm; it requires neither a
+late nonlinear zero nor a polyhomogeneous trial. For a small
+fixed low norm, direct products with the prescribed stationary
+coefficients give
+\begin{equation}
+ \mathcal N_j\bigl(D\mathcal F_b(X_b+B;0)-P_b\bigr)
+           \le C_j\|B\|_{{\rm test},j+D_{\rm s}}
+ \label{eq:strong-moving-test}
+\end{equation}
+with one fixed additive reserve \(D_{\rm s}\).
+
+Use the split calculation in
+Lemma~\ref{lem:charged-offshell-high-propagation} at
+\((h_B,a_B,\nu_B)=(h_{\rm s},a_{\rm s},\nu_{\rm s})\).
+In the inner wave basis the remaining multiplier is
+\(R^{-h_{\rm s}}(R/t)^{a_{\rm s}}\), without earning a
+compact time power by differentiation. In the outgoing
+basis the two-bad quotient leaves
+\(J^{\nu_{\rm s}-1}t^{-h_{\rm s}}+Jt^{-2h_{\rm s}}
+ +O(r^{-1}t^{-h_{\rm s}})\), including the error from the
+stationary outgoing vector. The mixed bad/angular loss
+is at most \(J^{-1/2}\) on \(Jt^{-h_{\rm s}}\).
+The same contractions give exactly the two allowed
+triangular exceptions with \(\partial_tq,t\partial_t^2q\),
+including the varied metric term in Maxwell and the
+fixed-connection derivative of the relative potential.
+The strict inequalities in this test and the already
+paid \(w_I<\min(1/2,8\eta_g)\) fit all three weights.
+The one-high product estimate costs two background
+derivatives plus the fixed ordinary and embedding reserves,
+so gives \(D_{\rm s}\) independently of \(j\), with the
+same start charts and fixed low ball.
+For other prescribed finite references the
+actual total \(Q_U\) must satisfy the strong coefficient
+condition; \eqref{eq:strong-moving-test} does not assert it
+from a small numerical parameter change or from the weak
+nonlinear source norm alone.
+
+
+\begin{proof}[Proof of Proposition~\ref{prop:analytic-full-moving}]
+\emph{The unmodified differential problem at the pole-loss weights.}
+Use the notation of \eqref{eq:stationary-two-pole-edge} and set
+\[
+ W_-=(2\alpha_I,h_--2,-2),\qquad
+ W_-^{\rm src}=W_-+(2,2,0).
+\]
+Write $Y_{-,\sigma,k}$ for the graph's forcing space with
+$W_-^{\rm src}$. Thus its weight is the field weight times the
+inverse intrinsic wave factor, and $Y_{+,\sigma,k}$ embeds in it.
+Use the plateau \eqref{eq:charged-order-plateau} with the
+finite heights \(h_\pm-2\) and compact weights \(-2,0\).
+For the off-native differential estimate at \(\sigma=s,s+2\) include
+\(\sigma-2,\sigma,\sigma+1\) and the stationary comparison
+\((\sigma-2)+1\). On the auxiliary native pair below include the
+differential top orders \(s,s+2\), their remainders two orders lower
+and their comparisons one order higher. For the filtered stationary
+field include \(s+2,s+4\) with comparisons \(s+3,s+5\). These
+and the original native \(s-2,s,s+1\) are a single fixed list in
+Lemma~\ref{lem:two-ordinary-orders}, with the respective heights
+and compact weights, the same full belt and no dependence on \(k\).
+The change of strong spatial height is \(2\beta\); the threshold at
+the smaller height is not a negative-line static inverse.
+
+We explain the use of the charged differential proof at $W_-$,
+not of its statement on the two positive native lines.
+At the outgoing null set its same positive form is
+$4(\Re p_1-\alpha_I-1/2)$, with minimum real diagonal zero
+and $p=3/4$ unchanged. The incoming condition is $h_-<p$.
+At the compact radial sets use the inequalities with
+$(\alpha_+,\alpha_K)=(h_--2,-2)$ just imposed. The stationary
+limit at the trap, the strictly future interior exit and
+the horizon subprincipal transport are unchanged; in the
+compact tube a time-weight derivative is only a bounded
+$O(t^{-1})$ lower-order term. On a bounded bent-time overlap
+the changed weights have bounded ratios, also at the
+unbounded null end, where the same null exponent is used.
+The ordinary thresholds, the charged rays and all fourteen
+transport rows are those checked in
+Section~\ref{sec:charged-offshell-high}. In particular this
+application of its local commutator and propagation argument
+does not demand a static inverse on a negative indicial line.
+At the trap the forcing is still paid at ordinary order
+$\sigma$ and the complementary error at $\sigma+1$ is paid
+before the trap, just as in that argument.
+
+For clarity about the tame error, write $\mathfrak w=(rt)^{-1}$
+or $R^{-2}$ in the indicated charts. Commute
+$\mathfrak w V\mathfrak w^{-1}$ on the source as in the
+charged proof. In terms with one high word on the coefficient
+the $Y_-$ multiplier times $\mathfrak w$ equals the $X_-$
+multiplier. The remaining ordinary derivatives of the fixed-low
+field are covered by enlarging the common low b-stack once:
+ordinary scaled fields there are bounded combinations of b-fields.
+At the radial sets and trap use the same one- and two-factor
+parametrices and the favorable radial commuted terms of
+\eqref{eq:high-split-coeff-comm} and its trap counterpart.
+Thus on the output line the local proof bounds
+\[
+ \begin{split}
+ \|v\|_{X_{-,\sigma,k}}\le C_k\big(&
+   \|Lv\|_{Y_{-,\sigma,k}}+\|v\|_{X_{-,\sigma-2,k}}\\
+ &+N_{k+D}(\|Lv\|_{Y_{-,\sigma,\ell}}+
+                         \|v\|_{X_{-,\sigma,\ell}})\big).
+ \end{split}
+\]
+For the finite base stack one uses the low estimate and the
+fixed low coefficient norm. The high-coefficient term here
+uses a low \emph{field} norm, not an assumption of two extra
+spatial weights on that field. The compact-error term at the
+top grade still loses two ordinary orders, not b-orders.
+The same application is valid at each of the fixed shifted
+orders satisfying the chosen inequalities.
+
+For the separate true \(Y_+/X_-\) differential
+product use \(h'=h_+\). In fact with either \(h'=h_+\)
+or the native \(h'=h_0\) used below the ratio, after the
+wave factor, is bounded by
+\[
+ R^{-[w_+-(h'-h_-)]}(t/R)^{-(w_K-2)}
+ \quad(1\lesssim R\lesssim t),\qquad
+ t^{-[w_+-(h'-h_-)]}\quad(t\lesssim r).
+\]
+For \(h'=h_+\) the margin is \(\min(w_+-2\beta,w_K-2)>0\).
+Neither exceptional matrix pays an extra null power. A subunit
+compact coefficient weight gives growth \(t^{2-w_K}\) at fixed
+radius, so this product does not furnish an unmodified Newton
+estimate. The preceding distributional differential estimate
+on \(W_-\), with \(Y_-\) forcing and its own two-ordinary-order
+lower remainder, remains available for fields on that graph.
+It is not needed as an input to construct or upgrade the solution below.
+
+\emph{A series implication for a delayed history.}
+Let \(K\) advance the lower scalar support by \(\Delta>0\).
+In a fixed history norm (possibly a weighted sum of two grades),
+suppose its norm on inputs born after \(S_0+n\Delta\) is at most
+\(B(n+1)^{-\theta}\), \(\theta>0\). Iterating on the actual supports
+gives \(\|K^n h\|\le g_n\|h\|\), \(g_n=B^n/(n!)^\theta\).
+The series \(\sum_{n\ge0}(-K)^n\) converges in operator norm;
+multiplication on either side leaves just a vanishing tail.
+On a bounded interval it is exactly its finite causal prefix.
+For comparison write \(L_n,U_n\) for the low and high norms of
+\(K^nh\). If only the low and top-history terms have this gain
+and the high bound has the additional \(BN L_n\), division
+by \(g_{n+1}\) and \(L_n\le g_nL_0\) give
+\(U_n\le g_n(U_0+N L_0\sum_{j=1}^n j^\theta)\).
+The two physical applications below earn the whole-norm bound,
+by different estimates.
+
+\emph{Retained auxiliary field and history assertions.}
+Use an auxiliary native line \(p=3/4\), \(h_0=1/2+\beta_0\)
+with \(0<\beta_0<\beta\) inside the causal-column and stationary
+gaps. This is not a change of either native line used in the
+nonlinear chart. For the auxiliary application of
+Theorems~\ref{thm:stationary-controlled} and~\ref{thm:moving-controlled}
+one can take the pair with fixed \(p\) and ordinates
+\(\beta_0/2,\beta_0\). The proofs of those theorems only require a
+fixed finite pair satisfying \eqref{eq:positive-lines}, the same open
+indicial strip and the strict ordinary thresholds of
+Lemma~\ref{lem:two-ordinary-orders}. Their support, normal, and
+spectral arguments apply at these points: the cone tip line
+is \(-\beta_i\), \(h_i<p\), and the compact cutoff can be enlarged
+using the surplus at these points in the construction of
+\eqref{eq:raw-matrix}. In this auxiliary application choose
+the fixed ordinary margin for \(s+2,s+4\) and their one-order
+stationary cone comparisons in \eqref{eq:stationary-two-pole-edge}. This
+only lowers the stationary/outgoing plateau and raises the
+incoming and compact heights as necessary; it does not vary
+with \(k\). The auxiliary actuator may be independently chosen
+with the same type of compact supports and genuine lag.
+
+Write \(X_{0,s,k},Y_{0,s,k}\) for the native graphs at \(h_0\),
+with compact b-density order \(1/2\) on both. The strong coefficient
+class in the proposition is exactly a special case of
+\eqref{eq:high-coeff}, with \(w_K=2+\varepsilon\), and the same
+scalar principal symbol, triangular flag and geometry. Thus it
+has the controlled right inverse \(S=(L+\mathcal D)_{\rm ret}^{-1}\)
+of Theorem~\ref{thm:moving-controlled} on \(Y_{0,s,k}\to X_{0,s,k}\).
+This is the native controlled estimate for the auxiliary return.
+Let \(\mathsf A z=E(\phi_1*z)\) and \(\mathcal O\) be exactly the
+actuator and observer of \eqref{eq:actual-controller} for the
+auxiliary line, so \(\mathcal D=\mathsf A\mathcal O\) in that order.
+For the actual stationary field return put
+\[
+ H z=P_{b,{\rm ret}}^{-1}\mathsf A z .
+\]
+It includes the physical simple and double pole histories. In
+particular \(P_b H z=\mathsf A z\) is an exact field identity,
+not an identity modulo tests. No filter is inverted.
+
+Use \(Z_k=t^{-1/2}H_b^k(\dd t/t;\mathbb R^8)\) with a smooth
+positive weight at the finite start. Choose the lower support
+of this history space explicitly. If the common lower cap is
+\(\mathfrak t=a\) and \(\mathfrak t(t,x)=c_b t+q(x)\) on the fixed
+compact supports, let \(q_T^+=\sup_{\operatorname{supp}T}q\) and
+\(q_E^-=\inf_{\operatorname{supp}E}q\). Write \(\lambda_1,\lambda_2\)
+for the positive lower lags of \(\phi_1,\phi_2\).
+Every \(\mathcal O\) output of a true forward field is supported
+at \(t\ge(a-q_T^+)/c_b+\lambda_2\). For every history in this
+supported scalar space the actuator is supported after the
+lower cap, because
+\[
+ \delta_t=\lambda_1+\lambda_2-(q_T^+-q_E^-)/c_b>0
+\]
+by the chosen common delay. This argument takes the difference
+between the two actual compact locations; it does not assign
+physical light-cone locality to either compact operator.
+The polynomial in \(\mathcal O\) acts through the smooth kernel
+and does not shorten its support.
+
+The embeddings \(Y_{+,s,k}\subset Y_{0,s,k}\) and
+\(X_{0,s,k}\subset X_{-,s,k}\) follow from the identical null
+spatial powers, \(h_-<h_0<h_+\), and the compact loss of two.
+For example on \(R=r_\#\lesssim t\) the multiplier for the
+second embedding is
+\(R^{h_--h_0}(t/R)^{-2}\). The positive-ratio overlap and finite
+start use equivalent ordinary norms. In addition
+\begin{equation}\label{eq:strong-return-hist}
+ \|\mathcal O w\|_{Z_k}\lesssim_k\|w\|_{X_{0,s,k}},\qquad
+ \|Hz\|_{X_{-,\sigma+2,k}}\lesssim_k\|z\|_{Z_k},
+ \quad \sigma=s,s+2 .
+\end{equation}
+For the first assertion the stationary smooth spatial tests
+and the true time filter give precisely the compact \(L^2(\dd t)\)
+history norm, including the same \(k\), as in
+Section~\ref{sec:raw-control}.
+For the second, \(\mathsf A z\) has compact spatial support and
+\(Y_{+,s+2,k}\) norm at most \(C_k\|z\|_{Z_k}\):
+spatial ordinary derivatives act on the fixed smooth column
+and any fixed number of ordinary time derivatives act on the
+smooth compact lag. In compact charts these are ordinary
+\(\partial_t\), not additional Euler derivatives. The identity
+\[
+ t\partial_t(\phi_1*z)
+  = ((1+t\partial_t)\phi_1)*z+\phi_1*(t\partial_t z)
+\]
+distributes exactly the original \(k\) Euler words. Translation
+by a bounded lag preserves the history weight. Apply
+\eqref{eq:stationary-two-pole-edge} at order \(s+2\) or
+at the fixed raised order \(s+4\). These orders are
+paid on a filtered stationary source only, not by
+applying a two-order hyperbolic gain to arbitrary forcing.
+
+We compute the weight return of \(QH\). On the inner region
+the intrinsic differential factor is \(R^{-2}\). There
+\(Y_{0,s,k}\) uses multiplier \(R^{h_0+2}(t/R)^{1/2}\);
+\(X_{-,s+2,k}\) uses \(R^{h_-}(t/R)^{-3/2}\). The normalized
+coefficient contributes \(R^{-w_+}(t/R)^{-w_K}\).
+On the null region the ordinary wave factor is \((rt)^{-1}\)
+and the corresponding multipliers are
+\(r^{p+1}t^{h_0+2-(p+1)}\) and \(r^pt^{h_--p}\).
+Both exceptional matrices have the time gain \(t^{-w_+}\);
+no positive spatial gain from them is being used.
+Thus the ratios, after inserting the coefficient and the
+intrinsic wave factor, are at most constant multiples of
+\begin{equation}\label{eq:strong-return-gain}
+ R^{-(w_+-\beta-\beta_0)}(t/R)^{-(w_K-2)}
+           \quad (R\lesssim t),
+ \qquad t^{-(w_+-\beta-\beta_0)}\quad (t\lesssim r).
+\end{equation}
+They give a factor \(t^{-\theta}\) for any
+\(0<\theta<\min(w_+-\beta-\beta_0,w_K-2)\).
+If \(z\) is born at \(T\), the true stationary return \(Hz\) is
+supported beyond its earliest actuator cap. The global comparison
+of the common cap clock with retarded \(t\) gives \(t\ge cT\)
+there for large \(T\), including on the unbounded exterior.
+Choose a smooth \(\chi(t/T)\) equal to one on a neighborhood
+of this support, zero before \(cT/2\). Locality of the differential
+gives \(QHz=(\chi Q)Hz\). This is a cutoff of each multiplier
+(including its prescribed collar), not of a nonlocal field norm
+or of the operator used to solve the equation.
+
+In \eqref{eq:strong-return-gain} spend \(\theta\) from both
+\(w_+\) and \(w_K\) in the inner chart: the residual ratios are
+bounded and the extracted factor is
+\(R^{-\theta}(t/R)^{-\theta}=t^{-\theta}\).
+In the outer chart spend only temporal \(t^{-\theta}\), also on
+the two exceptions. Bounded-ratio charts agree. The differentiated
+cutoff is uniformly bounded in all paid scaled ordinary and b
+seminorms (in particular \(R\partial_t=(R/t)t\partial_t\)
+inside), and the factored weights have bounded logarithmic
+derivatives there. Thus in the reduced-weight multiplier norm
+every paid coefficient grade of \(\chi Q\) is
+\(O_j(T^{-\theta}N_j)\). This does not assert decay of its norm
+at the original weights. Bounded start times cost a fixed constant.
+
+Write \(\widehat T=\max(1,T)\). The scaled ordinary product costs
+two ordinary orders of \eqref{eq:strong-return-hist} and the fixed
+multiplier reserve. Distribute the \(k\) b-words as in
+\eqref{eq:lower-controlled} (interpolating intermediate terms).
+At \(\sigma=s,s+2\), before the observer or any moving inverse,
+\begin{equation}\label{eq:strong-return-prod}
+ \|QHz\|_{Y_{0,\sigma,k}}\le
+ C_k\widehat T^{-\theta}
+ \bigl(N_\ell\|z\|_{Z_k}+N_{k+D}\|z\|_{Z_\ell}\bigr).
+\end{equation}
+Here \(N_j\) is controlled by \(\mathcal N_j(Q)\), absorbing the
+fixed reserves in \(D\) and the fixed low coefficient norm.
+Use only that low norm for the whole finite base stack. Without
+a late onset one still has the global unweighted tame bound.
+
+Put \(\mathcal K=\mathcal O S QH\), using \(S\) only at order \(s\).
+Its high coefficient multiplies the \emph{low} source in
+\eqref{eq:strong-return-prod}, which has the same gain. Consequently
+\(\|\mathcal K z\|_{Z_\ell}\lesssim_\ell
+ \widehat T^{-\theta}N_{\rm lo}\|z\|_{Z_\ell}\), where \(N_{\rm lo}\)
+denotes the fixed paid low norm, and the top estimate has the same
+right side as \eqref{eq:strong-return-prod}, up to a fixed-low
+constant. In particular the original small ball still gives the
+low contraction. For \(k\) above the base stack use
+\[
+ \|z\|_*=\|z\|_{Z_k}+(1+N_{k+D})\|z\|_{Z_\ell},
+ \qquad \|\mathcal K z\|_*\le C_k\widehat T^{-\theta}\|z\|_* .
+\]
+Here \(C_k\) is independent of \(N_{k+D}\); no product of high
+coefficient norms occurs. On the finite base grades just use their
+fixed-low estimates. A history born at \(T\) actuates no earlier
+than \(\mathfrak t=c_b(T+\lambda_1)+q_E^-\). Both true solves
+preserve this cap support (for \(S\), uniqueness by lag steps);
+\(Q\) is differential. The final compact test and filter therefore
+return no earlier than \(T+\lambda_1+\lambda_2-(q_T^+-q_E^-)/c_b
+=T+\delta_t\). For the \(n\)-th input \(\widehat T\gtrsim n+1\).
+The series implication gives \(\|\mathcal K^nh\|_*
+\le C_k^n(n!)^{-\theta}\|h\|_*\), with its two-sided inverse
+and exact finite prefixes. Removing the star gives the original
+one-high bounds; no moment of \(h\) has been imposed.
+
+\emph{Unmodified field existence from its history.}
+For arbitrary \(f\in Y_{+,s,k}\) set
+\[
+ z=(I+\mathcal K)^{-1}\mathcal O S f,\qquad
+ w=S(f-QHz),\qquad v=w+Hz.
+\]
+The first equation gives \(\mathcal O w=z\).
+The exact equations
+\((L+\mathsf A\mathcal O)w=f-QHz\) and
+\(LHz=\mathsf A z+QHz\) yield \(Lv=f\).
+Both field terms have the actual lower cap support and
+extendible exit. The low estimates for this solution,
+the single-high series bound, and
+\(X_{0,s,k}\subset X_{-,s,k}\) give
+\[
+ \|z\|_{Z_k}+\|v\|_{X_{-,s,k}}\lesssim_k
+    \|f\|_{Y_{+,s,k}}+N_{k+D}\|f\|_{Y_{+,s,\ell}} .
+\]
+In the compositions a high coefficient is multiplied
+only by a fixed-low solve or history. Common-cap
+local uniqueness for the unmodified differential
+equation identifies the solution on intersections.
+This construction uses neither a terminal truncation
+nor a lower strong \emph{moving} inverse.
+
+Now suppose \(f\in Y_{+,s+2,k}\). Take the same already constructed
+\(z,w,v\) at \(s\). The differential residual of the native summand is
+\[
+ Lw=g:= f-QHz-\mathsf A z\in Y_{0,s+2,k}.
+\]
+Indeed \(Y_{+,s+2,k}\subset Y_{0,s+2,k}\);
+\eqref{eq:strong-return-prod} at \(s+2\) uses precisely the
+filtered stationary \(Hz\in X_{-,s+4,k}\), and the compact
+smooth \(\mathsf A z\) has the required ordinary order at the
+same \(k\). The already known lower term is \(w\in X_{0,s,k}\),
+not a postulated higher remainder for \(v\).
+Use the supported distributional estimate
+\eqref{eq:charged-high-main} on the native auxiliary line at
+top \(s+2\), with this \(g\) and this lower term, first on the
+base stack and then at \(k\). Its \(N_{k+D}\) multiplies only
+low norms of \(g,w\); in the high norm of \(g\) the high
+history is multiplied only by a low coefficient or a fixed
+smooth operator. Thus the native embedding and
+\eqref{eq:strong-return-hist} give
+\[
+ \|w\|_{X_{0,s+2,k}}+\|v\|_{X_{-,s+2,k}}\lesssim_k
+ \|f\|_{Y_{+,s+2,k}}+N_{k+D}\|f\|_{Y_{+,s+2,\ell}} .
+\]
+There is no new series and no gain for an arbitrary order-\(s\)
+source. The one-pass identity below takes this finished solution
+operator at \(s+2\); its formula has no further \(s+4\) operation.
+Transposition at each \(\sigma=s,s+2\)
+gives \((X_{-,\sigma,k})'\to(Y_{+,\sigma,k})'\) with opposite
+support and supported inner testing. The same fixed ordinary-to-pure
+conversion gives the additive loss in the proposition. Compactness
+with strict weakening of one order and of the
+weights gives continuity in the weaker norms;
+local forward uniqueness identifies the limit.
+
+The history inverse also admits a two-sided formula with just one
+differential passage. Write \(R_L=L_{\rm ret}^{-1}\) for the
+strong forward inverse just proved and
+\(S_b^\natural=(P_b+\mathsf A\mathcal O)_{\rm ret}^{-1}\)
+on the auxiliary native line. For \(y\in Z_k\) with its
+prescribed lower support let
+\[
+ v_1=R_L\mathsf A y,\qquad
+ w_1=S_b^\natural Qv_1,\qquad z=y-\mathcal O w_1 .
+\]
+The filtered source \(\mathsf A y\) is in \(Y_{+,s+2,k}\) by
+the same compact smoothing and Euler Leibniz rule used above,
+so \(v_1\in X_{-,s+2,k}\). The multiplier computation
+\eqref{eq:strong-return-gain} applies to any field at this grade,
+not just to the image of \(H\). With the same scaled ordinary
+products and one-high b-word bound it gives
+\[
+ \|Qv_1\|_{Y_{0,s,k}}\le C_k
+ \bigl(N_\ell\|v_1\|_{X_{-,s+2,k}}
+             +N_{k+D}\|v_1\|_{X_{-,s+2,\ell}}\bigr).
+\]
+Thus \(w_1\in X_{0,s,k}\) before \(\mathcal O\) acts. For this
+composition the high term of \(R_L\) is multiplied by the
+low norm of \(Q\), and the high norm of \(Q\) multiplies
+only the fixed-low bound of \(R_L\mathsf A y\). The earlier
+\(s+4\) stationary smoothing for \(H\) does not enter this
+inverse. Both \(R_L\) and \(S_b^\natural\) keep the true
+common-cap support and \(Q\) is local, so
+\(\mathcal O S_b^\natural Q R_L\mathsf A\) has the same
+support advance \(\delta_t\).
+
+The identities \(P_bv_1=\mathsf A y-Qv_1\) and
+\(P_bw_1=Qv_1-\mathsf A\mathcal O w_1\) give
+\(P_b(v_1+w_1)=\mathsf A z\). By forward uniqueness
+\(v_1+w_1=Hz\). Hence, as distributions,
+\((L+\mathsf A\mathcal O)w_1=QHz\). The whole right side is
+in the native forcing space by \eqref{eq:strong-return-prod};
+this does not require treating \(Qw_1\) separately as a
+native source. Native forward uniqueness gives \(w_1=SQHz\),
+so \((I+\mathcal K)z=y\).
+
+The already two-sided series inverse identifies this
+one-pass formula, also on the left. With
+\(y=(I+\mathcal K)z\) the same computation recovers
+\(w_1=SQHz\) and
+\(v_1=Hz-w_1\) at their established grades. In particular
+\[
+ (I+\mathcal K)^{-1}=I-\mathcal O S_b^\natural Q R_L\mathsf A .
+\]
+The bounded transpose on the opposite history support is
+\(I-\mathsf A^* R_L^* Q^*(S_b^\natural)^*\mathcal O^*\),
+using the duals of exactly these graphs. The finite Neumann
+prefix on each bounded history interval still follows from
+the support advance of \(\mathcal K\).
+
+The formula on the field graph is
+$S+(H-SQH)(I+\mathcal K)^{-1}\mathcal O S$ with the displayed
+inclusions. Its supported adjoint reverses the order, with
+history factor $(I+\mathcal K^*)^{-1}$ and backwards lag.
+It uses the actual stationary adjoint graph and the finite
+dual cap, not a second moving propagation result.
+All nonlinear native simultaneous lines, the eight actual
+impulses, and the later weak centered-history fitting retain
+their separate proofs.
+\end{proof}

@@ -1,0 +1,763 @@
+\subsection{Scalar waves on the closed upper half-plane}
+\label{analytic-scalar}
+
+Use $\Box=-\nabla^\mu\nabla_\mu$ and the time factor $e^{-i\omega t}$.
+Put $q^2=Q_e^2+Q_m^2$, $d=\sqrt{M^2-a^2-q^2}$,
+$r_\pm=M\pm d$, $\Delta=(r-r_+)(r-r_-)$, and
+$\Sigma=r^2+a^2\cos^2\theta$. Here $a$ is signed spin along a
+symmetry axis. The scalar equation depends only on $q^2$.
+
+We require the uncharged scalar mode statement on every strictly
+subextremal background throughout the closed upper half-plane,
+with the positive spatial decay condition at zero.
+Use the outgoing stationary graph, extendible at the interior
+spacelike boundary, with differential order above the future-horizon
+radial threshold and scattering orders on the respective outgoing
+and incoming sides of their thresholds. The compact-error estimate
+and its horizon and real principal type propagation
+\cite[Theorem~9.5(1)--(3)]{HintzWaves} give smoothness of a
+nullstate at finite radius. At infinity
+Lemma~\ref{lem:physical-outgoing-module} gives every Euler and
+angular derivative at the same outgoing weight. A fixed local
+Sobolev embedding therefore gives one polynomial order for all
+these derivatives. Its geometric
+hypotheses are the simple future horizon, interior outflow and
+scattering end verified in \S\ref{analytic-trapping}; the scalar
+radiation endomorphism in retarded coordinates is zero.
+
+First take real $\omega\ne0$ and a fixed azimuth $m$.
+The operator $\mathcal A_{m,\omega}=-\Delta_{\mathbb S^2}
+-a^2\omega^2\cos^2\theta$ is self-adjoint on that weight of the
+sphere. Restrict to a bounded spectral band, which commutes with
+the radial factors relating Boyer--Lindquist and end charts.
+Multiplication of the wave equation by $\Sigma$ gives on the band
+\begin{equation}\label{eq:analytic-scalar-radial}
+ (\Delta R')'+(k^2/\Delta+h)R=0,\quad
+ k=(r^2+a^2)\omega-am,\quad h=2am\omega-a^2\omega^2-\mathcal A_{m,\omega}.
+\end{equation}
+The following real-frequency radial current also applies to the two
+negative Teukolsky spins.
+
+\begin{lemma}[Uniqueness from a transformed endpoint]\label{lem:transformed-end}
+Let $f$ be a half-line-supported distribution. Assume its
+Fourier--Laplace transform is defined and holomorphic in a half-plane
+bounded by the real axis and extends continuously to a real interval,
+and that on some interior horizontal line it is the Fourier transform
+of the corresponding exponentially damped $f$, which is tempered.
+Suppose its boundary value $G(t)$ in a real affine coordinate is
+$C^1$ up to $0$, twice differentiable for $t>0$, and obeys
+\[
+ tG''+(1+ib+tC_1(t))G'+C_0(t)G=0 .
+\]
+Here $b$ is real, $C_0,C_1$ are bounded operators near zero.
+If $G(0)=0$, the distribution vanishes.
+\end{lemma}
+\begin{proof}
+The derivative of $t^{1+ib}G'$ is
+$-t^{ib}(tC_1G'+C_0G)$. For $N(t)=\sup_{0\le u\le t}\|G'(u)\|$
+we have $\|G(u)\|\le uN(t)$. Integration from zero is justified
+by bounded $G'$. At every $0<v\le t$ it gives
+$v\|G'(v)\|\le C v^2N(t)$, hence $N(t)\le CtN(t)$ and $G$
+vanishes on an interval. Test against constant angular vectors
+and reflect across that interval. The holomorphic identity theorem
+and Fourier injectivity on an exponentially damped horizontal line
+give the assertion, including for point distributions.
+\end{proof}
+
+\paragraph{The translated half-line Fourier front.}
+With kernel \(e^{-i\xi t}\) put \(Z=i\xi\). The normalized
+\(T_\nu=t_+^\nu/\Gamma(1+\nu)\) extends from \(\Re\nu>-1\) by
+\(\partial_tT_{\nu+1}=T_\nu\); \(t^jT_\nu=(1+\nu)_jT_{\nu+j}\)
+and \(T_{-k}=\delta_0^{(k-1)}\).
+Its Laplace transform is \(Z^{-1-\nu}\) for \(\Re Z>0\), first
+by integration and then by continuation of the \emph{model}.
+Use the principal logarithm, so
+\(\arg(i\xi)=\operatorname{sgn}(\xi)\pi/2\) on the two real rays. The leading coefficient for the unnormalized
+nonresonant power is therefore
+\(\Gamma(1+\nu)e^{-i\operatorname{sgn}(\xi)\pi(1+\nu)/2}\).
+
+For a compact smooth cutoff \(\chi=1\) near \(0\) and a smooth
+amplitude \(a\) in the angular norm under consideration, put
+\(F(Z)=\langle\chi aT_\nu,e^{-Zt}\rangle\). For fixed \(\nu\),
+integers \(J,\ell\ge0\), uniformly for \(\Re Z\ge0,\ |Z|\ge1\),
+\[
+ \partial_Z^\ell F(Z)=
+ \sum_{j=0}^J \frac{a^{(j)}(0)}{j!}(1+\nu)_j
+       \partial_Z^\ell Z^{-1-\nu-j}
+       +O(|Z|^{-2-\Re\nu-J-\ell}),
+ \qquad (1+\nu)_j=\prod_{m=1}^j(\nu+m).
+\]
+Indeed the derivative inserts \((-t)^\ell\). Choose an integer
+\(N>\max(0,2+\Re\nu+J+\ell)\), then Taylor-expand farther to
+\(H\ge J\) with \(H+1+\Re\nu>N\). The zero-extended remainder
+after insertion has \(N\) integrable derivatives without a point
+term, by the identity for \(t^{H+1+\ell}T_\nu\). In each removed
+model tail \((1-\chi)t^{j+\ell}T_\nu\), sufficiently high
+derivatives of every order thereafter are integrable. Integration
+by parts first for \(\Re Z>0\) bounds the remainder by
+\(O(|Z|^{-N})\) and the removed tails by arbitrary inverse powers;
+the \(L^1\) bounds persist on the Abel boundary away from zero.
+The omitted Taylor terms start at the claimed order.
+
+At \(r=r_0+t\) multiply by \(e^{-r_0Z}\) \emph{before}
+differentiation: the full derivative is
+\(e^{-r_0Z}(\partial_Z-r_0)^\ell F\);
+\(\partial_\xi=i\partial_Z\). At a physical negative integer
+the actual independent point polynomial and smooth step are
+separate: \(\delta_0^{(j)}\) gives \(Z^j\),
+\(a\delta'_0\) gives \(a(0)Z-a'(0)\), and the step uses \(\nu=0\).
+\(T_{-k}\) does not extend an exterior Laurent solution, and
+no physical field is continued across a resonance. The translated
+compact contribution thus has a polynomial bound times
+\(e^{-r_0\Re Z}\) also on damped rays. The \emph{physical}
+noncompact end is not one of the removed model tails; it is
+estimated separately at its actual frequency below.
+
+\paragraph{The transformed form current.}
+On the fixed angular form domain take the Hilbert inner
+product linear in its first entry. If
+\[
+ (P U')'+[-A+\omega L+\omega^2 C]U=0,\qquad
+ \mathcal J_\omega=\operatorname{Im}(\bar\omega P\langle U',U\rangle),
+\]
+with \(P\) real and \(A,L,C\) Hermitian forms, then for
+\(\gamma=\operatorname{Im}\omega\) the product rule gives
+\[
+ \mathcal J_\omega'=-\gamma\bigl(P\|U'\|^2+A[U]+|\omega|^2 C[U]\bigr).
+\]
+Indeed \(-\bar\omega\omega L[U]\) is real. There is no
+differentiation of an angular operator or of its eigenbasis.
+Test with smooth angular sections and pass in the paid form
+norm; no square-domain assertion is used. At a fixed nonzero
+real \(\omega\), symmetry of the entire potential suffices
+for conservation, without any complex-parameter extension
+or positivity assumption. At a complex finite endpoint of
+distance \(d\), let \(P\asymp d\) and suppose \(A\) is
+bounded on the paid angular form domain, \(C=O(d^{-1})\),
+and the analytic amplitude gives
+\(U=O(d^{2M\gamma})\), \(U'=O(d^{2M\gamma-1})\),
+the flux is \(O(d^{4M\gamma})\); the worst energy is
+\(O(d^{4M\gamma-1})\). This calculation is for \(\gamma>0\).
+
+\begin{lemma}[Outgoing radial transform]\label{lem:real-radial-current}
+Let $s=0,-1,-2$, $D=r_+-r_->0$, $b=r_-$, $y=(r-b)/D$, and put
+\[
+\begin{gathered}
+ p(y)=y(y-1),\qquad w=D\omega,\qquad c=2M\omega,\\
+ k_-=\frac{(b^2+a^2)\omega-am}{D},\qquad
+ K(y)=w y^2+2b\omega y+k_- .
+\end{gathered}
+\]
+Assume $\omega\in\R\setminus\{0\}$ and let $h$ be a bounded
+self-adjoint operator on a complex Hilbert space, including a real
+scalar on $\mathbb C$. With all bounds in its norm, let $f$ solve
+\begin{equation}\label{eq:common-real-radial}
+ p f''+[(s+1)p'+2iK]f'+[(1+2s)iK'+h+s]f=0
+ \qquad (y>1).
+\end{equation}
+Assume $(y\partial_y)^j f=O_j(y^L)$ at infinity for some fixed $L$
+and every $j$, and $f=(y-1)^\nu A(y)$ at the horizon, with
+$\nu=-s-2iK(1)$ and $A$ smooth through $1$. Then $f=0$.
+\end{lemma}
+\begin{proof}
+Extend $f$ by zero below $1$. The extension solves the same equation
+on the line as a distribution. Indeed $pf$ has zero boundary value and
+\[
+ pf'+(sp'+2iK)f=O((y-1)^{1-s})
+\]
+because $\nu+s+2iK(1)=0$. Writing the equation as the derivative of
+this expression plus $(i(2s-1)K'+h-s)f$ gives no endpoint mass,
+including when $K(1)=0$.
+
+For $z\ge1$ form the oscillatory Fourier integral and its conjugate
+unknown
+\[
+ G(z)=\int_1^\infty e^{2iwzy}f(y)\,\dd y,\qquad
+ Y=z^{-s}e^{-iwz}(z-1)^{-ic}G(z) \quad (z>1).
+\]
+On the large $y$ part, $N$ integrations by
+parts applied to $y^j f$ gain $N$ powers of $y$.
+Thus $G$ is smooth through $z=1$ with all derivatives, and this
+part decreases rapidly as $z\to+\infty$.
+For $t=2iwz$, transformation of \eqref{eq:common-real-radial}
+amounts to replacing each $y$ by $\partial_t$ in
+\[
+ t^2p+t[(1-s)p'-2iK]+i(2s-1)K'+h-s .
+\]
+This identity also follows distributionally, with $\partial_t$
+taken along the imaginary line. Write $K_0(z)=wz^2+2b\omega z$.
+The coefficient of $G'$ in the resulting $z$ equation is
+$p'-2s(z-1)-2iK_0$ and that of $G''$ is $p(z)$.
+Conjugate by $G=z^s e^{iwz}(z-1)^{ic}Y$. The logarithmic derivative
+is $s/z+iK_0/p$, since $2M=2b+D$. The equation becomes
+\begin{equation}\label{eq:common-real-transform}
+ (pY')'+\left(\frac{K_0^2}{p}+4wk_-z+h
+                  -s^2\frac{z-1}{z}\right)Y=0 .
+\end{equation}
+The entire potential has real quadratic form. The transformed
+form current divided by \(\omega\) is the constant
+\(J=p\operatorname{Im}\langle Y',Y\rangle\).
+Smoothness of $G$ at $1$ gives $J(1)=-c\|G(1)\|^2$.
+
+Set \(F=e^{-2iwz}G\), \(x=y-1\). Apply the common front
+formula to the compact amplitude at \(\xi=-2wz\), multiplying
+the normalized power by \(\Gamma(1+\nu)\). This gives
+\[
+ F=z^{-1-\nu}C_{\nu,w}A(1)+O(z^{-2-\Rea\nu}),\qquad
+ C_{\nu,w}=(2|w|)^{-1-\nu}\Gamma(1+\nu)
+                 e^{i\,\operatorname{sgn}(w)\pi(1+\nu)/2}.
+\]
+Also \(F'=O(z^{-2-\Rea\nu})\) by the inserted \(2iwx\);
+the smooth far part uses the finite reserve below.
+Consequently \(p\|Y\|^2\to\|C_{\nu,w}A(1)\|^2\) and
+\(Y'-iwY=O(z^{-2})\). The two signed limits of the same current are
+\[
+ J(\infty)=w\|C_{\nu,w}A(1)\|^2,\qquad
+ J(1)=-c\|G(1)\|^2.
+\]
+As \(wc>0\) on both rays and \(C_{\nu,w}\ne0\), both
+\(A(1)\) and \(G(1)\) vanish, including scalar synchronism.
+For \(t=z-1\) the raw \(G\)-equation has the simple-zero
+coefficient \(1-2ic\) in the normalized derivative row.
+The half-line transform in \(2wz\) is holomorphic for
+\(\Im(2wz)>0\), with the \(C^1\) boundary values already paid
+near \(2w\ne0\). Lemma~\ref{lem:transformed-end} therefore
+kills the whole supported solution by Fourier injectivity,
+on either sign of \(w\). The same raw endpoint argument
+applies to the supported positive-spin case below.
+\end{proof}
+
+At a real frequency the common exponent in this lemma matters.
+On Schwarzschild take the spherical scalar solution
+$e^{-i\omega t}u(r_*)/r$ with unit ingoing horizon amplitude.
+The one-dimensional potential $(1-2M/r)2M/r^3$ is integrable at
+both ends. Variation of constants gives bounded $u,\partial_{r_*}u$
+and incoming and outgoing plane-wave asymptotics with differentiated
+remainders $o(1)$; the equation supplies all higher fixed derivatives.
+The conserved current yields $|A_{\rm in}|^2=1+|A_{\rm out}|^2$.
+After the outgoing phase is removed, the $j$th Euler derivative
+of its incoming term has leading order $r^{j-1}$ with nonzero
+coefficient. Every fixed word is polynomially bounded, yet these
+bounds cannot share one exponent. The actual outgoing graph has
+the common exponent by Lemma~\ref{lem:physical-outgoing-module}.
+
+For the scalar equation \eqref{eq:analytic-scalar-radial}, let
+$\mathcal H=\exp(-i\int k/\Delta\,\dd r)$,
+$U=\mathcal H^{-1}R$, and $f=\mathcal H R$. Horizon regularity
+makes $U$ smooth; the physical outgoing condition is the finite
+conormal order of $f$. Conjugating the radial equation gives
+$(\Delta f')'+2ikf'+(ik'+h)f=0$ with derivatives here in $r$.
+Changing to $y$ gives \eqref{eq:common-real-radial} with $s=0$,
+and $f=\mathcal H^2U$ has precisely its horizon exponent.
+Lemma~\ref{lem:real-radial-current} gives zero on each band and strong
+exhaustion gives $R=0$ on both rays. For $X=r_-+Dz$, the integral
+$G$ equals the raw integral in \cite[eq.~(16)]{Civin} up to a constant.
+Its wave unknown is a constant times $\sqrt{X^2+a^2}\,Y$.
+The transformed horizon phase has limiting logarithmic derivative
+$-2iM\omega D/(r_+^2+a^2)$ in $X_*$ by $(z-1)^{-ic}$ and
+$\partial_{X_*}=\Delta(X)(X^2+a^2)^{-1}\partial_X$.
+
+\begin{lemma}[The upper-half-plane angular transform]
+\label{lem:angular-upper-scalar-spin}
+For $M>0$, $a^2+q^2<M^2$, $\Im\omega=\gamma>0$, the uncharged
+scalar wave has no outgoing mode at any azimuth $m$. On $q=0$
+the same assertion holds for the full negative Teukolsky spin
+sections $s=-1,-2$. The ingoing spin-weighted field is smooth
+at the future horizon and both axes. At infinity each fixed
+word of angular and Euler derivatives of the phase-removed
+amplitude may have its own polynomial bound.
+\end{lemma}
+\begin{proof}
+Use $s=0$ for the scalar. At fixed $m$, let $A^0$ have the
+canonical spin-bundle form
+\[
+ {\mathfrak a}(u)=\int_0^\pi
+ \left(|\partial_\theta u|^2+
+ |(m+s\cos\theta)u/\sin\theta|^2\right)\sin\theta\,\dd\theta .
+\]
+In \eqref{eq:common-real-radial} retain the whole angular section
+and replace $h$ by
+$h_\omega=-A^0+\omega(2am-2as\cos\theta)-a^2\omega^2\sin^2\theta$.
+For the scalar this follows by multiplying the wave equation by
+$\Sigma$ and conjugating by $\mathcal H$ above. For negative
+spin it is the Teukolsky radial differentiation in
+\S\ref{sec:neutral-real} before angular projection. Both are
+identities for complex $\omega$. The horizon exponent satisfies
+$\Rea\nu=-s+2(r_+^2+a^2)\gamma/D>0$. The cancellation
+$\nu+s+2iK(1)=0$ gives the homogeneous zero extension as in
+Lemma~\ref{lem:real-radial-current}.
+
+The same integral $G$ is now an absolutely convergent angular
+Hilbert-space Laplace integral. Test against a smooth spin
+section, integrate angularly by parts on the sphere, and use
+the ordered polynomial substitution of that lemma. Its
+conjugation for $Y$ gives \eqref{eq:common-real-transform} with
+this $h_\omega$, hence the bracket
+\[
+ \begin{gathered}
+ -A^0-s^2(z-1)/z+\omega[2am(1-2z)-2as\cos\theta]+\omega^2 B,\\
+ B=\frac{z(Dz+2b)^2}{z-1}+4(b^2+a^2)z-a^2\sin^2\theta>0 .
+ \end{gathered}
+\]
+The first term of $B$ is positive and the rest is nonnegative
+for $z>1$. Use the transformed form current with \(P=p\),
+\(A=A^0+s^2(z-1)/z\) and \(C=B\). Near \(1\) the Laplace
+transform and its fixed angular form words are analytic.
+The factor \((z-1)^{-ic}\) gives the powers for the common
+finite-end calculation with \(d=z-1\).
+Here \(Z=-2iwz\), \(r_0=1\), and \(\Re Z=2D\gamma z\).
+The translated front and its derivative are bounded by a
+polynomial times \(e^{-2D\gamma z}\); the full tail at
+\(y\ge1+\epsilon\) gains \(e^{-2D\gamma\epsilon z}\) by
+direct integration of its polynomial bound, also with one
+\(y\)-insertion. The conjugation costs only
+\(e^{D\gamma z}\) times a polynomial.
+Thus both endpoints of the current vanish, and its
+integrated derivative gives
+\[
+ 0=\gamma\int_1^\infty\big(p\|Y'\|^2+\mathfrak a(Y)
+    +s^2(z-1)z^{-1}\|Y\|^2+|\omega|^2\langle B Y,Y\rangle\big)\dd z .
+\]
+Thus $Y=0$. Testing the supported transform on the interior
+ray and applying the identity theorem and Fourier uniqueness
+on a horizontal line gives $f=0$. This proof uses no separated
+angular basis at nonreal frequency and no uniform
+$\gamma\downarrow0$ bound.
+\end{proof}
+
+\paragraph{A common correction at an integral horizon exponent.}
+Use independent component slots in the point domain and target:
+a slot is a specified derivative of \(\delta_0\) in a specified
+field component, with coefficient in \(E\). The lists can have
+different counts in individual components but have the same
+total length \(k\). Write \(j,\kappa\) for the two assemblies,
+and \(Pj=\kappa M\) for the actual point restriction of the
+radial differential operator.
+
+Suppose the homogeneous supported outgoing problem allowing
+these source jets plus a smooth step has uniqueness, and an
+exterior Laurent solution has its principal and step defect
+orders in the prescribed lists. The componentwise residue
+\(t^{-l}\mapsto(-1)^{l-1}\delta_0^{(l-1)}/(l-1)!\), \(l\ge1\),
+kills smooth terms and intertwines \(\partial_t,t\) by
+differentiation and \(t\delta_0^{(j)}=-j\delta_0^{(j-1)}\),
+\(t\delta_0=0\). Modulo smooth germs, only finitely many
+Taylor coefficients of each radial entry matter, including
+off-diagonal entries. Thus the principal part gives a
+homogeneous pure point solution and vanishes by the supported
+uniqueness and independence of the slots.
+Write \(F_+=\mathbf1_{t\ge0}F\) for the resulting smooth step
+and \(PF_+=\kappa(e)\). If a genuine point right inverse
+\(R\) on this defect preserves the allowed coefficient class,
+the field \(F_+-j(Re)\) has defect \(\kappa(e-MRe)=0\).
+Its exterior and far class are unchanged. Supported
+uniqueness gives \(F=0\), with no angular operator applied to
+the exterior field. This is the branch used below.
+
+\emph{Independent commuting-algebra variant.}
+Suppose in addition that the angular entries of \(P\) on the
+whole radial domain, their Taylor entries, and the entries of
+\(M\) lie in a commutative unital algebra \(\mathcal A\) on a
+common invariant \(E\). A scalar \(p\in\mathcal A\) acts on
+actual coefficients in each component. In the independent slots
+\(\widehat p\,j(b)=j(pb)\) and
+\(\widehat p\,\kappa(a)=\kappa(pa)\), since component insertion
+and radial delta differentiation commute with this action.
+This is not automatic for an arbitrary parametrization of
+the same jets. Matrix factors themselves need not commute.
+
+For \(p=\det M\), injectivity of \(M\) implies injectivity of
+\(p\) on \(E\). Indeed, given \(pv=0\), \(v\ne0\), take a
+largest minor nonzero on \(v\) (the empty minor is one).
+Adjoin an unused column, and use the alternating minors
+on \(v\) as the vector in those columns. Some entry is
+nonzero, while every row of its image is a larger minor
+killing \(v\) or a repeated-row determinant; this contradicts
+injectivity of \(M\).
+If \(\widehat p F\) satisfies the outgoing bounds, then
+\(\mathbf1_{t\ge0}\widehat p F-j(\operatorname{adj}(M)e)\)
+has zero defect: \(p\) commutes through the radial entries,
+and the defect is
+\(\widehat p\,\kappa(e)-\kappa(M\operatorname{adj}(M)e)=0\).
+Supported uniqueness and injectivity of \(p\) therefore
+give \(F=0\) even without a right inverse on the point space.
+Only finite angular products are used in this variant.
+
+\paragraph{Direct transform for positive neutral spin.}
+For $s=1,2$ the conjugation \eqref{eq:common-real-radial} and the
+transformed equation \eqref{eq:common-real-transform} have the same
+polynomial coefficients as for negative $s$. The physical amplitude
+is $t^\nu A(t)$, $t=y-1$, $\nu=-s-2iK(1)$, with $A$ smooth.
+At nonintegral $\nu$ the canonical power $t_+^\nu A$ solves the
+equation by $t\partial_t t_+^\nu=\nu t_+^\nu$ and analytic
+continuation of the product rule: its residual is $t_+^{\nu-1}$
+times a smooth coefficient identically zero for $t>0$. At a
+nonnegative integer the ordinary step works; $pf''$ cancels
+the derivative-step term and the remaining mass is
+$-\nu f(1)\delta_0=0$.
+
+First prove supported uniqueness, allowing at \(\nu=-k<0\)
+a smooth step plus the independent point terms through order \(k-1\).
+On a bounded real self-adjoint angular band apply the common front
+formula to \(e^{-2iwz}G\), with \(\xi=-2wz\), and insert \(2iwt\)
+for its derivative. For the nonintegral powers the orders are
+\(O(z^{-1-\Re\nu}),O(z^{-2-\Re\nu})\); the ordinary step when
+applicable uses the same formula. At the real negative integer
+\(\nu=-s\) the point polynomial and the independent smooth step
+give precisely these bounds, without a Gamma pole. Hence
+\(Y=O(z^{-1})\), \(Y'-iwY=O(z^{-2})\).
+The real conserved current satisfies
+\(\operatorname{sgn}(w)J\ge -O(z^{-1})\) at infinity, whereas
+at \(1\) it equals \(-\operatorname{sgn}(w)c\|G(1)\|^2\).
+Thus \(G(1)=0\), and the same simple-zero argument for the raw
+transform gives supported uniqueness. There is no requirement
+to prescribe the original horizon trace.
+For \(\gamma>0\) use the same translated estimate at \(Z=-2iwz\),
+including the independent point polynomial at an exceptional
+exponent: the compact term and its derivative are polynomial
+times \(e^{-2D\gamma z}\), while the separated physical tail
+has the strict extra exponential margin, in the paid angular norm.
+At the finite end the powers of \(Y,Y'\) are unchanged.
+The upper-half-plane energy has spin term \(s^2(z-1)/z\),
+nonnegative static angular form and \(B>0\) independent of the
+sign of \(s\); this gives supported uniqueness on the full
+smooth spin sections for \(s=1,2\).
+
+At \(\nu=-k<0\) write the neutral row as
+\(P=(t+t^2)\partial_t^2+(k+1+a_1t+a_2t^2)\partial_t+(b_0+b_1t)\).
+Put \(u=K'(1)\); then \(a_1=2(s+1)+2iu,\ a_2=2iw,\)
+\(b_0=h+s+(1+2s)iu,\ b_1=2(1+2s)iw\).
+In the common ordered list \(\delta_0,\ldots,\delta_0^{(k-1)}\)
+for source and target, multiplication by \(t\) lowers a derivative
+with coefficient minus its order. Thus column \(\ell\), numbered
+from zero, has entries in rows \(\ell+1,\ell,\ell-1\), respectively,
+\[
+ k-1-\ell,\qquad
+  (\ell+2)(\ell+1)-(\ell+1)a_1+b_0,\qquad
+  \ell\big((\ell+1)a_2-b_1\big).
+\]
+The two out-of-list coefficients vanish. The exterior Laurent
+residue is therefore a homogeneous point solution and is zero by
+supported uniqueness. Its smooth step has defect \(k f(1)\delta_0\),
+since \((t+t^2)\delta'_0=-\delta_0\).
+
+On a real nonzero ray, synchronism means \(k=s=1,2\). Writing
+\(x\) for the real value in the \(h\) slot gives the two matrices
+\[
+ M_1(x)=x-1+iu,\qquad
+ M_2(x)=\begin{pmatrix}x-2+3iu&-6iw\\1&x-4+iu\end{pmatrix}.
+\]
+In either case the slope is \(I\). At \emph{every} real \(x\),
+a scalar nullvector would be a pure point supported solution of
+the very equation to which the real current above applies:
+it forces \(G(1)=0\), then the raw endpoint uniqueness kills
+that solution. This is not a test only at physical eigenvalues.
+
+Here and in the charged real correction below use one graph
+observation. If \(M(x)=M(0)+xU\) in the actual point slots,
+\(U\) is unitary and \(M(x)\) is nonsingular for every real \(x\),
+then \(\|M(x)^{-1}\|\le2/|x|\) for
+\(|x|>2\|M(0)\|\); compact continuity gives
+\(\sup_{\mathbb R}\langle x\rangle\|M(x)^{-1}\|<\infty\).
+For \(H=H^*\) on \(E\), entrywise spectral calculus therefore gives
+\(M(H):D(H)^k\longrightarrow E^k\) and its two-sided graph
+inverse \(M^{-1}(H)\), with \(\langle x\rangle=(1+x^2)^{1/2}\).
+It sends \(D(\langle H\rangle^n)^k\)
+into \(D(\langle H\rangle^{n+1})^k\) for every \(n\ge0\).
+This is at fixed background, \(m,\omega\), not uniformly at
+zero frequency or extremality. For the neutral graph take any
+bounded self-adjoint \(h\), or the physical
+\(h=2am\omega-a^2\omega^2-A_s\) on the regular spin domain.
+Subtract only \(j(M_k^{-1}(h)(k f(1),0,\ldots,0))\) from the
+step. On each bounded spectral band this is the indicated
+supported solution with zero defect, so it vanishes; strong
+band exhaustion gives the full physical field zero.
+
+For \(\gamma>0\), \(\Rea\nu=-s+2(r_+^2+a^2)\gamma/D>-s\),
+so the sole negative integer case is \(s=2,k=1\).
+Replace \(h\) by \(h_\omega\) as above. Here the point map is
+\[
+ M_1=2-a_1+b_0=h_\omega-s+(2s-1)iK'(1).
+\]
+On the regular spin-section domain \(D(A^0)\), \(M_1\) is
+\(-A^0\) plus smooth bounded multiplication at the fixed
+frequency and azimuth. The canonical \(A^0\) is nonnegative
+with compact resolvent, so \(M_1(-A^0-I)^{-1}\) is identity
+plus compact. Every kernel vector is a smooth spin section
+by elliptic regularity on the spin bundle, hence gives a
+compact point field in the whole-angular supported uniqueness
+class. This proves the kernel zero and, by index zero,
+the actual inverse onto \(D(A^0)\). The inverse on a smooth
+jet is smooth, by the same elliptic regularity. The correction
+is the single \(-\delta_0 M_1^{-1}f(1)\); apply the
+already-established supported uniqueness to the corrected
+field. This uses no nonreal angular eigenbasis, no stronger
+bound at the outgoing end, and no trace restriction on the
+regular physical field.
+
+For either real transform a known tail order $L$ needs only a
+finite number of radial symbol bounds in the supported uniqueness
+argument. Choose an integer $N>\max(L+3,4)$ after removing the
+far phase in the amplitude being transformed. For each far part
+with $j=0,1,2$ radius insertions, its $N$-th ordinary derivative
+is integrable since $L+j-N<-1$. Integration by parts gives
+$O(|z|^{-N})$, Cauchy boundary values through order two away from
+zero effective frequency, and the two remote estimates above;
+the charged tail uses $x+\eta\ne0$. Here the horizon coefficient
+is smooth. The choice of $N$ depends on the known numerical end
+order; the full expansion at one end uses every fixed derivative.
+
+\paragraph{The outgoing solution at a single end.}
+In \eqref{eq:common-real-radial} take $s=0,\pm1,\pm2$, fix
+$\omega\ne0$, $\Im\omega\ge0$, and put $q_1=1+2s$,
+$u=2r_-\omega$, and $g=y^{q_1}f$. In one separated channel
+its exact equation is $g''+Bg'+Cg=0$, with
+\[
+ \begin{aligned}
+ pB&=2iw y^2+(-2s+2iu)y+1+3s+2ik_-,\\
+ pC&=h+s-iq_1u-q_1(s+1+2ik_-)/y .
+ \end{aligned}
+\]
+In particular $B-\beta\in S^{-1}$, $C\in S^{-2}$ for
+$\beta=2iw\ne0$, with expansions in $y^{-1}$.
+Here $v\in S^\mu$ means $v^{(j)}=O_j(y^{\mu-j})$.
+
+On the real rays the common outgoing order gives $g\in S^\mu$.
+For $\Im w>0$ at a fixed channel, choose $\mu$ from the zeroth
+bound. If $g^{(i)}=O(y^{\mu-i})$ for $i\le j$, differentiation of
+$(\partial_y+B)g'=-Cg$ gives
+$(\partial_y+B)g^{(j+1)}=O(y^{\mu-j-2})$. Indeed every differentiated
+$B$ contributes $B^{(\ell)}=O(y^{-1-\ell})$, and the $C$ terms
+have order $-2-j$ before the order of $g$ is added.
+The backward kernel is bounded on a far tail by
+$e^{-\Im(w)(v-y)}$ for $v\ge y$; the boundary term vanishes by the
+given individual polynomial bound on $g^{(j+1)}$.
+Thus $g^{(j+1)}=O(y^{\mu-j-2})$, proving $g\in S^\mu$.
+
+In both cases $g'=-B^{-1}(g''+Cg)\in S^{\mu-2}$. Starting with a
+larger positive noninteger order, integration and iteration give
+$g\in S^0$, then $g=a_0+S^{-1}$. If $P$ is the partial sum through
+$y^{1-n}$ and $g-P\in S^{-n}$, write its leading equation residual
+as $d_n y^{-n-1}+S^{-n-2}$. The same derivative identity gives
+$(g-P)'=-d_n\beta^{-1} y^{-n-1}+S^{-n-2}$, hence the next
+coefficient is $d_n/(n\beta)$ with differentiated remainder.
+Equivalently the exact recurrence, with $a_{-1}=0$, is
+\[
+ 2iw(n+1)a_{n+1}
+ =[h+s+n(n+q_1)-iu(2n+q_1)]a_n
+   -(n+2s)(n+s+2ik_-)a_{n-1}.
+\]
+For a smooth full spin section on a real ray the expansion holds in
+each fixed Sobolev norm, using two extra angular derivatives for each
+substitution of $h$. No such angular promotion is used at nonreal frequency.
+
+For a separated channel $a_0=0$ makes $g,g'$ flat. Put $V=(g,yg')$.
+Then $V'=\operatorname{diag}(0,-\beta)V+EV$, where
+\[
+ E=\begin{pmatrix}0&y^{-1}\\-yC&y^{-1}-(B-\beta)\end{pmatrix},
+ \qquad \|E\|\le K/y .
+\]
+Since $\Rea(-\beta)\ge0$, $y^{2K}\|V\|^2$ is nondecreasing.
+Its zero limit forces $V=0$. These are one-ended, fixed-frequency
+statements. For $s>0$, $H^{-2}\Delta^sf=H^{-1}\Delta^sR_s$ thus has
+leading term $c e^{2i\omega r}r^{4iM\omega-1}$, $c\ne0$, since $y/r$
+tends to a nonzero constant and the remaining factors are classical
+units. Its $2s$-th ordinary derivative has leading coefficient
+$(2i\omega)^{2s}c$ in this normalization.
+
+\paragraph{One weighted terminal primitive.}
+On a positive end put
+\(\mathcal P_\infty g(x)=-\int_x^\infty g(s)\,\dd s\).
+For \(y=\log x\) and \(\sigma>1\),
+\[
+ e^{(\sigma-1)y}\mathcal P_\infty g(e^y)
+ =-\int_0^\infty e^{-(\sigma-1)w}\,
+                   e^{\sigma(y+w)}g(e^{y+w})\,\dd w .
+\]
+Thus it lowers the decay weight by one, with bound
+\(1/(\sigma-1)\) in the weighted supremum or \(L^2\) norm.
+In the logarithmic chart the weighted operator is the inverse of
+\(\partial_y-(\sigma-1)\); its multiplier
+\((i\xi-(\sigma-1))^{-1}\) gains one longitudinal Sobolev order
+at every real grade. On a half-end one can extend a cut-off right
+side to the line, since only its values to the right enter the
+formula. This applies to a Hilbert-valued coefficient, commutes
+with angular operators and differentiating the weighted
+logarithmic identity gives the commuted bounds. Nothing about
+a whole moment is needed to define this \emph{terminal} primitive.
+
+\begin{lemma}[The stationary ingoing radial equation]\label{lem:static-band-current}
+Let $A=am$ be real and $C$ self-adjoint on an angular Hilbert
+space. Write
+\begin{equation}\label{eq:joint-static-signed}
+\begin{split}
+ P_n(C)&=\Delta\partial_r^2+[(n+1)\Delta'+2iA]\partial_r
+                       -[C-n(n+1)I],\\
+ T_n&=\Delta\partial_r+n\Delta'+2iA .
+\end{split}
+\end{equation}
+If $n\ge0$ is integral, $C\ge0$, $P_n(C)U=0$, $U$ is smooth at
+$r_+$ and $U,rU'=O(r^{-n-\beta})$ for some $\beta>0$, then
+$U=0$. The equations and bounds can be tested on bounded spectral
+bands. This includes
+\begin{equation}\label{eq:static-common}
+ \Delta U''+[(n+1)\Delta'+2iam]U'-\Lambda U=0,\qquad
+ C=\Lambda+n(n+1)I .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Direct differentiation using \(\Delta''=2\) gives
+\(\partial_rP_n=P_{n+1}\partial_r\) for every integer \(n\).
+Work on a bounded spectral band. The real pairing with
+\(2U'\) gives the current identity at index \(n\):
+\[
+ [\Delta\|U'\|^2-\langle(C-n(n+1)I)U,U\rangle]'
+          =-(2n+1)\Delta'\|U'\|^2 .
+\]
+If \(n\ge0\) and \(C\ge n(n+1)I\), this starts nonpositive
+at the smooth horizon, is nonincreasing and tends to zero
+by the weak end bounds. Thus \(U'=0\) and decay forces
+\(U=0\). This proves the general base \(n=0\); at higher
+indices it also gives the single-current argument when that
+stronger angular inequality is available.
+
+For general \(C\ge0\) descend one index at a time on this band.
+If \(P_j U_j=0\) at \(j\ge1\), put \(V=\mathcal P_\infty U_j\).
+The preceding bound and \(V'=U_j\) give
+\(V,rV'=O(r^{-(j-1)-\beta})\), and the integral extends smoothly
+to the horizon. Now \(\partial_r(P_{j-1}V)=P_jU_j=0\).
+All three terms
+\(\Delta U_j'\), \((j\Delta'+2iA)U_j\),
+and \(-[C-j(j-1)I]V\) are \(O(r^{1-j-\beta})\), even when
+\(j=1\). Their sum is a constant, hence zero. Iterate to the
+index-zero current, then differentiate back. The iterated
+primitive can also be written, by absolute Fubini, as
+\[
+ V_0(r)=\frac{(-1)^n}{(n-1)!}
+        \int_r^\infty(s-r)^{n-1}U(s)\,\dd s .
+\]
+Strong exhaustion gives the result without a band-uniform bound.
+\end{proof}
+
+For the negative index \(n=-j\) used below, take the same smooth
+horizon and the weak order \(O(r^{j-\beta})\) with its first
+\(j+1\) Euler words. Then the upward identity puts \(U^{(j)}\)
+in the \(n=0\) case, since \(U^{(j)},rU^{(j+1)}=O(r^{-\beta})\).
+It follows that \(U\) is a polynomial of degree \(d<j\).
+A nonzero top coefficient \(u_d\) satisfies
+\([C-(d-j)(d-j+1)I]u_d=0\), by the \(r^d\) coefficient of
+\(P_{-j}U\). Thus \(C>j(j-1)I\) on the angular space suffices,
+band by band, for \(U=0\). In particular one cannot replace
+this gap by \(C\ge0\): \(P_{-1}(0)1=0\) has the weak end
+when \(0<\beta\le1\).
+
+The angular threshold is sharp uniformly over $\beta>0$. In a
+scalar channel take $A=0$, $0<e<1/2$, $C=-e(1-e)$,
+$x=(r-r_+)/(r_+-r_-)$ and $(a_1,b_1,c_1)=(n+e,n+1-e,n+1)$.
+The positive normalized beta integral
+\[
+ U(x)=\frac{1}{\mathrm B(b_1,c_1-b_1)}
+ \int_0^1 t^{b_1-1}(1-t)^{c_1-b_1-1}(1+xt)^{-a_1}\,dt
+\]
+is smooth near $x=0$ with $U(0)=1$.
+
+Its normalized Taylor coefficient at order $k$ is the beta moment
+$(-1)^k(a_1)_k(b_1)_k/[(c_1)_k k!]$. Write $a=a_1,b=b_1,c=c_1$,
+$w=t^{b-1}(1-t)^{c-b-1}$,
+$D_x=x(1+x)\partial_x^2+[c+(a+b+1)x]\partial_x+ab$.
+Direct differentiation gives
+\[
+ wD_x(1+xt)^{-a}=a\,\partial_t\{t^b(1-t)^{c-b}(1+xt)^{-a-1}\}.
+\]
+Both boundary terms vanish since $b,c-b>0$. Thus $D_xU=P_n(C)U=0$
+in the sense of the displayed normalized radial equation on the
+whole exterior. Each fixed Euler derivative is $O(x^{-a})$ by domination
+after multiplication by $x^a$ with $C_k t^{b-a-1}(1-t)^{c-b-1}$,
+integrable since $0<e<1/2$. Any universal negative lower bound
+for $C$ therefore admits this counterexample. At $C=0$,
+$n=0$, a constant also shows the need for positive decay.
+
+There is a separate one-ended bound on each bounded $C\ge0$ band.
+For $Y=r^nU$, $\tau=\log r$, suppose $Y,Y'$ are
+$O(e^{-\beta\tau})$ at infinity (primes here mean $\partial_\tau$).
+The equation gives the same bound on $Y''$, and
+$Y''+Y'-CY=f=O(e^{-(1+\beta)\tau})$ since the coefficient errors
+are $O(e^{-\tau})$. On the same bounded band put
+\(B=(\sqrt{I+4C}-I)/2\), \(A_*=I+B\). Then \(B\ge0\),
+\(A_*\ge I\) and \(A_*B=C\). Set \(T=Y'+A_*Y\); we have
+\(T'-BT=f\) and \(T\to0\). The bounded backward kernel gives
+\[
+ T(\tau)=-\int_\tau^\infty e^{-(s-\tau)B}f(s)\,\dd s
+             =O(e^{-(1+\beta)\tau}),
+\]
+also on \(\ker B\). Now solve \(Y'+A_*Y=T\) from a fixed finite
+\(\tau_0\). The forward kernel is bounded by \(e^{-(\tau-s)}\);
+\(\int_{\tau_0}^\tau e^{-\beta s}\,\dd s\) is bounded.
+This gives \(Y=O(e^{-\tau})\) and \(Y'=T-A_*Y=O(e^{-\tau})\).
+These local conclusions omit
+the horizon hypothesis; for example $\log(1-2M/r)$ is a decaying
+static spherical scalar on the open Schwarzschild exterior.
+
+At $\omega=0$ use $j=0$, $Z=\mathcal H^{-1}R$ and
+$\Lambda=-\Delta_{\mathbb S^2}$ on the fixed azimuth. The ingoing
+conjugation gives the lemma's equation since $k=-am$.
+Smooth horizon data and positive conormal decay give its hypotheses,
+including for the constant spherical harmonic.
+
+The scalar local indicial powers at infinity on a round harmonic
+of degree $l$ are $l$ and $-l-1$. For decaying data the latter
+gives $R=O(r^{-l-1})$, by the two-dimensional analytic radial
+observation in \S\ref{sec:stationary-weak-end}.
+
+\paragraph{Forced flat inward continuation.}
+For a fixed frequency in physical ingoing coordinates the
+wave systems used here, in a regular bundle frame and after
+multiplication by \(\Sigma\), have diagonal principal part
+\(\Delta\partial_r^2+2a\partial_r\partial_\phi+\Delta_{\mathbb S^2}\).
+All remaining terms have smooth coefficients and order at
+most one. Put \(x=r_+-r\), \(d=-\Delta\asymp x\) on the
+inner collar. With the round angular Sobolev multiplier,
+or the equivalent positive angular energy with its
+zero-order term, use
+\[
+ E_k=d\|u_x\|_{H^k}^2+\|u\|_{H^{k+1}}^2,\qquad
+ E_k'\le C_k E_k/x+C_k\|f\|_{H^k}^2 .
+\]
+The real pairing with \(u_x\) cancels the angular principal
+terms. The mixed term is the integral of an azimuth
+derivative of the derivative energy; the round multiplier
+commutes with that rotation. Smooth frame and lower terms
+are bounded by \(C_k E_k/x\), with the mixed source pairing
+by Young's inequality. This is local and fixed frequency,
+not a uniform estimate for varying ordinary orders or
+arbitrary azimuthal pencils.
+
+A homogeneous solution smooth and flat at \(x=0\) has
+\(E_k(x)\le(x/\epsilon)^{C_k}E_k(\epsilon)\to0\).
+For the separate forced assertion take smooth flat \(f\)
+and solve with zero data at \(x=\epsilon>0\), where the
+ordinary Cauchy problem in \(x\) is noncharacteristic.
+The energy is bounded by
+\(C_k x^{C_k}\int_\epsilon^x t^{-C_k}\|f(t)\|_{H^k}^2\,\dd t\),
+hence is \(O(x^N)\) for every \(N\), uniformly in \(\epsilon\).
+At the larger starting cut the difference of two such
+solutions has these flat bounds; homogeneous propagation
+then makes the sequence Cauchy on every fixed interior
+collar. The equation supplies higher radial derivatives,
+losing only a finite power of \(x\) at each order; the
+limit is smooth and flat at zero. Ordinary hyperbolic
+continuation reaches the prescribed spacelike exit.
+No forced existence is deduced just from homogeneous
+uniqueness.
+
+For every scalar frequency above, including zero, the
+smooth ingoing field \(U=\mathcal H^{-1}R\) at fixed \(m\)
+satisfies
+\(\Delta U''+(\Delta'-2ik)U'+(h_\omega-ik')U=0\).
+The common estimate at \(k=0\) uses
+\(\mathfrak a(U)+\|U\|^2\) as angular energy here; the
+coefficient of \(U_x\) and the remaining fixed-parameter
+potential are bounded. The field vanishes outside and is
+flat at the horizon, so the homogeneous conclusion applies.
+The nonzero-frequency maps on the frequency sets above have
+index zero by the stationary Fredholm estimate, hence are invertible.

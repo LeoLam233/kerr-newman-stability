@@ -1,0 +1,480 @@
+\subsection{Causal calibration, transition estimates and time weights}
+\label{analytic-low-frequency}
+
+Let $\tau=t_*$ and $P=P_0+P_1\partial_\tau+P_2\partial_\tau^2$.
+The naive zero-energy sources $P_1p$ and $P_1b_c+P_2k_c$ can
+have order $r^{-2}$. Indeed the stationary outgoing commutator
+has leading scalar radial part proportional to
+$\rho(\rho\partial_\rho-1-S_{\rm rad})$, $\rho=r^{-1}$,
+and $S_{\rm rad}$ need not kill the leading parameter field.
+We construct sources in the positive-line target using
+supported spacetime fields. In this subsection
+$\mathcal A^{i,j,k}$ denotes conormal weights at null, timelike
+transition and compact timelike infinity, in that order.
+
+Take $\chi_K$ supported on the forward spacetime, one near the
+compact end, zero near the null face. At the transition the
+metric and potential normal blocks decouple, since every
+mixed first-order electromagnetic coefficient is $O(r^{-2})$.
+The metric normal has the same infinity modification and damping
+as the stationary transition inverse. Proposition~\ref{prop:normal-moments}
+gives its supported inverse at the required homogeneity $\lambda=1$
+from that transition inverse. For a mass
+column $p_M$ or a complete
+boost $H_c$ solve there with source
+$-(\tau^3P(\chi_Kp_M))|_{\iota^+}$ or
+$-(\tau^3P(\chi_KH_c))|_{\iota^+}$. Only metric scalar-type
+zero and one, respectively, occur: mass and its gauge logarithm
+are spherically symmetric to leading order, and the metric
+boost is obtained from the mass jet and a single vector $c$.
+At $R=r/\tau=0$ use the regular branch of these solutions.
+Lemma~\ref{lem:flat-stationary-jets} makes every homogeneous
+coefficient of scalar type zero or one a gauge term: a
+nonzero tidal curvature of regular degree $m$ needs angular
+degree $m\ge2$. After the finite lower jets are subtracted
+the same argument applies at the next free coefficient.
+A spatial gauge field of degree $m>0$ has integrable time
+coefficient $\tau^{-1-m}$. A degree-zero field gives
+$\tau^{-1}$ times a bounded stationary zero state, allowing
+finite logarithms. For the temporal Killing field the first
+visible field is its first time derivative, again of this last
+form since the undifferentiated generator is an exact symmetry.
+The exceptional polar degree-one field of a boost first appears
+after two derivatives. Solving $q''=\tau^{-2}$ gives
+$q=-\log\tau$, $q'=-1/\tau$ and its linked translation
+and boost states. Additive affine constants are fixed to zero.
+The rotation primitive has axial vector type and is absent.
+On the Maxwell side the zero
+potential coefficient of the mass and the explicit boost
+of \S\ref{analytic-causal-charge} give zero compact inner
+correction. The electric column has the supported Coulomb continuation
+with $Q_{\rm n}=-\dot Q_e$ and the scalar gauge germ there. The spin columns start at spatial
+order two and need only $\chi_Kp_a$.
+
+Lift each metric gauge term of the finite inner expansion using
+the actual triangular operator $L=BK$ from \S\ref{analytic-gauge}.
+For time coefficients and their derivatives the recursion is
+\[
+ L_0 w_j=-L_1w_{j-1}-L_2w_{j-2}.
+\]
+At each stage subtract a finite indicial particular at infinity,
+allowing log powers at poles, cut it off and solve the remaining
+decaying source by $L_0^{-1}$. If coefficients in a contour
+family collide, use the integral of the meromorphic inverse
+around the common cluster; it is smooth before the residue is
+split into powers and logarithms. Apply the full differential
+$K$, including its time coefficient $K_1$, to this finite
+gauge potential. The resulting metric and potential solve the
+coupled gauge equations to the required compact order since
+$PK=D L$. The potential of a metric-gauge term gains one
+timelike order from $F_b=O(r^{-2})$ and the shorter triangular
+coupling. For the Coulomb scalar the finite scalar recursion is
+the one displayed in \S\ref{analytic-causal-charge}.
+
+More explicitly, for a normal correction $U$ of degree $-1$
+let $J_b$ be the lifted spacetime jet and $J$ its complete
+leading transition coefficient. Keep enough terms that $PJ_b$
+has compact order $4+\epsilon_*$ and $U-J$ vanishes to order
+$3+\epsilon_*$ at $R=r/\tau=0$, with $\epsilon_*>0$ smaller
+than the actual positive gaps. Locally finite normal index sets
+and the true recursion give this finite truncation. On an
+overlap add to the cut original state
+\[
+       \chi_K J_b+\chi_\iota\tau^{-1}(U-\chi_K J).
+\]
+Here $\chi_\iota$ is one at the relevant portion of the
+transition face, with the prescribed forward support. The
+subtraction makes the full leading correction $U$.
+Consequently the original order-three transition source
+cancels. At the null face in retarded coordinates one has
+$g^{uu}=O(r^{-2})$, $g^{ur}=-1+O(r^{-2})$. The remaining
+long-range radial principal terms contain a derivative at fixed
+$u$; stationary connections, damping changes from flat, and
+electromagnetic couplings are $O(r^{-2})\partial_u$ or shorter.
+On the leading outgoing fields they give order at least three.
+The leading null jump after cutoff lies in the kernel of the
+radiation matrix as in \S\ref{analytic-causal-charge}. For the
+metric, the cut source vanishes in a full collar of $v=0$;
+Corollary~\ref{cor:normal-null-trace} applied to that supported family
+and its exact differentiated primitive gives the degree-one trace
+in $\ker S$, also at the collision $\lambda=1$.
+Thus
+the eight resulting fields $K_j^{\rm aug}$ are supported in
+$\tau\ge1$ and satisfy
+\[
+ f_j=P K_j^{\rm aug}\ \in
+              \mathcal A^{3,3+\epsilon_*,4+\epsilon_*}.
+\]
+Decrease $\epsilon_*$ once to include the finitely many lower
+logarithms. The set of eight fields includes three boost
+histories, where the leading compact term is $\tau k_c+b_c$.
+
+Let $F_j(\sigma)=\widehat{f_j}(\sigma)$ with forward transform
+$\int e^{i\sigma\tau}f_j\,d\tau$. The values at zero satisfy
+\[
+ F_p(0)=P_1p+P_0w_p,\qquad
+ F_c(0)=P_1b_c+P_2 k_c+P_0w_c,\qquad
+                w_\bullet\in\bigcap_{\eta>0}\mathcal A^{-\eta}.
+\]
+To verify this, replace the cone cutoff on the leading terms by
+a forward time cutoff. The replacement has time integral with
+at most logarithmic growth at infinity after the leading
+stationary sources have been separated. Integrating a derivative
+of the cutoff against a stationary parameter gives $P_1p$.
+The nonintegrable Coulomb correction is
+$C_0\tau^{-1}dT_{\rm harm}$ times the cone cutoff. The lifted
+form $dT_{\rm harm}$ is an exact stationary zero state, and the differentiated cutoff terms
+integrate to zero. The mass tail is likewise $\tau^{-1}$ times
+a stationary large gauge zero state. For the boost the
+nonintegrable log terms come as
+$(\log\tau)k'+\tau^{-1}b'$, with $P_0b'=-P_1k'$;
+the otherwise divergent contributions cancel before integration.
+The remaining transition-order-one, compact-order-$1+\eta$
+terms have almost bounded time integral (split at $\tau\sim r$).
+With finite logarithms the same argument integrates a polynomial
+in $\log\tau$ divided by $\tau$. Its divergent upper endpoint
+multiplies an exact stationary zero field, or a complete linked
+pair whose two endpoint contributions cancel by
+$P_0b'=-P_1k'$. Its lower endpoint grows at most
+polynomially in $\log r$.
+For the leading boost, exact integration of the time-cutoff
+commutators at a finite upper endpoint leaves
+$P_1b_c+P_2k_c$, since $P_0 b_c=-P_1 k_c$.
+These computations are unaffected by the faster Maxwell
+components of the gauge jets. Apply the continuous rows
+of \S\ref{analytic-threshold} with $0<\eta<1/4$ in the
+almost bounded estimate for $w$. Then $P_0w$ lies in their
+weaker source space, $B_0w$ lies on the direct $1/2$ line,
+and the cutoff error is $O(r^{-1+\eta})$. Thus
+$\ell_z(P_0w)=0$. The causal sources at zero have the
+stated physical matrix after reversing the raw rotation and scalar rows,
+and $Q_{\rm n}=-\dot Q_e$ for the actual Coulomb column.
+
+Set $t=\tau$ and use $r\asymp1+|x|$ below. For
+$0<d<\min(1,\epsilon_*)$, $0<b<1$, and $j=0,b$, the three
+weights of $f=f_i$ imply, also after every spatial or time
+b-derivative,
+\begin{equation}\label{eq:aug-column-moment}
+ \int_1^\infty t^j|f(t,r,\omega)|\,dt\le C_j r^{-2-d+j}.
+\end{equation}
+Indeed on $1\le t\le r$ the defining functions are comparable
+to $(t/r,1/t,1)$, and on $t\ge r$ to $(1,1/r,r/t)$.
+Integration of these powers gives the estimate, taking the
+small weight losses from finite logarithms below $\epsilon_*-d$.
+One may decrease the transition and compact exponents to
+$3+d'$ and $4+d'$ with $d<d'<1$ before integrating.
+For all $\Im\sigma\ge0$, the kernel has modulus at most one and
+$|e^{i\sigma t}-1|\le2|\sigma t|^b$. Consequently
+$|F(\sigma)|\le C r^{-2-d}$, and for $|\sigma|r\le1$ the
+difference from $F(0)$ gains $(|\sigma|r)^b$.
+Each $\sigma\partial_\sigma$ integrates $-\partial_t(tf)$
+against the same kernel, with zero boundary term, so all Euler
+derivatives have the same uniform source bound. In the low
+blowup $\rho_{\rm sc}\rho_{\rm tf}=r^{-1}$ and
+$\rho_z=|\sigma|/(r^{-1}+|\sigma|)$.
+These pointwise bounds hold on the closed upper half-disc.
+
+The same two cones distinguish ordinary time moments on different
+spatial source lines. In $1\le t\le r$ the bound is
+$r^{-3}t^{-d'}$; for $1\le r\le t$ it is $rt^{-4-d'}$.
+After fixed conormal derivatives, spatial integration gives
+\[
+ \|f_i(t)\|_{Y(\lambda)}\le C_s t^{\lambda-3-d'},
+                 \qquad -1<\lambda<1+d' .
+\]
+At $\lambda=1+\epsilon$ or $\ell_+-2$ choose
+$\lambda-1<d'$, as allowed by the later choice of $\epsilon$.
+The genuine first coefficient is
+$F_1=-\int t f_i(t)\,\dd t$ column by column, with common
+remainder $O(|D|^{1+\delta})$ on the closed upper rays for
+$0<\delta<d'-(\lambda-1)$ and $D=-i\sigma$.
+At $\lambda=-1+\epsilon$ the full matrix itself has three common
+derivatives and remainder $O(|D|^{3+\delta})$ for
+$0<\delta<d'-\epsilon$. This follows from the exponential
+Taylor remainder and $\int t^{3+\delta}\|f_i(t)\|_{Y(-1+\epsilon)}
+\,\dd t<\infty$, with Euler bounds by integration by parts.
+Only the exact symmetry Green rows are continuous on this
+last spatial line by Proposition~\ref{prop:stationary-applied-ends}.
+The stronger line does not in general give a second time moment
+from the two cones: a field $t^{-3-d'}\phi(r/t)$ on their common
+belt attains the displayed spatial bound.
+Forward support gives holomorphicity in its interior.
+
+Choose compactly supported test rows $T_0$ separating the
+eight direct stationary states, equivariantly for inversion.
+Fix $0<\beta<d$ and write $\alpha=-3/2+\beta$. Form
+\[
+ \mathbb P(\sigma)=
+       \begin{pmatrix}\widehat P(\sigma)&F(\sigma)\\T_0&0\end{pmatrix}.
+\]
+At zero take $c=(\ell F(0))^{-1}\ell f$.
+The range equality of \S\ref{analytic-threshold} gives a solution
+of $P_0u=f-F(0)c$ and $T_0$ uniquely fixes its direct kernel
+part. This yields the static inverse for the actual causal
+columns. At small nonzero
+$\sigma$ let $\mathcal H^{s;k}_\sigma$ have ordinary and b-orders
+$(s;k)$ and weights $(\mathfrak r+\alpha,\alpha,0)$ at scattering,
+transition and zero faces; let $\mathcal Y^{s;k}_\sigma$ have
+orders $(s-1;k)$ and weights
+$(\mathfrak r+\alpha+1,\alpha+2,0)$. The graphs have the
+extendible inner boundary and the same strict radial inequalities
+as in \S\ref{analytic-gauge}. Each is enlarged by $\mathbb C^8$.
+On these graphs keep the test rows and freeze just the eight
+columns at $F(0)$. Denote the resulting matrix by $A(\sigma)$,
+so $A(0)=\mathbb P(0)$. Each fixed column is smooth up to
+the inner cut and is $O(r^{-2-d})$ with every spatial
+b-derivative by \eqref{eq:aug-column-moment}. Since
+$r^{-1}=\rho_{\rm sc}\rho_{\rm tf}$, its transition vanishing
+order is strictly above two, including the scattering corner.
+The test rows have compact interior support. The last clause of
+Remark~9.42 of \cite{HintzWaves} therefore allows these fixed
+columns in Theorem~9.41. The finite rows do not change the
+supported adjoint or extendible direct propagation estimate at
+the spacelike inner cut. The two model inputs are the invertible
+static augmentation on the geometric line $\alpha$ and the
+unchanged metric--potential transition inverse of
+Proposition~\ref{prop:metric-transition} at conic weight
+$-\alpha$ for every $\zeta\in e^{i[0,\pi]}$. The physical
+horizon and outflow estimates are those of \S\ref{analytic-gauge}.
+For additional spatial b-orders use
+Lemma~\ref{lem:physical-outgoing-module} on the scattering collar
+and raised ordinary orders near the zero face. Thus $A(\sigma)^{-1}$
+satisfies (9.119) of that reference on a common half-disc.
+This step uses the ordinary punctured-frequency Fredholm index.
+
+For $0<\eta<\min(b,d-\beta)$ put $p=2+d-\eta$. Uniformly in
+$\Im\sigma\ge0$, each spatial b-word applied to
+$\Delta F=F(\sigma)-F(0)$ is bounded by
+\[
+ C r^{-2-d}\min\{1,(|\sigma|r)^b\}
+                  \le C |\sigma|^\eta r^{-p} .
+\]
+The geometric density is $r^3\,dr/r\,dn$. At the outgoing
+zero scattering covector the required pointwise exponent is
+$\mathfrak r+\alpha+1+3/2<2$, and at the transition it is
+$\alpha+2+3/2=2+\beta<p$. Both differences are strict.
+Indeed split the radial integral at $r=|\sigma|^{-1}$.
+On the inner part the squared norm is bounded by the integral of
+$r^{-2(p-\alpha-2-3/2)}\,dr/r$. On the outer part put
+$x=|\sigma|r$. The resulting integral has the prefactor
+$|\sigma|^{2(p-\alpha-2-3/2)}$ and integrand
+$x^{-2(p-\mathfrak r-\alpha-1-3/2)}\,dx/x$.
+Away from the zero covector, scattering ellipticity of the
+family of $\rho_{\rm sc}$ times the spatial b-derivatives
+gains any required scattering powers, also at the corner.
+Thus $\Delta F:\mathbb C^8\to\mathcal Y_\sigma^{s;k}$ has
+norm $O_{s,k}(|\sigma|^\eta)$. The fixed columns satisfy the
+same bound without the small factor, with exponent $2+d$.
+
+At base regularity $A(\sigma)^{-1}(\mathbb P(\sigma)-A(\sigma))$
+has norm less than one on a smaller closed half-disc.
+The Neumann inverse gives both existence and a uniform bound
+there, including either real sign. To raise the grade for data
+$(f,d_0)$ use the base bound for $c$ in the exact identity
+$(u,c)=A(\sigma)^{-1}(f-\Delta F c,d_0)$. This gives, on
+the same half-disc, all the finite bounds
+\[
+ \|(u,c)\|_{\mathcal H_\sigma^{s;k}\oplus\mathbb C^8}
+ \le C_{s,k}\|\mathbb P(\sigma)(u,c)\|_{\mathcal Y_\sigma^{s;k}
+                                   \oplus\mathbb C^8}.
+\]
+The argument is locally uniform in the stationary parameters:
+the finite causal profiles and the model estimates have common
+strict margins, and the actual static boundary matrix and the
+fixed test rows remain invertible near the chosen member.
+
+For the conormal bounds use the inverse differentiation in
+(9.120) of the same theorem. In our frame each positive Euler
+derivative of the field block belongs to
+$\sigma\rho\operatorname{Diff}_b^1+
+ \sigma\rho^3\operatorname{Diff}_b^1+\sigma^2\rho^2 C^\infty$.
+One b-derivative pays for the differential factor and
+$\sigma\rho=e^{i\arg\sigma}\rho_z\rho_{\rm sc}\rho_{\rm tf}^2$
+gives the required weights. Thus a differentiated pencil maps
+$\mathcal H_\sigma^{m;q}$ to $\mathcal Y_\sigma^{m+1;q-1}$ for $q\ge1$.
+The finite columns and all their Euler derivatives satisfy
+every fixed source regularity bound by \eqref{eq:aug-column-moment}.
+Differentiate $\mathbb P^{-1}$ by products of inverses and
+differentiated pencils. An unused b-order bounds an ordinary
+sc--b order. Hence $(\sigma\partial_\sigma)^j\mathbb P^{-1}$
+maps $\mathcal Y_\sigma^{s;k+j}$ into $\mathcal H_\sigma^{s+j;k}$,
+with the same finite slots and strict radial orders.
+
+For each fixed $\Im\sigma>0$ the actual supported histories
+$K_j^{\rm aug}$ have ordinary outgoing transforms. On compact
+spatial sets exponential damping absorbs their polynomial time
+growth with logarithms. In the far region $\tau\gtrsim r$ it
+also absorbs the powers in their grafts. In the complementary
+region their conormal amplitudes are $O(r^{-1})$ up to logarithms
+and polynomial retarded-time growth on a common future support.
+For a boost this uses $T k+\breve k$, $k=O(r^{-2})$,
+$\breve k=O(r^{-1})$, and $T-\tau=r+O(\log r)$.
+A causal primitive contributes only its fixed-frequency factor.
+Thus the transforms are in the strict outgoing ambient at a
+sufficiently low weight and are rapidly regular away from its
+zero covector. Their graph forcing is the distributional identity
+$F=\widehat P\,\widehat K^{\rm aug}$, including the time cutoff.
+For augmented output $(u,c)$ on $(f,0)$ the ordinary solution is
+$u+\widehat K^{\rm aug}c$ by Proposition~\ref{prop:fixed-physical-spectrum}.
+This identity keeps the true parameter and boost histories in the
+forward inverse. It requires no uniform bound on their transforms
+as $\sigma\to0$.
+
+On both real signs use Proposition~\ref{prop:fixed-physical-spectrum}
+on its admissible signed graphs. Write $\vartheta_{\rm in}^{*}
+=\frac12(-1+\vartheta_{\partial\mathcal K^+,{\rm in}})$
+for the incoming scattering threshold. A stationary order $s$
+at weights $(\alpha,-2)$ with margin one has
+$s_{\rm in}+\alpha>\vartheta_{\rm in}^{*}-1$ and
+$s_{\rm out}+\alpha<-7/2$. Thus the auxiliary side weight
+$a_*=\alpha+1$ satisfies both nonzero-frequency scattering
+thresholds, without assuming the incoming inequality at $\alpha$.
+In the high-frequency mixed spaces, for any $\nu>0$,
+the differentiated high-energy estimate of
+\cite[Theorem~9.16]{HintzWaves}, with its physical outgoing
+step given by Lemma~\ref{lem:physical-outgoing-module}, has norm
+$O(|\sigma|^{-1+(j+1)\nu})$ for $j$ conormal spectral
+derivatives, with $k+j$ input b-orders for $k$ output
+b-orders. The arbitrarily small loss follows from
+\S\ref{analytic-transport} and \S\ref{analytic-trapping}.
+Indeed for $h=|\sigma|^{-1}$ every positive Euler derivative
+of $P_\sigma$ maps one extended input grade to a source with
+one more scattering weight at cost $O(h^{-1})$: its
+$\sigma\rho\mathrm{Diff}_b^1$ term uses a spatial derivative,
+and $\sigma^2 O(\rho^2)$ uses the $h^{-1}$ in that grade.
+A differentiated inverse with $i$ derivatives has at most
+$i+1$ inverse factors, each $O(h^{1-\nu})$, and at most one
+fewer differentiated pencil factors. For $j$ spectral and $k-j$
+spatial differentiations of the solution, a Leibniz term charges
+$i$ extended grades and $j-i$ spectral derivatives to the forcing.
+This spends $k$ grades in total. Take $\nu=1/(k+1)$ so the
+remaining frequency power is at most zero. Plancherel gives the
+high part at $(s;k)$ in geometric weights $(a_*,0)$ from the
+actual source weights $(a_*+1,0)=(\alpha+2,0)$; this embeds into
+$(\alpha,0)$. The bounded nonzero annulus obeys the same bound
+by the uniform signed resolvent and b-regularity estimates.
+The signed graph estimates themselves also apply on other
+admissible scattering orders; this application makes no claim
+with source weight $\alpha+1$ at the chosen ordinary order.
+
+For the low part apply the augmented estimate to
+$(\widehat f,0)$ at graph ordinary order $s+1$, leaving the
+indicial line $\alpha$ fixed. If $\mathfrak r_s$ is the scattering
+order induced by $s$, the ordinary source order is $s$ and
+its weights are $(\mathfrak r_s+\alpha+2,\alpha+2,0)$.
+These are the Fourier norms of the actual source of order $s$.
+The regular output of order $s+1$ and weights
+$(\mathfrak r_s+\alpha+1,\alpha,0)$ embeds into the Fourier
+norms for $(s;k)$ and geometric weights $(\alpha,0)$.
+The same graded inverse controls the $L^2_\sigma$ norms of
+the conormal derivatives of its scalar coefficients with
+the available additional b-orders. In the singular field one needs one
+time derivative on the parameter part and two on the boost
+part. In fact
+\[
+ \partial_\tau K_p^{\rm aug}\in\mathcal A^{1,2,2-\eta},\qquad
+ \partial_\tau^2 K_c^{\rm aug}=h_1+\partial_\tau^2 h_2,\quad
+ h_1\in\mathcal A^{\infty,3,2-\eta},\quad
+ h_2\in\mathcal A^{1,1,\infty}.
+\]
+The first follows from the compact constant and the
+$\tau^{-1}$ tail. For a boost the linear compact part
+differentiates to zero, the logarithm becomes $O(\tau^{-2})$,
+and the undifferentiated wave away from the compact end is
+placed in $h_2$. The Maxwell boost correction vanishes near
+the compact end. The finite lifted Maxwell terms obey the
+same estimates because $K_1$ was included. The same two-region integrations as in
+\eqref{eq:aug-column-moment}, now with $L_r=1+\log(2+r)$, give
+\begin{align*}
+ \int|\partial_tK_p^{\rm aug}|dt&\lesssim r^{-1}L_r, &
+ \int|h_1|dt&\lesssim r^{-2},\\
+ \int|h_2|dt&\lesssim1, &
+ \int|\partial_t h_2|dt&\lesssim r^{-1}L_r .
+\end{align*}
+For example the first integrand on $1\le t\le r$ has bound
+$r^{-1}t^{-1}$ and $h_2$ has bound $r^{-1}$ there. On
+$t\ge r$ the indicated compact orders are integrable. Integration
+by parts gives $|\sigma^2\hat h_2|\lesssim
+\min(|\sigma|^2,|\sigma|r^{-1}L_r)$ on the closed upper arc.
+All these inequalities persist for spatial b-derivatives and
+for $\sigma\partial_\sigma$, by the same integration with
+$-\partial_t(t\cdot)$. Thus the first differentiated column
+is bounded with slack by $\rho_{\rm sc}^{1-\eta}
+\rho_{\rm tf}^{1-\eta}$; the second has bound
+$\rho_{\rm sc}^{1-\eta}\rho_{\rm tf}^{2-\eta}$, splitting at
+$|\sigma|r=1$. Their transforms have continuous real boundary
+values. As for the source columns, unweighted spatial b-orders
+convert to ordinary sc-b orders at the cost of the $3/2$
+density shift at scattering and transition, with any required
+extra scattering weight supplied away from the outgoing zero
+covector. For the spacetime Fourier characterization the
+scattering order there is $s_{\rm out}+\alpha'$ when the
+geometric weight is $\alpha'$. The stationary admissible
+order with weights $(\alpha,-2)$ and margin one satisfies
+$s_{\rm out}+\alpha<-1/2-2-1$: this is the outgoing inequality
+of \cite[Definition~5.11(5) and Lemma~5.12]{HintzWaves} with minimum radiation
+eigenvalue zero. In particular $s_{\rm out}+\alpha'<-1/2$
+for both $\alpha'=-1/2-\eta$ and $\alpha'=1/2-\eta$.
+Choose the pointwise slack smaller than the final $\eta$.
+Multiplying the uniform mixed bounds by the $L^2_\sigma$
+coefficient bounds yields these first and second differentiated
+singular field weights with every additional b-order. The
+low-frequency cutoff pieces need not individually be supported.
+
+The \emph{complete} solution is forward by Laplace inversion
+for $\operatorname{Im}\sigma$ large and finite-time uniqueness;
+lowering the contour preserves it after the displayed
+differentiations. Write $u_{\rm sing}=u_p+u_c$ for the
+parameter and boost contributions to the low-frequency part.
+Neither contribution separately needs to be supported. On $\tau<1$
+the identity $u_{\rm sing}=-(u_{\rm reg}+u_{\rm hi})$ gives its
+undifferentiated $(s;k)$ estimate with weights $(\alpha,0)$.
+
+Choose $\chi=\chi(\tau/r)$ vanishing for $\tau/r\leq-1/2$ and
+equal to one for $\tau/r\geq-1/4$, and write primes for
+$\partial_\tau$. The distributional identity
+\[
+ \partial_\tau^2(\chi u_{\rm sing})=\partial_\tau A+B,\qquad
+ A=\chi\partial_\tau u_p+2\chi' u_{\rm sing},\qquad
+ B=\chi\partial_\tau^2u_c-\chi'\partial_\tau u_p-\chi''u_{\rm sing}
+\]
+keeps the first derivative on the first primitive, not on the
+known past field. The differentiated column estimates above give
+$\partial_\tau u_p$ with weights $(-1/2-\eta,0)$ and
+$\partial_\tau^2u_c$ with weights $(1/2-\eta,0)$, both at $(s;k)$.
+On the support of $\chi'$ and $\chi''$ the compact weight is
+irrelevant, and these multipliers gain one and two spatial
+weights, respectively. Thus the undifferentiated past estimate
+and $\alpha=-3/2+\beta$ give $A$ in weights $(-1/2-\eta,-1)$
+and $B$ in weights $(1/2-\eta,0)$ at the same $(s;k)$.
+
+Let $I$ be the past primitive, integrating in $\tau$ at fixed $r$.
+All terms vanish for $\tau/r\leq-1/2$, so
+$\chi u_{\rm sing}=IA+I^2B$. The weighted Hardy bound maps weights
+$(a+1,1-\ell)$ to $(a,-\ell)$ for $\ell>1/2$ on this support.
+Indeed, with $t=\tau+r$, the operator on the time norm is
+$g\mapsto t^{-\ell}\int_{r/2}^t q^{\ell-1}g(q)\,\dd q$.
+The change $t=e^y$ and unitary half-density make this convolution
+with $\mathbf1_{y>0}e^{-(\ell-1/2)y}$. For the stationary
+variable ordinary order, use an elliptic time-translation-invariant
+quantization $J$ and parametrix $D$ with kernels supported in
+$c<r'/r<C$, $|\tau-\tau'|<Cr$. These operators and $R=I_{\rm op}-DJ$
+commute with $\partial_\tau$ and preserve support in $\tau>-C'r$.
+The same zero-order bound with $t=\tau+Lr$, $L>C'+1$, therefore
+applies after $J$ and $R$. Recover the ordinary order by
+$I_{\rm op}=(D+RD)J+R^2$. Spatial b-derivatives commute with
+the past primitive, and $(\tau\partial_\tau) I^j
+=I^j(\tau\partial_\tau+j)$ on this support, preserving $k$.
+
+Apply the Hardy bound with $\ell=2$ to $A$ and successively
+with $\ell=1,2$ to $B$. Both outputs have weights
+$(-3/2-\eta,-2)$ at $(s;k)$. The supported total field equals
+$\chi(u_{\rm reg}+u_{\rm hi})+\chi u_{\rm sing}$.
+Taking $\eta<\delta-(\alpha+3/2)$ and combining the three estimates proves
+\[
+ \|P_b^{-1}f\|_{H_{3b;b}^{(s;k),(\alpha-\delta,-2)}}
+    \le C_k\|f\|_{H_{3b;b}^{(s;k),(\alpha+2,0)}},
+ \qquad \delta>\alpha+3/2 .
+\]
+This is the stationary estimate at the retained admissibility
+margin one with no ordinary or additional b-order loss.

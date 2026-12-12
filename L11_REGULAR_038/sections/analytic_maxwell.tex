@@ -1,0 +1,77 @@
+\subsection{The potential and its scalar constraint at the transition face}
+\label{analytic-maxwell-normal}
+
+In flat inertial coordinates $(T,x)$, put $r=|x|$, $n=x/r$,
+$c=r^{-1}(dT-v\,dr)$, $0<v<1$, $g=\gamma v$, and
+\[
+ D=d+2\gamma c,\qquad P_A=\delta d+D\delta
+       =\Box_1+2\gamma c\,\delta,\qquad A_M=\delta D .
+\]
+The identity $\delta P_A=A_M\delta$ is exact. The scalar wave acts
+componentwise on one-forms in the inertial Cartesian frame. The
+stationary indicial polynomial of $A_M$ on $r^{-z}Y_{\ell m}$ is
+\[
+ \ell(\ell+1)-(z-1)(z+2g).
+\]
+Its growing roots satisfy $z\le-2g$; its positive roots start at
+$1$, with one-dimensional constant spherical eigenspace, followed
+by $1+\epsilon_1$, where
+\[
+ \epsilon_1=
+ \tfrac12\left(\sqrt{(1+2g)^2+8}-(1+2g)\right).
+\]
+
+For degree $k$ denote by $X[z]$ the matrix taking $r^{-z}$ to
+$r^{-z-k}$ on the \emph{full} isotypic multiplicity space.
+Set $T_0=\Box_1$, $A_0=\Box_0$, $T=P_A$, $A=A_M$.
+Since $\delta[z+2]T_0[z]=A_0[z+1]\delta[z]$,
+$\det(I+UV)=\det(I+VU)$ on the two finite spaces gives
+\[
+ \det T[z]\det A_0[z+1]=\det T_0[z]\det A[z+1].
+\]
+First work off the roots, then clear denominators. On scalar degree
+$l$ the ratio of the shifted determinants is
+$[l(l+1)-z(z+1+2g)]/[l(l+1)-z(z+1)]$ per multiplicity.
+At zero it is $1$ for $l>0$, and has removable value $1+2g$ for
+$l=0$. The free four Cartesian scalar components each have one
+simple orbital root at zero. Their four constant covectors indeed
+solve $T[0]a=0$ (their divergence vanishes), so the algebraic
+multiplicity is exhausted and zero is semisimple, including at $g=0$.
+The free integral exponents and the shifted real scalar roots give
+no roots for $-1<\Rea z<0$, $0<\Rea z<\epsilon_M=\min(1,\epsilon_1)$
+or off the real axis; the elliptic angular pencil on the closed sphere
+has index zero by its scalar Laplacian principal symbol.
+At $\lambda=1$, among the divergence-free branches
+$r^{-1}(a_T\,dT+c\cdot dx)$ only the electric branch
+$r^{-1}a_T\,dT$ remains, since the divergence is
+$r^{-2}c\cdot n$. At every regular inner order below the first
+growing subsidiary branch $1+2g$, the homogeneous solutions
+after removal of the subsidiary component are Cartesian harmonic
+polynomials with vanishing divergence. Their constants are closed
+and their degree-one jets have constant field strength. These
+statements also distinguish the fractional positive stationary
+roots from physical Coulomb or uniform-field data.
+
+The potential radiation endomorphism is
+$\gamma(1,-v n)\otimes(1,n)$, with eigenvalues $0,0,0$
+and $\gamma(1-v)$. Its nonzero spectral projection is
+$(1,-v n)\otimes(1,n)/(1-v)$, independent of the strength.
+Thus the outgoing minimal radiation order is one; the scalar
+subsidiary itself has strictly better order. For the full
+signed transition inverse and its graph adjoint use
+Proposition~\ref{prop:metric-transition}.
+
+In the proof of the scattering--b adjoint regularity estimate
+of \cite[Theorem~9.38]{HintzWaves} the exact radial conjugation
+with $D_0=\rho\partial_\rho$ in spatial dimension $n$ is
+\[
+\begin{aligned}
+ -\rho^2(D_0+2-n+2i/\rho)^2
+ &=-\rho^2(D_0+2-n)^2\\
+ &\quad-4i\rho(D_0+\tfrac32-n)+4 .
+\end{aligned}
+\]
+The other radial term contributes $2i\rho D_0-4$ plus a
+zeroth-order multiple of $\rho$. Thus the real, rephased
+adjoint has leading first-order part $-2i\rho D_0$, as
+required by the outgoing estimate with reversed frequency.

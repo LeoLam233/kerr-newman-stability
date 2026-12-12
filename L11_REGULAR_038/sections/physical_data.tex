@@ -1,0 +1,310 @@
+% P49 author brick for the repaired regular-pair theorem. Requires amsart,
+% amsmath, amssymb, mathtools and the standard theorem declarations.
+% External analytic premises of the compact scalar impulse are enumerated
+% explicitly below; this section does not presume a global tensor inverse.
+\section{Physical Cauchy data, gauge constraints and electric flux recovery}
+\label{sec:phys:recovery}
+
+We use signature \((-+++)\) and the orientation which is
+\(dT\wedge dr\wedge\omega\) on the stationary exterior, with
+\(\int_{\mathbb S^2}\omega=4\pi\). We write
+\(\delta_g=-\nabla^\alpha\), on the contracted tensor index,
+\(\square_g=-\nabla^\alpha\nabla_\alpha\) on scalars, and
+\(G_g h=h-\tfrac12 g\,\tr_g h\). In this signature, on two-forms,
+\[
+ *_g^2=-1,\qquad d(*_gF)=*_g\delta_gF.
+\]
+For the second identity the Hodge star on the right acts on a one-form.
+The physical equations are \(\Ric(g)=2T(g,F)\), \(dF=d(*_gF)=0\),
+with \(T_{\mu\nu}=F_{\mu a}F_\nu{}^a-\tfrac14 g_{\mu\nu}F_{ab}F^{ab}\).
+We keep both physical fields \(F,H=*_gF\) when recording fluxes.
+
+\begin{lemma}[Fixed physical duality and the electric representative]
+\label{lem:phys:dual-electric}
+On a fixed strict stationary neighborhood, the source-free problem with
+arbitrary signed electric and magnetic charges reduces to the zero
+magnetic class by a constant duality rotation. The rotation preserves
+the physical constraint norms up to the fixed norm equivalences and
+does not reduce the parameter range in spin or in charge magnitude.
+\end{lemma}
+
+\begin{proof}
+Apply the common marked-flux and stress calculation in
+Proposition~\ref{prop:duality}. It uses the same constant
+rotation of the physical constraint pair and reference, also at
+zero charge, and its inverse uses the solved metric. The Hilbert
+pair norm is unchanged and fixed equivalent constraint norms
+keep their bounds on the same strict neighborhood.
+\end{proof}
+
+In the electric class one can use a global stationary smooth
+potential on the outer domain. For example, in ingoing Kerr--Newman
+coordinates \(v,\varphi_+\) it is
+\[
+             -\frac{Qr}{\Sigma}\bigl(dv-a\sin^2\theta\,d\varphi_+\bigr).
+\]
+The axial covector \(\sin^2\theta\,d\varphi_+\) is smooth on the
+sphere (the corresponding expression for a spin vector is also
+smooth at zero spin). Transforming from Boyer--Lindquist adds only
+the radial exact term \(Qr\,dr/\Delta\); the displayed ingoing
+representative is regular at the future horizon. Add
+\(d(Q\chi_\infty(r)\log(r/R))\), with \(\chi_\infty=0\) on the
+horizon collar and \(1\) sufficiently far out. In the incoming
+stationary time \(T\), \(dv=dT+(1+O(r^{-1}))dr\), so the far leading
+potential is \(-Qr^{-1}dT\) and the rest has physical Cartesian
+order \(r^{-2}\). The far time and sphere changes used below are
+smooth at these orders, with their differentiated stationary bounds.
+In particular \(F_b=Qr^{-2}dr\wedge dT+O(r^{-3})\) in Cartesian
+components and its sign is electric charge \(Q\): at leading order
+\(*(dT\wedge dr)=-r^2\omega\). For a charge variation
+\((h,a)\) the linearized electric reading is
+\[
+  (4\pi)^{-1}\int_S\bigl(*_b\,da+(D_g*)_b[h]F_b\bigr).
+\]
+The second term is required. On a Lie variation the integrand is
+\(\mathcal L_V(*_bF_b)=d\,\iota_V(*_bF_b)\); potential phase adds zero.
+
+\subsection{Two true causal traces in the prescribed gauges}
+\label{subsec:phys:two-traces}
+
+In a common chart use a smooth prescribed torsion-free connection
+\(\bar\nabla\) and reference \(g^0,A^0\). In chart-affine notation
+write the metric and scalar gauge residuals as
+\[
+ \eta_\mu=g_{\mu\nu}(\square_g x^\nu-\square_{g^0}x^\nu)
+             -E^\Upsilon G_{g^0}(g-g^0)_\mu-\theta_\mu,\qquad
+ \chi=-g^{ab}\bar\nabla_a(A-A^0)_b-\sigma .
+\]
+Invariantly the two coordinate wave vectors are the corresponding
+traces of \(\nabla^g-\bar\nabla\), with the same comparison
+connection. The zeroth-order \(E^\Upsilon\) is the prescribed
+order-\(r^{-1}\) metric modification in the far gauge; it must be
+included also when solving for the initial velocities. The principal
+part of \(D_E\) is the symmetric covariant derivative (using the
+fixed prescribed reference connection in the actual insertion);
+\(D_M=d+2\gamma_M c_\sharp\) where fixed on the chosen spacetime
+patch. Smooth lower terms of either insertion do not change the
+following two-trace argument. The reduced equations in physical
+normalization are
+\[
+ \Ric(g)-2T(g,F)-D_E\eta=\mathcal E,\qquad
+ \delta_gF+D_M\chi=\mathcal M,\qquad F=dA .
+\]
+The prescribing connection in \(\chi\) avoids a second metric
+derivative in the Maxwell equation. The linear principal parts are
+the usual scalar-principal metric/potential waves after their
+fixed row normalizations, not a second independently gauged
+magnetic-potential system.
+
+\begin{lemma}[Exact noncompact Cauchy lift]
+\label{lem:phys:two-trace-lift}
+Fix the compatible full ADM pair, common strictly spacelike
+Cauchy/exit collar and finite boost patch of the theorem, with the
+reference restricted to the \emph{same} marked graph. Let \(W=3+
+\epsilon_0\), \(P=\min\Re\mathcal E_0\), with \(P=\infty\) if the
+index set is empty, and choose \(1<\alpha<\min(P,W)\).
+For the original smooth relative constraint data at position line
+\((\mathcal E_0,W)\) and derivative line
+\((\mathcal E_0+1,W+1)\), the reduced metric--potential data have true
+position and velocity bounds in \(r^{-\alpha}H_b^m\) and
+\(r^{-\alpha-1}H_b^m\), respectively, with a fixed finite input
+reserve. The two residual gauge values are the prescribed zero values
+on the true initial surface; the physical data are realized exactly.
+Both lifted traces can be propagated through a fixed compatible
+two-sided far scaled collar at these weak lines. A compact
+comparison uses a bounded forward causal patch with its strict
+outflow, not a backward solution from the excised inner edge.
+No claim of full finite-index transport on an otherwise rough full
+ADM pair is needed here.
+\end{lemma}
+
+\begin{proof}
+The two Gauss constraints are closure of the two actual spatial
+flux forms. Their differences from their reference values have
+zero flux: the end limit of their differences vanishes, since the
+physical relative field has order strictly greater than \(2\);
+the metric Hodge change times reference Coulomb curvature has
+the additional \(r^{-2}\). Flux conservation on homologous
+initial spheres is already an initial constraint. In particular
+after Lemma~\ref{lem:phys:dual-electric} the relative magnetic
+two-form \(\beta\) is closed and has zero flux. In the original
+product end labels write \(\beta=dr\wedge p(r)+b(r)\). Then
+\(d_Sp=\partial_r b\), and \(b(r)\to0\) at infinity. Use the
+actual radial primitive
+\[
+              a_\Sigma=-\int_r^\infty p(y)\,dy .
+\]
+It solves \(d a_\Sigma=\beta\) exactly. It extends over the
+sphere-product core by the same formula down to the common cut
+(or by a smooth cohomologically equivalent extension; no second
+magnetic flux class is introduced).
+Use the terminal primitive of Section~\ref{analytic-scalar}
+on the actual position. For \(\kappa=\alpha+1>2\),
+\(\widehat p=p/r,\ \widehat a=a_\Sigma/r\), one has
+\[
+ \widehat a=r^{-1}\mathcal P_\infty[y\,\widehat p(y)](r).
+\]
+Its input line is \(\sigma=\kappa-1>1\), hence the
+Hilbert-valued estimate takes \(r^\kappa\widehat p\)
+to \(r^{\kappa-1}\widehat a\) with norm \(1/(\kappa-2)\)
+in the logarithmic radial density. The same identity
+controls the commuted angular and Euler grades. A unit
+component \(r^{-z-1}(\log r)^j\), \(\Rea z>1\), is
+integrated as \(y^{-z}(\log y)^j\); the final division
+by \(r\) gives position degree \(z\) with no higher
+logarithmic degree. Both the original retained terms and
+Hilbert remainders embed strictly at the weaker measured
+line. No extra angular derivative or whole moment is used.
+The same-graph induced metric,
+normal and Hodge factors are genuine, including their
+reference-Coulomb contributions. A radial potential prescription is
+not kept unchanged under an arbitrary nonlinear graph coordinate
+change; it is defined first in the actual product labels.
+
+Apply the common initial-jet algebra of
+Proposition~\ref{prop:geom-cauchy-transfer} with the true
+reference lapse and shift, now with the actual
+\(a_\Sigma\) constructed above, \(a_t=0\) in the
+graph-adapted chart, and \(\mathsf C=dA^0=F^0\).
+This carrier again has \(\mathsf C_{it}=F^0_{it}\), so the
+electric velocity is the same relative row
+\(-N(E_i-E_i^0)-\beta_{\rm sh}^j(F_{ij}-F_{ij}^0)\).
+Set the two gauge targets to the prescribed ones in this
+subsection, including the reference wave vector and
+\(E^\Upsilon\); \(\theta,\sigma\) vanish initially or are
+included in the compatible prescribed values. The other
+Lorenz terms use this nonzero spatial primitive, not the
+carrier choice of the geometrical lift. The common
+triangular inverse, on the measured noncharacteristic
+margin, gives the original position and velocity bounds
+without equating the two gauges. Finite boosts act on both
+traces, their normals and the full stationary and physical
+tensors.
+
+For the collar assertion apply the common scalar-principal
+wave Cauchy estimate in the proof of
+Proposition~\ref{prop:geom-cauchy-transfer}, now with
+\(a=A-A^0\), known carrier \(\dd A^0\), and the two prescribed
+positions and velocities just constructed. In particular the
+actual \(a_\Sigma\) above, including its independent global
+Hardy bound, is \emph{not} replaced by a zero position. The
+prescribed connection and lower gauge insertions remain:
+the far \(r^{-1}\) coefficients of \(E^\Upsilon,c,c_\sharp\)
+and the fixed differentiated reference and chart bounds
+give bounded coefficients on the same enlarged unit annuli.
+Their fixed ordinary seminorms enter the one-high products
+of the common estimate. The two lifted initial norms become
+order \(R^{-\alpha}\) for positions and normalized velocities
+and the fixed scaled collar preserves that order with a finite
+commutator reserve. Restriction to a buffered
+noncharacteristic graph uses one fixed ordinary trace reserve,
+and the one physical derivative for the next velocity; the
+noncharacteristic equation solves the remaining normal jets.
+All far dependence domains for these two-sided steps have radii
+comparable to \(R\), by the actual spacelike margin and a fixed
+finite subdivision of a bounded tilt. Thus compact data are never
+extended backwards from a strict inner excision. Squaring and
+summing the annular estimates gives the true weak Hilbert bounds,
+or one may work at one strictly larger \(\alpha\) for the embedding
+step. Compact forward lifts are ordinary local Cauchy evolutions.
+Overlap uniqueness identifies the true two traces used on the
+supported early/late splice; all later auxiliary sources vanish
+on their full initial neighborhood.
+\end{proof}
+
+
+\subsection{A closed equation source for the final electric flux test}
+\label{subsec:phys:closed-probe}
+
+Work on the angular cylinder of Section~\ref{sec:reduced-equations},
+including the interior collar prior to restriction. Pull the positively
+oriented unit round area form back from its marked \(S^2\) factor,
+and call it \(\Omega\), so \(\dd\Omega=0\) and
+\(\int_{S^2}\Omega=4\pi\).
+Fix a positive smooth radial function \(\mathfrak R(r)\) equal to
+\(r\) for large \(r\). With the same stationary retarded coordinate
+\(t\) throughout, let \(t_0\) exceed the common early and two-trace
+buffers. Fix \(0<v_1<v_2<\infty\) and a smooth monotone function
+\(f\) which is zero below \(v_1\) and one above \(v_2\).
+Set
+\begin{equation}
+ \begin{split}
+ S(t,r)&=f((t-t_0)/\mathfrak R(r)),\\
+ \mathscr J_{\mathrm{el}}&=\dd S\wedge\Omega=\dd(S\Omega),\\
+ j_g&=(*_g:\Lambda^1\longrightarrow\Lambda^3)^{-1}
+                     \mathscr J_{\mathrm{el}} .
+ \end{split}
+ \label{eq:phys:closed-probe}
+\end{equation}
+This is a prescription of a fixed three-form in the common chart,
+not a fixed covector. It is smooth at the angular poles and across
+the true interior exit, and vanishes on an open neighborhood of
+the whole initial slice. Its unbounded support is a buffered positive
+ratio band, and its intersection with any bounded spatial set is
+bounded in time.
+
+\begin{lemma}[Exact electric source removal by the two charge cuts]
+\label{lem:phys:remove-conserved-probe}
+Suppose a reduced solution in the common forward geometry has no
+Einstein source and its only remaining physical equation source is
+\(\theta_Q j_g\) in the Maxwell row
+\(\delta_g F+D_M^\sharp\chi\), with \(\chi\) the Lorenz residual
+\emph{including} the actual prescribed gauge. On the given real
+constrained Cauchy pair assume the actual reductions have their
+zero gauge values as in Lemma~\ref{lem:phys:two-trace-lift}.
+On one fixed round cylinder outside the close ergoregions assume the
+actual electric cut flux tends to the incoming electric flux.
+Then \(\theta_Q=0\), both gauge residuals vanish, and the solution
+solves the physical equations with both original traces. The scalar
+and one-form equations require only homogeneous finite-slab uniqueness
+on the actual common forward geometry.
+\end{lemma}
+\begin{proof}
+In the orientation of \eqref{eq:oriented-charge} write
+\(\operatorname{vol}_g=D\,\dd t\wedge\dd r\wedge\Omega\),
+\(D>0\). The exact equality
+\(\iota_{(j_g)^\sharp}\operatorname{vol}_g=\mathscr J_{\mathrm{el}}\)
+gives
+\begin{equation}
+ D(j_g)^\sharp=(S_r,-S_t,0,0)
+             \quad\text{in the product coordinates}.
+ \label{eq:phys:densitized-probe}
+\end{equation}
+The star and the raised index here use the same current metric,
+so \(\delta_g j_g=0\) for every trial metric. Use the scalar part
+of the protected-domain constraint recovery preceding
+Proposition~\ref{prop:geom-cauchy-transfer}, on the actual forward
+domain with the true electric Gauss trace, the closed electric
+carrier and the dormant source. This gives \(\chi=0\) in the
+actual prescribed scalar gauge, including on the early collar
+if its smooth lower terms differ. No forced scalar solve is needed.
+
+It follows that \(\dd(*_g F)=\theta_Q\mathscr J_{\mathrm{el}}\)
+with the physical Maxwell sign of Section~\ref{sec:reduced-equations}.
+Let the lower cut of the cylinder be its intersection with the true
+spacelike graph, where \(S=0\), and the upper cut any constant-time
+cut on that cylinder after the switch, where \(S=1\). With the
+fixed cylinder orientation \(\dd t\wedge\Omega\), its boundary
+orientation is the upper sphere
+minus the lower. Since \(\mathscr J_{\mathrm{el}}=\dd(S\Omega)\),
+\[
+ \frac1{4\pi}\int_{\mathrm{cyl}}\mathscr J_{\mathrm{el}}=1,\qquad
+ Q_g(S_{\rm upper})-Q_{\mathrm{in}}=\theta_Q.
+\]
+This also proves the equality for an angle-dependent initial cut, and
+before source-free charge conservation is known. No boundary at the
+event horizon or null infinity participates. The true limiting cap
+now forces \(\theta_Q=0\). In particular this source cannot be replaced
+by a spacetime-compact closed three-form away from both spatial ends:
+a cylinder outside such support would give zero, and Stokes on the
+intervening annulus would give zero on the inner cylinder as well.
+
+Only after \(\theta_Q=0\) use the Einstein part of the same
+constraint recovery on the common forward domain with strict
+interior outflow. Maxwell is now source-free there, giving the
+required stress divergence and the original two zero metric
+subsidiary traces. Thus \(\eta=0\). The two original physical
+traces and \(\dd F=0\) from the electric representative were
+unchanged.
+\end{proof}
+

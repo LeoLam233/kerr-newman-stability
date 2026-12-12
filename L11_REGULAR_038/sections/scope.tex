@@ -1,0 +1,28 @@
+\section{The physical question and its quantifiers}\label{sec:scope}
+On a time-oriented four-manifold of signature $(-+++)$ we use the Maxwell stress and field equations
+\begin{equation}\label{eq:em}
+ \Ric(g)=2T(g,F),\quad
+ T_{\mu\nu}=F_{\mu\alpha}F_\nu{}^\alpha-\tfrac14 g_{\mu\nu}F_{\alpha\beta}F^{\alpha\beta},
+ \qquad \dd F=\dd(*_gF)=0.
+\end{equation}
+On an oriented homologous exterior two-sphere the fluxes are $(4\pi)^{-1}\int *_gF$ and $(4\pi)^{-1}\int F$. Fix
+\[
+ b_{\rm in}=(M,\mathbf a,Q_e,Q_m),\qquad
+ M>0,\qquad |\mathbf a|^2+Q_e^2+Q_m^2<M^2 .
+\]
+All neighborhoods and constants below are local at this member. The angular momentum is $M\mathbf a$, not $\mathbf a$. No smallness of $|\mathbf a|/M$ or of either charge is imposed. Equal electric and magnetic fluxes at the initial and final ends do not imply equality of the initial and final masses.
+
+\begin{definition}[Regular mounted datum]\label{def:mount}
+Use the compatible proper, horizon-crossing, uniformly spacelike geometry and given Euclidean end labels of Definition~\ref{def:geom-mounted}. The full intrinsic conormal ADM \emph{pair} with the proper single-end mounting in Proposition~\ref{prop:geom-adm-graph} is an intrinsic sufficient criterion. The constants (including the fixed limiting tilt margin and the compact exit geometry) belong to this one mount. The intrinsic metric alone, without control of its second fundamental form, is not the criterion.
+\end{definition}
+
+An index family $\mathcal E_0\subset\C\times\N_0$ is finite below each real cutoff, closed under nonnegative integer shifts and decreasing log degree, and $j\mathcal E_0\subset\mathcal E_0$ for all positive integers $j$. Fix $\epsilon_0>0$, $W=3+\epsilon_0$ and $\min\Rea\mathcal E_0>1+\epsilon_0$, with $\min\varnothing=+\infty$. Relative to the stationary datum on the \emph{same} graph, work initially in Cartesian components and require the full Einstein--Maxwell constraints and
+\begin{align}
+  \gamma-\gamma_b&\in H_b^{\infty,(\mathcal E_0,W)},&
+   k-k_b,\ E_\Sigma-E_{\Sigma,b},\ B_\Sigma-B_{\Sigma,b}
+          &\in H_b^{\infty,(\mathcal E_0+1,W+1)} .\label{eq:regular-data}
+\end{align}
+Here $H_b^{j,(\mathcal E,W)}$ includes the finite angular coefficients of $R^{-z}(\log R)^i$, $\Rea z\le W$, and a remainder in $R^{-W}H_b^j(\dd R/R\,\dd\omega)$; an endpoint coefficient is not absorbed in that remainder. Electric and magnetic stationary parameters are chosen to match both initial fluxes. The perturbation norm at one fixed finite combined derivative order is small. All higher seminorms may be finite without being small.
+
+\paragraph{Statements and scope.}
+There are two different matters to establish. One is solvability in a common retarded chart, with both noncompact Cauchy traces. The other is physical settling in one normalized, proper gauge, which need not be this chart. The first assertion to be established below is Theorem~\ref{thm:mounted-physical-branch}: a source-free exterior with actual conserved charges, a retained radiative field at the null face, and a positive conormal tail in the interior. The second is Theorem~\ref{thm:compact-settling}: for each fixed compact spatial set $K$ the actual $g,F,*_gF$ in one proper marking approach the corresponding final stationary fields in every fixed finite differentiated order at a rate $O(t_*^{-2-e_K})$ for some $e_K>0$. Both end statements about affine length concern the physical metric, not a conformal affine parameter. We do not assert a simultaneous power--log expansion through $W$ on all four faces for an arbitrary conormal mount. Graph-dependent finite-depth profiles at the past corner and a positive conormal, not necessarily polyhomogeneous, remainder are distinct conclusions. No constants are claimed uniformly over a collapsing spacelike margin or in the extremal limit. The stationary comparison, the two ordinary orders of the moving estimate, and the physical choice of parameters are separate steps; in particular a decay estimate for a solution with a compact actuator is not a source-free conclusion.

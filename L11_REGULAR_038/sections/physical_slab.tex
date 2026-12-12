@@ -1,0 +1,452 @@
+% P51 author brick. Input: true compact spacetime-slab quotient and
+% initial superunit settled marking. Output: one finite compact normal form,
+% a slowly varying physical parameter, and optional proper sublinear join.
+% The separate source-free terminal Hamiltonian estimate is not assumed here.
+\section{One finite marking from the compact spacetime quotients}
+\label{sec:phys:compact-marking}
+
+Fix the strictly subextremal stationary electric representative
+\(X_b=(g_b,A_b)\) in the regular late chart and its genuine stationary
+time \(t\). We use ordinary positive auxiliary Sobolev norms in stationary
+frames, including regular horizon frames. Write
+\[
+       \mathcal K(v,\pi)=(\mathcal L_vg_b,\iota_vF_b+d\pi),
+             \qquad P a=\sum_j a_j p_j ,
+\]
+where the \(p_j\) are smooth stationary physical parameter tangents with
+their actual stationary gauge corrections. For nonzero spin the two
+spin-orientation changes are spatial rotations and are already local
+gauge directions. Use the mass, electric and axial-spin changes,
+or all three spin changes at a spherical member. Only when the given
+quotient estimate itself holds for a restricted span may that span omit
+the electric tangent; the physical application below keeps it. The range
+spanned together with \(\mathcal K\) does not depend on the choice of these
+representatives. This is not a count of the stationary zero-resolvent
+poles.
+
+\begin{proposition}[Causal compact slab normal form and one common marking]
+\label{prop:phys:compact-slab-normal-form}
+Let \(H=(h,\alpha)=X-X_b\) be an actual smooth late field.
+On each larger fixed connected true compact product collar, suppose the
+given estimates at all required finite grades are
+\[
+ \begin{split}
+ \|H\|_{H^m([T-L,T]\times O)}&\lesssim_O T^{-\beta},\qquad \beta>1,\\
+ \inf_{V,\ a\ {\rm constant}}
+    \|H-\mathcal KV-Pa\|_{H^m([T-L,T]\times O)}&\lesssim_O T^{-\gamma},
+                      \qquad \gamma>2,
+ \end{split}\tag{phys-6}
+\]
+where \(L\ge7\) is fixed. The infimum is over genuine spacetime gauge
+pairs on the whole slab and one constant physical parameter on it.
+For the separately graded time conclusion, assume (phys-6) on
+\(\partial_t^jH\) with the extra factor \(T^{-j}\), or the corresponding
+actual difference-quotient estimates. Choose one fixed complete
+stationary sphere and its larger regular calibration seed. Then a
+single bounded causal finite marking on every fixed compact, with
+fitted physical family label \(\mu(t)\), has residual
+\(O_{C^m(K)}(t^{-\min(\gamma,2\beta)})\) on true corresponding
+events. In the original parameters \(\mu=O(t^{-\beta})\) and
+\(\dot\mu=O(t^{-\gamma})\); in a finite rotating body frame its
+derivative is \(O(t^{-\min(\gamma,2\beta)})\). The actual
+separately graded estimates yield the corresponding time gains.
+Constants may depend on the fixed compact. The value of the
+nonstationary physical parameter is \emph{not} improved to the
+residual rate by this proposition alone.
+\end{proposition}
+
+\begin{proof}
+All collars in the proof are genuine. In particular one may take a
+common inner spacelike cut strictly between the transported outflows
+and their horizons, leaving a fixed regular buffer. The proof does not
+supply any Cauchy extension into an unprovided interior at a displaced
+edge. Each prescribed fixed compact is included in a larger collar
+together with the real connecting radial segments from the seed.
+
+\paragraph{Physical independence and the true kernel.}
+The electric reading is the varied full physical flux, with
+sign $+\delta Q$ in this calibration; it annihilates
+\(\mathcal K\) by the charge calculation in
+Section~\ref{sec:phys:recovery}. For the time and applicable
+rotations use the exact-symmetry readings of the
+\hyperref[sec:linear-physical-calibration]{common linear surface
+calibration}, with their actual scalar lifts. They are closed
+on a physical linearized pair. Extending the local gauge vector
+and phase unchanged near the measurement sphere and cutting off
+farther out makes its readings vanish by Stokes. On the stationary
+parameter fields the same Stokes comparison gives at this finite
+cut the raw entries $+\delta M$ and $-d\cdot\delta(M\mathbf a)$
+from infinity. At zero spin use all three rotation axes; at
+nonzero spin use the axial one after direction alignment as in
+the choice of \(p_j\). These and the independent electric row
+prove transversality modulo \(\mathcal K\), without a nonlinear
+terminal Hamiltonian estimate on \(H\).
+
+For the vector part of the kernel use the exact metric Killing classification in the
+\hyperref[sec:metric-Killing-germs]{exterior metric Killing argument}. On
+the exterior seed, the two cubic identities with $\delta=0$
+force $Yr=Y(\mathbf a\cdot\omega)=0$; the remaining Killing
+equations give constant time translation and precisely the round
+rotations fixing $\mathbf a$. These extend through the regular
+ingoing horizon and agree with the germ on the connected collar
+by homogeneous Killing transport. If a smaller cylinder is
+wholly interior, apply the analytic continuation argument below
+to the homogeneous metric Killing jets, using the analytic
+ingoing metric on $\mathbb R\times(r_-,\infty)\times S^2$:
+continue the germ to an exterior open set and use uniqueness
+back on the original patch. The exterior inequality $Mr>q^2$
+is not needed at an interior point.
+
+Each resulting vector preserves the standard stationary
+electrovac potential. The Maxwell equation of $\mathcal K$ in
+the kernel is $d\pi=-\iota_YF_b$, so there
+$d(\pi-A_b(Y))=-\mathcal L_Y A_b=0$. In another fixed exact
+potential gauge $A_b+d\lambda$, the same pair keeps $\pi$
+and the compensating lift changes by $-Y\lambda$. Thus the
+kernel comprises the actual symmetry and constant phase
+pairs, of dimension three for $\mathbf a\ne0$ and five at
+$\mathbf a=0$. The spherical rotations need not commute.
+
+\paragraph{A separate low-order closed-range estimate.}
+On a fixed bounded regular spacetime cylinder, lower the vector
+index with \(g_b\). Korn's second inequality for the ordinary
+symmetric gradient, modulo smooth order-zero terms, bounds
+\(\|v\|_{H^1}\) by \(C(\|\mathcal L_vg_b\|_{L^2}+\|v\|_{L^2})\).
+Use \(d\pi=\mathcal K_M V-\iota_vF_b\) for the scalar.
+Rellich compactness then gives closed range of \(\mathcal K\)
+and coercivity modulo its kernel \(\mathfrak k\), by a normalized
+sequence orthogonal to that kernel. The finite span of \(P\) meets
+this range only at zero on the enlarged products: a weak solution
+of \(\mathcal KV=-Pa\) is smooth inside by (phys-8), and the
+sphere readings force \(a=0\). This uses the rows on smooth exact
+tangents, not their continuity in \(L^2\).
+
+The same independence holds even on a smaller open cylinder without
+a complete sphere. Undo the stationary gauge corrections in \(P\)
+and use the analytic horizon-regular Kerr--Newman fields and their
+analytic parameter tangents. Append \(da=0\) to (phys-8) with
+forcing \(-Pa\); this is an analytic linear connection. A parallel
+germ continues across an analytic coordinate ball by radial
+transport from a point of the germ: the extended section is
+analytic, and its covariant derivative vanishes first near that
+point, hence throughout the ball. Continuing along chains of balls
+is independent of path on the simply connected regular stationary
+collar \(\mathbb R\times(r_-,\infty)\times S^2\), by uniqueness on
+overlaps and subdivision of homotopies. The continued germ thus
+reaches an entire measuring sphere. Only the known stationary
+equations are extended. In particular the physical span is
+transverse to the closed range there as well. By finite
+dimensionality in the quotient, and the preceding coercivity,
+\[
+       |a|+\inf_{Y\in\mathfrak k}\|V-Y\|_{H^1}
+                 \lesssim\|\mathcal KV+Pa\|_{L^2}.\tag{phys-7}
+\]
+The augmented range is closed. Its $a=0$ coercivity on a fixed
+past box will suffice for the selector below.
+
+\paragraph{A finite calibration in the past.}
+Let \(\mathcal Q\) be the surface rows above, multiplied by a fixed
+left inverse of their matrix on the chosen \(p_j\). They use the full
+spacetime first jet on the entire cut, including the variation of the
+star in the electric row. Thus \(\mathcal Q\mathcal K=0\) and
+\(\mathcal QP=1\). Read
+\[
+ \mu(t)=\mathcal QH|_{S_t},\qquad B_t(s,x)=H(s,x)-P\mu(t),\quad s\le t .
+\]
+The parameter is held \emph{constant} in the forcing at observation
+time \(t\); derivatives at the cap can be taken from the past.
+
+For \(V=(v,\pi)\) put \(J(V)=(v^\flat,A_{bc},\pi)\),
+\(A_{bc}=\nabla_{[b}v_{c]}\). If \(\mathcal KV=(h',\alpha')\), then
+\[
+ \begin{split}
+ \nabla_a v_b&=A_{ab}+\tfrac12 h'_{ab},\\
+ \nabla_a A_{bc}&=-R_{bc a}{}^d v_d
+              +\tfrac12(\nabla_bh'_{ac}-\nabla_ch'_{ab}),\\
+ \partial_a\pi&=\alpha'_a-(\iota_vF_b)_a .
+ \end{split}\tag{phys-8}
+\]
+Differentiate the symmetric-gradient equation, commute covector
+derivatives with \([\nabla_a,\nabla_b]v_c=R_{ab c}{}^d v_d\), and use
+the first Bianchi identity. The homogeneous equations form a stationary
+connection on an eleven-dimensional bundle. Its parallel sections
+are exactly the jets of the true Killing/phase pairs, by the first
+and last rows and the skew part of the first.
+
+Pick a base point \(p_t=(t,x_*)\) in the buffered exterior
+seed and a bounded regular product box \(D_t\) about
+\(p_{t-1}\) strictly inside \((t-2,t)\) there. Use their
+stationary translates. Choose a smooth nonnegative weight
+\(\psi_t(s,x)=\psi(s-t,x)\) supported in a smaller blob in
+\(D_t\), of unit integral in a stationary positive density
+\(\dd v=\dd s\,\dd v_0(x)\), and a stationary positive bundle
+inner product on pairs. For a basis \(Y_i\) of the full
+symmetry and constant-phase pairs define
+\[
+ A_{ij}=\int\psi_t\langle Y_j,Y_i\rangle\,\dd v,\qquad
+ c_t(V)=A^{-1}\bigl(\int\psi_t\langle V,Y_i\rangle\,\dd v\bigr)_i .
+\]
+The Gram matrix is fixed and positive: a kernel pair zero
+on an open blob is zero by homogeneous jet transport. Write
+\(c^\#=\sum_i c_iY_i\) for a stationary pair with the
+coefficients held constant. Then \(c_t(Y_i)\) is the \(i\)-th
+unit vector. By (phys-7), the \(H^1\)-norm of
+\(V-c_t(V)^\#\) on \(D_t\) is bounded by
+\(C\|\mathcal KV\|_{L^2(D_t)}\): subtract any kernel pair
+and use the bounded projection \(V\mapsto V-c_t(V)^\#\).
+Thus on the closed complement \(c_t=0\) the operator
+\(\mathcal K\) has a bounded inverse onto its closed range.
+Compose that inverse with the \(L^2\) orthogonal projection
+onto the range to obtain a fixed translated map
+\(\mathcal J_t:L^2(D_t)\to H^1(D_t)\).
+It satisfies \(\mathcal J_t\mathcal KV=V-c_t(V)^\#\);
+for arbitrary inputs it is not asserted to solve the
+unprojected field equation.
+
+Put \(g_t=\mathcal J_t(B_t|_{D_t})\). From the blob to
+\(p_{t-1}\), then to \(p_t\), use finitely many bounded chart
+segments, coordinate-linear in their endpoints on each smooth
+patch, with times \(\le t\). The fixed vertical segment is allowed.
+In (phys-8) write \(U(q,p_t)\) for homogeneous transport and
+\(d(B_t;q,p_t)\) for forcing with zero initial jet. Set
+\[
+ \begin{split}
+ j(t)&=\int\psi_t(q)\bigl[U(q,p_t)J(g_t)(q)
+                         +d(B_t;q,p_t)\bigr]\,\dd v(q),\\
+ k(t)&=A^{-1}
+       \bigl(-\int(\partial_s\psi_t)\langle g_t,Y_i\rangle
+                                                \,\dd v\bigr)_i .
+ \end{split}
+\]
+The first term in \(j\) is an integral of an \(L^2\) jet
+against bounded kernels in the same cap fiber, not an
+evaluation or a trace of a projected solution. The forced
+integral uses the \emph{original} \(B_t\) and its first jet,
+not the projected forcing. The velocity \(k\), interpreted
+as a stationary pair by \(\#\), is bounded in terms of
+\(\|B_t\|_{L^2(D_t)}\) alone after the physical parameter
+readout. All constants here are for the fixed selected
+background; they neither need to be uniform across the
+change of symmetry dimension nor enter the small-data
+threshold in Theorem~\ref{thm:mounted-physical-branch}.
+
+Independently, the fixed space of homogeneous based
+returns on the box is the parallel-jet space: transport a
+fixed jet along paths, with the return condition giving
+path independence. Its dimension is three or five, also
+after transport to \(p_t\). Successively reducing a larger
+fixed space in the eleven-dimensional fiber therefore
+takes at most eight or six homogeneous loops respectively.
+No loop is used by the selector.
+
+\paragraph{One field on all the compacts.}
+At time \(t\) transport \(j(t)\) with forcing \(B_t\) from \(x_*\)
+to the \emph{whole} seed sphere. Join fixed bounded chart segments
+to the centers of a finite atlas, then use coordinate intervals
+linear in their endpoints within each chart. A smooth partition
+combines the jets in the same endpoint fiber. From this single
+sphere datum continue along the actual fixed-label radial segments
+inward and outward, using their regular radial product charts.
+Let \(W(t,x)\) be the vector and
+phase components of this construction, with the index raised using
+\(g_b\). This defines a genuine field to which we apply \(\mathcal K\).
+For arbitrary forcing the transported skew slot is an auxiliary
+variable, not the skew derivative of the field on the diagonal.
+
+To see what differentiation recovers, suppose
+\(H=\mathcal KV+Pa\) on one enlarged slab with \(a\) constant.
+Then \(\mu=a\), and on \(D_t\) we have
+\(g_t=V-c_t(V)^\#\). Its weak jet is the true jet there.
+On every path the transported full jet is that of
+\(V-c_t(V)^\#\), with the coefficients held constant at
+observation time \(t\). Averaging with unit mass gives this
+jet at the cap and it agrees on overlaps and under radial
+continuation. Differentiation of \(c_t(V)\) brings down
+\(-\partial_s\psi_t\). Its integral against any stationary
+basis pair paired with \(Y_i\) vanishes; thus subtracting
+\(c_t(V)^\#\) changes none of these derivative readings.
+Hence
+\[
+ W(t,x)=V(t,x)-c_t(V)^\#(x),\qquad
+                     \frac{d}{dt}c_t(V)=k(t).
+ \tag{phys-9}
+\]
+Differentiating the
+\emph{diagonal} pair in the first identity gives the positive
+\(K_1 k\) in the next display. For example a modulated symmetry pair
+\(f(t)(Y,A_b(Y)+c)\) has image
+\(f'(t)(2dt\otimes_sY^\flat,(A_b(Y)+c)dt)\), even when its spatial
+gauge action on a stationary cut vanishes. Thus
+\(\mathcal R H:=H-\mathcal KW-K_1k-P\mu\) and \(\mu'\) vanish on
+every compatible pair plus constant physical tangent. This is an
+identity for actual spacetime gauges, not a compatibility assumption
+on the measured \(H\).
+
+On a buffered four-dimensional product, every such segment of
+bounded length satisfies \(\int_{\Gamma}|b|\,d\ell\le C\|b\|_{H^2}\),
+uniformly in its endpoints and direction. Indeed extension and
+straightening in the finitely many regular charts reduce this
+to the \(L^2\) trace on a line: Cauchy--Schwarz in three transverse
+Fourier variables uses \(\int_{\mathbb R^3}\langle\zeta\rangle^{-4}
+d\zeta<\infty\); then use Cauchy--Schwarz in arclength. The bounded
+one-sided extension at a cap is only for this norm inequality,
+not an observation. For \(m+1\) parameter derivatives of the forced
+transport, terms with \(m+2\) derivatives of \(B_t\) are integrals
+still contracted with the \emph{original} path tangent, since the
+forcing in (phys-8) is a pulled-back one-form. A collapsed segment
+has zero such contribution. Differentiation of a tangent, transport
+coefficient or partition leaves at most \(m+1\) derivatives of the
+forcing field. For the measured field use
+\(\|\partial^{\le m+1}H\|_{L^\infty}\lesssim\|H\|_{H^{m+4}}\)
+by \(H^3\) embedding, not a critical \(H^2\) point estimate. The
+compact sphere row for \(\mu^{(m+1)}\) involves at most \(m+2\)
+derivatives of \(H\) and the codimension-two trace is bounded by
+the same \(H^2\). In forcing derivatives along a path the parameter
+\(\mu(t)\) is held constant. Translate the whole weak-jet average
+and velocity onto the fixed past box: only \(H^1\) of the projected
+pair and \(L^2\) of its source, with the paid translated time
+derivatives, are used; no weak trace is taken. Thus \(H^{m+4}\)
+controls \(W\) in \(C^{m+1}\) and \(\mathcal RH,\mu'\) in \(C^m\).
+All the
+paths for an observation interval \([T-1,T]\) stay in the single
+true slab \([T-L,T]\), since their earliest time is \(T-3\).
+Apply these bounded linear operators to
+\(H-\mathcal KV-Pa\) on a larger domain containing all the paths
+and the sphere, then take the infimum in (phys-6). No minimizing
+gauge is needed. The identities persist on its Sobolev closure by
+continuity: for a weak gauge of the indicated grade (phys-8) holds
+distributionally and raises its jet to that grade locally, or one
+can use smooth approximants on the buffered products. Applying the
+value bounds also to \(H\) itself gives
+\[
+ \begin{split}
+ H&=\mathcal KW+K_1k+P\mu+O_{C^m(K)}(t^{-\gamma}),\\
+ K_1(Y,\pi_Y)&=(2dt\otimes_sY^\flat,\pi_Ydt),\\
+ |\mu'|&\lesssim t^{-\gamma},\qquad
+ |\mu|+|k|+\|W\|_{C^{m+1}(K)}\lesssim_K t^{-\beta}
+ \end{split}\tag{phys-10}
+\]
+on every fixed compact \(K\). All operators just used commute
+with time translation. Apply them to \(\partial_t^jH\) at
+order \(m+4\) in (phys-6); the factor is \(t^{-j}\) at total
+grade \(m+j+4\) for metric and potential, one higher if taking
+\(dA\) in \(C^m\). The equivalent difference
+quotients pass through the same linear maps. The readout uses a
+spatial seed and no future observation, not a light-cone-local
+measurement. A smooth switch in the supplied early/late overlap
+keeps the original marking and does not affect the late bounds.
+
+\paragraph{Integrate the exact symmetry, not a large infinitesimal rotation.}
+Write \(W=(v,\pi)\), \(k(t)=(Y(t),A_b(Y(t))+c(t))\).
+Let \(I(t)\) be the actual stationary symmetry group element
+with body velocity \(Y(t)\),
+\(\partial_t I=(dI)Y\), starting at identity at its true
+late onset, and integrate the scalar constant \(c(t)\) to
+\(\lambda_0(t)\). Both velocities are integrable since
+\(\beta>1\). For a spherical background the rotation evolution
+is the genuine ordered group equation; its angular generators
+do not in general commute. Let \(Z\) be the eventwise stationary
+coordinate retraction of the small \(v\), with unit first
+Taylor jet at zero, and set
+\[
+       \Phi=I(t)Z,\qquad \lambda_{\rm em}
+                              =\pi-A_b(v)+\lambda_0(t).
+\]
+The differential is exactly \(d\Phi=dI(t)|_Z(dZ+Y|_Zdt)\).
+Hence applying \(I(t)\), which preserves the stationary metric
+and potential exactly, uses only \(dZ+Ydt\) in the tensor
+slots at \(Z\); the integrated group value does not occur in
+the stationary coefficients. Taylor and Cartan's formula give
+\[
+ (\Phi^*g_b,\Phi^*A_b+d\lambda_{\rm em})
+   =X_b+\mathcal KW+K_1k
+          +O_{C^m(K)}((\|W\|_{C^{m+1}(K)}+\|k\|_{C^m})^2).
+\]
+The potential row uses
+\(Z^*A_b+d(\pi-A_b(v))=A_b+\iota_vF_b+d\pi+O(v^2)\)
+and \(A_b(Y)dt+c\,dt\) from the exact group/phase.
+With the graded estimates its differentiated quadratic
+errors gain the extra \(t^{-j}\); they never contain the
+product of a possibly nonzero limiting angle with its
+velocity. A smoothly re-marked genuine stationary family
+\(X(a)\) with first variation \(Pa\) now replaces the linear
+term \(P\mu(t)\). In the target chart use the member frozen at
+\(u=t\circ\Phi^{-1}\) with body label \(\mu(u)\), acted on
+by the \emph{frozen} inverse isometry \(I(u)^{-1}\), with the
+actual accompanying phase. This rotates its physical spin axis
+when needed. Upon pullback the linear term is \(P\mu(t)\);
+the quadratic costs are
+\(O(|\mu|^2+|\mu|(\|W\|_{C^1}+|k|))\).
+If a stationary family chart is itself evaluated at the varying
+parameter, the additional \(\dot\mu\,dt\) terms are
+\(O(t^{-\gamma})\) and are retained in the error.
+The transported parameter derivative is
+\(O(|\dot\mu|+|\mu||k|)\). Together these estimates give the
+claimed residual on every matched compact, all using one seed,
+one \(\Phi\), and one group and parameter history.
+
+For a proper outer-identity join, one convenient quantitative
+version is the following. If the actual measured growing-inner
+bound
+\[
+ \big|(t\partial_t)^j(r\partial_r|_t,\Omega)^{\le m}H\big|
+          \lesssim t^{-\beta}\quad\text{on }r\le c\,t^{.49}
+\]
+is available in the stationary Cartesian frame, the radial
+transport above has a genuinely uniform small-generator estimate.
+Indeed use the common radial Killing--Maxwell transport of
+Section~\ref{sec:stationary-global-gauge}, on the actual
+fixed-\(t\) rays, with its retarded tangent
+\(\mathfrak l_\infty=n^i\partial_{x^i}+\partial_T\).
+On a fixed regular interval and the seed all data are
+\(O(e_t)\), \(e_t=t^{-\beta}\), by the measured finite
+calibration. The forcing \(H-P\mu(t)\) and its needed
+\(R\nabla\) word have that size on the growing region:
+\(R\partial_t H\) costs at most \(R/t\) in the assumed
+graded bounds and \(P,R\nabla P\) are bounded stationary
+symbols. \(\mu(t)\) is held fixed in this radial forcing.
+Thus the common estimate gives \(Y,A=O(e_t(1+\log(2R)))\).
+The stable phase equation has its own \(O(e_t)\) source
+plus the integrable curvature/field coefficient times this
+bound, so \(\pi/R=O(e_t)\) with no log loss. The normalized
+angular/radial derivatives obey the same bounds; translate
+the paths for the separately graded time input. In particular
+ordinary derivatives of the actual coordinate generator are
+\(O(e_t\log(2R))\). This is a bound on the small retraction,
+not a uniform high physical quotient error on growing
+compacts.
+
+Choose a smooth switch equal to one on \(r\le t^\lambda\)
+and zero on \(r\ge 2t^\lambda\), \(0<\lambda<\min(.49,(\beta-1)/4)\).
+Use it for the small generator and phase. Start the group ODE
+sufficiently late with a finite past switch to keep its
+integrated displacement in a fixed identity chart, and switch
+the \emph{actual} group by
+\(\exp(\chi(t,r)\log I(t))\) and its actual phase on the belt.
+This agrees with the exact isometry inside, and identity
+outside. Its angular velocity terms from the time cutoff
+are \(O(r\,t^{-1}\|\log I\|)\); its spatial cutoff derivatives
+cost \(O(\|\log I\|)\), and its retraction derivative is
+small by the preceding bound. Time translations have no worse
+cost. This gives the genuine bounded-inverse proper map on
+the common regular domain with its supplied inner buffers;
+on every fixed compact the switched map eventually agrees
+with the proved normalization. With only fixed-compact
+control one may instead use the slow buffered exhaustion
+join, provided with the global marking. Neither procedure
+asserts an original finite expansion on the moving belt:
+a switched nonidentity terminal isometry can create strain
+there. The charts for compact settling and the separate
+physical asymptotic end need the compatibility claimed for
+them, not an unproved infinite-order expansion of this switch.
+
+Finally (phys-10) and the finite construction improve the
+\emph{residual} and the derivative of the fitted parameter,
+not its value. A time-dependent slow coefficient of a
+stationary tangent would have a fast distance to constants
+on unit slabs without itself being fast. The source-free
+terminal Hamiltonian and its physical calibration therefore
+remain necessary to identify the fixed final member at the
+claimed compact rate.
+\end{proof}
+

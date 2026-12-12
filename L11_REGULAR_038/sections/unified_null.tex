@@ -1,0 +1,231 @@
+\section{The nonlinear operator at the radiation face}\label{sec:null-algebra}
+
+At large radius a derivative in retarded time can differentiate the
+radiation profile without gaining an inverse power of radius. Products
+with two such derivatives must therefore be computed rather than
+estimated as generic lower-order terms. We first order the metric
+components, then include the Maxwell components in the same
+calculation. The resulting triangular equations leave transverse
+radiation free and determine the contribution forced in the final
+metric row.
+Use coordinates $x^0=t+r_*$, $x^1=t-r_*$ for the leading null algebra and an orthonormal angular frame indexed by $A,B$. The retarded evolution coordinate $u=t_*=x^1-c/r$ differs by a smooth term of order $r^{-1}$. Its differential differs by $O(r^{-2})\,\dd r$, which enters only the lower-order terms below. We identify $\dd x^1$ and $\dd u$ in the leading formulas. Then $m_{01}=-1/2$, $m^{01}=-2$ and $k=\dd u$ has $k^\sharp=-2\partial_0$ in the flat leading metric. A prime differentiates a radiation coefficient in $u$. At a flat reference point, with $J_\nu=\nabla^\mu(\dd a)_{\mu\nu}$ and $\lambda=g^{\mu\nu}\partial_\mu a_\nu$, direct cancellation yields
+\begin{align}
+ J_\nu+\partial_\nu\lambda
+ &=g^{\alpha\beta}\partial_\alpha\partial_\beta a_\nu+
+ (\partial_\nu g^{\alpha\beta})\partial_\alpha a_\beta
+ -\Gamma^\mu(\partial_\mu a_\nu-\partial_\nu a_\mu)\notag\\
+ &\hspace{8mm}-g^{\alpha\beta}\Gamma^\mu_{\alpha\nu}
+                   (\partial_\beta a_\mu-\partial_\mu a_\beta).
+ \label{eq:maxwell-coordinate}
+\end{align}
+Here $\Gamma^\mu=g^{\alpha\beta}\Gamma^\mu_{\alpha\beta}$. The mixed second derivative $-g^{\alpha\beta}\partial_\alpha\partial_\nu a_\beta$ cancels the corresponding derivative of $\lambda$. When a reference connection is used, its smooth derivatives give the usual curvature lower terms. Thus the metric-to-potential block has no second derivatives on the varied metric. Its first-order coefficients contain both $F$ and the full reference derivative $\bar\nabla a$. Its zeroth-order coefficients contain $\bar\nabla F,\bar\nabla^2a$ and products of lower derivatives. The potential-to-metric first-order block is linear in $F$; the two diagonal blocks have common principal metric $g^{-1}$.
+
+\begin{lemma}[The outgoing metric symbol]\label{lem:metric-null-symbol}
+All metric first- and zeroth-order outgoing couplings of the
+linearized reduced operator are lower triangular in
+\[
+ (00),\quad (0A),\quad \tfrac12\tr_S,\quad
+ (01),\quad (1A),\quad (AB)^{\rm TF},\quad(11).
+\]
+In the physical normalization with metric wave part
+$\tfrac12\square_g$, the diagonal of the radiation matrix is
+\begin{align*}
+ &2(1-v_E)\gamma_E,\quad (1-v_E)\gamma_E,\quad
+ (1-e_E)(1-v_E)\gamma_E,\quad (1-e^\Upsilon)\gamma^\Upsilon,\\
+ &\gamma^\Upsilon,\qquad 0,\qquad 2\gamma^\Upsilon .
+\end{align*}
+Both angular tensor components are included in each relevant slot.
+\end{lemma}
+\begin{proof}
+The two bad derivatives are computed in a fixed inertial Cartesian
+frame by letting the metric depend on the single coordinate
+$u$ with covector $k$. In the following exact one-variable identity
+use the metric $g(u)$ itself for contractions. Put
+$S=g'$, $n=g^{-1}k$, $K=k(n)$, $s=Sn$ and $t=\tr_g S$.
+Its contracted Christoffel one-form is $s-kt/2$. Then
+\begin{align}
+ \Ric-\partial_{(\mu}\Upsilon_{\nu)}
+  ={}&-\tfrac12(KS)' +
+    \tfrac14t(k\otimes s+s\otimes k-KS)\notag\\
+ &-\tfrac14 k\otimes k\,\tr((g^{-1}S)^2)
+       -\tfrac12 s\otimes s+\tfrac12 K Sg^{-1}S .
+ \label{eq:null-plane-ricci}
+\end{align}
+Indeed
+$2\Gamma^a_{ij}=k_i S^a{}_j+k_j S^a{}_i-n^a S_{ij}$.
+The differentiated Christoffels minus the symmetrized gauge
+derivative give $-(KS)'/2$. In the second Christoffel
+product the two terms linear in
+$k\otimes (Sg^{-1}Sn)$ cancel their transposes with opposite
+sign. The remaining three contractions are exactly the three
+terms in the last line. The other Christoffel product gives the
+term with $t$.
+
+For the physical use of this identity, keep the original
+clock \(u\) of a plane metric
+\[
+ g=-2a\,du\,dv+2b_A\,du\,dy^A+c\,du^2+G_{AB}dy^A dy^B,
+ \qquad a>0 ,
+\]
+with all coefficients depending on \(u\). Put
+\(\ell=a'/a,\ D=G^{-1}G',\ t_G=\tr D\). Then
+\(n=-a^{-1}\partial_v\), \(K=0\), \(s=\ell k\) and
+\(t=2\ell+t_G\). In the order \(u,A,v\) the matrix
+\(g^{-1}S\) is block triangular with diagonal \(\ell,D,\ell\);
+thus \(\tr((g^{-1}S)^2)=2\ell^2+\tr D^2\), with no
+restriction on \(b_A,c\). Substitution in
+\eqref{eq:null-plane-ricci} gives the subtracted tensor
+\(k\otimes k(\ell t_G/2-\tr(D^2)/4)\).
+Here the unmodified \(\Upsilon=-t_G k/2\). Restore its
+differentiated term, \(-k\otimes k\,t_G'/2\), before
+reading the physical tensor:
+\[
+ \Ric=k\otimes k\left[
+  -\tfrac12\tr(G^{-1}G'')+\tfrac14\tr(D^2)+\tfrac{\ell}{2}t_G
+ \right].
+\]
+No coordinate shift or change of the clock is used.
+This specialization does not impose the plane form on
+the variations in the reduced symbol calculation.
+
+Write $H=rh$ and put $Z=H'_{01}$, $W_A=H'_{1A}$,
+$B=H'_{11}$, $V=(H'_{AB})^{\rm TF}$. All terms containing
+an undifferentiated background good coefficient
+$H_{00},H_{0A},\tr_S H$ or one of its bad derivatives carry
+the improved weight in the component class below. To retain the
+remaining two-bad-derivative terms, set just those three background
+slots to zero, keeping all their variations. In the leading flat
+form $s=-2Zk$, $t=-4Z$. Substitution in
+\eqref{eq:null-plane-ricci}, followed by one variation, gives
+after removing the common $r^{-2}$ and the scalar-principal
+variation in the unknown
+\begin{align*}
+ 2\partial_u(\dot H_{00}H')+
+ (k\otimes k)\big[
+ -2B\dot H'_{00}+2W^A\dot H'_{0A}
+ -2Z\,\tfrac12\tr_S\dot H'
+ -\tfrac12 V:(\dot H'_{AB})^{\rm TF}\big].
+\end{align*}
+Here $-K'/2=S(n,n)/2$, and the variation of the principal
+coefficient on the background contributes $2\dot H_{00}H''$.
+The $B\dot H'_{00}$ contributions to the last row cancel.
+Every entry displayed is strictly below the diagonal. In the
+undifferentiated nonlinear source the only surviving two-bad
+product without a good slot is
+$-k\otimes k\,|V|^2/4$: the $Z^2$ terms in the three quadratic
+contractions cancel.
+
+For the constant first-order terms apply the two remaining
+algebraic maps to $S=\dot H'$ using the flat form. With
+$G$ denoting trace reversal and with the factors $r^{-1}$ of the
+two damping covectors removed, their matrix is
+\[
+ k\mathbin\odot E^\Upsilon G S-
+ E^\mathcal C\big(Sk^\sharp-k\tr_m S/2\big),\qquad
+ E^\mathcal C y=\gamma_E(2c\mathbin\odot y
+                     -(1-e_E)m\langle c,y\rangle).
+\]
+Here $c=\dd T_f-v_E\dd r$ and
+$E^\Upsilon G S=-\gamma^\Upsilon(2\iota_{(\dd T_f)^\sharp}S
+                 -e^\Upsilon\dd T_f\tr_m S)$.
+The three slots of $Sk^\sharp-k\tr_mS/2$ are
+$-2S_{00},-\tr_S S/2,-2S_{0A}$. This designates the possible
+columns of the strong insertion. Substitution of
+$\dd T_f=(\dd x^0+\dd x^1)/2$ and
+$c=((1-v_E)\dd x^0+(1+v_E)\dd x^1)/2$
+gives the stated diagonal, and every other constant entry lies
+strictly below it. The $11$ row has the additional weak insertion
+$2(1-e^\Upsilon)\gamma^\Upsilon S_{01}$, as required for its
+subleading source index.
+
+For completeness, the Cartesian scalar wave contributes
+$(\partial_r+r^{-1})\partial_u$ in this normalization and
+$\tfrac12r^{-2}\Delta_{\mathbb S^2}^{+}$ to its angular
+principal part. Under a change to the rescaled spherical frame
+the frame depends on $n$ only; outgoing radial differentiation
+does not differentiate the frame. Angular derivatives of the frame
+have one fewer angular derivative on the unknown. At the ordinary
+b-face each additional good derivative gains a power of $r^{-1}$
+relative to $\partial_u$; at the edge face an angular derivative
+gains half a null order. The background mass contributes
+$2Mr^{-1}\dd u^2$, so the correction to the coefficient of two
+bad derivatives is $O(r^{-2})$ there. A harmonic Cartesian
+connection differs from the connection of $(T_f,rn)$ by
+$O(r^{-2})$ in this frame, since its coordinate change is affine
+up to $O(\log r)$ in time and $O(1)$ in space with differentiated
+symbol estimates. Derivatives of nonconstant reference coefficients
+on the null cone also contribute $O(r^{-2})$:
+Lemma~\ref{lem:finite-boost} gives their leading coefficients
+independent of $u$, and the reference selector equals one there.
+The same facts apply at either end of the resolved cone with
+the tangential weights stated below. These terms and the cubic
+parts omitted upon replacing the contractions by $m$ either have
+an extra null power or contain a good component; their b- and
+edge estimates follow by the displayed derivative rules below.
+Thus the calculation supplies the leading matrices for this
+relative gauge with its actual reference changes.
+\end{proof}
+
+\begin{lemma}[Coupled outgoing principal terms]\label{lem:coupled-null}
+Let $h=r^{-1}H$ and $a=r^{-1}\mathfrak a$ at the null face, and put $v=\mathfrak a'$. The bad--bad semilinear part of \eqref{eq:maxwell-coordinate} and the leading Maxwell stress are respectively
+\begin{align*}
+ N_\nu&=-H'_{kk}v_\nu+(k\cdot v)
+       \left(k^\mu H'_{\mu\nu}-\tfrac12 k_\nu\tr_m H'\right),\\
+ r^2 T^{\rm rad}&= (k\otimes k)v^2-(k\cdot v)(k\otimes v+v\otimes k)
+                                      +\tfrac12m(k\cdot v)^2 .
+\end{align*}
+With the component class below, all new nondecaying couplings in the differentiated equations are strictly below the diagonal in this block order:
+\begin{equation}\label{eq:null-order}
+ (h_{00},h_{0A},\tr_S h),\ a_0,\ h_{01},\ a_1,\
+ h_{1A},\ h_{AB}^{\rm TF},\ a_A,\ h_{11}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Replace each physical derivative in the last three terms of \eqref{eq:maxwell-coordinate} by $k_\mu\partial_u$. Write $\Gamma'_\nu=k^\alpha H'_{\alpha\nu}-k_\nu\tr H'/2$. The resulting three terms are
+\[
+ -k_\nu H'^{\alpha\beta}k_\alpha v_\beta,\quad
+ -\Gamma'^{\sigma}(k_\sigma v_\nu-k_\nu v_\sigma),\quad
+ -k^\beta H'_\nu{}^\sigma(k_\beta v_\sigma-k_\sigma v_\beta).
+\]
+Their sum is the first formula by $k^2=0$. In components
+$N_0=0$, $N_1=-4H'_{00}v_1+(\tr_SH')v_0$ and
+$N_A=-4H'_{00}v_A+4H'_{0A}v_0$. The stress formula follows by inserting $k\wedge v$ in \eqref{eq:em}. Its $11,1A,01,AB$ components are $|v_A|^2,2v_0v_A,v_0^2,2\delta_{AB}v_0^2$, while $00,0A$ vanish. Thus at a background with $v_0=0$ the new stress arrows are $\dot a_A\to\dot h_{11}$ and $\dot a_0\to\dot h_{1A}$. This uses no constraint on the varied field. On the same component class the varied quasilinear term adds $-4\dot H_{00}v'_\nu$ to $-4\dot H'_{00}v_\nu$ in the $\nu=1,A$ equations. The sum $-4\partial_u(\dot H_{00}v_\nu)$ gives the small set of new first- and zeroth-order matrix entries. The fixed Maxwell radiation matrix has only its first column nonzero with entries $\gamma_M(1-v_M),\gamma_M(1+v_M),0$, so its one damped mode is the early scalar $a_0$. Lemma~\ref{lem:metric-null-symbol} supplies the metric block with its stated order within the first three good components. All the added arrows point forward in \eqref{eq:null-order}. An arbitrary longitudinal leading potential causes no longitudinal quadratic flux, since $k\wedge k=0$.
+
+The leading background Coulomb factor adds one spatial order.
+Since $\dd r\wedge\dd T=\frac12\dd x^0\wedge\dd x^1$
+to leading order, set $e=r^2(F_b)_{01}=Q/2$ at that order.
+With $m^{01}=-2$, the $1A$ cross stress of this field and
+$r^{-1}k\wedge v$ is $-2ev_A/r^3$; its $11$ entry vanishes.
+For $w_\nu=k^\mu H'_{\mu\nu}-k_\nu\tr_m H'/2$,
+$w^0=\tr_S H'$ and $w^1=4H'_{00}$. Substitution in the
+two connection contractions of \eqref{eq:maxwell-coordinate}
+gives $-w^\mu r^2(F_b)_{\mu\nu}-4eH'_{0\nu}$ after
+factoring out $r^{-3}$. Its $0,1,A$ entries are
+\[
+ 0,\qquad -\tfrac Q2(4H'_{01}+\tr_S H'),\qquad -2QH'_{0A}.
+\]
+These entries lie in the improved metric class or the
+$1+3\eta_g$ gauge class. A finite boosted reference has the same vanishing $u$ derivative
+of its leading $r^{-1}$ potential by Lemma~\ref{lem:finite-boost},
+and its field is $O(r^{-2})$ in Cartesian components. Its additional
+angular Coulomb components can enter order-three null sources;
+these are already present in $C+1$ below. They produce no
+order-two null term in the Maxwell equation. On the timelike
+face its critical reference column is the explicit continued
+boost difference. This proves the required index improvement at
+any fixed charge and any small allowed boost.
+\end{proof}
+
+The radiation affects the determined last metric coefficient as well.
+For the local ansatz \(g=-\dd x^0\dd x^1+G_{AB}(u)\dd y^A\dd y^B\),
+the constant-\(a\) transverse specialization of
+\eqref{eq:null-plane-ricci} above gives
+\(\Ric_{11}-\partial_1\Upsilon_1
+=-\tr(G^{-1}G'G^{-1}G')/4\).
+Consequently for $s=\log r$ and $h_{11}=r^{-1}b$ the leading equation is
+\[
+ (\partial_s+2\gamma^\Upsilon)\partial_u b
+       =\tfrac14|\partial_u H^{\rm TF}|^2+2|\partial_u\mathfrak a_S|^2 .
+\]
+Its finite radiation flux can leave a nonzero limiting transition coefficient; it is an explicit part of the chart.
+

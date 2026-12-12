@@ -1,0 +1,793 @@
+\subsection{A single differential gauge and its stationary kernel}
+\label{analytic-gauge}
+
+Gauge generators and gauge violations solve different equations.
+The former allow a physical solution to be placed in the chosen
+coordinates and potential gauge; the subsidiary equations control
+the latter. We now examine the fixed differential gauge and the
+estimates it needs at the stationary and spatial ends.
+
+Use the flat connection of the global coordinate frame in
+Lemma~\ref{lem:harmonic}. Its relative metric gauge is
+$g_{\mu\nu}(\Box_g x^\nu-\Box_{g^0}x^\nu)$. At the reference,
+naturality identifies the unmodified vector gauge operator, up to the
+invertible index-lowering map and an overall sign, with
+\[
+ (L V)^\nu=\Box_{g_b}V^\nu-V^\lambda\partial_\lambda(\Box_{g_b}x^\nu).
+\]
+The multiplication term is supported strictly inside the future horizon
+where the spatial coordinates were extended. Use $B_g a=-g^{\mu\nu}
+\bar\nabla_\mu a_\nu$ for a relative Maxwell potential. The scalar
+gauge-parameter diagonal is $B_b d=\Box_{g_b}-H_b^j\partial_j$,
+where $H_b^j=\Box_{g_b}x^j$ in the coordinate frame. This first-order
+correction is supported in the same strictly interior slab; on
+$r\ge r_c$ the diagonal is the scalar wave. Its coupling from $V$
+has the form $F_b\partial V+(\partial F_b)V$ in this frame. Here
+$F_b=O(r^{-2})$ with differentiated symbol estimates. The full
+gauge-parameter operator is triangular.
+
+Fix a sufficiently small compact strictly subextremal physical
+neighborhood and its geometric one-forms. Choose $N>8$, the
+compact-weight envelope $k_c\le5$, and the strong strengths of
+\S\ref{analytic-auxiliary}. The weak modification vanishes near
+trapping and the horizon. The scalar proof holds at each member
+on the whole closed upper half-plane. The estimates below then
+choose its size $\tau$ at $\beta=1/2$, before the final
+$\varepsilon$ and all its required strict positive margins.
+Use a round collar
+$\max(\sup r_{\rm exit},\sup r_-)<r_c<r_c'<\inf r_+$
+on the physical neighborhood. Lemma~\ref{lem:inner-restriction}
+passes to the prescribed spacelike graph. The far geometry and
+strict constants are common after shrinking that neighborhood.
+
+To specify the infinity modification, let $c^\Upsilon=r^{-1}dt$
+for large $r$, cutoff to zero on a neighborhood of the trapped
+set and horizon. Let $0<e^\Upsilon<1$ be fixed, $\tau>0$ small,
+and use
+\[
+ E^\Upsilon H=-\tau\bigl(2\iota_{(g_b)^{-1}c^\Upsilon}H
+                   -(1-e^\Upsilon)c^\Upsilon\operatorname{tr}_{g_b}H\bigr).
+\]
+Subtract $E^\Upsilon G_{g_b}(g-g_b)$ and the prescribed metric
+source from the harmonic one-form. The resulting vector gauge
+operator $L_\tau=L+\tau R$, after the same bundle
+identification, has $L=\Box_{g_b}I_4$ on $r\ge r_c$ and
+\[
+ R\in r^{-1}\operatorname{Diff}_{\rm sc}^1+r^{-2}C^\infty,
+          \qquad R(0)\in r^{-2}\operatorname{Diff}_b^1 .
+\]
+At infinity the leading modification is exactly the Cartesian
+one of Lemma~\ref{lem:weak-cartesian-roots}. Indeed every
+background charge correction and the difference between the
+curved and coordinate reference connections carry an extra
+inverse power of $r$ in the corresponding normal operator.
+
+We give the simultaneous spectral choice of $\tau$. Use spatial
+geometric density $r^2\,dr\,d\omega$, initially at the fixed scalar
+line $\beta=1/2$, $\alpha=\beta-3/2$, and a base Sobolev order above
+the future horizon threshold. Here this order can be chosen
+once for the actual fixed systems. Near the horizon use
+Killing Gaussian-null coordinates with $x=0$ the horizon and
+$H=\partial_v=T_{\mathrm{Kill}}+\Omega_H\partial_\phi$
+its null generator. The radial principal terms are
+$2\partial_v\partial_x+2\kappa_Hx\partial_x^2$, where
+$\kappa_H=(r_+-M)/(r_+^2+a^2)>0$, up to the common wave sign.
+The same order can be chosen independently of the size of the
+positive damping. Put $l=\dd x$ and use a frame transported by the
+horizon generator, or include its connection in $H$. After the
+common wave-sign normalization the ordinary action on $x^z e$ at
+order $x^{z-1}$ is $2\kappa_H z(z+C+H/\kappa_H)e$.
+Indeed the scalar radial divergence contributes
+$2\kappa_H\partial_x(x\partial_x)$ and the mixed term is
+$2H\partial_x$. The Gaussian-null density is generator-invariant
+on the horizon. Use axisymmetric fiber metrics, so that angular
+Killing transport is skew, and include the derivative of the metric
+in each Hermitian part.
+
+For either of our stationary wave-normalized pencils use its
+gauge image $\mathcal G$ (rank five) in $\mathcal C=\ker B_1$
+(rank nine) in the fourteen rows. The first-order symbols of $K,B$
+at $l$ send $x^z e$ to $z x^{z-1}$ times their fiber symbols.
+Comparing the $x^{z-2}$ coefficient in $PK=D(BK)$ and $JP=(JD)B$
+therefore identifies the field indicial transport on $\mathcal G$
+with that of $BK$ plus $I$, and the transport on the top quotient
+with that of $JD$ minus $I$. The common factor $z(z-1)$ cancels
+as a polynomial identity, including $z=0,1$.
+The skew Hessian transport on the middle screen preserves its
+positive physical form. These are horizon shifts in units
+$2\kappa_H(r_+^2+a^2)=\Delta'(r_+)$, not a trapped transport estimate.
+For the present damped pencil the weak modification vanishes near
+the horizon: in harmonic variables the diagonal gauge blocks
+are scalar waves, with bounded triangular coupling. Their compact
+axial rotations are orthogonal. In the two diagonal constraint
+blocks the damping contributes
+$\gamma_j\ell_j(l)/(2\kappa_H)$, with the signs and rest-frame
+forms of \S\ref{analytic-auxiliary}. These are positive definite
+since $l$ is a positive multiple of $\dd r$ and
+$\langle c,\dd r\rangle>0$ there. The other first-order terms in
+these blocks are bounded independently of the strengths. The
+algebraic scalar-to-vector damping in the stress term has order
+zero. In fixing the strengths take their lower bounds large enough
+that the two diagonal constraint transports have Hermitian part
+at least $2I$. The strengths are then fixed for all ordinary and
+conormal orders. Scaling the smooth invariant triangular blocks
+in succession makes the remaining off-diagonal Hermitian error
+less than any fixed $\eta>0$. Thus $C_{\rm Herm}\ge-2\eta I$
+for the reduced and auxiliary systems on this strict family.
+
+The radial commutator is
+$(s-1/2+\operatorname{Im}\sigma/\kappa_H)I+C_{\rm Herm}$.
+With $\eta<1/4$ there is a strict direct margin for $s>1$;
+in particular $s>3$ in the full system and $s>2$ in the auxiliaries
+allow one differential gauge operation. The adjoint uses the
+complementary strict order. These bounds concern the horizon, with
+the separate orders at trapping, the finite outflow and infinity
+still imposed below.
+\paragraph{The common undamped stationary scalar anchor.}
+\label{sec:common-coordinate-scalar-anchor}
+Put $\mu=(M^2-Q^2)^{1/2}>|a|$, $R=r-M+\mu$ and
+$\Sigma_K=R^2+a^2\cos^2\theta$. The Kerr polynomial
+$R^2-2\mu R+a^2$ is exactly the charged $\Delta$.
+For stationary functions in the common ingoing angles the
+scalar divergence formula gives
+\[
+  \Sigma_b\Box_b(0)=\Sigma_K\Box_K(0)
+   =-\partial_r(\Delta\partial_r)-2a\partial_\phi\partial_r
+                       -\Delta_{\mathbb S^2}
+\]
+with $\Delta_{\mathbb S^2}$ nonpositive. The translation
+$R/r\to1$ and the smooth bounded density ratio and inverse
+preserve each fixed weighted graph. Choose a strictly
+interior round comparison cut above $M$ and outside the
+prescribed compact exit; it maps to
+$\mu<R_c<\mu+\sqrt{\mu^2-a^2}$. The stationary scalar
+isomorphism \cite[(4.45), Lemma~5.2]{HintzGluing} on the
+Kerr graph at $\bar H_b^{s,\alpha}$ with source
+$\bar H_b^{s-1,\alpha+2}$ holds for
+$\alpha=\beta-3/2$, $0<\beta<1$, $s>1/2$.
+Apply Lemma~\ref{lem:inner-restriction} from the Kerr
+cut $R=\mu$ to the comparison cut and then on the charged
+side to the chosen exit. This also permits a lower regular
+round cut when needed. This is an identity and graph
+comparison only at zero frequency.
+
+In particular at $\beta=1/2$ the unmodified exterior
+coordinate vector components and the scalar diagonal have
+the required stationary inverse. On the strictly interior
+slab the actual vector zeroth-order and scalar first-order
+terms satisfy Lemma~\ref{lem:inner-restriction}; the compact
+commutator costs one order and is recovered by $-r$ energy.
+The same restriction applies to the independent punctured
+scalar estimates at bounded frequencies, not by the radial
+identity. Duality gives the opposite supported bounds;
+large frequencies and moving coefficients retain the full
+spacelike outflow estimates. In the zero graph
+$\bar H_b^{s,\alpha}\to\bar H_b^{s-1,\alpha+2}$
+the actual $R(0)$ is bounded from ambient to target, so
+the graph is unchanged. At the midpoint the real scalar
+indicial part is $\ell(\ell+1)+\xi^2+\beta(1-\beta)$
+and the first-order perturbation is relatively bounded
+uniformly in $(\xi,\ell)$. Hence small $\tau$ preserves
+this middle-line vector inverse and the opposite supported one.
+
+Use $q=3/2-\beta$ and write $\mathfrak r_\theta$ for a scattering
+order chosen below threshold on the outgoing radial set and
+above on the incoming set when present. In the transition normal
+graph of the wave companion, (9.112), the ambient space is
+$H_{\rm sc,b}^{s,(\mathfrak r_\theta+\alpha,q)}$ and the target is
+$H_{\rm sc,b}^{s-2,(\mathfrak r_\theta+\alpha+1,q-2)}$.
+The perturbation has one scattering weight and order $-2$ in the
+defining function of the conic origin, times a first-order
+scattering/b-operator. Hence the same ambient-to-target
+boundedness holds on the whole closed unit upper half-circle.
+The scalar inverses of Proposition 9.40 are uniform there by
+Corollary 9.39. A single Neumann estimate gives the modified
+transition inverses with their adjoint estimates. Taking strict
+margins in the outgoing/incoming radial orders preserves them
+after an $O(\tau)$ change of the infinity matrix; the horizon
+threshold does not change.
+
+On the small-frequency blow-up use $\rho=r^{-1}$,
+$\rho_{\rm tf}=\rho+|\sigma|$ and
+$\rho_{\rm sc}=\rho/(\rho+|\sigma|)$. A physical spatial
+derivative is $\rho_{\rm tf}$ times an sc-b derivative, and
+$|\sigma|\le\rho_{\rm tf}$. Thus
+\[
+ R(\sigma)\in\rho_{\rm sc}\rho_{\rm tf}^2
+                         \operatorname{Diff}_{\rm sc-b}^1 .
+\]
+It maps the ambient mixed Sobolev space with orders
+$(s;\mathfrak r_\theta+\alpha,\alpha,0)$ into the target with
+$(s-1;\mathfrak r_\theta+\alpha+1,\alpha+2,0)$. Theorem 9.41
+gives the unperturbed uniform inverse between these graph spaces
+using the two normal inverses already verified. On a neighborhood
+of each limiting reference the zero geometric compact-error estimate
+and injectivity give a uniform static bound. The flat transition
+is common, and the coefficient remainders in the two-normal
+argument have the same positive gain and bounded finite seminorms.
+A finite cover therefore gives a fixed scalar radius $2c_0>0$ and
+an ambient inverse bound $M_0$ before choosing $\tau$. A uniform
+ambient-to-target bound $B_0$ for $R$ on this disc follows from
+the displayed mixed order. The same Neumann argument holds there
+for $\tau B_0M_0\le1/2$.
+
+\begin{lemma}[One weak gauge on a strict parameter patch]\label{lem:fixed-complex-gauge}
+One small positive $\tau$ gives an inverse of the weak
+gauge-parameter equation on the punctured closed upper half-plane
+on every sufficiently small compact strict physical neighborhood.
+It has uniform compact ordinary annulus bounds and their
+opposite supported bounds.
+\end{lemma}
+\begin{proof}
+Independently fix $0\le\tau\le\tau_1$ in the large-parameter
+estimate of \cite[Theorem~9.16]{HintzWaves}. The perturbation
+vanishes near trapping and the horizon, and alters the far
+radiation thresholds by $O(\tau)$. With common strict far orders,
+shrinking $\tau_1$ once, the high-frequency propagation proof
+gives one $C_0>2c_0$ on the compact physical neighborhood.
+Here the estimate uses its actual semiclassical grading.
+
+On the now fixed compact annulus $c_0\le|z|\le C_0$, $\Im z\ge0$,
+use the direct ambient $H=\bar H_{\rm sc}^{s,l}$, target
+$Y=\bar H_{\rm sc}^{s-1,l+1}$ and graph
+$X=\{v\in H:L_b(z)v\in Y\}$ in physical density. On the compact
+interior these have ordinary differential orders $s,s-1$.
+At bounded scattering covectors the equivalent differential
+order $s-2$ may be used on the source. Take $s$ strictly above
+the direct horizon threshold and the total scattering order $l$
+below the outgoing and above the incoming threshold when present
+(both are $-1/2$ for the scalar at real frequency). Choose a
+common strict order on each small parameter-frequency patch.
+The direct realization is extendible at the inner cut.
+
+For either unmodified exterior scalar diagonal, including its
+true strictly interior coordinate correction, ordinary elliptic,
+propagation and radial estimates give on each patch
+\begin{equation}\label{eq:fixed-gauge-compact}
+ \|v\|_H\le C(\|L_b(z)v\|_Y+\|v\|_E),\quad
+ E=\bar H_{\rm sc}^{-N',-N'},\quad H\Subset E .
+\end{equation}
+The local symbols and commutator bounds persist on a patch at
+the real axis approached from above, by taking the incoming
+and outgoing strict orders there and the favorable nonreal
+principal sign. If the ambient lower bound failed, a normalized
+sequence with forcing tending to zero would have a subsequence
+weak in $H$ and strong in $E$. Testing the differential equation
+in the fixed charts puts the limit in the limiting kernel, since
+membership in $H$ and the zero equation give the graph condition.
+The scalar real current or Lemma~\ref{lem:angular-upper-scalar-spin},
+and the true inner continuation, make that limit zero.
+Equation~\eqref{eq:fixed-gauge-compact} contradicts normalization.
+This uses no equality of the graphs for different $b$.
+The punctured index is zero. Thus a finite cover gives $a>0$
+such that both unmodified ambient inverse norms are at most
+$a^{-1}$. Put $B=\sup\|R_b(z)\|_{H\to Y}<\infty$, by its
+bounded-frequency differential order and one far power gained.
+At fixed $(b,z)$ its addition leaves the graph unchanged.
+
+Take $\tau>0$ below $\tau_1$ satisfying
+$\tau B_0M_0,\tau B/a\le1/2$. The vector inverse has ambient
+norm at most $2/a$ by Neumann inversion on $Y$. With
+$B_F=\sup\|F_b\partial+(\partial F_b)\|_{H\to Y}$ the shorter
+triangular scalar row has the combined bound
+\[
+ \|(V,\varphi)\|_{H\oplus H}
+ \le (2/a+2B_F/a^2)\|f_V\|_Y+a^{-1}\|f_\varphi\|_Y .
+\]
+Add the norm of the total forcing for the full graph norm.
+Transposition of the inverse gives $H'\to Y'$ with the
+same bound. To obtain its full supported graph, approximate smooth
+target data by images of compact smooth tests up to the inner
+cut. The solution for smooth compact data is smooth at finite
+radius, and cutting it off at $R$ gives a commutator in
+$\rho\operatorname{Diff}_{\rm sc}^1$, uniformly bounded $H\to Y$
+and tending strongly to zero on the escaping shell. These images
+are dense, including tests with arbitrary allowed traces at the
+cut. Thus $(B_\tau K)^tw\in H'$ is exactly the opposite
+supported graph condition in physical density.
+The scalar zero/transition estimates and the large-parameter
+estimate just given cover the complement of this annulus.
+The coupling gains two far powers on a first derivative and
+three on multiplication at the small-frequency faces. At high
+frequency $h=|z|^{-1}$, its normalized $h^2$ multiple is
+$O(h)$ from ambient to target. With diagonal inverse estimates
+$O(h^{-1-\nu/2})$ this gives $O(h^{-1-\nu})$ for the full
+triangle at each chosen small $\nu>0$.
+\end{proof}
+
+Take the smallness choice once at a base order. The following
+commutations upgrade all fixed grades at that same $\tau$.
+
+\begin{lemma}[Commuted estimates on the outgoing graph]\label{lem:physical-outgoing-module}
+At each strictly admissible outgoing scattering weight, the
+direct estimates for the stationary pencils have the same number
+$k$ of additional spatial b-derivatives on the source and solution,
+for every finite $k$. This holds on bounded nonzero frequency
+annuli, on the rescaled low-frequency scattering face including
+the signed transition family, and with the extended semiclassical
+grading at high frequency. Constants may depend on $k$. The
+weights, the outgoing threshold, and the ordinary differentiation
+loss are independent of $k$.
+\end{lemma}
+\begin{proof}
+The case $k=0$ is the basic radial estimate. For $k\ge1$ use
+the asymptotic Cartesian bundle frame of \S\ref{analytic-trapping}.
+Write $E=r\partial_r$,
+$\rho=r^{-1}$ and take the three rotation fields on $\mathbb S^2$
+acting componentwise. They span every angular tangent space and
+commute with the round Laplacian. For an angular word $W$ and a
+word $V=E^jW$ of length $k$, put
+$V_f=r^{-2}Vr^2=(E+2)^jW$. All these forcing words through
+degree $k$ give the original mixed norm by the triangular binomial
+change of basis. The exact identity in the far collar is
+\begin{equation}\label{eq:physical-matched-word}
+        V_fP_\sigma-P_\sigma V=r^{-2}[V,r^2P_\sigma].
+\end{equation}
+The first-order time term of $r^2P_\sigma$ is
+$-2i\sigma r(E+1+S)$. Since $E^jr=r(E+1)^j$, its left
+contribution is $-2ij\sigma r^{-1}Vu$ modulo
+$\sigma\rho\mathrm{Diff}_b^{k-1}u$. Derivatives of $S$
+are among these lower terms. Using the unshifted $V$ on the
+forcing would give the opposite sign.
+
+Write $P_0=\rho^2A_2$, $-iQ_1=\rho^3 A_1$ and
+$g^{\tau\tau}=\rho^2 a$ in \S\ref{analytic-trapping}.
+At zero time frequency the spatial inverse metric has
+$g^{rr}=1+O(\rho)$, $g^{r\omega}=0$ in the far Boyer--Lindquist
+angle, and the angular inverse is $r^{-2}$ times the round
+cometric modulo $O(r^{-3})$ in sphere frames. Thus
+$r^2P_0=-E^2+\Delta_\omega^++B_1+\rho B_2$, where
+$\Delta_\omega^+$ is the nonnegative round Laplacian, the
+displayed principal terms are scalar, and
+$B_i\in\mathrm{Diff}_b^i$. Every $V$ commutes with
+$-E^2+\Delta_\omega^+$. The remaining terms from
+\eqref{eq:physical-matched-word}, including the time terms
+$\sigma\rho^3 A_1+\sigma^2\rho^2 a$ of
+\S\ref{analytic-trapping}, consequently have classes
+\[
+ \rho^2\mathrm{Diff}_b^k+\rho^3\mathrm{Diff}_b^{k+1}
+ +\sigma\rho^3\mathrm{Diff}_b^k
+ +(\sigma\rho+\sigma^2\rho^2)\mathrm{Diff}_b^{k-1}.
+\]
+Factor a word of length at most $k-1$ out of each of them.
+All left-hand sides on the vector of length-$k$ fields $v$
+are therefore $P_\sigma-2ij\sigma\rho$ on their respective
+rows, and all right-hand errors are
+$R_J V^Ju$, $|J|\le k-1$, with
+$R_J\in\rho\mathrm{Diff}_{\rm sc}^2$ uniformly on a bounded
+nonzero frequency annulus.
+
+For precision use the uncommuted positive commutator of
+\cite[Proposition~9.11(1), (9.43)]{HintzWaves},
+on this vector with the direct-sum fiber metric. At the zero
+covector its coercive matrix, after division by the positive
+commutant weight and normalization by $\sigma$, is
+$4\Re S+(4j-4r_o-2)I$ on the row with $j$ radial factors,
+where $r_o$ is the total outgoing weight. This dominates the
+original positive matrix for every $j$. The principal quadratic
+term for $\Im\sigma\ge0$ retains its good sign. Choose the usual
+phase and base cutoffs inside the strict region. Their differentiated
+errors are away from the
+radial set. One obtains with successively nested cutoffs $B,G,J$,
+$B$ elliptic at the radial set and $J$ supported off it, the
+bound of $Bv$ in $H_{\rm sc}^{s,r_o}$ by the commuted right
+side in $H_{\rm sc}^{s-2,r_o+1}$ microlocally at $G$, the same
+norm of $Jv$ as of $Bv$, and an arbitrarily weak local norm.
+Indeed the strong estimate follows with regularizing factor
+$(1+\epsilon/\rho)^{-L}$ in the commutant square root. This gives
+effective weight $r_o-L\epsilon/(\rho+\epsilon)\le r_o$.
+Choose $L$ to start from a distributional bound, iterate the
+lower-weight remainders, then let $\epsilon$ decrease to zero.
+At finite scattering covector the ordinary order can be
+regularized by an elliptic cutoff. The weak remainder on
+$Vu$ is bounded by a weak norm of $u$, increasing the number
+of allowed negative orders first. A factor $\rho\mathrm{Diff}_{\rm sc}^2$
+maps the lower-word space to this local right-side space.
+Induction therefore gives the asserted strong direct estimate.
+Multiplication by the end cutoff and commutation with the
+microlocalizers cause only off-radial, lower-word or weak errors
+($[\mathcal V_b,\Psi_{\rm sc}^{m,l}]\subset\Psi_{\rm sc}^{m,l}$
+for b-smooth symbols).
+
+At $h=|\sigma|^{-1}$, $z=h\sigma$, use $P_{h,z}=h^2P_\sigma$.
+The extra imaginary part of $z^{-1}P_{h,z}$ is
+$-2jh\rho$ on this row. The lower coefficients after multiplication by $h^2$ belong
+uniformly to $\rho\mathrm{Diff}_{{\rm sc},h}^2$. This includes
+the $\sigma^2\rho^2$ term, bounded by $C\rho^2$ on the lower
+rows. Apply the uncommuted first estimate of
+\cite[Proposition~9.27]{HintzWaves}, which costs $h^{-1}$ on
+the forcing and has an $O(h^N)$ weak remainder for arbitrary
+$N$. At order $i$ the induction thus charges at most $h^{-1}$
+on order $i-1$. Multiply by $h^{-(k-i)}$ and descend. This costs one $h^{-1}$ on the single extended norm
+\[
+ \sum_{i=0}^k h^{-(k-i)}
+                \sum_{|V|=i}\|V f\|_{H_{{\rm sc},h}^{s-2,r_o+1}} .
+\]
+The analogous off-radial norm has no prefactor $h^{-1}$.
+Away from the zero covector the spanning symbols of $\rho V$
+give the ordinary scattering norm with both orders raised by
+$k$. At high frequency use $h\rho V$ and the common $h^{-k}$
+factor. On compact spatial sets the identity in the extended
+grading also covers zero semiclassical covectors. Consequently
+the off-radial bounds come from ordinary ellipticity, incoming
+and horizon estimates above threshold and propagation toward
+the outgoing sink. Increasing the ordinary order by a constant
+preserves flow monotonicity and the horizon lower bound.
+At trapping these are the uncommuted estimates of
+\S\ref{analytic-transport} at the raised order. Their single
+arbitrarily small excess loss is charged once.
+
+At low frequency put $t=|\sigma|$, $\zeta=\sigma/t$,
+$x=\rho/t$. In the scattering collar $t^{-2}P_\sigma$ equals
+\[
+ 2i\zeta x(D_x-1-S(tx,\omega))+x^2 A_2
+       +t^2\zeta x^3 A_1+t^2\zeta^2x^2 a .
+\]
+Here $D_x=x\partial_x=-E$ at fixed $t$, and multiplying the
+rescaled pencil by $x^{-2}$ gives the same commutation since
+$(tr)^{2}$ and $r^2$ differ by a fiberwise constant.
+The angular principal part remains round and its coefficient
+error is $O(tx)$. Thus the same
+compact, nonzero-frequency argument is uniform for $t\ge0$
+small and all $\arg\zeta\in[0,\pi]$, including the transition
+model at $t=0$. The spatial density contributes $t^{-3/2}$
+on both sides. The target's two extra transition powers cancel
+the factor $t^2$ in $P_\sigma$. The target has one extra
+scattering power and the same zero-face weight as the domain.
+On the overlap $x\asymp1$ the added derivatives are ordinary
+scaled derivatives. Toward the zero face they are b-derivatives
+on the static graph and at the elliptic origin of the transition.
+Using the corresponding raised ordinary orders there proves the
+same regularity with the cutoffs in the two-normal estimate.
+Spatial b-derivatives preserve all these cutoffs' face weights.
+Any absorption with an order-dependent constant can be made
+on a smaller disc for that order, then joined across the remaining
+compact annulus using the already invertible base graph. This
+selects all regularity orders on the same base interval.
+
+Ordinary direct and transpose compact-error estimates at $k=0$
+suffice for index and surjectivity. In the real transition
+adjoint kernel characterization of
+\cite[Theorem~9.38]{HintzWaves}, the ordinary adjoint
+estimate and propagation first give rapid decay away from its
+incoming covector. For $\zeta=\pm1$, conjugating by
+$e^{2i\zeta/x}$ moves that covector to zero. In the radial
+Laplacian $-x^2D_x^2$ this shifts $D_x$ by $2i\zeta/x$,
+giving $-4i\zeta xD_x$ and $+4$. The linear transport contributes
+$+2i\zeta xD_x$ and $-4$. The resulting pencil has the above
+form with frequency $-\zeta$ and a smooth modified radiation
+matrix. Take any sufficiently low fixed outgoing order there to
+obtain conormality from the direct estimate. No complex rephasing
+is involved in the ordinary transpose estimate.
+
+The same outward-radius computation covers the cone estimate of
+\cite[Lemma~10.7, equation (10.34)]{HintzWaves}. Replace $r$ by
+$R$, $\sigma$ by $hz$ and use $R^{-2}VR^2f$ as above. The
+first-order part of $R^2P$ is $-2izhR(E_R+1+S)$, again yielding
+$-2ijzh/R$ on each row. The spatial scalar quadratic indicial
+part commutes with $E_R$ and the rotations. In this calculus
+there is also $-2h^2RE_R(E_R+1+S)$ in $R^2P$. Its only
+one-derivative term on top rows is a constant times
+$h^2R^{-1}E_R$. Dividing by $h/R$ leaves
+$hE_R=(h+R)(h/(h+R))E_R$, whose cone symbol vanishes at the
+outgoing zero covector. Multiplication terms at that order have
+an extra $h$. Thus the basic positive commutator keeps its
+strict bound after localization. The nonvanishing added
+imaginary part of the normalized pencil is the favorable
+$-2jh/R$. More explicitly, with $c=R/(h+R)$, $w=h/(h+R)$,
+the lower coefficients lie in
+$c^{-2}w\mathrm{Diff}_{\rm cone}^2$. Indeed $wE_R,w\partial_\omega$
+are cone fields, the indicial lower terms cost at most
+$h^2R^{-2}\mathrm{Diff}_b^1$, and derivatives of the transport
+coefficient at most
+$hR^{-1}(1+hE_R)$. For the second radial term its remaining
+lower rows cost at most $h^2R^{-1}\mathrm{Diff}_b^1$.
+This supplies the single face weight lost in the basic cone
+estimate. The associated extended Mellin grading pays the
+single semiclassical loss. All arguments use finitely
+many coefficient bounds at each $k$ and strict uncommuted
+margins, hence are uniform on compact strict background
+families with these margins.
+\end{proof}
+
+This same weak modification also works at the later strict
+lines $0<\beta<1$. Lemma~\ref{lem:weak-cartesian-roots}
+and the scalar Laplacian leave the entire open gap
+$(0,1)$ empty. For the fixed weak stationary operator and its
+own transition model, change only the weight at the changed
+end: at spatial infinity for the static graph, at the conic
+origin for the transition graph. At both signed scattering
+ends hold fixed the \emph{total} strict scattering order
+$\mathfrak r_\theta+\alpha$ while changing the conic weight
+$q=3/2-\beta$. In three-dimensional density, increasing
+$\beta$ strengthens the decay requirement at the physical
+end $r\to\infty$, but weakens the bound at the transition
+origin $\widehat r\downarrow0$: in these charts the model
+decay is $r^{-\beta}$ or the model singular size is
+$\widehat r^{-\beta}$, respectively.
+
+For either graph a homogeneous solution can be shifted
+towards the stronger weight at the changed end by the
+indicial Mellin inverse; no root is crossed. This is done
+with a far or origin cutoff and its compact commutator.
+The stationary normalized coefficient error has a positive
+spatial order (the full weak first-order indicial part is
+included in the normal), and the transition lower terms
+at its origin have a positive order too. On a compact
+subinterval take finite shifts shorter than these gains.
+Thus a new-line nullstate belongs to the already injective
+middle line, by shifting if necessary. The direct strict
+horizon, outflow and end estimates in the static case and
+the conic/scattering estimates in the transition case give
+the compact-error bound on the new graph. Injectivity
+then gives closed range by compactness.
+
+For onto, solve at the middle line for dense smooth
+compact ambient source restrictions. In the static case
+these may reach the compact exit with the allowed traces,
+not compact tests vanishing near that exit. For the
+transition model take compact tests off the conic
+origin and the scattering boundary. Each solution is
+homogeneous near the changed end. It belongs to the new
+space by the same stronger shift or by inclusion in the
+weaker space there. At the other end no boundary condition
+or regularity order has changed. This gives a dense subset
+of the new range, hence surjectivity by closed range. The
+argument applies at each strict line and a neighboring one.
+Use the actual proper supported transpose of these bounded
+inverses. The local compact-error estimates and uniqueness
+give locally uniform bounds on compact strict line and
+parameter boxes, including the normalized frequency
+half-circle; they do not give bounds at $\beta=0,1$.
+
+Here the direct and adjoint conormal tests for
+\cite[Definition~5.10, Theorem~9.41]{HintzWaves} follow on
+these same transition models. At the origin shift slightly
+within the gap to put a conormal nullstate in the strict
+ordinary domain (the dual uses the opposite weight).
+At scattering infinity the outgoing transport for a
+conormal field is $x\partial_x-1-S$ modulo an $x$-improving
+conormal term after dividing by the nonzero scalar transport
+coefficient. In \(s=-\log x\) the Euler estimate of
+Section~\ref{analytic-auxiliary} raises the common finite
+conormal exponent to any strict line below
+\(1+\inf_n\min\Rea\operatorname{spec}S(n)\).
+This places the direct state on the outgoing graph;
+off that covector its conormality gives rapid microlocal
+decay. For the required real adjoint use the rephasing
+at (9.117) as above: the same transport for its modified
+finite radiation matrix supplies an improved power for
+the incoming amplitude. In dimension three, an incoming
+adjoint amplitude of order $x^{a_*}$ fits the transpose
+scattering weight $-\mathfrak r_{\rm in}-\alpha-1$ if
+$\mathfrak r_{\rm in}+\alpha>1/2-a_*$. Choose this
+fixed direct margin before $\tau$, using a lower bound
+on the improved adjoint power in the small coefficient
+ball. Invertibility on these ordinary graphs excludes
+both nullstates. This did not identify the
+modified model with the scalar one. Theorem~9.41 now
+uses the modified transition and static inverses at the
+chosen lines. The smaller later physical line does not
+require a new choice of $\tau$. The already proved
+punctured signed estimates and outgoing differentiations,
+and the separate damped/eight-slot static comparisons,
+retain their original roles.
+Solving the shorter-range scalar row after the modified vector row
+as in Lemma~\ref{lem:fixed-complex-gauge} gives the stated inverses
+for the single time-local differential gauge.
+
+A kernel element at a decaying stationary line has ordinary
+Cartesian symbol order $-\beta$ for a slightly weaker $0<\beta<1$,
+by stationary ellipticity at infinity; horizon regularity follows
+by radial propagation. Its subsidiary functions vanish by
+\S\ref{analytic-auxiliary}: differentiation or the spatial power
+in the gauge puts both of them on the positive decay gap. It
+therefore solves the physical linearized equations and meets the hypotheses
+of Proposition~\ref{prop:stationary-fixed-frame}. The argument after its
+proof gives $\dim\ker P(0)\le 8$ on this direct graph. We first construct
+the particular stationary representatives needed for boundary pairings.
+All the common-family stationary derivatives are $S^{-1}$ in the
+fixed asymptotically Cartesian harmonic coframe. For example,
+Lemma~\ref{lem:finite-boost} gives leading raw mass variation
+$2\dot m\,r^{-1}\dd\tau^2$ at fixed retarded coordinates. Since
+$\dd(T-\tau)=(1+O(r^{-1}))\dd r$ for harmonic time $T$, its
+leading mixed coefficient is $-2\dot m\,n_i/r$. To restore the
+fixed differential gauge on each
+parameter variation, solve the leading indicial equation of $BK$,
+cut off the solution, and apply the decaying zero inverse to the
+residual. The mass source can have physical order two, giving
+a $\log r$ multiple of a constant gauge parameter; its Lie
+derivative has order $r^{-1}$. The electric variation changes
+the metric at $O(r^{-2})$, and the flat stationary divergence of
+its leading $r^{-1}dT$ vanishes. In each case the residual gains
+a power after the finite leading correction, up to lower logarithms.
+For a homogeneous gauge pair $w\in S^{1-\beta}$, the end normal
+operator of $r^2(BK)(0)$ applied to a far cutoff of $w$ is
+$O_{\rm con}(r^{-\beta})$ there: the coefficient errors and the
+vector-to-scalar coupling gain one power. Shift its Mellin line
+for powers $r^{-z}$ from $-1+\beta/2$ to $\beta/2$.
+Lemma~\ref{lem:weak-cartesian-roots} and the scalar Laplacian give
+only the semisimple zero root in between, with four Cartesian vector
+constants and one scalar constant. Thus $w=c+O_{\rm con}(r^{-\gamma})$
+for $0<\gamma<\beta/2$. If only $w=o(r)$ is known, annular ellipticity
+gives this bound conormally. First shift from just below $-1$ to
+$-1/2$: the possible degree-one logarithmic polynomial is excluded
+by $o(r)$, leaving a strict sublinear power as above. A zero constant
+puts $w$ in the extendible decaying gauge graph. The same inverse corrects the three
+Cartesian spatial translations. Section~\ref{analytic-threshold}
+identifies their images and the five parameter states as
+a direct basis by the physical quotient and the mass term,
+before any source pairing.
+
+\subsection{Indicial counts and the spatial transition}
+At the flat transition divide the metric row by two. Its background
+electromagnetic coupling vanishes. In the metric and potential blocks,
+respectively, set
+\[
+ (E,H,D_0)=(\Ric'_{\rm flat},\delta G,\delta^*)
+       \quad\hbox{and}\quad (\delta d,\delta,d).
+\]
+Then $ED_0=HE=0$ by flat gauge invariance, the contracted
+Bianchi identity and $d^2=\delta^2=0$. Write
+\[
+ \begin{gathered}
+ B=H+W,\quad D=D_0+C,\qquad
+ T_0=E+D_0H,\quad T_w=E+D_0B,\quad T=E+DB,\\
+ A_0=HD_0,\qquad L=BD_0,\qquad A=HD.
+ \end{gathered}
+\]
+$T_0,A_0$ are free wave systems, with the factor $1/2$ in the
+metric block. The algebraic maps $C,W$ have stationary degree one;
+$W$ is zero in the potential block. All maps commute with rotations.
+For a stationary homogeneous operator of degree $k$ let $X[z]$
+denote its angular matrix from powers $R^{-z}$ to $R^{-z-k}$,
+retaining all copies of a given irreducible rotation representation.
+
+\begin{lemma}[Root count for the full field pencil]\label{lem:joint-indicial-index}
+On every rotation type of radial multiplicity $m$, the true field
+indicial pencil has exactly $m$ roots on each side of $\Rea z=\beta$
+for every sufficiently small $\beta>0$, and is invertible on the
+whole resulting open positive strip.
+\end{lemma}
+\begin{proof}
+The free identities yield
+\[
+ T_0[z]D_0[z-1]=D_0[z+1]A_0[z-1],\qquad
+ H[z+2]T_w[z]=A_0[z+1]B[z].
+\]
+The leading radial matrices are nonsingular. Apply the finite-block
+identity $\det(1+UV)=\det(1+VU)$ to the first insertion
+$T_w[z]=T_0[z]+D_0[z+1]W[z]$, and the identical
+single-insertion argument of \S\ref{analytic-maxwell-normal}
+to $T[z]=T_w[z]+C[z+1]B[z]$. These two intertwinings give
+\begin{equation}\label{eq:joint-indicial-index}
+ \frac{\det T[z]}{\det T_0[z]}
+   =\frac{\det L[z-1]}{\det A_0[z-1]}
+    \frac{\det A[z+1]}{\det A_0[z+1]} .
+\end{equation}
+Clearing denominators proves the identity at every argument,
+with algebraic multiplicity.
+
+The weak metric pencil has no roots in $-1<\Rea(z-1)<0$
+throughout the path from zero to the chosen small gauge
+strength, by the Cartesian scalar elimination in
+Lemma~\ref{lem:weak-cartesian-roots}; at zero the Cartesian
+harmonic roots are integers. The scalar gauge is free.
+Thus the weak quotient contributes zero to the count at
+$\Rea z=\beta$, since the leading radial coefficient is fixed.
+For the strong factor Lemma~\ref{lem:strong-indicial-gap} and
+the scalar polynomial in \S\ref{analytic-maxwell-normal} put
+half the roots on each side of the open gap ending at one.
+At one the polar one-form has one simple root per harmonic in
+degrees zero and one, and the scalar has one in degree zero.
+Indeed the constant $dT$ and scalar are the two trivial
+representations, and the free constant spatial covectors are the
+polar vector representation, with angular pair $(Y_1,dY_1)$.
+The coexact block has no unit root. Only multiplicities and
+representations are required. For a free Cartesian component
+the roots in orbital degree $n$ are $-n,n+1$. Exactly half
+lie below one, with the additional roots at one precisely the
+same constant representations. The uniform large-angular
+escape in the strong lemma and the scalar formula give a
+common $2\beta_0>0$ below every strict offset of a root above
+one; decrease $\beta_0$ also below $1/4$. Thus the strong
+numerator and denominator counts on $\Rea(z+1)=1+\beta$
+agree. None of the two denominators has a root on
+$0<\Rea z<2\beta_0$. The free field has its Cartesian
+harmonic gap there. The determinant identity proves both the
+full field gap and equality of the two endpoint counts.
+\end{proof}
+
+\begin{lemma}[The critical subsidiary coefficient]\label{lem:removable-constraint-root}
+In either flat block suppose $Th=0$ near the puncture at fixed
+frequency $\zeta$, with $h=O(s^{-b})$ in all scaled derivatives,
+where $b>0$ is sufficiently small. Then $p=Bh$ has no $s^{-1}$
+subsidiary coefficient. It improves to $O(s^{-1+d})$ for some
+$d>0$ with scaled derivatives. This includes the stationary case
+and degree-zero logarithmic fields.
+\end{lemma}
+\begin{proof}
+Use the ordinary Cartesian amplitude of $e^{-i\zeta T}$, multiplying
+the retarded amplitude by $e^{i\zeta s}$ before extending across
+zero. This does not change the given powers. We have
+$p=O(s^{-1-b})$. On shrinking spheres the boundary terms for
+the second derivatives of $h$ and the first derivative of $Wh$
+are $O(s^{1-b})$ or smaller, and all the resulting terms of order
+$s^{-2-b}$ are locally integrable for $b<1$. Thus $Th=0$ also
+as distributions through zero. Since $HE=0$ is a Cartesian
+constant-coefficient identity, $Ap=HDp=0$ there as an actual
+distributional divergence.
+
+On the punctured ball the stationary indicial gap for $A$ and
+the simple roots at one, including the scalar root, give
+\[
+          p=s^{-1}v(n)+O(s^{-1+d}),\qquad I_A(1)v=0 .
+\]
+Indeed start just to the right of $1+b$ and shift to $1-2d$.
+Choose $b,d$ inside the neighboring gaps with $b+2d<1$;
+the frequency terms in $s^2 A$ gain one power. There is no
+logarithmic chain at one. For a constant Cartesian target
+component $e$, let $J_e(z,v)$ be the outward flux at $s=1$ of
+the stationary divergence $A(s^{-z}v)$ paired with $e$, with the
+overall sign of $H$ included. Scaling and the divergence theorem give
+\[
+       \langle I_A(z)v,e\rangle=(1-z)J_e(z,v).
+\]
+The constant target vectors span the angular cokernel at one:
+the identity annihilates the range and its codimension is four
+for covectors and one for scalars by the simple-root count and
+angular ellipticity. The all-space equation $Ap=0$ gives
+$J_e(1,v)=0$. Indeed the time-derivative terms in the outer
+divergence integrate to $O(s^{1-b})$ on the ball, the
+frequency-dependent part of the inner flux tends to zero on its
+boundary, and the differentiated remainder contributes $O(s^d)$.
+Equivalently this is the absence of a delta mass at the origin.
+If $v\ne0$, the vanishing fluxes would place $I_A'(1)v$ in
+$\operatorname{ran}I_A(1)$. A solution to
+$I_A(1)w=-I_A'(1)v$ would give a logarithmic chain at one.
+Hence $v=0$. Multiplying back by the inverse radial phase
+preserves the conclusion.
+\end{proof}
+
+\begin{proposition}[The outgoing inverse at the flat transition]\label{prop:metric-transition}
+For all sufficiently small positive $\beta$ the full flat metric
+and potential transition operator is an isomorphism on the outgoing
+scattering--b graph above, with origin weight
+$q=3/2-\beta$ in Euclidean density. Its inverse is uniform over
+$\zeta\in e^{i[0,\pi]}$, with the opposite adjoint estimate.
+\end{proposition}
+\begin{proof}
+Write $s$ for the spatial radius in this model; origin powers
+refer to $\dd s/s$. Lemmas~\ref{lem:joint-indicial-index}
+and~\ref{lem:radial-index-matching} give index zero at $\zeta=i$
+using the compact-error estimates of
+\cite[Theorem~9.38(1),(2)]{HintzWaves} on the positive nonindicial
+line. Part~(3) gives the same index over the closed upper semicircle.
+For the homogeneous test we use $T_w^{-1}$ on the fixed line
+$s^{-1/2}$.
+All factors now include their time terms at $\zeta$.
+In the metric block $W=O(\tau/s)$ with its angular derivatives.
+Thus $T_w-T_0$ is $O(\tau)s^{-2}\operatorname{Diff}_b^1$ at
+the origin and $O(\tau)s^{-1}\operatorname{Diff}_{\rm sc}^1$
+at infinity. These maps are ambient to target. The free
+uniform bound of \cite[Proposition~9.40 and Corollary~9.39]{HintzWaves}
+gives the weak inverse by a single Neumann series for sufficiently
+small $\tau$. Choose scattering orders strictly below the
+outgoing and above the incoming threshold for both systems.
+For injectivity let $Th=0$ and $p=Bh$. At the puncture
+elliptic conormal regularity gives $h=O(s^{-b})$ with all scaled
+derivatives for $b$ slightly larger than $\beta$. Choose
+$\beta$ small enough for Lemma~\ref{lem:removable-constraint-root}.
+It gives $p=O(s^{-1+d})$, hence the strong subsidiary origin graph
+at $q_C=1/2+d/2$ in Euclidean density. Indeed $Ap=0$ there. At
+infinity $p$ is outgoing conormal and its homogeneous radial Euler
+equation improves its weight since both strong radiation minima
+are strictly positive. Lemma~\ref{lem:auxiliary-transition} now
+gives $p=0$. Since $\beta<1/2$, the original $h$ is on the weak
+origin line and the common strict outgoing orders put it in
+the weak graph. Thus $T_w h=0$ gives $h=0$.
+The index gives surjectivity.
+The two-sided Fredholm estimates, compactness of the frequency
+arc, and the improved compact-error norm now give the uniform
+inverse and its dual, as in \cite[Corollary~9.39]{HintzWaves}.
+\end{proof}

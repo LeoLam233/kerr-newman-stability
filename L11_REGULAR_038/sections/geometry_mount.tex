@@ -1,0 +1,487 @@
+\section{The Cauchy surface and the comparison cut}\label{sec:geom-mount}
+
+A reference \emph{field} includes its embedding of the initial surface.
+The norm of a relative second fundamental form does not bound the second
+fundamental form of that embedding. We give a checkable intrinsic
+sufficient condition and also specify precisely the weaker mounted
+hypothesis used in the construction.
+
+Fix $b_0=(M_0,\mathbf a_0,Q_{e,0},Q_{m,0})$ with
+$M_0>0$ and $|\mathbf a_0|^2+Q_{e,0}^2+Q_{m,0}^2<M_0^2$.
+In this section $p$ denotes the nearby stationary reference used in
+subtracting both Cauchy traces. It may be $b_0$.
+Use signature $-+++$, and use $k=-\tfrac12\mathcal L_n\gamma$ for the
+formulas below, where $n$ is the future unit normal. Reversing the sign
+of both second fundamental forms changes none of the hypotheses.
+Write $(T,x)$ for horizon-penetrating stationary coordinates, harmonic
+on the far end, with $K=\partial_T$, $r=|x|$ there. For clarity, if $s$
+is the Boyer--Lindquist radius, $a=|\mathbf a|$, $s_\pm=M\pm
+(M^2-a^2-Q_e^2-Q_m^2)^{1/2}$ and $\Delta=(s-s_+)(s-s_-)$, one may use
+\[
+ T=t_{\rm BL}+(s_+^2+a^2)I(s),\quad I'=\Delta^{-1},\qquad
+ x=(s-M)\omega_1+\mathbf a\times\omega_1
+\]
+near and outside the future horizon (modify $s-M$ monotonically deep
+inside), with $\omega_1$ the ingoing angle. Substitution in the
+Boyer--Lindquist form gives
+$\partial_x^\ell(g_p-\eta)=O_\ell(r^{-1-\ell})$,
+$\partial_x^\ell F_p=O_\ell(r^{-2-\ell})$ and
+$\nabla K=O(r^{-2})$, uniformly in $T$. The Maxwell statement is for
+the two-form, also on a magnetic end. Here and below smooth finite
+parameter neighborhoods are taken \emph{inside} the strict parameter
+region. No constant is required to be uniform at its boundary.
+
+\begin{definition}[Compatible mount]\label{def:geom-mounted}
+Fix a properly embedded spacelike Cauchy surface of the designated
+stationary exterior, crossing the future horizon, truncated at a smooth
+spacelike future exit strictly between $s_-$ and $s_+$. The chosen
+exterior has one specified complete spatial end and no other causal
+entrance into that exterior. Completeness here is metric completeness
+including the compact edge; the fixed compact geometries, strict
+spacelike/outflow margins and reference coordinates are part of the
+mount. In the end require an entire sheet $T=f(x)$ and end labels $y$,
+$\rho=|y|$, such that, for fixed $v_h,v_s<1$,
+\[
+ |f(x)|\le v_h r,\quad |D_x f|\le v_s,\quad
+ |D_x^\ell f|\le C_\ell r^{1-\ell}\quad(\ell\ge2).
+\]
+Require $r\asymp\rho$, bounded $D_yx,(D_yx)^{-1}$, and bounded scaled
+derivatives of these matrices on the annuli $\rho\asymp R$. The end
+labels are those in which the \emph{given} data are measured. If the
+asymptotic inertial plane itself is to be read in them, also fix a
+limiting spacelike tangent plane and spatial frame; the sufficient
+condition below supplies a single such plane and frame. A canonical
+fixed stationary mount satisfies these requirements but is not required.
+All constants below may depend on this fixed mount; smooth finite
+compact collars have ordinary, unweighted bounds.
+\end{definition}
+
+\begin{proposition}[An ADM pair supplies the mount]\label{prop:geom-adm-graph}
+Suppose the fixed stationary reference slice satisfies the preceding
+Cauchy, end and exit conditions, its selected end reaches arbitrarily
+large stationary radius, and in its own asymptotically Cartesian chart
+\begin{equation}\label{eq:geom-adm}
+ D_y^\ell(\gamma_p-\delta)=O_\ell(\rho^{-\tau-\ell}),\qquad
+ D_y^\ell k_p=O_\ell(\rho^{-1-\tau-\ell}),\qquad \tau>0 .
+\end{equation}
+Then its selected end is a compatible mount. With
+$\sigma=\min(\tau,1)$ there is one row vector $v$, $|v|<1$, with
+\[
+ f=vx+o(r),\quad D_x f=v+O(r^{-\sigma}),\quad
+ D_x^\ell f=O_\ell(r^{1-\ell-\sigma})\quad(\ell\ge2).
+\]
+For $j\ge1$, the bound through $D^{j+1}f$ and
+$D_y^j(D_yx)$ uses the metric estimates through $j$ and the
+second fundamental form estimates through $j-1$ in
+\eqref{eq:geom-adm}. On three-dimensional rescaled annuli one may
+supply the corresponding pointwise derivatives by two additional
+integer $L^2$ Sobolev derivatives. If absolute ADM-pair bounds are
+instead placed on the physical data, the same conclusion holds when the
+relative bounds imply \eqref{eq:geom-adm} for the reference, possibly
+with a smaller $\tau$.
+\end{proposition}
+
+\begin{proof}
+For every \(x\) with \(r>R_0\) large the stationary Killing orbit
+\(T\mapsto(T,x)\) is an inextendible timelike curve of the designated
+stationary exterior: it stays in the stationary end for all \(T\)
+and never meets the inner exit. The Cauchy hypothesis gives exactly
+one intersection with the slice. The timelike orbit is transverse to
+the spacelike slice, so the intersection times form a single smooth
+graph \(T=f(x)\) on this entire end by the local inverse theorem.
+
+A sphere \(r=R_1>R_0\) on the graph is compact and bounds its far tail.
+A sufficiently late connected tail in the selected intrinsic chart
+misses this sphere and meets the far tail, hence lies in it. Conversely,
+beyond the compact cross-section of this intrinsic tail, a sufficiently
+far connected graph tail meets it and cannot leave it. Thus the tails
+are of the same end. For any tangent \((u,w)\), completing the square
+in the negative \(g_{TT}\) gives
+\[
+ |(u,w)|_\gamma^2\le
+ (g_{ij}-g_{Ti}g_{Tj}/g_{TT})w^iw^j\le C|w|^2 .
+\]
+From a fixed sphere in the common tail, a radial graph segment has
+intrinsic length at most \(Cr\). Along it \(|d\rho|_\gamma\) is bounded
+by \eqref{eq:geom-adm}, and \(\rho\) is bounded on the fixed sphere.
+Hence \(\rho\lesssim r\) \emph{before}
+any upper bound on the normal has been established.
+
+Put $N_K=-g_p(K,n)\ge c>0$. In a $K$-rest orthonormal frame comparable
+to the Cartesian measuring frame, $n$ is a Lorentz boost of rapidity
+$\zeta$, $\cosh\zeta=N_K/|K|$. For a unit tangent in the boost plane
+the Euclidean size of $n\wedge e_\parallel$ is one (the boost has
+determinant one there); for a transverse unit tangent the size is
+$O(\cosh\zeta)$. Thus $|n\wedge e|\le C N_K$ for every unit tangent.
+Since $\nabla K$ is a two-form and
+$|K^\top|_\gamma^2=N_K^2+g_p(K,K)\le N_K^2$, differentiation gives
+\[
+ |d\log N_K|_\gamma\le C(r^{-2}+|k_p|_\gamma).
+\]
+The right side is integrable uniformly along intrinsic radial rays,
+using $\rho\lesssim r$ and \eqref{eq:geom-adm}. Hence $N_K$ is bounded.
+Unit tangent vectors then have bounded Cartesian components; integrating
+along intrinsic rays gives $r\lesssim\rho$. Both $D_yx$ and its inverse
+are bounded, the latter by the projection inequality above.
+
+Write $E_i=\partial_{y^i}(T,x)$. The Gauss--Weingarten identities in
+Cartesian components give
+\[
+ \partial_i E_j=\Gamma(\gamma_p)^l_{ij}E_l-k_{p,ij}n-
+ \Gamma(g_p)(E_i,E_j),\qquad
+ \partial_i n=-k_{p,i}{}^l E_l-\Gamma(g_p)(E_i,n).
+\]
+Here $\Gamma(\gamma_p)=O(\rho^{-1-\tau})$, while
+$\Gamma(g_p)=O(r^{-2})$ and is stationary. Induction by the product
+and chain rules gives
+$|D_y^jE|+|D_y^j n|\le C_j\rho^{-j-\sigma}$ for $j\ge1$ with precisely
+the input orders stated. In each ray $E$ tends to a limit at rate
+$O(\rho^{-\sigma})$; the oscillation between rays on a sphere is at
+most $C\rho\sup|DE|=O(\rho^{-\sigma})$. Write its single limit in
+blocks $(A^0,D)$. Passing to the limit in $g_p(E_i,E_j)=\gamma_{p,ij}$
+gives $D^tD=I+(A^0)^t A^0$. Therefore $v=A^0D^{-1}$ satisfies
+$|v|^2=|A^0|^2/(1+|A^0|^2)<1$. Integration gives
+$x=Dy+O(\rho^{1-\sigma})$, $T=A^0y+O(\rho^{1-\sigma})$ if
+$\sigma<1$, and error $O(1+\log\rho)$ if $\sigma=1$. The inverse
+function and chain rules now give the asserted bounds for $f$. In
+particular a fixed large nonzero tilt is allowed.
+\end{proof}
+
+Write $\|u\|_{H^{j,\alpha}_{\rm b}}$ for the $H^j$ norm of $r^\alpha u$
+using the derivatives $r\partial_r,\partial_\omega$ in a finite angular
+atlas and density $dr/r\,d\omega$. Use Cartesian tensor components.
+A finite coefficient expansion through $W=3+\epsilon_0$ in the
+original labels, with least real part $p_0>1$, implies the weak
+bound with any
+\begin{equation}\label{eq:geom-weak-line}
+                 1<\alpha<\min(p_0,W).
+\end{equation}
+Indeed each of the finitely many coefficients produces an integrable
+positive power margin even with its logarithms; the remainder inclusion
+is immediate. The velocity and both Maxwell lines shift by one.
+Definition~\ref{def:geom-mounted} compares the two weighted
+$b$-densities and their scaled derivative frames in both directions;
+tensorial subtraction on the \emph{same} slice therefore preserves
+these four weak norm bounds. This is not an assertion that a
+power--log list survives an arbitrary compatible relabeling.
+
+\paragraph{The common algebra of the two initial jets.}
+Use graph-adapted coordinates \(S,x\) with initial cut \(S=0\)
+and prescribe its lapse \(N\) and shift \(\beta\) as on the
+same reference graph. In the sign convention
+\(k=-\frac12\mathcal L_\nu\gamma\), the ten metric positions
+and the six spatial metric velocities follow from
+\[
+ g_{ij}=\gamma_{ij},\quad g_{Si}=\gamma_{ij}\beta^j,\quad
+ g_{SS}=-N^2+\gamma_{ij}\beta^i\beta^j,\quad
+ \partial_Sg_{ij}=-2Nk_{ij}+(\mathcal L_\beta\gamma)_{ij}.
+\]
+For \(\square_g=-\nabla^\alpha\nabla_\alpha\) write
+\(H^\mu=g^{ab}\Gamma^\mu_{ab}\) in these coordinates.
+In \(H_i=g^{ab}(\partial_ag_{bi}-\frac12\partial_i g_{ab})\)
+the unknown has pivot \(g^{SS}\partial_Sg_{Si}\).
+In \(H_S\) the mixed unknowns cancel, leaving
+\(\frac12 g^{SS}\partial_Sg_{SS}\). A prescribed reference
+connection and lower-order metric insertion change only the
+known target of these lowered equations.
+
+For \(F=\mathsf C+da\) with prescribed closed carrier,
+let \(P=\iota_\Sigma^*F\), choose \(a_\Sigma\) with
+\(d_\Sigma a_\Sigma=P-\iota_\Sigma^*\mathsf C\), and set
+\(a_S=0\) on the graph. The physical normal
+\(\nu=N^{-1}(\partial_S-\beta^j\partial_j)\) gives
+\[
+ F_{iS}=NE_i+\beta^jP_{ij},\qquad
+ \partial_Sa_i=\mathsf C_{iS}-NE_i-\beta^j P_{ij}.
+\]
+The Lorenz equation with reference connection has pivot
+\(-g^{SS}\partial_Sa_S\); its other terms include the actual
+prescribed \(a_\Sigma\) and its tangential derivatives.
+Both pivots use \(-g^{SS}=N^{-2}>0\) with the fixed graph
+margin. Against the same reference jet, the triangular
+inverse costs only a differentiated position (or an inverse
+radius from the fixed coefficients), the actual relative
+second form and the relative Maxwell data, plus any
+prescribed compatible gauge terms. Thus it transfers the
+stated position and one-better velocity orders, using the
+same finite scaled derivatives. This is a pointwise conversion
+of the two traces before evolution, not an identification
+of the respective prescribed gauges.
+
+\paragraph{Constraint recovery on a protected Cauchy domain.}
+Let \(F=\mathsf C+\dd a\), with \(\mathsf C\) closed on this
+actual domain, and take the two gauge values zero on its
+constrained input. Use the homogeneous finite-domain uniqueness
+for the scalar and one-form wave-principal insertions of the
+chosen reduction. The metric row has no source. Allow an
+electric source \(e\,j_g\), \(e\) constant, with \(*_g j_g\) a fixed closed
+three-form dormant near the input, including the zero source.
+Use the off-shell constraint identities immediately before
+Section~\ref{sec:finite-cap-differential} as local identities here. In the
+Maxwell row, \(\delta_gj_g=0\) and \(\delta_g^2=0\) give
+\(\delta_gD_M\chi=0\). On the true input the relation
+\((\delta_g F)(n)=-\operatorname{div}_\gamma E_\Sigma=0\)
+has no second-form correction by symmetry, and the normal
+reduced equation gives \(n\chi=0\) since \(\chi=0\) there.
+The two zero traces and uniqueness give \(\chi=0\).
+A prescription written separately as \(D_Ms\) with zero
+traces is first subtracted by using \(\chi-s\).
+
+On a protected domain of dependence of the same input where
+the remaining Maxwell source is now zero, both Maxwell equations
+hold and the stress has zero divergence. The contracted Bianchi
+identity then gives \(\delta_gG_gD_E\eta=0\). In an orthonormal
+frame the trace reversal cancels the gradient-divergence term in
+the principal symmetrized derivative, leaving a scalar wave
+principal part. Since \(\eta=0\) and its tangential derivatives
+vanish at the input, for \(w=\nabla_n\eta\) the \(nn,ni,ij\)
+rows before trace reversal are \(w_n,w_i/2,0\). After trace
+reversal the normal rows are \(w_n/2,w_i/2\). The four physical
+Einstein constraints make them zero, so finite-domain uniqueness
+gives \(\eta=0\). This takes place in the available direction or
+directions from that Cauchy surface only. Smooth lower terms of
+the actual insertions do not change these trace pivots and
+need not agree between applications.
+
+\begin{proposition}[Physical transfer of the two Cauchy traces]
+\label{prop:geom-cauchy-transfer}
+On a fixed compatible mount the metric/second-form and two physical
+Maxwell data, satisfying the source-free constraints and having
+relative weights $\alpha,\alpha+1,\alpha+1,\alpha+1$, yield a genuine
+two-sided far electrovac collar in the stationary harmonic coordinates.
+On a uniform cone $|T|\le c r$ it has the same weak position and
+scaled velocity estimates relative to $p$. Both physical traces,
+not merely the field values, are obtained on a complete horizontal
+comparison cut, with the original compact part joined by finite Cauchy
+evolution and strict outflow. The original marked surface is retained.
+One sufficient local budget for output order $j\ge0$ is relative
+spatial $H^{j+10}_{\rm b}$ data, scaled graph derivatives through
+$j+11$, and the corresponding fixed coefficient bounds; the
+order-ten low norm may be taken small once. Higher estimates use
+finite higher norms, not smallness at every grade. These numbers are
+local allowances for this transfer, not a derivative count for a
+global inverse.
+\end{proposition}
+
+\begin{proof}
+Set \(S=T-f(x)\) on the end. In the common initial-jet algebra
+the harmonic target is \(H^i=0,\ H^S=g^{ij}f_{ij}\):
+it imposes harmonicity of \(T=S+f\) and \(x\), not of \(S\).
+A derivative falling on a fixed graph coefficient costs one
+power of \(r^{-1}\). All six Maxwell components are read from
+the contraction and the pullback in that algebra; metric
+variations multiply the fixed \(O(r^{-2})\) field. Changing
+to the \emph{tensor basis} \(dT,dx\) uses bounded \(df\) and
+\(D^2 f=O(r^{-1})\), with
+\(\partial_i|_T=\partial_i|_S-f_i\partial_S\).
+Reference graph terms cancel against that same reference.
+The absolute reference components in the stationary basis
+are \(\eta+O(r^{-1})\), \(\partial g_p=O(r^{-2})\),
+\(F_p=O(r^{-2})\).
+
+Use the two actual magnetic flux forms on this marked slice. Put
+\[
+ \beta_m=*_\gamma B_\Sigma-*_{\gamma_p}B_{\Sigma,p},\qquad
+ \pi(S,x)=(0,x),\qquad \mathsf C=F_p+\pi^*\beta_m,\qquad F=\mathsf C+\dd a .
+\]
+The magnetic Gauss constraint gives \(\dd_\Sigma\beta_m=0\), so
+\(\mathsf C\) is closed on the true collar. This is a prescribed carrier
+and \(a\) a relative one-form, not a potential for \(F_p\).
+On end spheres the relative period is zero: it is constant by
+closure and tends to zero by the relative order \(\alpha+1>2\),
+including the Hodge variation on \(F_p\). Thus the stationary
+monopole period is still in \(\mathsf C\). Neither a magnetic gauge
+nor a radial primitive from infinity is used here.
+
+Prescribe \(a_\Sigma=0\), \(a_S=0\) for this carrier.
+In graph coordinates \((\pi^*\beta_m)_{iS}=0\), so
+\(\mathsf C_{iS}=(F_p)_{iS}\), and the common electric
+velocity is \(-N(E_i-E_{p,i})-\beta^j(\beta_m)_{ij}\).
+Use the Lorenz target \(-g^{ab}\bar\nabla_a a_b=0\)
+with its prescribed torsion-free \(\bar\nabla\), affine
+in the far canonical chart. The relative potential position
+is zero here but neither physical Maxwell trace is zero
+by that prescription.
+
+Use the scale map \(\Phi_R(\tau,y)=(R\tau,Ry)\) and write
+\[
+ g_R=R^{-2}\Phi_R^*g,\qquad
+ (a_R,\mathsf C_R,F_R)=R^{-1}\Phi_R^*(a,\mathsf C,F),\qquad F_R=\mathsf C_R+\dd a_R .
+\]
+These scalings preserve the metric stress and Maxwell equations
+with their natural tensor factors. Choose $C>1$ so close to one that
+$Cv_h,Cv_s<1$, and $v_h<c<1/C$. In canonical components close to
+$(\eta,0)$ the coordinate causal speed $|dy/d\tau|$ is at most $C$.
+For $r=|x|$ in the end chart use the two genuine leaves
+\[
+ T=F_\pm(s,x)=(1-s)f(x)\pm scr,\qquad 0\le s\le1,\quad y=\log r.
+\]
+If $v_*=\max(v_s,c)$, then $C v_*<1$ and
+$(c-v_h)r\le |F_s|\le(c+v_h)r$, $|\nabla_xF|\le v_*$. Thus
+$r\,ds=(r/F_s)(dT-F_x\,dx)$ is uniformly temporal in the normalized frame.
+At fixed $x$ the true second trace becomes $F_s\partial_T$ on $s=0$;
+no value on a horizontal slice is prescribed. The two leaves have opposite
+time orientations and together cover the required cone. The Cartesian
+tensor components, not the moving frame components, remain the unknowns.
+
+\emph{The common finite-collar wave estimate.}
+Use harmonic reduced Einstein equations and
+\(\delta_g(\mathsf C+\dd a)+\dd\chi=0\) for the geometrical collar.
+The prescribed-gauge version uses the same principal parts
+with \(D_E,D_M,\eta,\chi\) of
+Section~\ref{subsec:phys:two-traces}; its known carrier
+can instead be \(\dd A^0\). In both cases the metric principal
+part is scalar on each of the ten components. In the Maxwell
+row the terms
+\[
+ -g^{ij}\partial_i(\partial_j a_\mu-\partial_\mu a_j)
+          -g^{ij}\partial_\mu\partial_i a_j
+       =-g^{ij}\partial_i\partial_j a_\mu
+\]
+are the whole second-derivative part in \(a\), with spacetime
+indices in this display. The prescribed derivative in \(\chi\)
+gives no second metric derivative. The new term \(\delta_g \mathsf C\)
+uses at most one derivative of prescribed \(\mathsf C\) and one of \(g\);
+the stress depends only on \(g,\mathsf C,\dd a\). Thus after the fixed
+row normalizations there are fourteen copies of the scalar
+metric wave. This calculation does not require \(\dd \mathsf C=0\)
+at an artificial cutoff.
+
+Here are the finite-time estimates for this system. In the
+scaled chart use the fields, their spatial derivatives, and
+their time derivatives as a first-order wave state. The
+scalar energy on the uniformly spacelike graph has a positive
+symmetrizer controlling that entire state, including its values.
+At a fixed ordinary grade \(m\ge4\) commute spatial words,
+integrate the scalar principal part by parts, and use
+\(H^m(\mathbb R^3)\hookrightarrow W^{1,\infty}\).
+The commutator with a top coefficient derivative multiplies
+a fixed-low first-order state derivative. For differences the
+principal term left over is the difference of the co-metrics
+times a second derivative of the fixed reference field, so
+one extra reference derivative suffices. The carrier contributes
+only its \(H^{m+1}\) difference, as a prescribed source,
+and products with the metric put at most one factor at high
+grade. Fixed connection terms and the fixed lower gauge
+insertions enter the same ordinary products. More explicitly,
+write \(E_m^\Delta\) for the norm of the wave-state difference,
+\(U_p\) for the reference wave state, and \(\mathsf C_{p,R}\)
+for its carrier. On the fixed low ball the resulting estimate
+in either time direction is
+\[
+ \partial_{s} E_m^\Delta\le C_m\bigl(
+ E_m^\Delta+\|\Delta\mathsf C_R\|_{H^{m+1}}
+ +(1+\|U_p\|_{H^{m+1}}+\|\mathsf C_{p,R}\|_{H^{m+1}})
+ E_4^\Delta\bigr).
+\]
+Here $s$ increases away from the graph on each sheet, reversing the physical
+time orientation on the minus sheet. In normalized $(s,y,\omega)$ charts
+the operators $\partial_s,\partial_y,\Omega$ and $r\partial_T,r\partial_x$
+are related by bounded smooth frame changes through the fixed input grades.
+The constants include those of the leaf coefficients; no high norm is
+required small. The usual smoothing iteration for these scalar waves
+contracts one grade lower on short intervals and continues with the low energy.
+
+Indeed along a causal curve $|dx|\le C|dT|$ implies
+$(1-Cv_*)|dx/ds|\le C(c+v_h)r$. Put $D_0=C(c+v_h)/(1-Cv_*)$.
+On the shrinking chart cylinders $Y+Ds<y<L-Ds$, $D>D_0$, neither moving
+side admits incoming data: its speed exceeds the normal principal speed
+$|dy/ds|\le D_0$. This also bounds the contributing log radii by
+$|y-y_0|\le D_0$. Use unit log-radius charts with that fixed extra margin,
+and let $L$ increase. At fixed $x$ the carrier is the pullback from the
+genuine graph, so it is closed everywhere in the protected domain. The
+normalized two-form components are $rF,r\mathsf C$; on the $R$-annulus
+the reference relative to flat has scaled size $O(R^{-1})$ and the
+differentiated carrier difference is $O(R^{-\alpha}d_R)$ for the actual
+weighted norm $d_R$ on the enlarged annulus. The Hodge variation acting
+on the stationary curvature gains one more inverse radius.
+The low energy obeys $\partial_s E_4\le C(E_4+E_4^2+\|\mathsf C_R\|_{H^5})$
+and hence stays small through $s=1$ for large $R$. Apply the difference
+estimate to that same true reference, conjugating by $e^{\alpha y}$ in
+$L^2(dy\,d\omega)$, which only adds bounded lower terms. This gives the
+full differentiated $O(R^{-\alpha}d_R)$ difference; returning from $rF$
+to physical curvature gains the further inverse radius.
+
+For the budget take \(m=\max(4,j+3)\). Forming the two graph
+jets, taking one prescribed carrier derivative, and the
+comparison and extension use at most \(m+3\) data derivatives
+and \(m+4\) fixed graph derivatives, bounded by \(j+10,j+11\)
+even at \(j=0\). Recover mixed time jets from the wave equations;
+the embedding and buffered noncharacteristic restriction use
+the fixed spare ordinary orders. Low continuation uses only
+the original fixed low ball. The same proof on fixed compact
+collars subtracts the smooth reference in ordinary unweighted
+norms. Summing the squared annular estimates is legitimate
+by finite overlap of the enlarged input annuli.
+
+On these domains the original constraints and harmonic and Lorenz insertions
+give the source-free homogeneous subsidiary system with zero data in
+both time orientations. Local Cauchy uniqueness therefore identifies
+the physical fields on all overlapping annuli; they use one carrier
+$F_p+\pi^*\beta_m$ and the same original data.
+
+For the remaining compact join use only the fixed reference. On its end
+take $q(r)=0$ on the compact core and $q=r-C_0$ far out, with
+$0\le q'\le1$ in the region of speed bound $C$. Take $c<m<1/C$.
+Both $U_\pm=T\pm mq$ are reference temporal: $T$ is temporal on the
+core and $|m\,dq/dT|\le mC<1$ along future causal curves in the transition.
+The graph has $\sup_\Sigma U_-<\infty$ and $\inf_\Sigma U_+>-\infty$.
+Choose the level $T=A$ above the graph on the compact core and its join;
+the portion $A>cr$ lies on its future side (on the far end $f\le v_h r$).
+The part outside the two-sided collar is compact. In its past above
+$\Sigma$, $U_+$ is bounded above by its maximum on this compact target,
+whereas in the far future side $T\ge f(x)$ gives
+$U_+\ge (m-v_h)r-O(1)$. Thus $r$ is bounded, and $T$ is bounded above
+and below there between the target and graph. Enlarge this fixed compact
+slab slightly for strict margins, extending inside the future spacelike
+exit if necessary; the exit supplies no past data. A fixed smooth future
+timelike flow of the reference, equal to
+\(\partial_T\) on the far overlap, projects this enlarged compact
+slab onto the original graph. Such a flow is obtained by
+joining future timelike fields in their convex cone; its
+backward curves in the physical domain reach the actual graph
+by the Cauchy property and cannot enter through the future exit.
+This gives the same retraction \(\pi\) on the overlap and
+the closed carrier there and throughout the physical compact
+domain. Use a fixed smooth reference gauge agreeing with the
+far harmonic choice, and the same wave estimate and constraint
+argument in finitely many forward steps about the smooth
+stationary solution. Keep the low ball small depending on the
+fixed slab. Auxiliary data may be extended a short distance
+through the compact inner edge; that spacelike exit has
+\(-\dd s\) future, so no signal enters the future physical
+region from the extension. On the other part \(0<A\le cr\) the
+proved two-sided region already supplies both traces directly.
+Uniqueness on their common region gives the comparison cut with the
+original marks intact. Parts computed to the past of the original
+far graph are used only as Cauchy comparisons; the final development
+is restricted to its physical future. The actual IVP comparison surface
+can instead have $T=A+h(x)$, $h=2M\log r+O(1)$ with the differentiated
+stationary bounds, and agree with the constant level on the compact
+piece up to a fixed smooth interpolation. For large $A$ the part not
+already in the cone is again compact and lies in the future by the
+same $T-v_h r$ argument. Its first two traces are obtained by
+restriction and the unit normal of this actual graph, using
+$D^\ell h=O_\ell(r^{-\ell})$ for $\ell\ge1$. In particular the
+second form uses the full first spacetime metric jet. The electric
+and magnetic traces use the physical normal and Hodge star, not two
+freely assigned potential components.
+\end{proof}
+
+A fixed finite Lorentz change at infinity acts on the limiting tangent
+matrix by $A\mapsto\Lambda A$. For a compact neighborhood of the
+identity both spacelike margins remain positive about the original,
+possibly large tilt. Common compact interpolations have bounded smooth
+coefficients, and actual Lorentz pullbacks preserve the flat metric
+exactly at the end. Composition with a parameter-dependent graph costs
+one additional scaled derivative per parameter derivative since the
+change of its spatial argument is $O(r)$; first and second such
+derivatives therefore need at most two more than the corresponding
+unparameterized composition. Initial electric and magnetic fluxes are
+integrals of the actual closed forms $*_gF,F$ over the oriented
+marked sphere, unchanged on homologous genuine cuts. No potential
+trivialization of a magnetic bundle and no identification of two
+independently prescribed gauges has been used. A benchmark with an
+explicit regular change $T\mapsto T+2M\log r+C+O(r^{-1})$ may be
+tracked to stronger finite index depth by expanding that particular
+map; it is not the rule used here for arbitrary mounts.
