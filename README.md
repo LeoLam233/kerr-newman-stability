@@ -4,9 +4,9 @@ Each directory contains the full PDF and LaTeX source for one paper on the Einst
 
 | Paper | Manuscript | Pages | LaTeX |
 | --- | --- | ---: | --- |
-| I | [Physical Mode Stability of Subextremal Kerr–Newman Black Holes](01-physical-mode-stability/physical-mode-stability.pdf) | 46 | [Source](01-physical-mode-stability/) |
-| II | [Linear Stability of the Subextremal Kerr–Newman Exterior for Finite-Regularity Cauchy Data](02-linear-stability/linear-stability.pdf) | 94 | [Source](02-linear-stability/) |
-| III | [The Exterior Einstein–Maxwell Problem on Regular Asymptotically Euclidean Kerr–Newman Slices](03-nonlinear-stability/nonlinear-stability.pdf) | 261 | [Source](03-nonlinear-stability/) |
+| I | [Physical Mode Stability of Subextremal Kerr–Newman Black Holes](01-physical-mode-stability/physical-mode-stability.pdf) | 46 | [.tex](01-physical-mode-stability/physical-mode-stability.tex) |
+| II | [Linear Stability of the Subextremal Kerr–Newman Exterior for Finite-Regularity Cauchy Data](02-linear-stability/linear-stability.pdf) | 94 | [.tex](02-linear-stability/linear-stability.tex) |
+| III | [The Exterior Einstein–Maxwell Problem on Regular Asymptotically Euclidean Kerr–Newman Slices](03-nonlinear-stability/nonlinear-stability.pdf) | 261 | [.tex](03-nonlinear-stability/nonlinear-stability.tex) |
 
 ## Declaration of generative AI use
 

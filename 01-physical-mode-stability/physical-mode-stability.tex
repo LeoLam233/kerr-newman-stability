@@ -1,0 +1,2854 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\DeclareMathOperator{\divg}{div}
+\begin{document}
+\title[Physical mode stability of Kerr--Newman]{Physical mode stability of subextremal Kerr--Newman black holes}
+\begin{abstract}
+We classify the outgoing physical modes on each strictly subextremal
+Kerr--Newman exterior. At nonzero frequency in the closed upper
+half-plane every physical mode is an infinitesimal diffeomorphism.
+The two charged first-order radiative systems have trivial kernel in
+the open half-plane, including at the exceptional horizon frequency,
+for the full angular fields. A smooth nonradiating perturbation on
+a finite stationary time interval is gauge-equivalent to a stationary
+one. In the decaying stationary class the physical quotient in a
+fixed asymptotic frame consists of the mass, the three spin
+components and both electromagnetic charges. One radial estimate
+treats the scalar, neutral and charged stationary radiation.
+A first-order Killing spinor supplies the time symmetry. Its
+ingoing principal null congruence reduces stationary reconstruction
+to curvature and a dipole equation on one sphere, including at zero
+spin. The gauges are regular at the future horizon.
+\end{abstract}
+\maketitle
+
+\section{Physical fields, boundary conditions and classification}
+A mode can be nonzero as a tensor and still be a change of coordinates.
+The question is therefore about the metric and Maxwell field together:
+which modes remain after subtracting the action of the same vector field
+on both? Stationary variations of the black hole parameters are the
+examples that this quotient must retain.
+
+Use signature $(-+++)$ and normalize the field equations and the charges by
+\begin{equation}\label{eq:em}
+ \begin{aligned}
+ \Ric(g)_{\mu\nu}&=2F_{\mu\alpha}F_\nu{}^\alpha
+                -\tfrac12 g_{\mu\nu}F_{\alpha\beta}F^{\alpha\beta},\\
+ \dd F&=\dd(*_gF)=0,\qquad
+ (Q_e,Q_m)=\tfrac1{4\pi}\int_S(*_gF,F).
+ \end{aligned}
+\end{equation}
+Fix a member $b=(M,\mathbf a,Q_e,Q_m)$ with $M>0$ and
+$|\mathbf a|^2+Q_e^2+Q_m^2<M^2$. A choice of axis writes the signed
+spin as $a$; at zero spin any axis may be used. With
+$q^2=Q_e^2+Q_m^2$, $\Delta=r^2-2Mr+a^2+q^2$ and
+$\Sigma=r^2+a^2\cos^2\theta$, the metric in Boyer--Lindquist coordinates is
+\[
+ -\frac{\Delta}{\Sigma}(\dd t-a\sin^2\theta\,\dd\phi)^2
+ +\frac{\Sigma}{\Delta}\dd r^2+\Sigma\dd\theta^2+
+ \frac{\sin^2\theta}{\Sigma}\big((r^2+a^2)\dd\phi-a\dd t\big)^2 .
+\]
+Write $r_\pm=M\pm\sqrt{M^2-a^2-q^2}$. Put $\Omega_H=a/(r_+^2+a^2)$. In advanced coordinates
+$\dd v=\dd t+(r^2+a^2)\dd r/\Delta$,
+$\dd\phi_1=\dd\phi+a\dd r/\Delta$, both the metric and the unit electric field
+$F_1=\dd[-r\Sigma^{-1}(\dd v-a\sin^2\theta\,\dd\phi_1)]$
+are smooth at the future horizon. The dyonic field is
+$F_b=Q_e F_1+Q_m*_b F_1$. The exterior has spatial topology
+an interval times $\mathbb S^2$ and may be extended to a future spacelike
+exit $r=r_{\mathrm e}$ with $r_-<r_{\mathrm e}<r_+$. For Schwarzschild
+$r_-=0$ is not an inner horizon: here $0<r_{\mathrm e}<2M$.
+
+A physical perturbation $(h,f)$ satisfies the complete linearization
+of \eqref{eq:em}; in particular $\dd f=0$ and
+$\dd((*'_b[h])F_b+*_b f)=0$. A vector $V$ acts by
+$(\mathcal L_V g_b,\mathcal L_V F_b)$. In a global potential chart
+write $f=\dd p$ and let
+$K(V,\varphi)=(\mathcal L_Vg_b,\iota_VF_b+\dd\varphi)$.
+The flux variations are the periods of the two closed linearized forms.
+
+At frequency $\sigma$ the stationary time action is $-i\sigma$.
+We allow every azimuth and both complex chiralities. Smoothness at the
+future horizon is smoothness in the advanced frame. For an axial mode
+$e^{-i\sigma t+im\phi}$ put
+\[
+ K_r=-(r^2+a^2)\sigma+am,\qquad
+ H(r)=\exp\!\left(i\int_{2r_+}^r K_r/\Delta\,\dd r\right).
+\]
+Thus $H^{-1}$ times each boost-weighted Boyer--Lindquist component is
+horizon smooth. At infinity use a retarded frame
+$t_*=t-r_*+O(r^{-1})$, $r_*'=(r^2+a^2)/\Delta$. The outgoing
+amplitude has bounds for all words in $r\partial_r$ and angular
+derivatives. At $\Im\sigma>0$ each fixed word may have its own
+polynomial order. At $\sigma\in\mathbb R\setminus\{0\}$ there is
+one polynomial order for all words, with constants depending on
+the word. Equivalently for a fixed axial component one removes the
+outgoing phase by multiplication by $H$, up to a smooth conormal
+factor of order zero. These conditions on a tensor are imposed on
+its components in an asymptotically inertial spacetime frame.
+Each finite differential extraction then preserves the respective
+class, since the coefficients and their differentiated symbols
+have fixed finite orders. At the axis all tensors and extracted
+spin sections are smooth on the sphere.
+
+At $\sigma=0$ the weak physical end means, for some $0<\beta<1$,
+$h\in S^{-\beta}$, $f\in S^{-1-\beta}$ in Cartesian components;
+the symbol $S^l$ costs one spatial power for each Cartesian derivative.
+When a fixed magnetic period has been removed this is equivalent,
+up to scalar gauge, to imposing $p\in S^{-\beta}$ on a stationary
+potential. Indeed $\iota_T f$ is a closed spatial one-form, whose
+potential tending to zero at infinity is $O(r^{-\beta})$ by radial
+integration. For the spatial two-form choose a smooth angular
+primitive on one sphere after its zero period has been imposed and
+integrate its radial--angular coefficient outwards. It is
+$O(r^{-\beta})$ in polar $(r,\omega)$ coefficients, giving an
+angular potential $O(r^{1-\beta})$, or $O(r^{-\beta})$ in the
+Cartesian frame. Closure gives all remaining components
+and their differentiated estimates. The same construction from an
+interior sphere in an advanced stationary chart extends over the
+future horizon, with local primitives differing by exact forms.
+
+\begin{theorem}[Physical modes]\label{thm:physical-mode}
+Fix the background above. For $\Im\sigma\ge0$, $\sigma\ne0$, every
+smooth outgoing physical mode is
+$(\mathcal L_Vg_b,\mathcal L_VF_b)$ for a smooth generator at that
+frequency. It extends across the horizon to the chosen exit and
+inherits the outgoing class. In potential variables the remaining
+closed potential is a scalar gauge at the same frequency.
+
+In the stationary weak end class every real perturbation admits
+\[
+ (h,f)=(\partial_b g_b\,\dot b,\partial_b F_b\,\dot b)
+                +(\mathcal L_Vg_b,\mathcal L_VF_b).
+\]
+Here $\dot b$ consists of the mass, three spin components, electric
+charge and magnetic charge in the fixed asymptotic frame. The
+remaining stationary gauge has $V=O(r^{1-\beta'})$ and
+$\nabla V=O(r^{-\beta'})$ for every sufficiently small
+$0<\beta'<\beta$. Its scalar potential gauge can be chosen of the
+same sublinear order. Modulo those sublinear gauges the six
+physical parameters are independent. Complex stationary solutions
+are classified by complexification.
+\end{theorem}
+
+\begin{corollary}[Smooth nonradiating perturbations]\label{cor:nonmodal}
+On a finite stationary time product $I\times\Sigma$ in the regular
+exterior, including the future horizon and both axes, let a smooth
+physical perturbation have identically zero gravitational and
+electromagnetic radiative fields. For complex fields impose this
+in both chiralities. The perturbation is gauge-equivalent to a
+stationary metric and Maxwell field. A perturbation polynomial in
+stationary time admits a gauge polynomial in that time. If the stationary
+representative satisfies the weak end of
+Theorem~\ref{thm:physical-mode}, it has the six-parameter
+decomposition there.
+\end{corollary}
+
+A constant duality $\widetilde F=cF+s*_gF$, $c^2+s^2=1$, preserves
+Maxwell closure and the stress tensor. Its differential is
+$\widetilde f=c f+s(*_bf+(*'_b[h])F_b)$. It commutes with the physical
+gauge action and all the stated boundary conditions. Choose it to
+make the fixed background electric, using the identity at zero total
+charge. At nonzero frequency the periods of both closed linearized
+forms vanish, since $-i\sigma$ times either form equals
+$\dd\iota_T$ of it. At zero first subtract its magnetic variation
+of the dyonic family. On this electric slice the magnetic derivative
+has zero metric, curvature $*_bF_1$, and unit magnetic flux. This
+reduces the analysis to one global potential. The independent
+electric and magnetic charges rotate back in the final statement.
+
+Theorem~\ref{thm:full-radiative-uhp} includes a second conclusion
+about the radiative equations themselves: either entire coupled
+first-order system is injective without requiring a physical lift.
+The proofs below use the same ordered radial pencil on the charged
+upper half-plane and real rays. A separate stationary argument is
+needed because varying the black hole parameters produces precisely
+the invisible nonradiating solutions one must retain.
+
+\emph{Route through the proof.}
+Section~\ref{analytic-scalar} develops the endpoint estimates using the
+scalar equation and the neutral spins. For a charged background the
+same ordered radial system leads to two different tests: an energy
+on the full angular field in the open half-plane
+(\S\ref{sec:full-complex-radiation}), and a conserved current on
+the real rays (\S\ref{sec:charged-real}). Section~\ref{sec:neutral-real}
+explains the spin reversal on a neutral background. At zero frequency
+the test is instead whether a horizon-smooth radial solution can also
+satisfy the weak physical end condition. The passage back to the physical fields
+uses a time symmetry. Its use at nonzero frequency and the separate
+geometric reconstruction at zero frequency are the subjects of the
+last section.
+
+\section{Radiative equations and their radial transforms}
+\subsection{Scalar waves on the closed upper half-plane}
+\label{analytic-scalar}
+
+Use $\Box=-\nabla^\mu\nabla_\mu$ and the time factor $e^{-i\omega t}$.
+Put $q^2=Q_e^2+Q_m^2$, $d=\sqrt{M^2-a^2-q^2}$,
+$r_\pm=M\pm d$, $\Delta=(r-r_+)(r-r_-)$, and
+$\Sigma=r^2+a^2\cos^2\theta$. Here $a$ is signed spin along a
+symmetry axis. The scalar equation depends only on $q^2$.
+
+The boundary class is the one in Theorem~\ref{thm:physical-mode}.
+Use its common real order after taking the axial projection. All
+calculations through the open upper half-plane take place on
+the full angular space with no nonreal angular spectral choice.
+
+Here $\omega$ is the temporal frequency denoted by $\sigma$ in
+Theorem~\ref{thm:physical-mode}. The two endpoint lemmas below explain
+what one can deduce once a trace vanishes. The radial transform in
+Lemma~\ref{lem:real-radial-current} supplies the reason it must vanish.
+
+First suppose $\omega\ne0$ is real. At fixed azimuthal Fourier weight
+$m$, $\mathcal A_{m,\omega}=-\Delta_{\mathbb S^2}-a^2\omega^2
+\cos^2\theta$ is self-adjoint on that weight of the sphere.
+Put $k=(r^2+a^2)\omega-am$ and
+$h=2am\omega-a^2\omega^2-\mathcal A_{m,\omega}$.
+Multiplication of the scalar wave equation by $\Sigma$ gives
+\begin{equation}\label{eq:analytic-scalar-radial}
+ (\Delta R')'+(k^2/\Delta+h)R=0.
+\end{equation}
+The time and azimuth coordinate changes at both ends act by scalar
+radial factors at fixed $(\omega,m)$. We can project first onto
+$\boldsymbol1_{[-N,N]}(h)$, where $h$ is bounded self-adjoint.
+This contraction commutes with radial derivatives and preserves
+their common conormal order. The projections converge strongly
+to the identity. We use inner products conjugate-linear in the
+first entry.
+
+\begin{lemma}[A regular-singular endpoint]\label{lem:bounded-euler-volterra}
+Let $u,w$ take values in a complex Banach space, be continuous
+up to $t=0$, differentiable for $t>0$, and satisfy
+\[
+ u'=A(t)u+B(t)w,\qquad t w'+a w=C(t)u+tD(t)w
+\]
+with bounded operator coefficients and $a\in\C$.
+If $u(0)=0$, $(u,w)=O(t^q)$ and $q\ge0$, $\Rea a+q>0$,
+then both vanish near zero. If $\Rea a>0$ and the coefficients
+are analytic, any trace $u(0)=u_0$ gives a unique analytic solution.
+\end{lemma}
+\begin{proof}
+Integrate the first row from zero and the second with integrating
+factor $t^a$, whose endpoint term is zero. Thus
+\[
+ \begin{aligned}
+ u(t)&=u_0+t\int_0^1 (Au+Bw)(t\xi)\dd\xi,\\
+ w(t)&=\int_0^1 \xi^{a-1}
+       \big[(Cu)(t\xi)+t\xi(Dw)(t\xi)\big]\dd\xi .
+ \end{aligned}
+\]
+For zero trace let $M(t)=\sup_{0<v\le t}v^{-q}(\|u(v)\|+\|w(v)\|)$.
+First $u(v)=O(v^{q+1}M(t))$, and the lower integral gives the same
+estimate for $w(v)$. Thus $M(t)\le C_*tM(t)$.
+For analytic existence use the integral map on a complex disc
+of radius $R$ with norm $\|u\|_\infty+\sqrt R\,\|w\|_\infty$.
+The diagonal Lipschitz bounds are $O(R)$ and the off-diagonal
+ones in this norm are $O(\sqrt R)$; the $\xi$ integrals converge
+since $\Rea a>0$. The holomorphic fixed point solves the equation
+by differentiation. Uniqueness follows from the zero-trace case.
+\end{proof}
+
+\begin{lemma}[Uniqueness from a transformed endpoint]\label{lem:transformed-end}
+Let $f$ be a half-line-supported distribution. Assume its
+Fourier--Laplace transform is defined and holomorphic in a half-plane
+bounded by the real axis and extends continuously to a real interval,
+and that on some interior horizontal line it is the Fourier transform
+of the corresponding exponentially damped $f$, which is tempered.
+Suppose its boundary value $G(t)$ in a real affine coordinate is
+$C^1$ up to $0$, twice differentiable for $t>0$, and obeys
+\[
+ tG''+(1+ib+tC_1(t))G'+C_0(t)G=0 .
+\]
+Here $b$ is real, $C_0,C_1$ are bounded operators near zero.
+If $G(0)=0$, the distribution vanishes.
+\end{lemma}
+\begin{proof}
+Apply Lemma~\ref{lem:bounded-euler-volterra} to $(G,G')$ with
+$a=1+ib$ and $q=0$. Test against constant angular vectors and reflect across the
+resulting zero interval. The holomorphic identity theorem
+and Fourier injectivity on an exponentially damped horizontal line
+give the assertion, including for point distributions.
+\end{proof}
+
+\begin{lemma}[Outgoing radial transform]\label{lem:real-radial-current}
+Let $s=0,-1,-2$, $D=r_+-r_->0$, $b=r_-$, $y=(r-b)/D$, and put
+\[
+\begin{gathered}
+ p(y)=y(y-1),\qquad w=D\omega,\qquad c=2M\omega,\\
+ k_-=\frac{(b^2+a^2)\omega-am}{D},\qquad
+ K(y)=w y^2+2b\omega y+k_- .
+\end{gathered}
+\]
+Assume $\omega\in\R\setminus\{0\}$ and let $h$ be bounded self-adjoint
+on a Hilbert space. Let $f$ solve
+\begin{equation}\label{eq:common-real-radial}
+ p f''+[(s+1)p'+2iK]f'+[(1+2s)iK'+h+s]f=0
+ \qquad (y>1).
+\end{equation}
+Assume $(y\partial_y)^j f=O_j(y^L)$ at infinity through an integer
+$N>\max(L+3,4)$, and $f=(y-1)^\nu A(y)$ at the horizon, with
+$\nu=-s-2iK(1)$ and $A$ smooth through $1$. Then $f=0$.
+\end{lemma}
+\begin{proof}
+The original horizon amplitude appears at the far end of the
+transformed ray. At its finite end the trace is a value of the
+transform itself. Comparing the signs of the same current at these
+two ends is what determines the original amplitude.
+
+Extend $f$ by zero below $1$. The extension solves the same equation
+on the line as a distribution. Indeed $pf$ has zero boundary value and
+\[
+ pf'+(sp'+2iK)f=O((y-1)^{1-s})
+\]
+because $\nu+s+2iK(1)=0$. Writing the equation as the derivative of
+this expression plus $(i(2s-1)K'+h-s)f$ gives no endpoint mass,
+including when $K(1)=0$.
+
+For $z\ge1$ form the oscillatory Fourier integral and its conjugate
+unknown
+\[
+ G(z)=\int_1^\infty e^{2iwzy}f(y)\,\dd y,\qquad
+ Y=z^{-s}e^{-iwz}(z-1)^{-ic}G(z) \quad (z>1).
+\]
+On the large $y$ part, $N$ integrations by parts gain $N$
+powers of $y$ after at most two radius insertions. These derivatives
+are integrable because $N>L+3$. Thus the real boundary values of
+$G$ are $C^2$ through $z=1$, and the far part and its first two
+derivatives are $O(z^{-N})$ as $z\to+\infty$.
+For $t=2iwz$, transformation of \eqref{eq:common-real-radial}
+amounts to replacing each $y$ by $\partial_t$ in
+\[
+ t^2p+t[(1-s)p'-2iK]+i(2s-1)K'+h-s .
+\]
+This identity also follows distributionally, with $\partial_t$
+taken along the imaginary line. Write $K_0(z)=wz^2+2b\omega z$.
+The coefficient of $G'$ in the resulting $z$ equation is
+$p'-2s(z-1)-2iK_0$ and that of $G''$ is $p(z)$.
+Conjugate by $G=z^s e^{iwz}(z-1)^{ic}Y$. The logarithmic derivative
+is $s/z+iK_0/p$, since $2M=2b+D$. The equation becomes
+\begin{equation}\label{eq:common-real-transform}
+ (pY')'+\left(\frac{K_0^2}{p}+4wk_-z+h
+                  -s^2\frac{z-1}{z}\right)Y=0 .
+\end{equation}
+The current $J=\operatorname{Im}\langle Y,pY'\rangle$ is constant
+by self-adjointness. The smoothness of $G$ at $1$ gives
+$J(1)=-c\|G(1)\|^2$.
+
+The coefficient of $G'$ above gives its indicial polynomial
+$k(k-2ic)$ at $1$. To read the original horizon trace directly,
+use the following signed cutoff calculation, also needed for the charged current. For compactly supported smooth vector $U$ on $[0,\infty)$,
+with Fourier kernel $e^{-i\xi t}$ and $\varepsilon=\operatorname{sgn}\xi$,
+\[
+ \widehat{t_+^\alpha U}(\xi)
+ =|\xi|^{-1-\alpha}\bigl(c_{\alpha,\varepsilon}U(0)+O(|\xi|^{-1})\bigr),
+ \qquad c_{\alpha,\varepsilon}=\Gamma(1+\alpha)
+                       e^{-i\varepsilon\pi(1+\alpha)/2}.
+\]
+Write $U(t)=e^{-t}(U_0+tU_1)+t^2 W(t)$ with $U_0=U(0)$
+and $U_1=U'(0)+U(0)$, so $W$ is smooth and rapidly decreasing
+with its derivatives. The two model transforms are
+$\Gamma(1+\alpha)(1+i\xi)^{-1-\alpha}U_0$ and
+$\Gamma(2+\alpha)(1+i\xi)^{-2-\alpha}U_1$, by the Laplace
+integral, using the defining two derivatives of $t_+^{\alpha+2}$
+for the negative powers. For $\Rea\alpha\ge-2$ off the poles
+$-1,-2$, the remainder is the ordinary
+$t_+^{\alpha+2}W$. With $m=\lceil\Rea\alpha+2\rceil$ its
+derivatives below $m$ vanish at zero and its $m$th weak
+derivative is integrable, since the worst exponent there is
+$\Rea\alpha+2-m>-1$. Thus $m$ integrations by parts
+($m=0$ uses integrability) bound the remainder by
+$O(|\xi|^{-m})=O(|\xi|^{-2-\Rea\alpha})$. The second model
+has the same order, and the first gives the displayed signed
+coefficient. A frequency derivative inserts $-it$, shifting
+the exponent by one. The point distributions at a pole are separate.
+Put $F=e^{-2iwz}G$, $t=y-1$ and $\xi=-2wz$.
+The physical far part of $F,F'$ costs only the $N$ derivatives
+above. The cutoff formula gives
+\[
+ F=|2wz|^{-1-\nu}c_{\nu,-\operatorname{sgn}w}A(1)
+       +O(z^{-2-\Rea\nu}),\qquad F'=O(z^{-2-\Rea\nu}).
+\]
+As $\Rea\nu=-s$, we have $Y=O(z^{-1})$ and $Y'-iwY=O(z^{-2})$.
+The conserved current therefore gives
+\[
+ -c\|G(1)\|^2=J(\infty)
+     =w(2|w|)^{-2-2\Rea\nu}\|c_{\nu,-\operatorname{sgn}w} A(1)\|^2.
+\]
+Since $wc>0$ and the Gamma factor is nonzero, $A(1)=G(1)=0$.
+Substitute $f=t^\nu A(1+t)$ in \eqref{eq:common-real-radial}:
+the singular coefficient of $A$ cancels by
+$\nu(\nu-1+1-\nu)=0$. Dividing by $1+t$ leaves
+$t A''+(1+\nu+O(t))A'+O(1)A=0$. Since $\Rea(1+\nu)>0$,
+Lemma~\ref{lem:bounded-euler-volterra} at the original endpoint,
+then ordinary uniqueness, give $f=0$, including at synchronism.
+Compare the positive-frequency separated Kerr contour coefficient
+in \cite[Lemma~16, Corollary~17]{AMPW} and the scalar
+Kerr--Newman flux in \cite[Prop.~4.3(2)]{Civin}; their
+transform normalizations differ.
+
+\end{proof}
+
+At a real frequency the common exponent in this lemma matters.
+On Schwarzschild take the spherical scalar solution
+$e^{-i\omega t}u(r_*)/r$ with unit ingoing horizon amplitude.
+The one-dimensional potential $(1-2M/r)2M/r^3$ is integrable at
+both ends. Variation of constants gives bounded $u,\partial_{r_*}u$
+and incoming and outgoing plane-wave asymptotics with differentiated
+remainders $o(1)$; the equation supplies all higher fixed derivatives.
+The conserved current yields $|A_{\rm in}|^2=1+|A_{\rm out}|^2$.
+After the outgoing phase is removed, the $j$th Euler derivative
+of its incoming term has leading order $r^{j-1}$ with nonzero
+coefficient. Every fixed word is polynomially bounded, yet these
+bounds cannot share one exponent. The common-order assumption in the real outgoing class rules out this incident wave.
+
+For the scalar equation \eqref{eq:analytic-scalar-radial}, let
+$\mathcal H=\exp(-i\int k/\Delta\,\dd r)$,
+$U=\mathcal H^{-1}R$, and $f=\mathcal H R$. Horizon regularity
+makes $U$ smooth; the physical outgoing condition is the finite
+conormal order of $f$. Conjugating the radial equation gives
+$(\Delta f')'+2ikf'+(ik'+h)f=0$ with derivatives here in $r$.
+Changing to $y$ gives \eqref{eq:common-real-radial} with $s=0$,
+and $f=\mathcal H^2U$ has precisely its horizon exponent.
+Lemma~\ref{lem:real-radial-current} on every bounded band and strong
+convergence give $R=0$ for both real nonzero signs. In the transformed
+physical variable $X=r_-+Dz$, the integral $G$ agrees up to a constant
+with the integral in Civin's equation~(16) \cite{Civin}. His
+Schr\"odinger unknown is a constant times $\sqrt{X^2+a^2}\,Y$.
+The logarithmic derivative of the transformed horizon phase tends
+to $-2iM\omega D/(r_+^2+a^2)$ in $X_*$, since the singular
+factor is $(z-1)^{-ic}$ and
+$\partial_{X_*}=\Delta(X)(X^2+a^2)^{-1}\partial_X$.
+
+\begin{lemma}[The upper-half-plane angular transform]
+\label{lem:angular-upper-scalar-spin}
+For $M>0$, $a^2+q^2<M^2$, $\Im\omega=\gamma>0$, the uncharged
+scalar wave has no outgoing mode at any azimuth $m$. On $q=0$
+the same assertion holds for the full negative Teukolsky spin
+sections $s=-1,-2$. The ingoing spin-weighted field is smooth
+at the future horizon and both axes. At infinity each fixed
+word of angular and Euler derivatives of the phase-removed
+amplitude may have its own polynomial bound.
+\end{lemma}
+\begin{proof}
+Use $s=0$ for the scalar. At fixed $m$, let $A^0$ have the
+canonical spin-bundle form
+\[
+ {\mathfrak a}(u)=\int_0^\pi
+ \left(|\partial_\theta u|^2+
+ |(m+s\cos\theta)u/\sin\theta|^2\right)\sin\theta\,\dd\theta .
+\]
+In \eqref{eq:common-real-radial} retain the whole angular section
+and replace $h$ by
+$h_\omega=-A^0+\omega(2am-2as\cos\theta)-a^2\omega^2\sin^2\theta$.
+For the scalar this follows by multiplying the wave equation by
+$\Sigma$ and conjugating by $\mathcal H$ above. For negative
+spin it is the Teukolsky radial differentiation in
+\S\ref{sec:neutral-real} before angular projection. Both are
+identities for complex $\omega$. The horizon exponent satisfies
+$\Rea\nu=-s+2(r_+^2+a^2)\gamma/D>0$. The cancellation
+$\nu+s+2iK(1)=0$ gives the homogeneous zero extension as in
+Lemma~\ref{lem:real-radial-current}.
+
+The same integral $G$ is now an absolutely convergent angular
+Hilbert-space Laplace integral. Test against a smooth spin
+section, integrate angularly by parts on the sphere, and use
+the ordered polynomial substitution of that lemma. Its
+conjugation for $Y$ gives \eqref{eq:common-real-transform} with
+this $h_\omega$, hence the bracket
+\[
+ \begin{gathered}
+ -A^0-s^2(z-1)/z+\omega[2am(1-2z)-2as\cos\theta]+\omega^2 B,\\
+ B=\frac{z(Dz+2b)^2}{z-1}+4(b^2+a^2)z-a^2\sin^2\theta>0 .
+ \end{gathered}
+\]
+The first term of $B$ is positive and the rest is nonnegative
+for $z>1$. Near $1$ the Laplace transform and its fixed angular
+form derivatives are analytic. Thus $Y=O((z-1)^{2M\gamma})$
+and $Y'=O((z-1)^{2M\gamma-1})$. At infinity the integral
+and its first derivative are polynomially bounded times
+$e^{-2D\gamma z}$, since the original support begins at $1$.
+The conjugation costs only $e^{D\gamma z}$ times a polynomial.
+Both fluxes vanish. The worst near-end energy power is
+$4M\gamma-1>-1$. Pair with $Y$, integrate, multiply by
+$\bar\omega$ and take the imaginary part to obtain
+\[
+ 0=\gamma\int_1^\infty\big(p\|Y'\|^2+\mathfrak a(Y)
+    +s^2(z-1)z^{-1}\|Y\|^2+|\omega|^2\langle B Y,Y\rangle\big)\dd z .
+\]
+Thus $Y=0$. Testing the supported transform on the interior
+ray and applying the identity theorem and Fourier uniqueness
+on a horizontal line gives $f=0$. This proof uses no separated
+angular basis at nonreal frequency and no uniform
+$\gamma\downarrow0$ bound.
+\end{proof}
+
+\paragraph{Positive neutral spin: a supported primitive.}
+For $s=1,2$ the conjugation \eqref{eq:common-real-radial} and the
+transformed equation \eqref{eq:common-real-transform} have the same
+polynomial coefficients as for negative $s$. The physical amplitude
+is $t^\nu A(t)$, $t=y-1$, $\nu=-s-2iK(1)$, with $A$ smooth.
+At nonintegral $\nu$ the canonical power $t_+^\nu A$ solves the
+equation by $t\partial_t t_+^\nu=\nu t_+^\nu$ and analytic
+continuation of the product rule: its residual is $t_+^{\nu-1}$
+times a smooth coefficient identically zero for $t>0$. At a
+nonnegative integer the ordinary step works; $pf''$ cancels
+the derivative-step term and the remaining mass is
+$-\nu f(1)\delta_0=0$.
+
+For supported uniqueness allow, at $\nu=-k<0$, a smooth step
+plus point terms through order $k-1$. Denote the operator in
+\eqref{eq:common-real-radial} by $P_s$, with the neutral angular
+coefficient for its sign, and let $\mathcal J$ reflect the spin
+section in $\theta\mapsto\pi-\theta$. This also conjugates its
+angular operator to that of the opposite spin. Put $n=2s$.
+Leibniz's rule gives
+\[
+ \partial_t^n P_{-s}=\mathcal J P_s\mathcal J^{-1}\partial_t^n .
+\]
+Indeed the next two coefficients become $(s+1)p'+2iK$ and
+$(1+2s)iK'+h+s$ after the angular identification, while the
+coefficient one order lower is $in[(n-1)+(1-2s)]K''=0$.
+No higher coefficient derivatives occur. In the physical radius
+$P_{-s}(\omega,m)$ is also $E_s(-\omega,-m)$: $k$ changes sign,
+whereas $A_s(-\omega,-m)=A_{-s}(\omega,m)$.
+
+Let $I^n$ be convolution with $t_+^{n-1}/(n-1)!$ on the
+half-line-supported distributions. For a supported positive-spin
+solution $f$, put $g=I^n\mathcal J f$, so $\partial_t^n g=\mathcal J f$.
+Then $\partial_t^nP_{-s}g=0$; a distribution with zero $n$th derivative
+is a polynomial and cannot have this support unless zero.
+Thus $P_{-s}g=0$. At nonintegral $\nu$, integrating Taylor terms
+$t_+^{\nu+j}$ multiplies them by
+$\Gamma(1+\nu+j)/\Gamma(1+\nu+j+n)$ and raises the exponent by $n$.
+After enough Taylor terms the remainder is integrable; scaling the
+convolution to the unit interval gives $t^{\nu+n}$ times a smooth
+coefficient. The same unit-interval argument applies to the step
+at nonnegative integral $\nu$. At $\nu=-k$, a point term
+$\delta_0^{(j)}$ becomes $t_+^{n-1-j}/(n-1-j)!$, and the smooth
+step contributes $t^n$ times a smooth coefficient. Since $k\le s$,
+all are in the required negative-spin class $t^{\nu+n}$ times
+a smooth coefficient. In particular $g$ is an ordinary zero extension.
+
+For a real ray suppose the tail has order $L$ through
+$N>\max(L+3,4)$ Euler derivatives. For $j\ge n$,
+$\partial_y^j g=\partial_y^{j-n}\mathcal Jf$ at infinity.
+For $j<n$, differentiating the convolution gives a compact part
+polynomial of degree $\le n-1-j$ and a tail bounded by
+$C y^{n-1-j}\int_1^y\langle u\rangle^L\dd u$ after a fixed cutoff.
+Including the logarithm at $L=-1$, the Euler bounds for $g$ hold
+through $N+n$ with any order
+$\max(L+n,n-1)<L'<N+n-3$.
+This range is nonempty, so Lemma~\ref{lem:real-radial-current}
+applies without extra input derivatives. For complex rays the
+same integration and differentiation preserve the polynomial
+bound for each fixed word, and the negative-spin complex
+transform applies on the full angular sections.
+It follows that $g=0$ and then $f=0$.
+
+The same construction keeps the normalized transformed quantities.
+With the kernel $e^{2iwzy}$, differentiation multiplies by
+$-2iwz$, so $G[g]=(-2iwz)^{-n}\mathcal JG[f]$ on the
+Laplace ray and in real boundary values away from zero.
+The $z^{s}$ and $z^{-s}$ conjugations therefore give
+\[
+ Y_{-s}[g]=(-2iw)^{-n}\mathcal JY_s[f].
+\]
+This identity is before uniqueness. It carries the real
+current and its two endpoints, and the upper-half-plane energy
+and boundary fluxes, with only the constant squared norm factor.
+The original differential spin reversal and its one-ended
+amplitudes in \S\ref{sec:neutral-real} remain separate.
+
+\paragraph{Finite point corrections at an integral exponent.}
+At a negative integral exponent two difficulties must be distinguished.
+An exterior solution may have Laurent terms, and extending its smooth
+part by zero may create a source at the endpoint. The jet matrix below
+first tests the Laurent coefficients and then cancels the source.
+These are finite jets in the radial variable; their coefficients can
+still act on an angular space.
+
+Let the entries of a radial differential operator $P$ (possibly a
+system) be smooth families in a commutative unital algebra
+$\mathcal A$ of angular operators. Work on a common invariant
+coefficient space $E$ on which the finite Taylor products below
+are defined. For an angular operator $q$, write $\widehat q$ for
+its action on every actual distributional coefficient, in every
+system component. Angular products used on smooth radial germs
+preserve that regularity on the common domain and act through
+radial differentiation and zero extension of smooth steps.
+For any finite $k\ge1$, let $j,\kappa$ be injective linear
+parametrizations of source and target point jets by $E^k$, with
+images $J,K$. Suppose
+\[
+ Pj=\kappa M,\qquad M\in\operatorname{Mat}_k(\mathcal A),
+ \qquad p=\det M .
+\]
+The target parametrization is required to intertwine this one
+multiplier: $\widehat p\,\kappa(a)=\kappa(pa)$ for $a\in E^k$,
+where $pa$ means applying $p$ in each coordinate. Independent
+delta-derivative slots have this property, as do constrained slots
+whose defining coefficient maps commute with $p$.
+
+Put $H=\boldsymbol1_{t>0}$. Suppose the only outgoing homogeneous
+solution supported in $[0,\infty)$ with germ $H F_0+j(b)$ at zero,
+$F_0$ smooth, is zero (pure jets included). Let $u$ be an outgoing
+exterior solution with germ $L+F$, where $L$ is a finite principal
+part in negative integer powers and $F$ is smooth. Assume its residue
+jet belongs to $J$, its step defect $P(HF)-H PF$ belongs to $K$,
+and $\widehat p u$ has the required outgoing bounds. Then $u=0$.
+
+Indeed, send $t^{-n}v$ to
+$(-1)^{n-1}\delta_0^{(n-1)}v/(n-1)!$ and smooth germs to zero.
+This map intertwines differentiation and multiplication by $t$,
+since $t\delta_0^{(i)}=-i\delta_0^{(i-1)}$ for $i>0$ and
+$t\delta_0=0$. A finite Taylor expansion then gives the same
+intertwining for smooth operator coefficients. The residue of $u$
+is a homogeneous pure jet in $J$ and hence zero. Independence of
+the delta derivatives gives $L=0$.
+
+Also $Mb=0$ makes $j(b)$ a homogeneous pure jet, so $M$ is
+injective. To see that $p$ is injective on $E$, suppose $pv=0$
+for some $v\ne0$. Choose a largest square minor of $M$ not
+annihilating $v$ (the empty minor is $1$). To its columns add
+one unused column, keeping its rows. Apply the signed maximal
+minors obtained by deleting each column in turn to $v$ and pad
+with zeros in the other columns. The resulting vector is nonzero.
+Its product with each row of $M$ is a larger minor on $v$ or a
+repeated-row determinant, hence zero, a contradiction.
+
+Now $P(Hu)=\kappa(a)$ for some $a\in E^k$. As $p$ commutes with
+the coefficients of $P$, the defect of the outgoing supported field
+$H\widehat p u-j(\operatorname{adj}(M)a)$ is exactly
+\[
+ \widehat p\,\kappa(a)-\kappa(M\operatorname{adj}(M)a)
+ =\widehat p\,\kappa(a)-\kappa(pa)=0 .
+\]
+Supported uniqueness gives $\widehat p u=0$ on the exterior, and
+injectivity gives $u=0$. No inverse or source-jet equivariance was
+used. More generally, for a given defect the same correction works
+up to one further allowed source jet precisely when
+$\widehat p\,\kappa(a)-\kappa(pa)\in P(J)$: subtract a jet
+in $J$ with this image as well. The coordinate determinant identity alone does not
+imply this condition for an arbitrary target parametrization.
+
+For the neutral negative integral exponents, $k=-\nu=s$ at nonzero
+real synchronism, and only $k=1$, $s=2$, occurs in the open upper
+half-plane, since $\Re\nu=-s+2(r_+^2+a^2)\gamma/D>-s$. Write the
+original operator in $t=y-1$ as
+\[
+ \mathcal P=(t+t^2)\partial_t^2+
+     (k+1+\beta_1t+\beta_2t^2)\partial_t+C_0+C_1t,
+\]
+where $C_0$ is the only nonscalar coefficient and is affine in $h$
+(or $h_\omega$). Set $E_0=2-\beta_1+C_0$, $E_1=6-2\beta_1+C_0$
+and $g_0=2\beta_2-C_1$. Multiplication of the point derivatives
+by $t$ gives, in the bases $(\delta_0)$ and $(\delta'_0,\delta_0)$,
+\[
+ M_1=(E_0),\qquad
+ M_2=\begin{pmatrix}E_1&1\\ g_0&E_0\end{pmatrix}.
+\]
+These are independent point coefficients: in the two-slot case
+$\kappa(a_1,a_0)=\delta'_0a_1+\delta_0a_0$, and in the
+one-slot case $\kappa(a_0)=\delta_0a_0$. Applying $\det M_k$
+to these distributions therefore applies it to each displayed coefficient.
+The residue of $u/t$ is $u\delta_0$; that of $u/t^2+v/t$ has
+coordinates $(-u,v)$. Thus its two point equations when $k=2$ are
+$E_1u-v=0$ and $-g_0u+E_0v=0$. The supported primitive argument
+above gives uniqueness. On the bounded real angular band or the
+common smooth nonreal spin domain the finite polynomials in $h$
+or $h_\omega$ preserve the corresponding outgoing class. The step
+defect is $kF(0)\delta_0$, since $(t+t^2)\delta'_0=-\delta_0$.
+In these coordinates $\mathcal Q_k=\det M_k$ and the negative adjugate
+$\mathcal T_k u=-\operatorname{adj}(M_k)(u\delta_0)$ read
+\[
+ (\mathcal Q_k,\mathcal T_k u)=
+ \begin{cases}
+ (E_0,-u\delta_0),&k=1,\\
+ (E_0E_1-g_0,u\delta'_0-(E_1u)\delta_0),&k=2.
+ \end{cases}
+\]
+In particular $\mathcal P\mathcal T_k u=-(\mathcal Q_k u)\delta_0$.
+The injective $\mathcal Q_k$ and the homogeneous corrected step
+$\boldsymbol1\mathcal Q_kF+\mathcal T_k(kF(0))$ give $F=0$
+without prescribing the physical horizon trace.
+
+For either real transform a known tail order $L$ needs only a
+finite number of radial symbol bounds in the supported uniqueness
+argument. Choose an integer $N>\max(L+3,4)$ after removing the
+far phase in the amplitude being transformed. For each far part
+with $j=0,1,2$ radius insertions, its $N$-th ordinary derivative
+is integrable since $L+j-N<-1$. Integration by parts gives
+$O(|z|^{-N})$, Cauchy boundary values through order two away from
+zero effective frequency, and the two remote estimates above;
+the charged tail uses $x+\eta\ne0$. Here the horizon coefficient
+is smooth. The choice of $N$ depends on the known numerical end
+order; the full expansion at one end uses every fixed derivative.
+
+\paragraph{The outgoing solution at a single end.}
+Fix $s=0,\pm1,\pm2$ and $\omega\ne0$ with $\Im\omega\ge0$ in
+\eqref{eq:common-real-radial}. Put $E=y\partial_y$, $q_1=1+2s$,
+$g=y^{q_1}f$ and $u=2r_-\omega$. Write $g\in S^a$ if
+$E^j g=O_j(y^a)$ for every $j$. On a real ray this holds for
+some $a$ by the outgoing hypothesis. On an upper ray we first
+deduce it from the separate polynomial bounds for each word,
+for any fixed complex separation parameter (not necessarily an
+eigenvalue), or fixed invariant block on which $h$ is bounded.
+
+Indeed $g''+B g'+C g=0$, where, with $b=((s+1)p'+2iK)/p$,
+\[
+ B=b-2q_1/y,\qquad C=(iq_1 K'+h+s)/p-q_1b/y+q_1(q_1+1)/y^2 .
+\]
+Since $K'-2K/y=-u-2k_-/y$, the rational coefficients satisfy
+$B-2iw\in S^{-1}$ and $C\in S^{-2}$ in operator norm.
+Take $a$ from the zeroth bound. If $g^{(k)}=O(y^{a-k})$ for
+$k\le j$, differentiating the equation $j$ times gives
+\[
+ (\partial_y+B)g^{(j+1)}
+ =-(Cg)^{(j)}-\sum_{l=1}^j\binom jl B^{(l)}g^{(j+1-l)}
+ =O_j(y^{a-j-2}) .
+\]
+For $\Im w>0$ the backward kernel $\exp(\int_y^t B)$ is bounded
+by $e^{-\Im w(t-y)}$ on a sufficiently far tail. The terminal
+term vanishes by the individual polynomial bound on $g^{(j+1)}$;
+integration preserves the displayed power of $y$. Induction gives
+$g\in S^a$. This requires neither an angular decomposition of the
+full nonnormal problem nor estimates uniform as $\Im\omega\downarrow0$.
+
+On either ray the same Euler equation is
+\[
+ \begin{split}
+ Eg&=y^{-1}[L_0(E-q_1)+y^{-1}L_1(E-q_1)]g,\\
+ -2iw L_0(v)&=v^2+(2s+1+2iu)v+iq_1u+h+s,\\
+ -2iw L_1(v)&=-v^2+(-s+2ik_-)v .
+ \end{split}
+\]
+Thus $g\in S^a$ gives $Eg\in S^{a-1}$. Start with a larger
+positive noninteger $a$ and integrate in $\dd y/y$ until $g$
+is bounded; then $g=A_0+S^{-1}$. Set $A_{-1}=0$. After terms
+through $y^{1-n}$, the Euler derivative of the $S^{-n}$
+remainder is $-n A_n y^{-n}+S^{-n-1}$, where
+\[
+ -n A_n=L_0(1-n-q_1)A_{n-1}+L_1(2-n-q_1)A_{n-2},\qquad n\ge1 .
+\]
+Integrating from infinity gives the next term with all differentiated
+remainders. On the real full smooth spin section the argument holds
+in every fixed Sobolev norm, using two extra angular derivatives per
+substitution of $h$. No such unrestricted upper-ray assertion is used.
+
+On a fixed bounded block $A_0=0$ makes $V=(g,yg')$ flat by the
+recursion. Its first-order equation is
+\[
+ V'=\left[\operatorname{diag}(0,-2iw)+
+  \begin{pmatrix}0&y^{-1}\\-yC&y^{-1}-(B-2iw)\end{pmatrix}\right]V .
+\]
+The matrix after the diagonal has norm at most $K/y$ on a tail. The
+diagonal propagator from $t$ back to $y\le t$ is a contraction
+in the product maximum norm since $\Im w\ge0$. Variation of
+constants and backward Gronwall give
+$\|V(y)\|\le (t/y)^K\|V(t)\|$. Flatness lets $t\to\infty$,
+so $V=0$ there and hence everywhere by ordinary uniqueness. A
+nonzero separated outgoing solution therefore has $A_0\ne0$ without a horizon assumption.
+For $s>0$, $H$ is a nonzero constant times
+$e^{-i\omega r}r^{-2iM\omega}(1+S^{-1})$, and
+$H^{-1}\Delta^sR_s=H^{-2}\Delta^s f$ therefore has leading term
+$e^{2i\omega r}r^{4iM\omega-1}a_0$, $a_0\ne0$.
+Its $2s$-th ordinary derivative has the same factor and leading
+coefficient $(2i\omega)^{2s}a_0$.
+
+There are two useful tests at zero frequency. The next lemma works
+with a nonnegative angular operator and a nonnegative radial index.
+For a physical harmonic, the particular Casimir value gives more:
+Lemma~\ref{lem:casimir-static-polynomial} identifies the solution
+line at each end for either sign of the index. A channelwise
+description there is not an estimate uniform in harmonic degree.
+
+\begin{lemma}[The stationary ingoing radial equation]\label{lem:static-common}
+Let $A=am$ be real and $C$ self-adjoint on an angular Hilbert
+space. Write
+\begin{equation}\label{eq:joint-static-signed}
+\begin{split}
+ P_n(C)&=\Delta\partial_r^2+[(n+1)\Delta'+2iA]\partial_r
+                       -[C-n(n+1)I],\\
+ T_n&=\Delta\partial_r+n\Delta'+2iA .
+\end{split}
+\end{equation}
+If $n\ge0$ is integral, $C\ge0$, $P_n(C)U=0$, $U$ is smooth at
+$r_+$ and $U,rU'=O(r^{-n-\beta})$ for some $\beta>0$, then
+$U=0$. The equations and bounds can be tested on bounded spectral
+bands. This includes
+\begin{equation}\label{eq:static-common}
+ \Delta U''+[(n+1)\Delta'+2iam]U'-\Lambda U=0,\qquad
+ C=\Lambda+n(n+1)I .
+\end{equation}
+\end{lemma}
+\begin{proof}
+The identities $\partial_r T_n=P_n+C-n(n-1)I$ and
+$T_{n+1}\partial_r=P_n+C-n(n+1)I$ follow from $\Delta''=2$.
+Consequently $\partial_rP_n=P_{n+1}\partial_r$ and
+$T_nP_n=P_{n-1}T_n$. Work first on a bounded angular band.
+For $n=0$ twice the real pairing with $U'$ gives
+\[
+ [\Delta\|U'\|^2-\langle CU,U\rangle]'
+       =-\Delta'\|U'\|^2.
+\]
+The expression starts nonpositive at the horizon, decreases since
+$\Delta'>0$, and tends to zero at infinity. Thus $U'=0$ and decay
+gives $U=0$. For $n>0$, $T_nU=O(r^{1-n-\beta})$ and
+$(T_nU)'=[C-n(n-1)I]U=O(r^{-n-\beta})$. Lower to index zero.
+To reconstruct, $T_nU=0$ makes
+$\Delta^n\exp(2iA\int^r\Delta^{-1})U$ constant. Its norm
+vanishes at the smooth horizon. Strong exhaustion proves the result.
+\end{proof}
+
+The angular threshold is sharp uniformly over $\beta>0$. In a
+scalar channel take $A=0$, $0<e<1/2$, $C=-e(1-e)$,
+$x=(r-r_+)/(r_+-r_-)$ and $(a_1,b_1,c_1)=(n+e,n+1-e,n+1)$.
+The positive normalized beta integral
+\[
+ U(x)=\frac{1}{\mathrm B(b_1,c_1-b_1)}
+ \int_0^1 t^{b_1-1}(1-t)^{c_1-b_1-1}(1+xt)^{-a_1}\,dt
+\]
+is smooth near $x=0$ with $U(0)=1$. Its Taylor coefficient at
+order $k$ is $(-1)^k(a_1)_k(b_1)_k/[(c_1)_k k!]$, by the
+binomial formula; here $(a)_k=a(a+1)\cdots(a+k-1)$.
+Substitution gives $x(1+x)U''+[c_1+(a_1+b_1+1)x]U'
++a_1b_1U=0$, exactly $P_n(C)U=0$, on the whole exterior by
+analyticity. Every fixed Euler derivative is $O(x^{-a_1})$ since
+$b_1-a_1>0$ and $c_1-b_1>0$. Thus any proposed universal
+negative lower bound for $C$ admits a counterexample. At $C=0$,
+$n=0$, a constant also shows the need for positive decay.
+
+There is a separate one-ended bound on each bounded $C\ge0$ band.
+Put $Y=r^nU$, $\tau=\log r$ and suppose $Y,Y'$ are
+$O(e^{-\beta\tau})$ at infinity (primes here mean $\partial_\tau$).
+Conjugating $P_n$ and dividing by $\Delta/r^2$ gives
+$Y''+Y'-CY=f$, with $f=O(e^{-(1+\beta)\tau})$ since the
+coefficient errors on $Y,Y'$ are $O(e^{-\tau})$ in band norm.
+Let $L=(\sqrt{I+4C}-I)/2\ge0$ and $Z=Y'+(I+L)Y$.
+The identity $L(I+L)=C$ gives $(\partial_\tau-L)Z=f$.
+The backward integral
+\[
+ Z(\tau)=-\int_\tau^\infty e^{-(u-\tau)L}f(u)\,\dd u
+\]
+is valid since $Z=O(e^{-\beta\tau})$ and the exponential is a
+contraction, even at $C=0$. Hence $Z=O(e^{-(1+\beta)\tau})$.
+Solving $(\partial_\tau+I+L)Y=Z$ forwards from a finite $\tau_0$
+uses a kernel bounded by $e^{-(\tau-u)}$. Since $e^u Z(u)$ is
+integrable, $Y=O(e^{-\tau})$ and then $Y'=O(e^{-\tau})$.
+These conclusions omit the horizon hypothesis; for example
+$\log(1-2M/r)$ is a decaying static spherical scalar on the open
+Schwarzschild exterior.
+
+\paragraph{The weak line at a single analytic end.}
+Let $r\partial_r U=C(1/r)U$, where $C$ is an analytic $2\times2$
+matrix near zero and $C(0)$ has distinct real eigenvalues $k_< < k_>$.
+On a tail the solutions with $U=o(r^{k_>})$, in particular those with
+$U=O(r^d)$ for $d<k_>$, lie on one line $U=r^{k_<}e(1/r)$ with $e$
+analytic and $e(0)\ne0$ for a nonzero solution. In an eigenbasis put
+$t=1/r$, $U=r^{k_<}(u,w)^T$, $g=k_>-k_<$. The rescaled system is
+\[
+ t\binom{u}{w}'=\left[\operatorname{diag}(0,-g)+tB(t)\right]
+                    \binom{u}{w},\qquad B\text{ analytic}.
+\]
+Lemma~\ref{lem:bounded-euler-volterra} with $a=g>0$ and lower-left
+coefficient $tB_{21}$ gives an analytic pair with $u(0)=1$, $w(0)=0$;
+call the resulting original solution $F$. For any other solution $U$,
+$W=\det(F,U)$ satisfies $rW'=\tr C(1/r)W$, hence
+$W=c\,r^{k_<+k_>}(1+O(r^{-1}))$. The weak bound forces $c=0$,
+so uniqueness at an ordinary point puts $U$ on the line of $F$.
+The $j$th Euler derivative has analytic factor $(k_<-t\partial_t)^je$
+for every $j$. This works at integer gaps as well: no expansion of the
+other solution, which may contain a logarithm, was used.
+
+\begin{lemma}[The two ends of a stationary physical channel]
+\label{lem:casimir-static-polynomial}
+Let $D=r_+-r_->0$, $\Delta=(r-r_+)(r-r_-)$ and $A\in\mathbb R$.
+Let $n,\ell$ be integers, $\ell\ge |n|$, and put
+\[
+ P_n=\Delta\partial_r^2+[(n+1)\Delta'+2iA]\partial_r
+                  +n(n+1)-\ell(\ell+1).
+\]
+The horizon-smooth solutions of $P_n U=0$ form a line generated by
+a monic polynomial $p$ of degree $d=\ell-n$. The solutions at
+infinity with $U=o(r^d)$ form a second line. Its generator is
+$r^{-\ell-n-1}$ times an analytic function of $1/r$ nonzero at zero.
+In particular the two conditions together force $U=0$.
+\end{lemma}
+\begin{proof}
+Since $\Delta''=2$, $\partial_rP_n=P_{n+1}\partial_r$, with
+the same $\ell$ on both sides. Differentiate $d$ times. Then
+$V=U^{(d+1)}$ satisfies
+$\Delta V'+[(\ell+1)\Delta'+2iA]V=0$.
+The quantity $\Delta^{\ell+1}\exp(2iA\int^r\Delta^{-1})V$
+is constant and its modulus tends to zero at the smooth horizon.
+Hence $U$ is polynomial. Its top degree $k$ must solve
+$(k+n-\ell)(k+n+\ell+1)=0$, so $k=d$.
+The same formula is the coefficient of $r^k$ in $P_nr^k$;
+all lower coefficients contain smaller powers. Descending from
+$r^d$ therefore gives the unique monic solution $p$.
+On a sufficiently large tail it has no zeros. Reduction of order gives
+the independent solution
+\[
+ q(r)=p(r)\int_r^\infty
+ \frac{\Delta(t)^{-n-1}}{p(t)^2}
+       \exp\!\left(-2iA\int_\infty^t\frac{du}{\Delta(u)}\right)dt .
+\]
+The integrand is $t^{-2\ell-2}(1+O(t^{-1}))$ with an analytic
+factor in $1/t$; its primitive has no logarithm. Thus
+$q=r^{-\ell-n-1}((2\ell+1)^{-1}+O(r^{-1}))$ with termwise
+differentiated expansion. The Wronskian is nonzero.
+\end{proof}
+
+For a positively decaying stationary scalar at fixed $m$, the
+ingoing field $Z=\mathcal H^{-1}R$ on a spherical harmonic of
+degree $\ell$ solves \eqref{eq:static-common} with $n=0$ and
+$C=\ell(\ell+1)$. Lemma~\ref{lem:casimir-static-polynomial}
+gives $R=r^{-\ell-1}e(1/r)$ on its weak line at infinity,
+where $e$ is analytic, since $\mathcal H$ is analytic and
+nonzero in $1/r$. A horizon-smooth weak solution thus vanishes
+on each harmonic and hence on the whole azimuth. Together with
+the nonzero-frequency arguments this covers the closed upper
+half-plane.
+The scalar itself is smooth and flat at the horizon after exterior
+vanishing. The homogeneous case of Lemma~\ref{lem:flat-inward}
+below propagates it to the chosen spacelike exit.
+\subsection{The full charged angular system in the open upper half-plane}
+\label{sec:full-complex-radiation}
+
+\begin{theorem}[Radiative mode exclusion]\label{thm:full-radiative-uhp}
+Let $M>0$, $a^2+Q^2<M^2$, $m\in\mathbb Z$, and
+$\gamma=\Im\omega>0$. Take $e^{-i\omega t+im\phi}$ modes in the
+Boyer--Lindquist variables. An outgoing smooth linearized
+Einstein--Maxwell perturbation has vanishing gravitational and
+electromagnetic radiative data. When $Q\ne0$, each of the two
+entire regular four-component systems
+\cite[(1a)--(1d) and their negative-spin counterparts]{HintzKNModes}
+has zero kernel in its smooth-axis, future-ingoing,
+outgoing-conormal class. This stronger assertion applies to the
+first-order systems independently of lifting a solution to a metric.
+When $Q=0$, the corresponding assertion holds for the complete
+Kerr fields of spins $-2,-1,1,2$. An infinity estimate in this
+statement may have its own polynomial order for each fixed word
+of angular and Euler derivatives.
+\end{theorem}
+
+\begin{proof}
+The charged sign below labels a four-component system, not an individual
+Teukolsky spin weight. We first specify its angular domain at the two
+axes. We then transform the radial equations without dividing by an
+angular operator. This proves uniqueness for solutions supported on
+the radial half-line. At the exceptional frequency a separate
+argument maps the ingoing exterior pair injectively to a
+homogeneous supported pair.
+
+First let $Q\ne0$. Write $s=\pm1$ for the system sign, $d=M^2-Q^2$,
+$\delta=(d-a^2)^{1/2}$, $r_\pm=M\pm\delta$, and
+\[
+\begin{gathered}
+ \eta=2Q^2/d,\qquad h=2+\eta,\qquad k_0=1+\eta,\\
+ c=2MQ/d,\qquad b=3M/(2Q),\\
+ K=-(r^2+a^2)\omega+am,\qquad K_t=K-\eta\omega\Delta .
+\end{gathered}
+\]
+Thus $bc=3h/2$, $k_0^2-c^2=1$ and
+$H=\exp(i\int_{2r_+}^r K/\Delta\,\dd r)$.
+Set $\rho_1=r+ia\cos\theta$, $\rho_2=r-ia\cos\theta$.
+With the Maxwell principal dyad, the field components are
+$\psi_2=\dot\Psi_0,\ \psi_1=\sqrt2\rho_2\dot\Psi_1,\
+\psi_{-1}=\rho_2^3\dot\Psi_3/\sqrt2,\
+\psi_{-2}=\rho_2^4\dot\Psi_4$. The coefficient $\Phi_1^{(0)}
+=Q/(2\rho_2^2)$ is nonzero at finite radius. Infinitesimal null
+rotations therefore set both extreme Maxwell coefficients to zero.
+In this dyad the two gravitational components are $\psi_{\pm2}$,
+and the two mixed electromagnetic radiative components are
+$Q\psi_1/(3\sqrt2 M)$ and $\sqrt2 Q\psi_{-1}/(3M)$.
+Indeed their invariant representatives before that dyad change
+are
+\[
+ \frac{\rho_2}{3M}(Q\dot\Psi_1-3\rho_2^2\Psi_2^{(0)}\dot\Phi_0),
+ \qquad
+ \frac{\rho_2^3}{3M}(Q\dot\Psi_3-3\rho_2^2\Psi_2^{(0)}\dot\Phi_2),
+\]
+using the common null-rotation laws for the Weyl and Maxwell
+scalars, in the normalization of \cite[(5.1)--(5.2)]{MotohashiRadiative}.
+These identities of fields require no complex-frequency flux.
+
+Use the invertible first-order change of variables
+\cite[(3)--(9)]{HintzKNModes}. For precision its two sum/difference
+columns in the positive system are $\Delta^{5/4}\sqrt{\sin\theta}$
+times
+$(\psi_2\pm i\Delta^{-1/2}\psi_1,
+ -2Q(k\pm i\Delta^{-1/2}s_{\rm NP}))^t$.
+In the negative system they are $\Delta^{-3/4}\sqrt{\sin\theta}$
+times
+$(\psi_{-2}\mp i\Delta^{1/2}\psi_{-1},
+   2Q(n\mp i\Delta^{1/2}\ell_{\rm NP}))^t$.
+Here $k,s_{\rm NP},n,\ell_{\rm NP}$ are the rescaled
+spin-coefficient variables of those first-order equations.
+Apply $\operatorname{adj}X$ to the plus column and $X^*$ to the
+minus column, where
+\[
+ X=\begin{pmatrix}
+ Q(\sqrt\Delta+a\sin\theta)/\rho_1&-i(M-Q^2/\rho_1)\\
+ i(M-Q^2/\rho_2)&Q(\sqrt\Delta-a\sin\theta)/\rho_2
+ \end{pmatrix},\qquad \det X=-d.
+\]
+The resulting four-vector $Z$ obeys
+\[
+\begin{gathered}
+ \sqrt\Delta\,\partial_r Z=(\mathcal A_\omega+R_0 I+R_1J)Z,\\
+ R_0=\frac{3\Delta'}{4\sqrt\Delta}-isK_t/\sqrt\Delta,\qquad
+ R_1=-s\,\frac{2Q(Mr-Q^2)}d\,\omega+ib .
+\end{gathered}
+\]
+Here $I,J$ are the constant Hermitian involutions of the same
+source, $IJ=-JI$ and $\mathcal A_\omega$ anticommutes with both.
+The $\pm1$ projections of $I$ have respective horizon powers
+$H(\Delta^{-1/4},\Delta^{-3/4})$ for $s=1$ and
+$H(\Delta^{3/4},\Delta^{5/4})$ for $s=-1$, each times a smooth
+coefficient. This follows directly by writing
+$\operatorname{adj}X=\sqrt\Delta X_1+X_2$,
+$X^*=\sqrt\Delta X_1-X_2$, where $X_1,X_2$ are smooth to the
+horizon, and using the ingoing boost powers of the original
+variables. The axis conditions are the smooth spin sections.
+At infinity $HZ$ and its required derivatives have polynomial
+bounds. All these changes are reversible in the open exterior.
+
+\emph{The angular domain at the axes.}
+The graph norm measures a field together with its first-order angular
+image. It is this norm, rather than an imposed boundary value at either
+pole, that enters integration by parts in the transformed energy.
+The static angular calculation also detects a lowest level without a
+partner, whose sign has to be checked separately.
+
+Let $\mathcal H=\ker(IJ-i)\subset L^2((0,\pi),\dd\theta;\mathbb C^4)$.
+In a constant unitary frame on this sector
+\[
+\begin{gathered}
+ B_\omega=B_0+\omega V,\\
+ B_0=i\sigma_3\partial_\theta+
+       (\tfrac32\cot\theta+sm\csc\theta)\sigma_2-b\sigma_1,\\
+ V=-sa(k_0\sin\theta\,\sigma_2+c\cos\theta\,\sigma_1),
+\end{gathered}
+\]
+where $\sigma_j$ denote Pauli matrices. Thus $V=V^*$ and
+$V^2=a^2(c^2+\sin^2\theta)$. We use the static Jacobi functions
+both to determine the domain and to resolve the spectrum.
+Let $T$ be the closure of $B_0$ on compactly supported smooth
+vectors. Its adjoint is the maximal distributional $L^2$ realization,
+by interior testing. A constant Hadamard rotation gives
+\[
+ B_0=\begin{pmatrix}-b&i(\partial_\theta+g)\\
+             i(\partial_\theta-g)&b\end{pmatrix},
+ \qquad g=\tfrac32\cot\theta+sm\csc\theta .
+\]
+The diagonal entries of the formal square minus $b^2$ are,
+respectively for $q=1,2$,
+\[
+ -\partial_\theta^2+
+ \frac{m^2+q^2-\tfrac14+2smq\cos\theta}{\sin^2\theta}
+ -\tfrac94 .
+\]
+Put $x=\cos\theta$, $A=|sm+q|$, $B=|sm-q|$ and
+$L=(A+B)/2=\max(|m|,q)$. Conjugation by
+$w=\sqrt{\sin\theta}(1-x)^{A/2}(1+x)^{B/2}$ gives
+$-(1-x^2)\partial_x^2+[A-B+(A+B+2)x]\partial_x+L(L+1)-2$.
+Thus the pure-component vectors proportional to $wP_n^{(A,B)}(x)$, normalized in
+$L^2(\dd\theta)$, are a complete orthonormal list by Jacobi polynomial
+density. Each such vector $e$ satisfies in the interior $B_0^2e=\mu_\ell e$, where
+$\ell=n+L$ and $\mu_\ell=b^2+(\ell-1)(\ell+2)$.
+
+At either pole let $t$ be its distance and put $k=sm$ in the north,
+$k=-sm$ in the south. The power of $e$ is $t^{1/2+|k+q|}$ times
+a smooth function of $t^2$. Up to the sign of the coordinate, the
+off-diagonal derivative on the upper, respectively lower, component is
+$\partial_t-(3/2+k)/t+O(t)$, respectively
+$\partial_t+(3/2+k)/t+O(t)$. At the critical powers ($k=-1$ above,
+$-2$ below) the leading derivative cancels, whereas a
+$t^{1/2}\log t$ partner has nonintegrable first-order image.
+All other powers are at least $3/2$. Thus $e,B_0e=O(\sqrt t)$.
+For $v=e$ or $B_0e$ and $u\in D(T^*)$, the Green product
+$u^*i\sigma_1v$ in this frame has integrable derivative, since
+both fields and their first-order images are in $L^2$.
+Its limit must be zero at each pole: a nonzero limit and
+$v=O(\sqrt t)$ would force $|u|^2\gtrsim 1/t$.
+Integration by parts gives $v\in D((T^*)^*)=D(T)$ with its formal image.
+
+Consequently $T^2e=\mu_\ell e$ and $T^2(Te)=\mu_\ell Te$.
+Symmetry of $T^2$ against the complete list puts $Te$ in the same
+finite $\ell$-level. For $\ell\ge\max(2,|m|)$ its two-dimensional
+Hermitian block has diagonal $-b,b$ and square $\mu_\ell I$;
+its off-diagonal entry has modulus $\sqrt{(\ell-1)(\ell+2)}$ and its eigenvalues are $\pm\sqrt{\mu_\ell}$. Only for $|m|\le1$ is
+there an unpaired level, the upper $\ell=1$ vector
+$(\sin\theta)^{3/2}\tan(\theta/2)^{sm}$ with eigenvalue $-b$.
+Writing $u_\ell$ for the orthogonal level projections, finite truncation
+shows that $T$ contains the self-adjoint direct sum of these blocks on $\sum_\ell\mu_\ell\|u_\ell\|^2<\infty$;
+by symmetry it equals that sum and hence its maximal realization
+$T^*$. Denote this domain by $D$. For $N\ge2$ the tail $\ell>N$
+has norm at most $\mu_N^{-1/2}\|B_0u\|$, so the graph embedding is
+compact. Boundedness of $V=V^*$ gives $B_\omega^*=B_{\bar\omega}$
+on $D$ with equivalent graph norms. For real $\omega$ this gives
+compact resolvent and an orthonormal eigenbasis.
+
+The maximal domain retains the following pointwise control for every
+graph vector at either pole. Multiply either rotated component of $u$
+by a fixed smooth cutoff, one near $t=0$ and zero near $t=t_0$, and
+call the result $f$. For $D_\nu=\partial_t-\nu/t$, take
+$\nu=3/2+k$ on the upper input and $\nu=-(3/2+k)$ on the lower.
+The first-order rows give $\|D_\nu f\|\le C(\|u\|+\|B_0u\|)$.
+Integration by parts on compact smooth tests gives
+\[
+ \|D_\nu f\|^2=\|D_{1/2}f\|^2+(\nu-\tfrac12)^2\|f/t\|^2 .
+\]
+Its inequality $\|D_{1/2}f\|\le\|D_\nu f\|$ passes to $D$ by the
+first-order core. Integrating $(f/\sqrt t)'=t^{-1/2}D_{1/2}f$ from $t_0$
+gives $|f(t)|\le\sqrt{t\log(t_0/t)}\,\|D_{1/2}f\|$. Thus at both poles
+$|u(t)|\le C\sqrt{t(1+|\log t|)}\,(\|u\|+\|B_0u\|)$; the Green form
+of any two maximal-domain vectors vanishes there separately.
+
+On the resulting resolution $B_0^2-b^2$ vanishes only at the
+unpaired level and is at least $4$ on the common levels. In
+particular $\|B_0u\|^2\ge b^2\|u\|^2$ on the first-order graph.
+Let $P_0$ project onto the possible unpaired level, or be zero.
+For real $x\le-h$ consider the form
+$\mathcal K_s(x)=B_0^2-b^2+(c/x)(B_0-sb)$.
+On the unpaired level the form equals zero for $s=-1$ and
+$-2bc/x=-3h/x>0$ for $s=1$. Elsewhere put $v=\operatorname{sgn}(b)\lambda$
+and $t=|c/x|\le p=|Q|/M$. The form value is
+$v^2-b^2-t(v-s|b|)$. For $v\le-\sqrt{b^2+4}$ it is at least
+$4$; for $v\ge\sqrt{b^2+4}$ it is minimized at the left endpoint
+and $t=p$. The resulting signed bounds on the first-order graph are
+\[
+ \begin{aligned}
+ \mathcal K_-(x)&\ge
+       \frac{5-\sqrt{9+16p^2}}2(1-P_0),\\
+ \mathcal K_+(x)&\ge
+       -\frac{3h}{x}P_0+\frac{11-\sqrt{9+16p^2}}2(1-P_0).
+ \end{aligned}
+\]
+Both hold at $x=-h$ as well. The first coefficient is
+$8(1-p^2)/(5+\sqrt{9+16p^2})>0$ and the second is $>3$.
+No extremal bound is used.
+
+For any unit vector $u$ on this graph set
+$\tau=\|B_0u\|^2-b^2\ge0$, $c_u=2\Re\langle B_0u,Vu\rangle$ and
+$d_u=\|Vu\|^2\le a^2k_0^2$ (indeed $\|V\|=|a|k_0$ by its square).
+Conjugate linearity in the first entry gives
+\[
+ q_\omega[u]:=\langle B_{\bar\omega}u,B_\omega u\rangle
+       =b^2+\tau+\omega c_u+\omega^2d_u .
+\]
+For a genuine eigenvector $B_\omega u=\lambda u$ this gives the
+two numerical identities
+$\lambda=\langle u,B_0u\rangle+\omega\langle u,Vu\rangle$
+and $\lambda^2=q_\omega[u]$ by adjointness on the first-order domain.
+
+\emph{What replaces the real angular eigenbasis.}
+At nonreal frequency the static Jacobi basis need not diagonalize
+the perturbed operator. The widening gaps of the static square allow
+its spectral projections to be compared with the finite Riesz
+projections of the perturbed square. The energy argument below will
+be taken on the angular field itself.
+
+For angular completeness we use the following elementary observation.
+Let $A\ge0$ be self-adjoint with compact resolvent and distinct
+eigenvalues $\mu_n$ with gaps tending to infinity, and let $W$ be
+bounded. Put $R_n=(\mu_n+\mu_{n+1})/2$ and $d_n=(\mu_{n+1}-\mu_n)/2$.
+On the square with vertices $\pm R_n\pm iR_n$, Neumann inversion gives
+compact resolvent for $A+W$. The resolvent identity bounds the
+difference for $A+W,A$ by
+$2\|W\|/\operatorname{dist}(z,\operatorname{spec}A)^2$ for large $n$.
+On the right edge the distance is $(d_n^2+(\Im z)^2)^{1/2}$,
+and on the other three it is at least $R_n$. Integration shows that
+the finite Riesz projections inside the square differ in norm by at
+most $\|W\|/d_n+6\|W\|/(\pi R_n)$. The projections for $A$ converge
+strongly to the identity, hence so do those for $A+W$. Replacing $W$
+by $W^*$ gives the adjoint assertion.
+
+For the charged operator write
+$U_0=(\tfrac32\cot\theta+sm\csc\theta)\sigma_2-b\sigma_1$.
+The anticommutation of $V$ with $\sigma_3$ gives
+\[
+ B_0(Vu)=-VB_0u+C_Vu,\qquad C_V=i\sigma_3V'+U_0V+VU_0 .
+\]
+The singular coefficient of $U_0$ pairs only with the
+$\sin\theta\,\sigma_2$ term of $V$, so $C_V$ is bounded. For
+$u\in D(B_0)$ this identity holds distributionally with right-hand
+side in $L^2$, so the maximal first-order domain gives
+$Vu\in D(B_0)$. Thus $D(B_\omega^2)=D(B_0^2)$ and
+$B_\omega^2=B_0^2+\omega C_V+\omega^2V^2$ on this domain.
+The distinct eigenvalues $b^2+\ell(\ell+1)-2$ of $B_0^2$ have
+widening gaps, so the observation applies to the square. For the full angular operator
+$\mathcal A_\omega=\mathcal A_0+\omega\mathcal V$,
+the chiral splitting identifies its blocks unitarily with
+$B_\omega,-B_\omega$ (use $I$ for the second block). Thus
+$\mathcal A_0$ is self-adjoint and $\|\mathcal V\|=\|V\|$.
+For $C_\omega=|\omega|\|\mathcal V\|$ and $|\Im z|>C_\omega$,
+Neumann inversion of $I+\omega\mathcal V(\mathcal A_0-z)^{-1}$
+and the self-adjoint resolvent bound give
+\[
+ \|(\mathcal A_\omega-z)^{-1}\|
+ \le\frac1{|\Im z|-C_\omega}.
+\]
+The same bound holds on the first sector. At $z=i(1+2C_\omega)$
+these resolvents are compact, and in $\mathcal S_2$ by the static
+spectrum and bounded inversion. In a finite root space
+$\ker(B_\omega^2-\mu)^N$ for sufficiently large $N$, its polynomial
+relation expresses the highest iterate of the square in terms of
+lower ones, so every vector belongs to all power domains. The
+space is invariant under $B_\omega$, and the polynomial
+$(z^2-\mu)^N$ splits it into the $B_\omega$ root spaces at the
+square roots of $\mu$ (only one at $\mu=0$). The converse
+inclusion follows by the same factorization. The argument
+applies to $B_\omega^*=B_{\bar\omega}$. The constant chiral
+involution identifies the other $IJ$ sector up to sign. Thus the
+root spaces of each sector, the full operator, and their adjoints
+have dense spans. Annihilation by all finite Riesz projections
+then implies zero by testing against the adjoint ranges.
+
+The neutral spin operator $A_s(0)$ has the spectrum
+$\ell(\ell+1)-s^2$, $\ell\ge\max(|m|,|s|)$: the same Jacobi
+substitution in its polar equation uses $|m\pm s|$ and omits the
+$\sqrt{\sin\theta}$ factor in the $\sin\theta\,\dd\theta$ density.
+The canonical spin-bundle form excludes a logarithm when a pole
+power is zero. Its gaps also widen, so the observation applies
+directly to the bounded potential perturbations $A_s(\omega)$
+and $A_s(\bar\omega)$. At fixed $m$ the charged resolvents belong
+to $\mathcal S_p$ for every $p>1$ and the neutral ones are trace
+class, by the static eigenvalue growth and the resolvent identity.
+The general ray criterion \cite[Theorem~2.2]{MityaginSiegl} is
+not needed here.
+At $\gamma=\Im\omega>0$ a genuine neutral angular eigenpair
+$A_s(\omega)v=\lambda v$, $s=\pm1,\pm2$, satisfies
+\[
+ \Im(\bar\omega\lambda)\|v\|^2=
+ -\gamma\big(\langle A_s(0)v,v\rangle+
+ a^2|\omega|^2\|\cos\theta\,v\|^2\big)<0 .
+\]
+This follows from its canonical angular equation; the linear
+real multiplication term drops out and $A_s(0)\ge |s|I$.
+
+The map
+$(z_1,z_2)\mapsto(1+I)z_1-i(1-I)z_2$ from
+$\mathcal H\oplus\mathcal H$ onto the whole angular space
+is a constant isomorphism. This follows by the two $I$ projections
+and the fact that $I$ exchanges the $+i,-i$ sectors of $IJ$.
+In these variables the two equations are
+\[
+ (\partial_r\mp\Delta^{-1/2}R_0)z_{1/2}
+   =\Delta^{-1/2}(R_1\mp iB_\omega)z_{2/1}.
+\]
+Put $E=H^{-1}e^{i\eta\omega r}$. For $s=1$ use
+$(w,w_\sharp)=E(\Delta^{3/4}z_2,\Delta^{1/4}z_1)$, and for
+$s=-1$ use $E(\Delta^{-3/4}z_1,\Delta^{-5/4}z_2)$. Both are
+smooth at $r_+$ as functions into $\mathcal H$. Set
+$A_r=R_1+isB_\omega$, $D_r=R_1-isB_\omega$. Then
+\[
+ w'=A_rw_\sharp,\qquad
+ \Delta w_\sharp'+\big((1-3s)\Delta'/2+2iK_t\big)w_\sharp=D_rw .
+\]
+In particular $B_\omega w$ and $B_\omega w_\sharp$ are expressed
+through radial jets without division by $\Delta$. At interior
+radii the first-order maximal domains follow from the equation
+and smooth spin-pole data. Applying it successively to radial jets
+and using graph closure up to $r_+$ gives every fixed angular
+graph power used below, smoothly there. The far end estimates
+persist for these finitely many graph powers with some polynomial
+growth after the indicated phase is removed.
+
+\emph{Keeping the radial equations in order.}
+To solve one row algebraically for the other component one would
+need an inverse for its angular factor. Differentiating the rows
+instead produces a polynomial equation without that requirement.
+The order of the factors will matter again at the horizon.
+
+Set
+\[
+ \begin{gathered}
+ p=\Delta^{-(1+3s)/2}H^2e^{-2i\eta\omega r},\qquad
+ L_r=(1+3s)\Delta'/2-2iK_t,\\
+ v=pw,\qquad z=\Delta p w_\sharp .
+ \end{gathered}
+\]
+Since $p'/p=-L_r/\Delta$ the ordered equations become
+\begin{equation}\label{eq:charged-ordered-pair}
+ (\Delta\partial_r+L_r)v=A_rz,\qquad z'=D_rv .
+\end{equation}
+Now $A_r'=D_r'=R_1'$ is scalar and constant in $r$.
+Differentiating the first equation twice gives
+\begin{equation}\label{eq:charged-polynomial-pencil}
+ \big[\partial_r^2(\Delta\partial_r+L_r)
+ -(R_1^2+B_\omega^2)\partial_r
+ -(3R_1-isB_\omega)R_1'\big]v=0 .
+\end{equation}
+Indeed $(A_rz)''=2R_1'D_rv+A_rR_1'v+A_rD_rv'$.
+No zero of either affine angular pencil at an interior radius
+changes these equations or loses a solution.
+
+For the horizon put $t=r-r_+$, $d_H=2\delta$ and
+$\alpha=-(1+3s)/2+2iK(r_+)/d_H$. The two fields are
+$v=t^\alpha f$, $z=t^{\alpha+1}g$, with angularly regular
+smooth $f,g$. For $s=-1$, $\Re\alpha>1$ and extension by zero
+satisfies \eqref{eq:charged-ordered-pair}. For $s=1$,
+$\Re\alpha>-2$. Outside $\alpha=-1$ extend using the canonical
+$t_+^\alpha f,t_+^{\alpha+1}g$. The distribution identities for
+$t\partial_t(t_+^\alpha f)$ and $\partial_t(t_+^{\alpha+1}g)$
+follow by continuation of the power distribution and the product
+rule. The coefficients of the two residuals in the common
+powers vanish identically for $t>0$, hence at the endpoint by
+smoothness. Thus this extension solves the pair at the given
+frequency, without varying any solution in $\omega$.
+
+The remaining case is $s=1$,
+$\omega=(am+i\delta)/(r_+^2+a^2)$, so $\alpha=-1$ and
+$L_r(r_+)=d_H=\Delta'(r_+)$. We use uniqueness on the radial
+line first. Consider any supported solution $(v_e,z_e)$ of
+\eqref{eq:charged-ordered-pair} with the preceding horizon and
+outgoing bounds. At $\alpha=-1$ allow $v_e$ to be a smooth
+step plus an angularly regular multiple of $\delta_{r_+}$ and
+$z_e$ a smooth step. The ordered differentiation giving
+\eqref{eq:charged-polynomial-pencil} holds for these distributions.
+
+\emph{The energy for a supported pair.}
+For the negative system the static angular form can vanish on the
+unpaired level. The strictly positive radial coefficient in the
+transformed energy will also control that level. Thus the argument
+need not discard an angular channel to obtain vanishing.
+
+At infinity $v_e=e^{-i\eta\omega r}O_{\rm con}(r^C)$ for each
+fixed required word. Its Fourier--Laplace transform $F(\xi)$
+with kernel $e^{-i\xi r}$ is holomorphic for
+$\Im\xi<-\eta\gamma$. Restrict it to $Y(x)=F(\omega x)$,
+$x<-h$. To fix the ordering and signs in the computation,
+in \eqref{eq:charged-polynomial-pencil} substitute
+$\partial_r\mapsto i\xi$ and $r\mapsto i\partial_\xi$ in
+the displayed order, then $\xi=\omega x$. One obtains
+\[
+ a_0Y''+(b_0+i\omega c_0)Y'
+ +(d_0+\omega d_1+\omega^2d_2+i\omega e_0)Y=0,
+\]
+where
+\[
+\begin{aligned}
+ a_0&=x(x+\eta)(x+h),&
+ b_0&=x^2-\eta h-3sx(x+h),\\
+ c_0&=2Mx(x+\eta)^2,&
+ e_0&=M(x+\eta)(x-\eta-3sx),\\
+ d_0&=(b^2-B_\omega^2)x+3sh/2-c B_\omega,&
+ d_1&=2amx^2,\\
+ d_2&=-[2a^2+(a^2+Q^2)(x+2\eta)]x^2-Q^2\eta^2x .
+\end{aligned}
+\]
+Here $B_\omega$ is the same fixed angular operator at all $x$.
+For $\mu=x^{-2}(x+\eta)^{-3s}$, put
+\[
+ P=\mu a_0=\frac{x+h}{x(x+\eta)^{3s-1}},\quad
+ W=(x+\eta)^{-3s}/x,\quad q_0=\mu c_0/2 .
+\]
+One has $P,W>0$, $P'=\mu b_0$, $q_0'=\mu e_0$ and
+$q_0/P=M(x+\eta)/(x+h)$. Set $U=e^{i\omega S}Y$,
+$S=M[x-2\log(-x-h)]$. Thus $S'=q_0/P$ cancels the
+imaginary first derivative. Dividing the surviving bracket
+by $W$ gives, before expanding the angular coefficients,
+\[
+ b^2-B_\omega^2+\frac{3sh/2-cB_\omega}{x}
+                   +2am\omega x+\omega^2 R,
+\]
+where
+\[
+ R=(x+\eta)^2\left(\delta^2-\frac{2M^2}{x+h}\right)
+                                +a^2\eta^2-2a^2x .
+\]
+Consequently the conjugated equation in angular form sense is
+\[
+ (PU')'+W[-\mathcal{K}_s(x)+\omega L_s(x)
+                         +\omega^2(R-V^2)]U=0 .
+\]
+For $u$ in the first-order domain the form of $L_s$ is
+$2amx\|u\|^2-2\Re\langle B_0u,Vu\rangle-(c/x)\langle u,Vu\rangle$.
+It is real. This calculation interprets the square by
+$\langle B_{\bar\omega}u,B_\omega u\rangle$ and requires
+no unstated preservation of a second-order domain by $V$.
+Writing $y=-x-\eta>2$ yields pointwise
+\[
+ R-V^2=y^2\left(\delta^2+\frac{2M^2}{y-2}\right)
+                           +2a^2y-a^2\sin^2\theta>0 .
+\]
+
+At $x\uparrow-h$, the transform is analytic across the endpoint
+since $-\gamma h<-\gamma\eta$. In the required fixed angular
+norms $U=O((-x-h)^{2M\gamma})$ and
+$U'=O((-x-h)^{2M\gamma-1})$. Here $P$ vanishes simply,
+$W$ is bounded, and $R-V^2$ grows at most as $(-x-h)^{-1}$.
+The radial flux vanishes, and the worst integral exponent is
+$4M\gamma-1>-1$. As $x\to-\infty$, near the horizon use
+\[
+ t_+^\alpha f=
+ \big[\partial_t(t_+^{\alpha+1}f)-t_+^{\alpha+1}f'\big]/(\alpha+1)
+\]
+in the generic positive-spin case. After a compact cutoff the two
+undifferentiated terms have absolutely convergent Laplace integral
+and the derivative costs at most $O(1+|x|)$. For negative spin $f$
+is smooth and the zero extension $t_+^\alpha f$ is locally integrable
+since $\Re\alpha>1$; no smoothness of the extension is used.
+This case and the delta-corrected case have the same polynomial times
+$e^{\gamma r_+x}$ bound, also when inserting $r$ to differentiate
+in $x$. The tail away from $r_+$ has an extra exponential margin.
+The factor $e^{i\omega S}$ changes the exponential bound to
+$e^{\gamma(r_+-M)x}=e^{\gamma\delta x}$ times a polynomial.
+These bounds also hold in the required first-order angular
+graph norm, by the radial-jet identities and the horizon
+construction. They yield the other zero boundary flux.
+
+Pair the transformed equation with $U$, integrate in $x$, multiply
+by $\bar\omega$ and take the imaginary part. The entire linear
+angular form drops out at each $x$, even as $U(x)$ varies in
+$\mathcal H$. The result is
+\[
+ 0=\gamma\int_{-\infty}^{-h}
+ \left(P\|U'\|^2+W\langle\mathcal{K}_s(x)U,U\rangle
+             +|\omega|^2 W\langle(R-V^2)U,U\rangle\right)\dd x .
+\]
+Hence $U=0$. Scalar testing of the holomorphic transform on the
+interior ray, the identity theorem and Fourier uniqueness on a
+lower horizontal line give $v_e=0$ as an angular distribution.
+The second equation of \eqref{eq:charged-ordered-pair} gives
+$z_e'=0$ on the entire line. Its support is in $[r_+,\infty)$,
+so this constant distribution vanishes.
+
+\emph{Returning to the exceptional ingoing pair.}
+Supported uniqueness has now been proved even with a point mass in
+the first component. At the exceptional frequency horizon
+injectivity first rules out the pole. The construction below gives
+a homogeneous supported pair with exterior restriction
+\((D_H v,D_H z)\). Once the supported pair vanishes, injectivity of
+\(D_H\) gives \(v=z=0\); no inverse on the full angular space is needed.
+
+At the positive-spin exceptional frequency $\alpha=-1$, put
+$G_H=2Q(Mr_+-Q^2)/d$, $\mathcal B=r_+^2+a^2$, and
+$\zeta=b+iG_H\omega$, so $D_H=i(\zeta-B_\omega)$ and
+$A_H=i(\zeta+B_\omega)$. For every unit graph vector the
+first-order numerical identity above gives
+\[
+ \Im\big((\zeta^2-q_\omega[u])/\omega\big)
+   =\gamma\tau/|\omega|^2+2bG_H-\gamma(G_H^2+d_u).
+\]
+This is strictly positive, since $d_u\le a^2k_0^2$ and
+\[
+ \begin{aligned}
+ G_H^2+a^2k_0^2 &= a^2+4Q^2\mathcal B/d,\\
+ 2bG_H-\gamma(G_H^2+a^2k_0^2)
+ &=6M+\delta\left((6M^2-4Q^2)/d-a^2/\mathcal B\right)>0 .
+ \end{aligned}
+\]
+Indeed $Mr_+-Q^2=d+M\delta$,
+$(d+M\delta)^2+M^2a^2=d\mathcal B$, and
+$\gamma=\delta/\mathcal B$. In particular $(6M^2-4Q^2)/d=4+2M^2/d>6$
+and $a^2/\mathcal B<1$ for either sign of $Q$.
+
+A vector in either horizon kernel would have $q_\omega[u]=
+\lambda^2=\zeta^2$, a contradiction. No inverse of the full angular
+operator is required.
+
+Write \(D_H=D_{r_+}\) and \(t=r-r_+\). For the exterior pair
+\(v=t^{-1}f(t)\), \(z\) smooth, the \(t^{-1}\) term of \(z'=D_rv\)
+gives \(D_H f(0)=0\). Hence \(v\) is smooth. Extend by
+\[
+ (v_e,z_e)=\bigl(\boldsymbol 1_{t>0}D_H v+z(0)\delta_0,\ 
+                         \boldsymbol 1_{t>0}D_H z\bigr).
+\]
+The coefficient \(D_H\) commutes with the two radial rows; its
+one additional angular graph power is supplied by the radial-jet
+bounds, with the same outgoing polynomial class. The first row has
+no defect, since \(\Delta(r_+)=0\) and
+\(\Delta\delta_0'=-d_H\delta_0=-L_r(r_+)\delta_0\).
+The second-row step defect \(D_Hz(0)\delta_0\) is canceled by
+the displayed point term in \(v_e\). This homogeneous supported
+pair is in the previously treated class, so it vanishes. On the
+exterior, injectivity of \(D_H\) gives \(v=z=0\).
+In particular neither horizon factor vanishes on a true eigenchannel,
+for either sign of charge; the correction itself used only $D_H$
+injectivity and one additional angular graph power, not its inverse.
+On a genuine eigenchannel the scalar $D_H(\lambda)$ is nonzero;
+dividing the displayed pair by it gives the normalized point
+coefficient $z(0)/D_H(\lambda)$ without any inverse for the full pencil.
+
+Invert the smooth
+nonzero rescalings in the open exterior and the constant angular
+isomorphism. Both entire four-component systems vanish. The
+proof covers $a=0$ and either nonzero sign of $Q$ without taking
+a singular $Q\to0$ limit.
+
+For $Q=0$ the scalar and neutral transforms of \S\ref{analytic-scalar}
+give vanishing for all four spins on full angular sections. The
+sphere realization exchanges the regular powers $|m+s|$ and $|m-s|$
+under polar reflection, including at a critical zero power. The
+positive-spin supported primitive and point corrections cover
+every smooth physical horizon branch. The independent differential reflection and its exact
+one-ended amplitudes are computed in \S\ref{sec:neutral-real}.
+\end{proof}
+\subsection{The charged real rays and their synchronous endpoint}
+\label{sec:charged-real}
+On the real axis the energy identity of
+\S\ref{sec:full-complex-radiation} loses its positive imaginary-frequency
+factor. The same transformed equation still has a conserved current.
+Its values at the two ends have opposite signs unless the relevant
+amplitudes vanish. We keep track of which end supplies each sign
+for both real frequency rays.
+
+Fix $Q\ne0$, $\omega\in\mathbb R\setminus\{0\}$ and $m$.
+Project the ordered pair \eqref{eq:charged-ordered-pair} to any
+eigenspace of the real self-adjoint $B_\omega$. By
+\S\ref{sec:full-complex-radiation} these eigenspaces are finite
+dimensional and complete at fixed $m$. The orthogonal projections
+commute with the radial equations and preserve horizon smoothness
+and the common outgoing conormal order.
+
+Consider first any homogeneous supported pair of that equation
+whose exterior fields have the stated ends. Generically the
+horizon fields are $v=t_+^\alpha f$, $z=t_+^{\alpha+1}g$,
+$t=r-r_+$, as in \S\ref{sec:full-complex-radiation}.
+For $\alpha=1$ the ordinary zero extension works. At the positive
+synchronous point allow smooth steps plus terms supported at $t=0$
+of order at most one in $v$ and zero in $z$. We treat these pairs at the synchronous endpoint
+below, starting with their point matrix.
+
+Use the same un-conjugated transform $Y(x)=\widehat v(\omega x)$
+and $x<-h$ as on the complex ray. It is smooth through $-h$:
+the compact near-horizon part has entire transform, while the
+tail is $e^{-i\eta\omega r}$ times a symbol of one common order.
+Integrating by parts arbitrarily often on the latter gives smooth
+boundary values of the lower-half-plane transform away from
+$x=-\eta$. The polynomial equation on the band, multiplied by
+$\mu$, has derivative terms $(PY')'+2i\omega q_0Y'$ and
+zeroth-order imaginary term $i\omega q_0'Y$. The remaining
+zeroth-order operator is self-adjoint because it is a real
+polynomial in $B_\omega$. Thus
+\[
+  J=(P/\omega)\Im\langle Y,Y'\rangle+q_0\|Y\|^2
+\]
+is constant. At $-h$ it equals $q_0(-h)\|Y(-h)\|^2\ge0$,
+where $q_0(-h)>0$.
+
+Put $F=e^{i\omega r_+x}Y$, $\xi=\omega x$ and
+$\varepsilon=\operatorname{sgn}\xi$. For the generic exponents,
+including $\alpha=1$, let $G_\chi(\xi)=
+e^{-ir_+\xi}\widehat{\chi t_+^\alpha u}(\xi)$ denote the compact
+horizon part, with $\chi=1$ near zero. The signed cutoff
+calculation in Lemma~\ref{lem:real-radial-current} gives
+\[
+ e^{ir_+\xi}G_\chi(\xi)=|\xi|^{-1-\alpha}
+     \bigl(g_\varepsilon+O(|\xi|^{-1})\bigr),\qquad
+ g_\varepsilon=\Gamma(1+\alpha)e^{-i\varepsilon\pi(1+\alpha)/2}u(0).
+\]
+The differentiated expansion follows by insertion of $-it$.
+On this ray the dephased far part is $O(|x|^{-N})$ through two
+derivatives with the finite symbol bounds above, rapid with all
+orders. Thus $\|F^{(k)}\|=O(|x|^{-1-\Rea\alpha-k})$ for $k=0,1$.
+At the pole $\alpha=-2$ the smooth step plus the allowed point
+terms give these same bounds directly, without a Gamma factor.
+
+In the current
+\[
+ J=(P/\omega)\Im\langle F,F'\rangle+
+                  (q_0-r_+P)\|F\|^2
+\]
+the first term is $O(|x|^{-1})$, since $P\sim |x|^{1-3s}$.
+As $q_0/P\to M<r_+$, for the generic exponents the remote limit is
+$(M-r_+)|\omega|^{3s-1}\|g_{-\operatorname{sgn}\omega}\|^2$.
+In the unscaled $\xi$ coordinate the current is $|\omega|^{1-3s}J$.
+This coefficient uses one-end data only.
+
+For a fixed real angular value the common real part of $A_r,D_r$
+is $-2sQ(Mr-Q^2)\omega/(M^2-Q^2)\ne0$ up to the horizon.
+The local scalar operator
+$\mathcal L=\partial_r A_r^{-1}(\Delta\partial_r+L_r)-D_r$
+has roots $0,\alpha$. For the actual ingoing pair write
+$v=t^\alpha f$ and $z=t^{\alpha+1}g$. The ordered rows give
+\[
+ f'= -\frac{\alpha\Delta/t+L_r}{\Delta}\,f
+           +\frac{A_r}{\Delta/t}\,g,\qquad
+ t g'+(1+\alpha)g=D_rf .
+\]
+The coefficient of $f$ is smooth since
+$L_r(r_+)=-\alpha\Delta'(r_+)$. If $f(0)=0$ in the negative system,
+Lemma~\ref{lem:bounded-euler-volterra} applies with $q=0$
+because $\Rea\alpha=1$. In the positive system off the pole
+$\alpha=-2+i\nu$, $\nu\ne0$. The second row at $0$ gives
+$g(0)=0$, the first gives $f'(0)=0$, and differentiating the
+second gives $(2+\alpha)g'(0)=0$. Thus $(f,g)=O(t^2)$ and
+the same lemma applies with $q=2$. No scalar elimination is needed
+for either endpoint argument.
+
+The two computed currents decide the original horizon amplitude directly.
+At nonpole $\alpha$ (including $\alpha=1$), the Gamma factor in
+$g_{-\operatorname{sgn}\omega}$ is finite and nonzero.
+Constancy of $J$, nonnegativity at $-h$, and $M-r_+<0$ give
+$f(0)=0$ for $v=t^\alpha f(t)$. The endpoint argument kills both
+amplitudes locally; ordinary uniqueness of the ordered pair away
+from the horizon gives $v=z=0$. No value of either original
+horizon amplitude was imposed.
+
+\emph{The role of the point terms at synchronism.}
+Eliminating the coefficient of the most singular power alone would
+still leave a possible lower-order pole and a defect of the smooth
+step. The current will first be applied to pure point pairs, then
+to the extension of the exterior pair. Its first use determines
+whether the correction is unique; its second determines the trace.
+
+At $\alpha=-2$, the positive system is synchronous. Put
+$t=r-r_+$, $d_H=\Delta'(r_+)$, and write
+\[
+ \begin{aligned}
+ \Delta&=d_Ht+t^2,\qquad L_r=2d_H+L_1t+O(t^2),\\
+ A_r&=A_0+kt,\qquad D_r=D_0+kt,\qquad k=R_1'.
+ \end{aligned}
+\]
+For any homogeneous supported step-plus-point pair in these orders,
+let $c_1\delta'_0+c_0\delta_0$ be the point part of $v$.
+Then $F=i\omega x c_1+c_0+O(|x|^{-1})$ with differentiated
+remainder $O(|x|^{-2})$. Here $P\sim|x|^{-2}$, $q_0/P\to M$,
+and $q_0=M/[x(x+\eta)]$, so
+\[
+ J(-h)=\frac{M}{2h}|F(-h)|^2
+       =(M-r_+)\omega^2|c_1|^2 .
+\]
+The last expression is $(M-r_+)|c_1|^2$ in the $\xi=\omega x$
+normalization. The coefficient identity and the current hold for
+the scalar pencil at any real angular parameter $\lambda$, not just
+an eigenvalue of an actual angular field.
+
+Fix such a $\lambda$, and set $J_0=A_0D_0+L_1-2$,
+$C=D_0J_0-d_Hk$.
+For a point pair $v=c_1\delta'_0+c_0\delta_0$, $z=b_0\delta_0$,
+a prescribed first-row defect $\rho\delta_0$ gives
+\[
+ b_0=((2-L_1)c_1+d_Hc_0-\rho)/A_0.
+\]
+Indeed $t\delta_0''=-2\delta_0'$, $t^2\delta_0''=2\delta_0$;
+the derivative-of-delta term cancels. The second-row defect
+$z'-D_rv$ then has coordinates
+\[
+ N\binom{c_1}{c_0}-\binom{\rho/A_0}{0},\qquad
+ N=\begin{pmatrix}-J_0/A_0&d_H/A_0\\ k&-D_0\end{pmatrix},
+ \qquad \det N=C/A_0
+\]
+in $(\delta'_0,\delta_0)$, since $t\delta'_0=-\delta_0$.
+At $\rho=0$ this is also the action of $\mathcal L$ on the two point
+jets. A vector in $\ker N$ gives a homogeneous pure point pair.
+The use of the modified Wronskian on this pure point space is
+Hintz's argument \cite[\S4.2 and eq.~(19)]{HintzKNModes}.
+If $\mathcal W_{\rm H}$ is his current in the $\xi$ variable,
+then $J(x)=|\omega|^2\mathcal W_{\rm H}(\omega x)$ here, since $s=+1$.
+The identification $\delta_0^{(j)}\mapsto(i\omega x)^j$ intertwines
+$t,\partial_t$ with $(i/\omega)\partial_x,i\omega x$. Thus the dephased
+scalar equation holds for $F=c_0+i\omega x c_1$, with no exterior data.
+Clearing the denominator of its constant current gives
+\[
+ x(x+\eta)^2J=(x+h)\Im(\bar F F')/\omega+
+    [M(x+\eta)-r_+(x+h)]|F|^2 .
+\]
+The cubic coefficient and evaluation at $x=-h$ (using $h-\eta=2$) give
+$J=(M-r_+)\omega^2|c_1|^2=M|c_0-i\omega h c_1|^2/(2h)$.
+The strict opposite signs give $c_1=c_0=0$, so $C\ne0$ for every real $\lambda$.
+The point system solves every
+prescribed pair of defects of these orders. For an original ingoing pair, put
+$v=f t^{-2}+l t^{-1}+v_{\rm sm}$, $z=g_{-1}t^{-1}+z_{\rm sm}$.
+The negative powers in the ordered equations give
+$g_{-1}=-D_0f$, $D_0l=-kf$ and $d_Hl=-J_0f$.
+Equivalently $(-f,l)\in\ker N$, so $f=l=g_{-1}=0$.
+
+The smooth step now has defect $(0,G\delta_0)$ where
+$G=z(0)=2d_Hv(0)/A_0$. The unique correcting point pair has
+\[
+ (c_1,c_0,b_0)=\frac G C(d_H,J_0,d_HD_0).
+\]
+This formula also describes the point part of any homogeneous pair
+of smooth steps and point terms with the indicated orders: the step's
+first row has no point defect and its second has $G\delta_0$.
+The leading point coefficient is $c_1=d_HG/C$, so its remote
+current is $(M-r_+)\omega^2|d_HG/C|^2$ (without $\omega^2$
+in the $\xi$ normalization). The same comparison therefore forces
+$c_1=0$ and $G=0$.
+All point coefficients vanish and the smooth step has $v(0)=z(0)=0$.
+The ordered equations for $(u,w)=(z,v)$ now fit
+Lemma~\ref{lem:bounded-euler-volterra} directly with $a=2$ and
+$q=0$, since $L_r/(\Delta/t)=2+O(t)$. They give $v=z=0$.
+This proves both supported uniqueness and vanishing of the original
+pair.
+Exhaust the real angular eigenspaces and undo the
+invertible changes to recover both entire first-order systems at
+either real frequency sign, including synchronism. No nonreal
+angular eigenbasis or estimate uniform as $\omega\to0$ is used.
+\subsection{Real and stationary neutral radiation on Kerr}\label{sec:neutral-real}
+
+At $q=0$ the equations split into vacuum gravity and source-free Maxwell. Orient the axis so that $a\ge0$, using any fixed axis at $a=0$, and take $\sigma\in\R$.
+
+Fix $m$ and $s\in\{-2,-1,1,2\}$. Put
+$k=(r^2+a^2)\sigma-am$ and $H=\exp(-i\int k/\Delta\,\dd r)$.
+For the Boyer--Lindquist field $R_s$, its ingoing component
+$B_s=H^{-1}\Delta^sR_s$ is smooth at the future horizon.
+At nonzero real frequency every Euler and angular derivative of
+$HR_s$ has a single finite polynomial order by finite differential
+extraction. The angular operator is
+\[
+ A_s=-\frac1{\sin\theta}\partial_\theta(\sin\theta\,\partial_\theta)
+ +\frac{(m+s\cos\theta)^2}{\sin^2\theta}
+ +2as\sigma\cos\theta-a^2\sigma^2\cos^2\theta .
+\]
+The smooth zeroth-order potential preserves the self-adjoint elliptic spin-section domain on the sphere, so the eigenfunctions form an orthonormal basis. 
+
+In the polar trivialization a smooth axial coefficient is the pole distance to the power $|m+s|$ at the north pole and $|m-s|$ at the south, times a smooth even factor.
+
+For $s<0$, $\sigma\ne0$, restrict the fixed-$m$ field to a
+bounded spectral band of $A_s$. The changes between end charts
+are radial. In the dimensionless variables of
+Lemma~\ref{lem:real-radial-current} write $\omega=\sigma$,
+$h=2am\sigma-a^2\sigma^2-A_s$. The Teukolsky equation
+\cite[eqs.~(4.7)--(4.10)]{Teukolsky} reads
+\[
+ pR_s''+(s+1)p'R_s'
+ +\left[(K^2-is p'K)/p+2isK'+h+s\right]R_s=0.
+\]
+Here $H'/H=-iK/p$ in the variable $y$. Conjugating by $f=HR_s$
+cancels the two terms proportional to $is p'K/p$ and gives
+\eqref{eq:common-real-radial}. Since $f=H^2\Delta^{-s}B_s$,
+it has the horizon exponent $-s-2iK(1)$ with smooth coefficient.
+Lemma~\ref{lem:real-radial-current} on every spectral band gives
+$R_s=0$ for both real frequency signs, including $\sigma=m\Omega_H$.
+In the normalization of \cite[\S II.A.3]{AMPW}, the
+radial unknown is $\mathfrak R_s=\Delta^{s/2}R_s$. Its outgoing
+normal solution in arXiv:1607.02759v2, Definition~3, eq.~(24), is
+$e^{i\sigma r}r^{2iM\sigma-s-1}$, equivalently
+$e^{i\sigma r_*}r^{-s-1}$ in Remark~5(3), eq.~(30), up to a
+nonzero constant and a classical factor tending to one. The
+unrescaled $R_s$ consequently has power $r^{-2s-1}$ after removal
+of its outgoing phase. Lemma~\ref{lem:real-radial-current}
+uses the conormal bound on $HR_s$ and the sign of the conserved
+transformed current for each real $\sigma\ne0$.
+
+At $\sigma=0$ the two extreme Maxwell components are
+$S^{-1-\beta}$ and the extreme Weyl components are
+$S^{-2-\beta}$. In Teukolsky's normalization the positive fields
+are $\phi_0,\dot\Psi_0$ and the negative fields are
+$w^2\phi_2,w^4\dot\Psi_4$, $w=r-ia\cos\theta$
+\cite[Table~1 and eqs.~(4.7)--(4.10)]{Teukolsky}.
+The phase $H$ is smooth and nonzero in $1/r$, giving
+\begin{equation}\label{eq:neutral-static-weight}
+                 R_{-j},\ B_j\ \in S^{j-\beta},\qquad j=1,2 .
+\end{equation}
+
+At zero frequency $B_{-j}$ and $B_j$ solve
+$P_j(A_{-j}(0)+j^2I)B_{-j}=0$ and
+$P_{-j}(A_j(0)+j^2I)B_j=0$ respectively, by the conjugated
+equation below. Their Casimir eigenvalues are $\ell(\ell+1)$,
+$\ell\ge j$, by the spin-sphere spectrum in
+\S\ref{sec:full-complex-radiation}.
+For $n=j,-j$ the respective ingoing fields are
+$O(r^{-n-\beta})$ by \eqref{eq:neutral-static-weight} and
+$B_{-j}=H^{-1}\Delta^{-j}R_{-j}$. This is $o(r^{\ell-n})$.
+Lemma~\ref{lem:casimir-static-polynomial} gives vanishing on
+every harmonic and hence on the angular space, also at $am=0$.
+On the weak line at infinity alone it gives
+$R_{-j}=H\Delta^j B_{-j}=r^{j-\ell-1}e(1/r)$ with $e$
+analytic, with all differentiated bounds. Neither this local
+assertion nor the channelwise proof asserts bounds uniform in $\ell$.
+
+The supported primitive in \S\ref{analytic-scalar} acts on a
+distribution already extended across the horizon. The differential
+reversal below instead acts on the physical ingoing variable.
+Its behavior at infinity decides whether its image could vanish,
+without having to prescribe a nonzero horizon value.
+
+For $s=1,2$ put $j=-s$. The spin-reflection identity supplies a separate
+one-ended normalization. At signed spin $\varsigma\in\{s,j\}$, direct
+conjugation of the Teukolsky equation gives $E_\varsigma B_\varsigma=0$,
+where
+\begin{align*}
+ E_\varsigma&=\Delta\partial_r^2+P_\varsigma^\sharp\partial_r+C_\varsigma, &
+ P_\varsigma^\sharp&=(1-\varsigma)\Delta'-2ik,\\
+ C_\varsigma&=2i(2\varsigma-1)\sigma r-\varsigma-A_\varsigma-a^2\sigma^2+2am\sigma .
+\end{align*}
+Put $Ju(\theta)=u(\pi-\theta)$ at fixed $m$. It interchanges the smooth
+pole conditions and satisfies $JA_s=A_jJ$. For $n=2s$ the three
+coefficients below $\partial_r^{n+2}$ in $\partial_r^n E_s$ are
+$n\Delta'+P_s^\sharp$, $\binom n2\Delta''+n(P_s^\sharp)'+C_s$, and
+$\binom n2(P_s^\sharp)''+nC_s'=2i\sigma n(2s-n)=0$.
+After reflection the first two are $P_j^\sharp,C_j$. Hence
+$\widetilde B_j=J\partial_r^{2s}B_s$ is smooth at the horizon and
+$\widetilde R_j=H\Delta^{-j}\widetilde B_j$ solves the negative-spin
+equation. At nonzero frequency
+\[
+ H\widetilde R_j=\Delta^{-j}J(\partial_r-2H'/H)^{2s}(\Delta^sHR_s)
+\]
+is of common conormal order on the real rays, and of polynomial
+order for each fixed word in the open upper half-plane, by the
+ordered product rule and the order-zero symbol $H'/H$. At zero
+frequency the $2s$ derivatives compensate the radial weights.
+For nonzero frequency an identically zero image makes $B_s$ a
+polynomial of degree $d<2s$. Then $HR_s=H^2\Delta^{-s}B_s$ has
+a nonzero incoming leading term: on a real ray its $k$-th Euler
+derivative has order $d-2s+k$ with leading factor $(-2i\sigma)^k$,
+and on a nonreal upper ray its norm grows exponentially on an
+angular open set. Thus the reversal has nonzero image for every
+nonzero one-ended outgoing solution and preserves the full pole
+conditions. The separated leading coefficients and their derivatives
+are given by the one-ended expansion in \S\ref{analytic-scalar}.
+For the local negative-spin branch take $j=-1,-2$ and replace
+$A_j$ by any $\Lambda\in\mathbb C$, without needing an actual
+angular eigenfunction or an infinity hypothesis. If $\Im\sigma>0$, put
+$t=r-r_+$, $D=\Delta'(r_+)$ and $k_+=k(r_+)=(r_+^2+a^2)\sigma-am$.
+The indicial polynomial of $E_j$ is $D\lambda(\lambda-j-2ik_+/D)$.
+Its roots are $0$ and $j+2ik_+/D$; the latter has real part
+$j-2(r_+^2+a^2)\Im\sigma/D<0$. Writing $\beta=j+2ik_+/D$,
+divide by $\Delta/t$ and apply Lemma~\ref{lem:bounded-euler-volterra}
+to $(B_j,B_j')$ with $a=1-\beta$ and $q=0$.
+The coefficients are analytic for
+every indicated $\Lambda$. This gives the analytic root-zero
+line and uniqueness for smooth data of fixed trace. The equivalent
+Taylor divisors $n(n-\beta)$ are nonzero and grow quadratically.
+Reduction of order through its nonvanishing solution gives the other branch by
+integrating $t^{j+2ik_+/D-1}$ times a nonvanishing analytic factor.
+Its leading singular power has nonzero coefficient, including when
+an integral root difference also produces a logarithm. Thus every
+smooth solution belongs to the root-zero line. Since $R_j=H\Delta^{-j}B_j$,
+a nonzero local ingoing channel has $R_j=c_1t^{-j-ik_+/D}(1+O(t))$,
+$c_1\ne0$, including integral root differences.
+
+This proves the extreme-field vanishing for the vacuum branch
+of the aligned reconstruction, also at $a=0$. At a rotating
+member it includes the enlarged physical horizon class. Indeed at $\sigma=m\Omega_H\ne0$, $x=r-r_+$, the
+indicial polynomial of $E_s$ on the regular ingoing field is
+$(r_+-r_-)\lambda(\lambda-s)$. For $s=1,2$ its larger Frobenius branch
+$x^s(1+O(x))$ is smooth and has zero horizon value. In the radial
+normalization of \cite[Definition~3, (25), Lemma~4]{AMPW}
+it has exponent $+s/2$, while the selected ingoing branch there has
+exponent $-s/2$. Compare the horizon-coefficient argument in
+\cite[Prop.~4.4, pp.~3945--3946]{AHW}. The differential reversal
+above applies to every smooth ingoing solution, using its outgoing
+end also when its horizon value vanishes.
+\section{Reconstruction of the physical metric and field}
+\subsection{An aligned spinor and its infinitesimal symmetry}
+
+Radiative vanishing leaves a reconstruction problem: the metric
+and Maxwell field themselves need not vanish. We choose a principal
+dyad using the middle Maxwell scalar on a charged background and
+the middle Weyl scalar on a neutral one. The divergence of the
+aligned Killing spinor then produces a time symmetry of the metric.
+Showing that the same vector controls the Maxwell field is a
+separate step.
+
+At nonzero frequency take any strict electric background. At $a=0$ choose an arbitrary axis for the angular decomposition. The spherical stationary kernel is included in the global reconstruction and stated in Lemma~\ref{lem:spectral-spherical}. For a metric and field variation $(h,f)$ the physical gauge action of $V$ is $(\mathcal L_Vg,\mathcal L_VF)$. In potential variables $f=\dd p$ it is convenient to include the scalar gauge and to write
+\[
+              K(V,\varphi)=(\mathcal L_Vg,\iota_VF+\dd\varphi).
+\]
+Let $F_1$ be the real unit charging field on the fixed background. It equals $F/q$ at $q\ne0$ and $\partial_q F|_{q=0}$ at $q=0$. It is source-free, with unit electric flux, zero magnetic flux, and middle Newman--Penrose component $1/(2(r-ia\cos\theta)^2)$. Both closed forms $F_1^\pm=F_1\pm i*F_1$ are nondegenerate on the complexified exterior tangent space.
+
+We shall use a simple consequence when the metric variation is zero. At $q\ne0$ the stress variation in spinors is proportional to $\dot\phi\otimes\widetilde\phi+\phi\otimes\dot{\widetilde\phi}$, with both background factors nonzero. Its vanishing forces the varied unprimed and primed factors to be multiples of their background factors, with opposite multipliers. At $q=0$ vanishing of the two extreme components in each chirality directly gives proportionality to the corresponding middle spinor of $F_1$. Thus in either case the chiral fields are $f^\pm=c_\pm F_1^\pm$. For a complex mode the primed extreme equations follow from the unprimed ones applied to its conjugate at $-\bar\sigma$. Maxwell's equations give $\dd c_\pm\wedge F_1^\pm=0$. Wedge multiplication by a nondegenerate two-form in four dimensions is an isomorphism from one-forms to three-forms, hence $c_\pm$ are constants. The resulting physical fields are in the complex span of $F_1,*F_1$.
+
+For $q\ne0$ use the regular four-component radiative systems of \cite{HintzKNModes}. Near the principal Maxwell dyad the middle scalar $q/[2(r-ia\cos\theta)^2]$ never vanishes at finite radius. The two infinitesimal null rotations therefore put the extreme Maxwell scalars equal to zero. In this dyad Theorem~\ref{thm:full-radiative-uhp} for $\Im\sigma>0$, the real current in \S\ref{sec:charged-real} for real $\sigma\ne0$, and the stationary calculation in \S\ref{sec:stationary-weak-end}, set the four radiative Weyl scalars and $\kappa_{\mathrm{NP}},\sigma_{\mathrm{NP}},\lambda_{\mathrm{NP}},\nu_{\mathrm{NP}}$ equal to zero. These are the two regular systems of the source. In particular the first-order geodesic and shear equations are available also at a zero of a coefficient in their second-order elimination. 
+
+A smooth tensor yields smooth spin sections at the two poles. The horizon-regular boost $(l,n)\mapsto(\Delta l,\Delta^{-1}n)$ gives powers $\Delta^b$ for the Weyl scalars of boost weight $b$ and powers $\Delta^{2},\Delta,\Delta^{-1},\Delta^{-2}$ for $(\kappa_{\rm NP},\sigma_{\rm NP},\lambda_{\rm NP},\nu_{\rm NP})$, respectively. The change from ingoing to Boyer--Lindquist time and azimuthal angle contributes the radial factor
+\[
+ H(r)=\exp\left(i\int^r\frac{-(s^2+a^2)\sigma+am}{\Delta(s)}\,\dd s\right)
+\]
+for temporal factor $e^{-i\sigma t}$ and axial factor $e^{im\phi}$. At the horizon it is $H^{-1}$ times each indicated boost-weighted component that extends smoothly. 
+
+At each nonzero frequency in the closed upper half-plane multiplication by $H$ removes the outgoing radial phase at infinity up to the exponential of a bounded smooth symbol. The extraction differentiates the physical tensors at most twice in potentials and uses coefficients whose conormal derivatives have a common polynomial order. On the real rays the physical boundary condition therefore gives a single polynomial order for \emph{all} Euler and angular derivatives of each extracted amplitude. This is the real outgoing class of \cite{HintzKNModes} and Lemma~\ref{lem:real-radial-current}. In the open upper half-plane Theorem~\ref{thm:full-radiative-uhp} even permits different orders for different words. Taking every axial Fourier coefficient of a smooth physical mode proves the vanishing of the entire two systems. No axial symmetry of the perturbation is assumed.
+
+For $q=0$, the spin-$\pm2$ and $\pm1$ extreme fields vanish by
+Theorem~\ref{thm:full-radiative-uhp} in the open upper half-plane and
+\S\ref{sec:neutral-real} on the real axis, including zero in the decaying stationary class below. The metric satisfies the vacuum equation to first order since the background Maxwell field is zero. The background $\Psi_2=-M/(r-ia\cos\theta)^3$ is nonzero at every finite exterior point. The two infinitesimal null rotations of $o$ and $\iota$ change the off-middle Weyl components $\Psi_1,\Psi_3$ by $3b\Psi_2,3c\Psi_2$ respectively; choose $b,c$ to kill them. They leave the first-order extreme components zero. Contract $\nabla^{AA'}\Psi_{ABCD}=0$ in this dyad. Its outer components, differentiating the two vanished Weyl components at either end, have only $3\Psi_2$ times $\kappa_{\rm NP},\sigma_{\rm NP},\lambda_{\rm NP},\nu_{\rm NP}$ left. These four spin coefficients thus vanish. 
+
+The four other components give $\dd\Psi=-3\Psi U$, where $\Psi=6\Psi_2$ and $U$ is displayed below. This is the vacuum dyad calculation of \cite[\S2.5]{ColeVK}.
+
+The first-order geometry may be written over $\C[\epsilon]/(\epsilon^2)$. For real perturbations this ring has its ordinary real structure fixing $\epsilon$. Set $e_{AB}=o_{(A}\iota_{B)}$. In the aligned dyad write $\phi_{AB}=\Phi e_{AB}$. At $q=0$ the Maxwell spinor is first order and its two vanishing extremes persist under the first-order Weyl alignment. The four Maxwell equations and the dyad derivative formulas give
+\[
+ \nabla\Phi=-2\Phi U,\qquad
+ U_{AA'}=\mu o_A\bar o_{A'}-\pi o_A\bar\iota_{A'}
+       +\tau\iota_A\bar o_{A'}-\varrho\iota_A\bar\iota_{A'} .
+\]
+The symbols $\mu,\pi,\tau,\varrho$ are the usual principal spin coefficients. With the indicated four geodesic and shear coefficients zero, substituting the dyad derivatives of \cite[eqs.~(22)--(23), (29)]{ColeVK} into the four symmetric components of $\nabla_{A'(A}(v e_{BC)})$ gives precisely $\nabla v=vU$. Take $v=c\Phi^{-1/2}$ when $q\ne0$, and $v=c\Psi^{-1/3}$ when $q=0$, with constant $c$ chosen to give $v_0=\frac23(r-ia\cos\theta)$. 
+
+The spinor $\kappa_{AB}=ve_{AB}$ is global. In the charged case it is a scalar multiple of $\Phi^{-3/2}\phi_{AB}$ with the branch of $\Phi^2=-2\phi_{CD}\phi^{CD}$ fixed by its background. On Kerr the self-dual Weyl endomorphism has a simple non-null eigenline spanned by $e_{AB}$, separated from the double eigenvalue since $\Psi_2\ne0$. Project a lift of the global background eigenvector onto this line and normalize $e_{AB}e^{AB}=-1/2$, choosing its background sign. The local principal dyads just described identify the resulting smooth eigenvector and scalar globally, also to first order. Consequently
+\begin{gather*}
+ \nabla_{A'(A}\kappa_{BC)}=0,\qquad
+ \xi_{AA'}=\nabla^B{}_{A'}\kappa_{AB},\\
+ 2\nabla_{(AA'}\xi_{BB')}=-6\kappa_{(A}{}^C\Phi^{\rm Ric}_{B)CA'B'}=0.
+\end{gather*}
+Here the last equality uses the electrovacuum Ricci spinor $2\phi_{AB}\phi_{A'B'}$ and alignment. The primed factor can be independent in a complex mode. All displayed derivative identities use only the field equations modulo $\epsilon^2$. Their background divergence is $T$. For example in a Kinnersley dyad, with $z=r+ia\cos\theta$, the divergence is
+\[
+ n+\frac{\Delta}{2|z|^2}l+\frac{ia\sin\theta}{\sqrt2\bar z}m
+       -\frac{ia\sin\theta}{\sqrt2 z}\bar m=T.
+\]
+The radial and angular components cancel and its time component is one.
+At $a=0$, set $f=\Delta/r^2$,
+$l=f^{-1}\partial_t+\partial_r$ and
+$n=(\partial_t-f\partial_r)/2$. The angular terms vanish and
+$n+(f/2)l=T$. Thus at a spherical member the same spinor
+and its variation give the time symmetry, with no division
+by the spin. The charged construction uses the nonzero middle
+Maxwell scalar at finite $r$. At $q=0$ it uses the nonzero
+background Weyl scalar. 
+
+Raising the index with the varied metric gives $\xi=T+\epsilon X$ and hence
+\begin{equation}\label{eq:ks-physical-mode}
+                 \mathcal L_T h+\mathcal L_X g=0.
+\end{equation}
+The construction of $X$ is a stationary-coefficient local differential
+operation smooth in a horizon-regular frame.
+
+\paragraph{Time symmetry of the physical pair.}
+\leavevmode\par
+\noindent Write $u=(h,f)$ and $\mathsf G(Y)=(\mathcal L_Yg,\mathcal L_YF)$.
+Suppose $u$ is a physical solution for which the aligned construction
+above gives $X$ in \eqref{eq:ks-physical-mode}; on a neutral
+background also assume both Maxwell extremes vanish in each
+chirality. Reality supplies the other chirality for real fields.
+On the stationary product where these hypotheses hold,
+\begin{equation}\label{eq:joint-physical-time}
+       \mathcal L_T u + \mathsf G(X)=0 .
+\end{equation}
+Put $e=\mathcal L_T f+\mathcal L_X F$. At nonzero total charge use
+the varied fields modulo $\epsilon^2$, with unprimed form
+$\mathcal F=F-i*_gF$ and $J^4=I=\mathcal F_{ab}\mathcal F^{ab}$.
+The body of $I$ is nonzero. As $I$ is proportional to $\Phi^2$,
+the branch inherited from $\kappa\propto\Phi^{-3/2}\phi$ gives
+$\xi^b=C\nabla_a(J^{-3}\mathcal F^{ab})$, with the fixed
+normalization $C$ giving background vector $T$.
+Both $\dd\mathcal F$ and $\nabla_a\mathcal F^{ab}$ vanish by
+Maxwell's equations. In an oriented orthonormal frame write
+$E_j=\mathcal F_{0j}$. Chirality gives
+$\mathcal F_{ij}=i\varepsilon_{ijk}E_k$, whence
+$\mathcal F^{ab}\mathcal F_{bd}=(\sum_j E_j^2)\delta^a_d$ and
+$I=-4\sum_j E_j^2$. Thus
+\[
+ \iota_\xi\mathcal F=-\tfrac C4 I\,\dd(J^{-3})
+                     =\tfrac{3C}4\,\dd J .
+\]
+Cartan's identity gives $\mathcal L_\xi\mathcal F=0$. Since $\xi$
+is Killing modulo $\epsilon^2$, its Lie derivative commutes with
+the varied Hodge star, so $e-i*e=0$ at first order.
+By \eqref{eq:ks-physical-mode} and covariance $(0,e)$ solves the
+linearized equations. Its vanishing stress variation then reduces
+to the nonzero background unprimed factor tensored with the primed
+defect, so the latter vanishes too. The factors $Q_e\pm iQ_m$
+are nonzero on a dyon, and no reality relation is used between
+the varied chiralities. No potential or period test is needed.
+
+At zero charge $F=0$, and the original $f$ itself satisfies the
+uncoupled Maxwell equations, irrespective of $h$. Its two
+vanishing extremes in each chirality imply $f^{\pm}=c_\pm F_1^\pm$;
+Maxwell closure and the same wedge isomorphism give constant
+$c_\pm$. Thus $e=\mathcal L_T f=0$ without a period test.
+For real time-domain data one may take $\operatorname{Re}X$;
+for a complex mode keep $X$ at its given frequency.
+
+For the charged weak histories below the complete auxiliary
+equations and the alignment hold distributionally. The same
+argument applies after taking the coefficient of $\epsilon$:
+all products use smooth background coefficients, and $\dd^2=0$
+holds distributionally. No product of two distributions, stronger
+derivative bounds or sphere trace is required.
+
+The same alignment applies to a smooth, arbitrary-time
+nonradiating field in Corollary~\ref{cor:nonmodal}. In the charged
+aligned frame the four physical invariants give zero for the four
+nonmiddle Weyl scalars. In the remaining first-order equations
+\cite[(1a)--(1d)]{HintzKNModes} the principal shear and geodesic
+coefficients are multiplied by
+\[
+  3(M-q^2/z)\ \pm\ q^2\bar z/z^2,\qquad z=r+ia\cos\theta .
+\]
+These analytic background coefficients tend to $3M\ne0$ and hence
+are nonzero on dense sets; the smooth auxiliary fields vanish
+everywhere by continuity in regular frames. The identities are
+local differential equations in time and azimuth, so no temporal
+separation is needed. At zero charge use the vacuum Bianchi
+argument above and the two neutral Maxwell extremes in each
+chirality.
+
+There are two ways to use the physical time identity
+\eqref{eq:joint-physical-time}. On a finite time interval we can
+integrate to obtain a stationary representative. For a nonzero
+mode we can instead divide by its time frequency. Neither operation
+classifies the stationary remainder under a weak end condition.
+
+Since $T=\partial_t$ in the regular stationary product, solve
+$[T,V]=-X$ by integration from one slice, identifying vector
+fibres by the stationary flow. Then
+$\mathcal L_T(u-\mathsf G(V))=0$ by \eqref{eq:joint-physical-time}.
+The primitive is smooth through the axes and horizon. For a
+polynomial perturbation $X$ has no larger temporal degree and
+$V$ has at most one additional degree.
+In the potential sector, after removing the magnetic period, a
+stationary representative of the potential is obtained by integrating
+the closed spatial one-form $\iota_T\tilde f$ and taking a spatial
+primitive of the zero-period spatial two-form, where
+$\tilde f=f-\mathcal L_VF$. Here $H^1(\Sigma)=0$.
+The six-parameter classification applies if the stationary
+representative satisfies the required weak end.
+
+\paragraph{Pure gauge from integrable past data.}
+On a charged horizon-regular stationary product extending to
+$t_*\to-\infty$, assume the complete physical equations and
+vanishing of both complete first-order radiative systems, including
+the auxiliary spin coefficients. In particular a weak solution does
+not require division by a coefficient with zeros to deduce this
+auxiliary vanishing. The Maxwell alignment and the spinor are
+algebraic in $(h,f)$ in regular charts, since the principal
+background Maxwell scalar does not vanish. Taking the divergence
+and varying the connection gives $X$ by at most one derivative
+of $(h,f)$. In potential variables $f=\dd p$ this is a stationary
+operator $X=\mathcal D(h,p)$, of order at most one on $h$ and two
+on $p$. For a fixed dyon the alignment may be formed after the
+algebraic rotation of $(h,f)$, without taking a new potential:
+substitute $f=\dd p$ in that rotation. The same differential orders
+on the original $h,p$ follow.
+
+If a smooth physical pair and its required space and time
+derivatives are $O_K(\langle t_*\rangle^{-p_0})$ on each compact
+spatial set, $p_0>1$, take $V=-\int_{-\infty}^{t_*} X(s)\,\dd s$.
+This preserves the corresponding differentiability with tail
+$O_K(\langle t_*\rangle^{1-p_0})$; bounds of all orders hold
+given the input bounds of all orders. By
+\eqref{eq:joint-physical-time}, $u-\mathsf G(V)$ is stationary
+and tends to zero in the past, hence vanishes.
+
+For the finite-regularity statement put $w=(h,p)$.
+
+Suppose either $\|w(t_*)\|_{H^s(K)}
+=O_K(\langle t_*\rangle^{-p_0})$ \newline\hspace*{\parindent}or
+$\langle t_*\rangle^\gamma w\in
+L^2(( -\infty,T_0);H^s(K))$, $\gamma>1/2$, at one finite
+spatial order $s$ on every compact spatial $K$. The compatible
+local Bochner primitives $W=\int_{-\infty}^{t_*}w(s')\,\dd s'$
+have tails of order $1-p_0$, respectively $1/2-\gamma$ by
+Cauchy--Schwarz. For $V=-\mathcal D W$ one has $[T,V]=-X$
+distributionally. Translations to the remote past of $W$ tend to zero
+against every test section on a fixed compact slab. The same is true
+of every fixed stationary differential operator applied to $W$, by
+integration by parts, with the same tail bound against a finite
+test seminorm. This includes $u=(h,\dd p)$, since
+$w=\partial_{t_*}W$, and $\mathsf G(V)$. By
+\eqref{eq:joint-physical-time} their difference is stationary,
+so is zero. The closed one-form $p-\iota_VF$ has a distributional
+scalar primitive since $H^1(I\times\Sigma)=0$.
+
+For the local regularity gain, suppose additionally that $h\in H^r_{\mathrm{loc}}$
+in the isotropic spacetime order on an open chart. The prolonged
+Killing identities \eqref{eq:spectral-prolongation} below are
+linear differential identities and hold distributionally. For
+$Y=(V,\nabla V-h/2)$ they express all coordinate derivatives of $Y$
+as smooth linear combinations of $Y,h,\partial h$. If $Y$ is locally
+$H^k$, then these derivatives are locally $H^j$ with $j=\min(k,r-1)$.
+After cutoff, the Fourier identity for the weight
+$1+|\xi|^2=1+\sum_\mu|\xi_\mu|^2$ gives $Y\in H^{j+1}_{\mathrm{loc}}$.
+A compactly supported distribution has polynomial Fourier growth,
+so this iteration starts at some negative order around each point.
+After finitely many steps $Y\in H^r_{\mathrm{loc}}$. The first
+prolonged row then gives $\partial V\in H^r_{\mathrm{loc}}$, hence
+$V\in H^{r+1}_{\mathrm{loc}}$. This gain does not follow from the
+spatial past assumptions alone. At a one-sided horizon we retain
+the extendible distributional construction above, not a boundary
+Sobolev estimate.
+The time primitive continues on subsequent compact time intervals
+in the ordinary distributional sense. All estimates here are
+local in space; the finite-interval
+conclusion needs no integrable past and allows a stationary remainder.
+
+For $\sigma\ne0$, $X$ has the same frequency as $u$ by its
+stationary differential construction. Thus
+\eqref{eq:joint-physical-time} gives
+$u=\mathsf G(X/(i\sigma))$. With $V=X/(i\sigma)$ the closed
+potential remainder $\alpha=p-\iota_V F$ has scalar primitive
+$(-i\sigma)^{-1}\iota_T\alpha$, by Cartan's identity.
+
+The same finite-type identity controls all the nonzero-frequency gauge generators used below. Write $W_{ab}=\nabla_aV_b-h_{ab}/2$ for $h=\mathcal L_Vg$. With curvature convention fixed by the second equation, the prolonged system is
+\begin{equation}\label{eq:spectral-prolongation}
+ \nabla_aV_b=W_{ab}+h_{ab}/2,\qquad
+ \nabla_aW_{bc}=R_{cbad}V^d+(\nabla_bh_{ac}-\nabla_ch_{ab})/2 .
+\end{equation}
+
+
+Evaluate its two equations on $T$ in a stationary asymptotically Cartesian frame. For a generator at frequency $z\ne0$ they give
+\[
+ (-izI-A_T(x))(V,W)=S(h,\nabla h),\qquad
+ A_T(x)\longrightarrow
+ \begin{pmatrix}0&\iota_T\\0&0\end{pmatrix}\quad(r\longrightarrow\infty).
+\]
+Indeed the connection is $O(r^{-2})$ and the curvature $O(r^{-3})$ in the Cartesian spacetime frame. The limiting matrix is nilpotent, so the inverse on the left is uniformly bounded at sufficiently large $r$ for each fixed $z\ne0$, with bounded conormal derivatives. The term $S$ contracts its two arguments with $T$ and the background metric. Write $\widetilde u=e^{izt_*}u$ and let $Z_1,\ldots,Z_4$
+be $r\partial_r$ and the three rotations acting on amplitudes.
+Each $r\partial_i$ is a smooth angular combination of these fields,
+and $\partial_\mu t_*$ has bounded conormal derivatives. Thus the
+inverse identity in the stationary frame takes the form
+\[
+ (\widetilde V,\widetilde W)=C_0\widetilde h+
+             r^{-1}\sum_{j=1}^4 C_j Z_j\widetilde h ,
+\]
+where all conormal derivatives of the matrices $C_j$ are bounded.
+A word of length $k$ on the left uses only words of length at most
+$k+1$ on $\widetilde h$. A common polynomial order is therefore
+preserved. The same product rule preserves each fixed weighted
+$H_b^\infty$ space of amplitudes. In the open upper half-plane with
+word-dependent orders, the maximum of the finitely many input
+exponents gives a polynomial bound for each output word. If $h=0$
+on an end, the inverse gives $(V,W)=0$ there.
+
+\subsection{The stationary end and its principal null congruence}\label{sec:stationary-weak-end}
+
+At zero frequency the time identity can no longer recover the
+perturbation by division. We first use the radial end conditions
+to eliminate stationary radiation; this step does not distinguish
+a change of mass or charge from a gauge. The geometry of the
+aligned principal planes will make that distinction.
+
+Write $S^d$ for the Cartesian symbols with derivatives of order $j$
+bounded by $C_jr^{d-j}$. The original stationary metric--potential
+pair $(h,p)\in S^{-\beta}$, $0<\beta<1$, gives
+$f=\dd p\in S^{-1-\beta}$ and linearized Weyl components
+in $S^{-2-\beta}$ in a lifted background principal frame. Indeed
+the two Cartesian differentiations of $h$ give the latter order,
+and contractions with background curvature gain a spatial power.
+
+At $q\ne0$ the two null rotations aligning the Maxwell field
+are $S^{1-\beta}$, since the background middle scalar has order
+$r^{-2}$ with nonzero leading coefficient. Their product with
+the middle Weyl scalar is $S^{-2-\beta}$. Their derivatives and
+the background frame connection, of order $r^{-1}$, give
+$S^{-\beta}$ for all four varied geodesic and shear coefficients.
+These first-order frame changes are smooth in regular tetrads on
+every finite patch. In the notation of \cite[eqs.~(1)--(7)]{HintzKNModes},
+the rescaled Weyl variables have order $-s-\beta$, while
+$k,s,\ell,n$ have orders $-2-\beta,-1-\beta,1-\beta,2-\beta$.
+For each axial integer the two chiral combinations written in
+\S\ref{sec:full-complex-radiation} have angular $L^2$ order
+$1/2-\beta$ with all Euler derivatives: their positive and
+negative prefactors are $\Delta^{5/4}\sqrt{\sin\theta}$ and
+$\Delta^{-3/4}\sqrt{\sin\theta}$. The matrices
+$\operatorname{adj}X,X^*$ in that construction are bounded
+symbols with determinant $q^2-M^2\ne0$, so the transformed
+columns obey the same bounds. Both columns and their radial
+derivatives belong to the angular $L^2$ space. The transformed
+first-order equation expresses their angular operator there,
+giving the self-adjoint domain with smooth axial pole behavior.
+
+Write $b=3M/(2q)$ and $y=w_\sharp$. For each sign the stationary
+pair in \S\ref{sec:full-complex-radiation} reads
+\[
+ w'=i(b+sB_0)y,\qquad
+ \Delta y'+\big((1-3s)\Delta'/2+2iam\big)y=i(b-sB_0)w .
+\]
+The smooth ingoing variables $(w,ry)$ have orders
+$O(r^{2-\beta})$ and $O(r^{-1-\beta})$ at positive and negative
+sign respectively, with Euler derivatives: these are the two
+radial rescalings of the preceding columns, with $H$ smooth and
+nonzero in $1/r$. Restrict first to a bounded spectral band of
+$B_0$; this preserves the estimates and both equations.
+
+Restrict to an eigenspace of $B_0$ with eigenvalue $\lambda$.
+The spectrum in \S\ref{sec:full-complex-radiation} gives
+$C=\lambda^2-b^2+2=\ell(\ell+1)$, $\ell\ge1$;
+the unpaired level is $-b$, never $b$. At sign minus multiply
+the second row by $i(b-\lambda)$ and use the first to get
+$P_1(C)w=0$. At sign plus differentiate the second row once;
+using the first and $\Delta''=2$ gives $P_{-1}(C)y=0$.
+The respective weak bounds are $w=O(r^{-1-\beta})$ and
+$y=O(r^{1-\beta})$. Both exclude the polynomial in
+Lemma~\ref{lem:casimir-static-polynomial}. The untouched row
+recovers the other field: $i(b-\lambda)y=w'$ at sign minus,
+and $i(b-\lambda)w=\Delta y'+(-\Delta'+2iam)y$ at sign plus.
+Completeness recovers both entire stationary systems, with
+no uniform high-derivative estimate in $\ell$.
+
+Using the same two rows on the weak line at infinity alone gives
+$(w,ry)=r^{-\ell-2}e_-(1/r)$ at sign minus and
+$(w,ry)=r^{1-\ell}e_+(1/r)$ at sign plus, with analytic
+vector coefficients and the corresponding differentiated orders.
+Indeed the scalar weak generators have respective powers
+$-\ell-2$ for $w$ and $-\ell$ for $y$. In particular the full
+pairs have orders $O(r^{-3})$ and $O(1)$ respectively in
+each channel. No horizon hypothesis enters these local orders.
+
+Consider a real stationary perturbation. At $a=0$ the charged
+radial argument applies with $am=0$ in every axial harmonic.
+When $q=0$ the neutral stationary Casimir argument applies to both
+signs of both spins, also at $am=0$. Thus the aligned construction
+above applies without a nonzero-frequency reversal.
+By \eqref{eq:joint-physical-time}, $X$ preserves both background
+fields. Put $w_\pm=r\mp i\mathbf a\cdot n$, so $\Sigma_b=w_+w_-$.
+For $q\ne0$ the two chiral Maxwell squares are nonzero constant
+multiples of $w_\pm^{-4}$ by the principal Maxwell components.
+At $q=0$ the chiral Weyl squares are nonzero multiples of
+$w_\pm^{-6}$. Both identities separately give $Xw_\pm=0$, hence
+$Xr=0$ even when $X$ is complex.
+
+For the full local metric Killing algebra, let $K$ be any Killing
+germ, without assuming it preserves $F$. The two chiral Weyl
+invariants are proportional to $\psi_\pm^2$, where
+$\psi_\pm=(q^2/w_\mp-M)/w_\pm^3$. They give $K\psi_\pm=0$
+since $Mr>q^2$. Also $Kc=0$ for $c=q^2/\Sigma_b$: by
+\eqref{eq:em} the aligned field gives the two double Ricci
+eigenvalues $\pm q^2/\Sigma_b^2$, so
+$\Ric_{ab}\Ric^{ab}=4q^4/\Sigma_b^4$; at $q=0$ take $c=0$.
+Now
+\[
+ \psi_\pm w_\pm^3-cw_\pm+M=0,\qquad
+ 3\psi_\pm w_\pm^2-c=(2q^2-3Mw_\mp)/\Sigma_b\ne0 .
+\]
+Differentiating gives $Kw_\pm=0$. All these scalars are smooth
+at the axes and the future horizon.
+
+In the strict Boyer--Lindquist exterior, $g_{r\alpha}=0$ for
+the tangential coordinates $(t,n)$, and their block is invertible
+since $g^{rr}=\Delta/\Sigma_b$. For $K=pT+Y$, the mixed radial
+equations give $\partial_r(p,Y)=0$. With these components fixed
+the other equations are rational identities in $r$ from the
+displayed background metric; taking their leading coefficients
+does not extend the germ. In $(tA)$ at order $r^2$ one gets
+$\partial_tY=0$; at order one $(tt)$ and then $(tA)$ give
+$\partial_t p=\dd_n p=0$. In $(AB)$ at order $r^2$ one gets
+$\mathcal L_Y\gamma_0=0$ for the fixed unit round metric.
+Values and skew first derivatives of round Killing germs are
+realized by $Y(n)=Cn$ with constant skew $C$ and determine
+the germ by \eqref{eq:spectral-prolongation}.
+The condition $K(\mathbf a\cdot n)=0$ is $C\mathbf a=0$.
+Conversely these rotations and $T$ preserve the displayed metric
+and extend regularly through the axes and future horizon.
+Neither a horizon division nor an end identification of varied
+angular coordinates is used.
+
+Put $w=3v/2=y+ix$. In the charged case the varied middle Maxwell
+component is $S^{-1-\beta}$, since the background extreme
+components vanish. In the neutral case the varied middle Weyl
+component is $S^{-2-\beta}$; the two Weyl-aligning rotations
+divide an off-middle component of this same order by
+$\Psi_{2,b}\asymp r^{-3}$ in modulus. Thus in either case
+$\delta v\in S^{2-\beta}$ and $\delta e\in S^{1-\beta}$.
+Computing the divergence in a Cartesian frame gives
+$X=O(r^{1-\beta})$: the derivative of $\delta(ve)$ has this
+order, the connection variation applied to the background spinor
+is $O(r^{-\beta})$, and raising the index gives an error of the
+same smaller order. At fixed $n$, a nonzero $Y$ contributes
+$r\,\dd n(Y)$ to the Cartesian spatial components. Sublinear
+size therefore gives $Y=0$, so $X=c_0T$ for one constant $c_0$
+on the connected exterior, hence also at the horizon by smoothness.
+A constant first-order rescaling
+of the spinor gives $\xi=T$ exactly, hence Hermitian. We retain
+$y=r+\epsilon S^{2-\beta}$, $x=-a\cos\theta+\epsilon S^{2-\beta}$,
+and $g(T,T)=-1+o(1)$ coefficientwise at infinity.
+
+We work over the real dual numbers $\R[\epsilon]/(\epsilon^2)$.
+The following principal-plane calculation applies also at zero spin.
+Once the aligned spinor has Hermitian divergence $T$, it gives a real
+closed conformal Killing--Yano form $h_c$: the imaginary part of
+$\kappa_{AB}\varepsilon_{A'B'}$ is Killing--Yano
+\cite[\S2]{ColeVK}. Take its Hodge dual and normalize the divergence
+to $3T^\flat$. The two principal-dyad entries of
+$\kappa_{AB}\varepsilon_{A'B'}$ are $\pm v/2$; hence, with consistent
+plane orientations, $H=g^{-1}h_c$ acts by $yL$ on the boost plane $E$
+and by $xJ$ on the spacelike plane $F$. Here $L$ is the oriented
+Lorentzian area operator, $L^2=I$, and $J$ the metric quarter turn,
+$J^2=-I$. The planes are smooth over the real dual numbers: their
+projectors are $(H^2+x^2 I)/\Sigma,(y^2 I-H^2)/\Sigma$,
+$\Sigma=y^2+x^2$, whose body is positive. The projected metric
+connections preserve their area operators.
+
+Write $T=P+Q$ in $E\oplus F$, $R=\nabla y$, $S=\nabla x$.
+The closed conformal Killing--Yano equation is
+$(\nabla_W H)V=Wg(T,V)-Tg(W,V)$. For $V\in F$ its $F$ component is
+$W(x)JV=W_Fg(Q,V)-Qg(W_F,V)=g(JQ,W)JV$.
+The $E$ component on $V\in E$ similarly has coefficient
+$W(y)=-g(LP,W)$. In particular $S=JQ$, $R=-LP$, and
+\begin{equation}\label{eq:spectral-darboux}
+ HP=-yR,\quad HR=-yP,\quad HQ=xS,\quad HS=-xQ .
+\end{equation}
+These formulas apply even if $x$ has zero body. Set $u=R^2=-P^2$,
+$v_x=S^2=Q^2$. Both gradients are orthogonal to $P,Q$.
+
+Set $K=H^2-(y^2-x^2)I$. The conformal Killing--Yano equation gives
+\[
+ (\nabla_W H^2)V=Wg(T,HV)-Tg(W,HV)+HWg(T,V)-HTg(W,V).
+\]
+Its trace gives $\dd(y^2-x^2)=-2(HT)^\flat$; putting $V=W$ and
+pairing with $W$ yields $g((\nabla_W K)W,W)=0$. Thus $K$ is a
+Killing tensor; its quadratic form is conserved on affine geodesics.
+Stationarity and $\nabla_T H=0$ give $[\nabla T,H]=0$. Differentiation gives
+\begin{equation}\label{eq:CKY-secondary}
+ \nabla_W(KT)=g(W,HT)T-g(W,T)HT+g(T,T)HW+K\nabla_WT .
+\end{equation}
+The right side is skew in $W$ as an endomorphism, since $K$ commutes
+with the skew map $\nabla T$. Hence $Z=KT=x^2P-y^2Q$ is Killing.
+It commutes with $T$ by stationarity. Both annihilate $x,y$ and
+therefore preserve their gradients.
+
+We can compute the mixed Hessians directly by differentiating
+$H^2R=y^2R$ and $H^2S=-x^2S$. For $A\in F$ and $B\in E$,
+the $F$ components of $(\nabla_A H^2)R$ and $(\nabla_R H^2)R$
+are $yuA$ and $-xuS$; the $E$ components of $(\nabla_B H^2)S$
+and $(\nabla_S H^2)S$ are $-xv_xB$ and $yv_xR$.
+Indeed these follow by substituting the four identities
+\eqref{eq:spectral-darboux} in the displayed derivative of $H^2$.
+Solving the projected differentiated identities divides only by
+the plane eigenvalue gap $\Sigma$. Hence
+\[
+ \begin{aligned}
+ \Sigma(\nabla_A R)_F=yuA,\qquad&
+ \Sigma(\nabla_R R)_F=-xuS,\\
+ \Sigma(\nabla_B S)_E=xv_xB,\qquad&
+ \Sigma(\nabla_S S)_E=-yv_xR .
+ \end{aligned}
+\]
+In particular the symmetry of the Hessian of $y$ gives
+\begin{equation}\label{eq:principal-mixed-hessian}
+ \Sigma A(u)=-A(x^2)u,\qquad
+ \Sigma g(\nabla_A R,C)=yu\,g(A,C)\quad (A,C\in F).
+\end{equation}
+The same argument gives $\Sigma B(v_x)=-B(y^2)v_x$ on $E$.
+
+The principal planes make sense even when the angular eigenvalue
+has zero body. In the next proof we follow the ingoing null line
+in the boost plane and label its rays by the points of a sphere. We must recover both the radial
+metric coefficient and the intrinsic geometry of this sphere;
+recovering the radial coefficient alone would leave the angular
+metric unidentified.
+
+\begin{lemma}[Global stationary reconstruction]\label{lem:spectral-canonical}
+In the stationary weak end class, after the alignment and primary
+normalization above, the real metric and field on the exterior,
+up to its future horizon, are a member of the dyonic family over
+the dual numbers in ambient stationary coordinates. This holds
+for every strict background, including zero spin and zero charge.
+\end{lemma}
+\begin{proof}
+Let $N$ be the principal null vector with $LN=N$ and $g(T,N)=1$.
+To see that this normalization is global, in the background advanced
+chart write $N_0=\partial_r$, $n\in\mathbb S^2$,
+$\eta_0=\dd v-(\mathbf a\times n)\cdot\dd n$. The displayed
+background metric and unit field give
+\[
+ N_0^2=0,\quad N_0^\flat=\eta_0,\qquad
+ \iota_{N_0}F_1=
+ \frac{r^2-(\mathbf a\cdot n)^2}{\Sigma_b^2}\eta_0 .
+\]
+The eigenvalue is real and nonzero since $r\ge r_+>|\mathbf a|$.
+The aligned unit field (also at zero charge) thus places $N_0$ in
+the boost plane. Since $\dd r(N_0)=g(T,N_0)=1$, $R=-LP$
+selects the positive $L$ line. Project a lift of this regular vector
+onto $E$ and then by $(I+L)/2$; divide by its pairing with $T$,
+whose body is one. This construction is smooth at both poles
+and the horizon. Put $\eta=N^\flat$. In the varied geometry
+\[
+ N(y)=1,\quad N(x)=0,\quad R=P+uN,\qquad W_E=\eta(W)P+W(y)N .
+\]
+Differentiate $HN=yN$. The conformal Killing--Yano equation gives
+\[
+ (yI-H)\nabla_W N=W_F-\eta(W)Q,\qquad
+ (\nabla_WN)_F=\frac{yI+xJ}{\Sigma}\,(W_F-\eta(W)Q).
+\]
+At $W=N$, nullness leaves only the component along $N$; it
+vanishes upon pairing with $T$ by the Killing equation.
+Thus $N$ is affine. The normalized line is stationary,
+so $[T,N]=0$ and $\iota_N\dd\eta=\iota_T\dd\eta=0$.
+
+Use $T=\partial_v$, $N=\partial_y$ and transport the angular
+labels from one fixed exterior radius. Explicitly the corrections
+to the original $v,n$ solve $\partial_r\delta v=-\delta N(v)$,
+$\partial_r\delta n=-\delta N(n)$ with zero initial values;
+the latter is a vector in $T_n\mathbb S^2$ on each background
+ray. These ordinary integrals to each finite $r$ agree in all
+angular charts and extend to $r_+$. Together with $y_0=r$ they
+give a global first-order comparison, not a premise that the
+varied horizon or the coordinates at infinity are fixed.
+Now $x=x(n)$ and $\eta=\dd v+\alpha(n)$. For a sphere vector $D$
+write $D^h=D-\alpha(D)T$. These lifts span
+$F=\ker\eta\cap\ker\dd y$ and commute with $N$ when $D$ is
+independent of $y$. The symmetric and alternating angular parts
+of $\nabla N$ above give, with $\operatorname{vol}_\gamma(D,B)
+=\gamma(JD,B)$,
+\[
+ \partial_y g(D^h,B^h)=\frac{2y}{\Sigma}g(D^h,B^h),\qquad
+ \dd\alpha=2x\operatorname{vol}_\gamma ,
+ \quad g|_F=\Sigma\gamma .
+\]
+Here the screen metric is pulled back by the horizontal lifts. Thus $\gamma$ is one metric on the sphere, with unit round body,
+and $\int_{\mathbb S^2}x\operatorname{vol}_\gamma=0$ by Stokes.
+Put $B=J\nabla_\gamma x$, $q_1=-*_{\gamma}\dd x$, and
+$H_x=|\dd x|^2_\gamma$. Since $S=JQ$, $Q=-B^h/\Sigma$ and
+$g(T,D^h)=q_1(D)$. Equation~\eqref{eq:principal-mixed-hessian}
+and stationarity give $\Sigma u=U(y)$ on the connected spheres.
+The full metric and secondary Killing field are therefore
+\begin{equation}\label{eq:s7-optical-metric}
+ g=2\eta\dd y+\frac{H_x-U}{\Sigma}\eta^2
+     +2\eta q_1+\Sigma\gamma,\qquad Z=x^2T+B^h .
+\end{equation}
+Here products in a metric are symmetric. Since
+$\eta(Z)=x^2$ and $\iota_B\operatorname{vol}_\gamma=-\dd x$,
+$\mathcal L_Z\eta=0$. Also $Z(x)=Z(y)=0$. On horizontal pairs
+the Killing equation for $Z$ is $\mathcal L_B\gamma=0$;
+in an oriented orthonormal two-frame this says
+\[
+ \nabla^2_\gamma x=w\gamma,\qquad 2w=\Delta_\gamma x.
+\]
+
+Use Maxwell closure before normalizing the angular metric and periods.
+The oriented area forms of the principal planes are
+\[
+ L_c=\eta\wedge\dd y,\qquad
+ S_c=\Sigma\operatorname{vol}_\gamma+\eta\wedge\dd x .
+\]
+The second annihilates $N$ and $P=T+B^h/\Sigma$, since
+$\iota_B\operatorname{vol}_\gamma=-\dd x$; its restriction
+to $F$ is its area. The first annihilates $F$ and
+$L_c(P,N)=1$. Their oriented product is positive: its body is
+$\Sigma_b\,\dd v\wedge\dd r\wedge\operatorname{vol}_0$.
+Thus $*L_c=-S_c$, $*S_c=L_c$.
+For $z=y+ix$ direct differentiation gives
+\[
+ F_1=\dd(-y\eta/\Sigma),\qquad *F_1=\operatorname{vol}_\gamma-\dd(x\eta/\Sigma),
+ \qquad F_1-i*F_1=-z^{-2}(L_c+iS_c).
+\]
+In particular both real forms are closed on the optical chart,
+before any angular normalization.
+Alignment makes each chirality of the actual Maxwell field a
+multiple of the corresponding unit form. Their nonzero exterior
+squares make wedge with either an isomorphism from one- to
+three-forms, so closure makes both multipliers constant.
+Thus $F=\widehat Q_eF_1+\widehat Q_m*F_1$, the respective
+multipliers for $F\mp i*F$ being
+$\widehat Q_e\pm i\widehat Q_m$. No relation of complex
+conjugacy is needed after complexification.
+
+Put $q_*^2=\widehat Q_e^2+\widehat Q_m^2$; the constants here are
+not yet normalized as periods. In a principal orthonormal frame the
+two coefficients of $F_1$ are $-(y^2-x^2)/\Sigma^2$ and
+$-2xy/\Sigma^2$. Their squared sum is $\Sigma^{-2}$; a constant
+duality combination multiplies it by $q_*^2$. By \eqref{eq:em},
+$\Ric$ is $-q_*^2 g/\Sigma^2$ on the boost plane and
+$+q_*^2 g/\Sigma^2$ on the screen, with no mixed terms. In
+particular $\Ric(T,N)=-q_*^2/\Sigma^2$, also at zero charge.
+
+\emph{The radial function and the sphere curvature.}
+Maxwell closure has supplied two constants, but the area of the
+label sphere is not yet normalized. Contracting the Killing
+identity with the ingoing null direction controls the radial
+function. An independent trace of the field equations will relate
+its second derivative to the intrinsic curvature of the sphere.
+
+Write $X=g(T,T)=(H_x-U)/\Sigma$. For any Killing field $K_0$ the
+curvature commutator gives
+$\nabla_\mu(\dd K_0^\flat)^{\mu\lambda}=-2\Ric^\lambda{}_{\nu}K_0^\nu$.
+Here $T^\flat=\dd y+X\eta+q_1$, so $D=\dd T^\flat
+=\dd X\wedge\eta+2(xX-w)\operatorname{vol}_\gamma$.
+In the optical coframe $(\eta,\dd y,\dd n^A)$ the inverse takes
+$\eta$ to $N$ and $\dd n^A$ to
+$(\gamma^{AB}D_B^h-q_1^A N)/\Sigma$. The density is
+$|\det g|^{1/2}=\Sigma |\det\gamma|^{1/2}$, and
+\[
+ D^{\mu\lambda}\eta_\lambda=-X_y N^\mu,\qquad
+ D^{AB}=2(xX-w)\Sigma^{-2}\operatorname{vol}_\gamma^{AB}.
+\]
+In the angular block the $N$ terms drop out since $D(N,D_A^h)=0$.
+To contract the Killing identity with $\eta$, take the divergence
+of the first vector and subtract $D^{\mu\lambda}(\dd\eta)_{\mu\lambda}/2$.
+With $\dd\eta=2x\operatorname{vol}_\gamma$ this gives
+\[
+ 2\Ric(T,N)=\frac{(\Sigma X_y)'}{\Sigma}
+                    +\frac{4x(xX-w)}{\Sigma^2}.
+\]
+As $\Sigma X_y=-U'-2yX$, the same equality reads
+\begin{equation}\label{eq:s7-optical-komar}
+ \Sigma U''-2yU'+2U=2(H_x-2xw+q_*^2).
+\end{equation}
+Equation~\eqref{eq:s7-optical-komar} also gives $\Sigma U'''=0$
+at fixed angular labels (distributionally suffices). To identify the
+angular curvature, use the following two local trace calculations,
+which need neither a quadratic $U$ nor prior constant curvature of
+the varied screen metric.
+
+For a block metric $b+G_{AB}\dd\tau^A\dd\tau^B$ independent of
+the $\tau^A$, put $\rho=\sqrt{|\det G|}$. The Killing two-form
+of $\partial_{\tau^A}$ has mixed entries $\partial_iG_{AB}$.
+Take the $A$ component of its divergence and sum over $A$.
+In the base divergence the raised entries sum to
+$b^{ij}\tr(G^{-1}\partial_jG)=2b^{ij}\partial_j\log\rho$.
+With density $\rho\sqrt{|\det b|}$ the Killing identity gives
+\[
+ \Ric^A{}_{A}=-\rho^{-1}\Delta_b\rho
+ =-\tfrac12\Delta_b\log|\det G|
+   -\tfrac14|\dd\log|\det G||_b^2 .
+\]
+This formula does not presuppose the field equation. At a rotating
+body, strictly outside the horizon and off the poles, $U_0=\Delta>0$
+and $H_{x,0}=a^2\sin^2\theta>0$. Since the Killing field $B$
+preserves $x$ and $H_x$, it commutes with $\nabla_\gamma x/H_x$.
+They give local coordinates $x,\psi$. Then
+$\gamma=\dd x^2/H_x+H_x\dd\psi^2$, $q_1=-H_x\dd\psi$, and
+a local shift gives $\eta=\dd v+x^2\dd\psi$. The changes
+$\dd v=\dd\tau+y^2\dd y/U$ and $\dd\psi=\dd\varphi+\dd y/U$
+are integrable there and give the separated metric
+\[
+ b-\frac{U}{\Sigma}(\dd\tau+x^2\dd\varphi)^2+
+ \frac{H_x}{\Sigma}(\dd\tau-y^2\dd\varphi)^2,
+ \qquad b=\Sigma(\dd y^2/U+\dd x^2/H_x).
+\]
+Here $\rho=\sqrt{UH_x}$ and its two divergence fluxes are $U'/2$
+and $H_x'/2$. The cyclic plane is spanned by $T,Z$, hence by $P,Q$;
+its Ricci trace in electrovacuum is zero. The resulting relation
+is $U''=-H_x''=2K_\gamma$, since in transverse length
+$\dd x/\sqrt{H_x}$ the orbit radius is $\sqrt{H_x}$. The scalar
+equality in the regular optical labels extends coefficientwise by
+smoothness to the poles and to the future horizon. The cyclic
+coordinates are not used to carry a gauge there.
+
+The rotating calculation used the angular eigenvalue as a local
+coordinate. At zero spin it has constant body and cannot serve
+that purpose. The scalar-curvature variation below supplies the
+corresponding relation directly in the spherical geometry.
+
+At a spherical body $x=\epsilon x_1$, so $x^2=H_x=0$ to first
+order. The optical metric there is
+$-u\dd v^2+2\dd v\dd y+y^2\gamma$ with $u=U/y^2$, plus
+$\epsilon m_1$, where
+$m_1=2T^\flat\alpha_1+2\dd v q_s$ and $T^\flat=\dd y-u_0\dd v$
+in the body metric $g_0$. In the application
+$q_s=-*_0\dd(\delta x)$, but all that is needed is
+$\divg_0 q_s=0$; $\alpha_1$ is an independent arbitrary sphere
+one-form. For a base one-form $\zeta$ and a sphere one-form $\beta$,
+pulled back from their factors, $D\mathrm{Scal}_{g_0}[2\zeta\beta]$
+is an angular operator of order at most two, equivariant under
+the round sphere isometries. The tangent half-turn kills the odd
+ranks of the round covariant jets (one and three indices) and a
+reflection rules out the alternating first-jet contraction. Only
+a multiple of $\divg_0\beta$ remains. For $\zeta=T^\flat$,
+test on $\beta=\dd\chi$: the variation is $\mathcal L_{\chi T}g_0$,
+with scalar variation $\chi T(\mathrm{Scal}(g_0))=0$. An angular
+$\chi$ with nonzero Laplacian at the point makes the multiple
+zero. For $\zeta=\dd v$ use the co-closure of $q_s$. This proves
+$D\mathrm{Scal}_{g_0}[m_1]=0$ without any field equation or gauge
+condition. The scalar curvature of a warp $b+\rho^2\gamma$
+with two-dimensional fiber is
+$\mathrm{Scal}_b+(2K_\gamma-2|\dd\rho|_b^2)/\rho^2
+-4\Delta_b\rho/\rho$. Here the base has scalar curvature $-u''$,
+$|\dd y|_b^2=u$ and $\Delta_b y=u'$, so the trace is
+$(2K_\gamma-U'')/y^2$. This independent spherical
+test involves no division by $u_0$.
+The physical scalar trace vanishes, so the spherical calculation
+also gives $U''=2K_\gamma$. In both cases $U$ is radial and
+$\gamma$ is a metric on one connected label sphere. Consequently
+$K_\gamma=c$ and $U=cy^2-2my+C$, with constant coefficients.
+
+The quadratic $U$ then gives the optical scaling
+$R^{-2}g\to-c\dd s_0^2+2\dd s_0\dd t_0+t_0^2\gamma$ in $C^2$
+on compact patches $t_0>0$ under $v=R s_0$, $y=R t_0$:
+$\alpha/R,q_1/R\to0$, $\Sigma/R^2\to t_0^2$ and $X\to-c$,
+with two derivatives. This is a consequence in the optical chart,
+not a physical end condition.
+
+\emph{Fixing the scale before reading off the charges.}
+Constant curvature leaves the scale of the label sphere to be
+determined. Its normalization uses the original weak end, not
+a decay assumption on the angular coordinates transported along
+the null rays. Only after this normalization do the two Maxwell
+multipliers have the stated values as periods.
+
+The divergence of the Hessian equation gives $\dd w=-c\dd x$.
+The vanishing integrals of $w,x$ give $w=-cx$, hence
+$A=H_x+cx^2$ is constant. In \eqref{eq:s7-optical-komar} the
+terms $2cx^2$ cancel, leaving $C-A=q_*^2$, including zero
+first variation of $C-A$ at a neutral body. Also
+$X=-c+(A+2my-C)/\Sigma$. The original weak end gives $c=1$:
+$y/\Sigma,1/\Sigma\to0$ coefficientwise in the original frame
+by the bounds on $\delta y,\delta x$. No decay of the transported
+angular labels is used. In particular $m$, $A=x^2+\Sigma|\nabla_g x|^2$
+and $C$ are global scalar constants.
+
+On $\R\oplus T\mathbb S^2$ take the metric connection
+\[
+ \nabla^e_D(t,V)=(Dt-\gamma(D,V),\nabla^\gamma_DV+tD).
+\]
+It is flat by curvature one and zero torsion. In a global parallel orthonormal trivialization
+on the simply connected sphere, $(1,0)$ maps to the unit sphere
+with differential $D\mapsto(0,D)$; choose the body the identity.
+This angular comparison makes $\gamma$ round. Again the
+Euclidean Gauss formula gives $x=-\mathbf a'\cdot n$,
+$A=|\mathbf a'|^2$. Since
+$\dd q_1=-(\Delta_\gamma x)\operatorname{vol}_\gamma
+=\dd\alpha$, one global shift of $v$ gives $\eta=\dd v+q_1$,
+$q_1=-(\mathbf a'\times n)\cdot\dd n$. The two one-forms have
+the same body, so this shift may have identity body.
+Writing $s=C-A$, \eqref{eq:s7-optical-metric} becomes
+\begin{equation}\label{eq:s7-optical-advanced}
+ g=-\dd v^2+2\eta\dd y+\Sigma\gamma+q_1^2+
+       \frac{2my-s}{\Sigma}\eta^2 .
+\end{equation}
+This is precisely the fixed advanced family. Also
+$Z=AT+(\mathbf a'\times n)\cdot\partial_n$.
+Thus the local separated coefficients are
+$U=y^2-2my+A+s$, $H_x=A-x^2$; their identification did not
+require identifying an angular coordinate at a pole.
+
+The unit forms identify the periods without an end limit. On any
+section of the label sphere the normalized integral of $F_1$ is zero
+and that of $*F_1$ is $\operatorname{area}_\gamma/(4\pi)$, by the
+exact terms above. After the angular normalization this factor is
+one. Thus the electric and magnetic periods are $(1,0)$ for $F_1$
+and $(0,1)$ for $*F_1$, and $\widehat Q_e,\widehat Q_m$ are the
+actual charges. In the normalized advanced chart the same sign is
+seen pointwise on the $v,y$ spheres: $S_c=(y^2+A)\operatorname{vol}_\gamma$
+and $(*F_1)|_S=(y^2+A)(y^2-x^2)\Sigma^{-2}\operatorname{vol}_\gamma$.
+In particular $\delta(*_gF)=(*'_b[h])F_b+*_bf$ includes the
+metric variation with its plus sign. For a pure gauge the two flux
+integrands are $\mathcal L_V(*_bF_b)$ and $\mathcal L_VF_b$,
+both exact by Cartan's identity.
+The coordinate comparison has identity body,
+so its derivative is a stationary gauge smooth to the future
+horizon, for both the metric and the field. The electric
+reduction has zero remaining
+magnetic period; undoing the original period subtraction and fixed
+duality gives the two physical charges.
+\end{proof}
+
+\subsection{Global gauge and parameter endpoints}
+
+The comparison obtained from the null rays is smooth at the
+horizon, but the frame at infinity has not yet been fixed. A
+limiting rotation can change the components of the spin vector.
+Separating that rotation from the residual gauge puts the
+parameter variations in the frame of Theorem~\ref{thm:physical-mode}.
+Extending the gauge equality to the inner exit will be a separate
+step.
+
+After subtracting the reconstructed family variations the
+remaining metric satisfies $h=\mathcal L_Vg\in S^{-\beta}$.
+Along a ray write $D=(V/r,W)$ and
+$(NW)_b=n^iW_{ib}$. The prolonged system gives
+\[
+ D'=r^{-1}\begin{pmatrix}-I&N\\0&0\end{pmatrix}D
+      +O(r^{-2})D+O(r^{-1-\beta}).
+\]
+Indeed $\Gamma=O(r^{-2})$ and $\mathrm{Riem}=O(r^{-3})$.
+The change $V/r\mapsto V/r-NW$ diagonalizes the leading matrix.
+Its forward evolution and the integrable error bound $D$ uniformly.
+The full spatial equations give $\partial_i W=O(r^{-1-\beta})$.
+Ray integration followed by comparison along paths of length $O(r)$
+on spheres gives $W=W_\infty+O(r^{-\beta})$ for a single constant
+skew matrix. Stationarity gives $W_{ti}\to0$ because
+$\partial_t V=0$, $\Gamma=O(r^{-2})$ and $V=O(r)$.
+Choose the spatial skew matrix $C$ with $C^j{}_i=(W_\infty)_{ij}$,
+and let $R_C$ be the generator of $n\mapsto e^{sC}n$ at fixed
+advanced $(v,r)$, with $n\in\mathbb S^2$. In the end chart
+$(v-r,x=rn)$ with the fixed asymptotic axes, $R_C^j=C^j{}_i x^i$,
+so its skew jet is $W_\infty+O(r^{-1})$. This chart has the same
+Cartesian symbol class, since $\dd(v-r)-\dd t=O(r^{-1})\dd r$
+and $\phi_1-\phi=O(r^{-1})$ on the end.
+
+This rigid rotation can be absorbed in one family variation.
+In the common advanced family \eqref{eq:s7-optical-advanced}
+with $y=r$, $F_1=\dd(-r\eta/\Sigma)$.
+The pullback by $n\mapsto e^{sC}n$ replaces $\mathbf a$ by
+$e^{-sC}\mathbf a$ in $g_b,F_b$, with mass and both charges fixed;
+the rotation preserves orientation so this also holds for the
+Hodge dual. Thus $\mathcal L_{R_C}(g,F)$ is the actual spin tangent
+$-C\mathbf a$, zero at a spherical member. Transfer it to the
+parameter term. The residual jet for $V-R_C$ has $W=O(r^{-\beta})$,
+so the first prolonged row gives $\nabla(V-R_C)=O(r^{-\beta})$
+and $V-R_C=O(r^{1-\beta})$. Differentiating the system gives all
+symbol bounds.
+
+Rename the remaining generator $V$ and let $p$ now denote the
+potential after family subtraction. The global one-form
+$p-\iota_VF$ is closed, smooth to the horizon and in $S^{-\beta}$.
+Its time component is constant by stationarity and zero by
+decay. The spatial exterior, including the poles and horizon, has
+$H^1=0$, so it has a smooth stationary primitive $\varphi$.
+Radial integration bounds $\varphi$ by $O(r^{1-\beta})$; the
+derivative bound gives $\varphi\in S^{1-\beta}$.
+\begin{lemma}[Flat inward propagation]\label{lem:flat-inward}
+For a fixed temporal frequency, an ordinary wave system with
+principal part $g_b^{\mu\nu}\partial_\mu\partial_\nu$ times the
+identity and smooth stationary lower coefficients has a unique
+solution flat at the future horizon for each smooth source flat
+there, on the inner side through any chosen spacelike exit.
+\end{lemma}
+\begin{proof}
+In an ingoing chart put $x=r_+-r$, so $-\Delta\asymp x$.
+After multiplication by $\Sigma$ the principal terms at fixed
+frequency are
+$\Delta\partial_r^2+2a\partial_r\partial_{\phi_1}
++\Delta_{\mathbb S^2}$. Use a smooth Cartesian frame for the
+spacetime tensor bundles. For a general bundle on the compact
+sphere, adjoin a smooth complement to trivialize it and extend
+the operator by a connection wave operator on the complement.
+In the resulting frame the lower coefficients are smooth
+matrices. For $Lu=f$, pair with the normal derivative and integrate
+over the sphere. The mixed principal contribution is a full
+$\phi_1$ derivative of its squared norm and integrates to zero.
+The round angular term differentiates the angular-gradient energy.
+Cauchy--Schwarz for the source and commutation with the round
+angular Sobolev multiplier give
+\[
+ E_k'\le C_k x^{-1}E_k+C_k\|f\|_{H^k}^2,\qquad
+ E_k=(-\Delta)\|\partial_x u\|_{H^k}^2+\|u\|_{H^{k+1}}^2 .
+\]
+Indeed the multiplier commutes with $\partial_{\phi_1}$ and the
+scalar angular Laplacian; its commutators with the lower-order
+matrices are bounded by the same energy. From $x=\epsilon$ to
+$x$ the homogeneous growth is at most $(x/\epsilon)^{C_k}$,
+giving uniqueness on flat data. For existence solve the strictly
+hyperbolic problem with zero data at $\epsilon$. Flatness of
+$f$ gives $E_k(x)=O(x^N)$ for every $N$, uniformly in $\epsilon$,
+by the same integral estimate. Differences satisfy the homogeneous
+estimate with initial energies at $\epsilon$ of arbitrary order.
+The solutions therefore converge with all tangential derivatives
+on inner compact collars. Solving the equation for $\partial_x^2u$
+and differentiating gives convergence and flatness of all normal
+derivatives. Ordinary hyperbolic evolution in $r$ reaches the exit.
+\end{proof}
+
+Extend the exterior gauge smoothly in its ingoing time mode.
+Subtracting it leaves a physical metric--potential pair $w$ flat
+at the horizon. Take the background harmonic and Lorenz gauges
+\[
+ B(h,p)=\big(\nabla^\mu h_{\mu\nu}
+              -\tfrac12\nabla_\nu\tr h,\ \nabla^\mu p_\mu\big).
+\]
+The operator $BK$ has scalar wave principal symbol: its first
+row is $\nabla^\mu\nabla_\mu V_\nu+\Ric_{\nu\lambda}V^\lambda$,
+the second is $\nabla^\mu\nabla_\mu\varphi+
+\nabla^\mu(\iota_VF_b)_\mu$. Lemma~\ref{lem:flat-inward}
+supplies a flat $z$ with $BKz=-Bw$.
+The physical equations for $w+Kz$ then form a homogeneous wave
+system. In the Ricci variation the other second derivatives are
+$\nabla_{(\mu}B_{\nu)}$, and in the Maxwell potential equation
+the other such derivative is $\nabla_\nu B_{\mathrm{Lorenz}}$;
+the varied Maxwell stress and the metric terms in Maxwell's
+equation are of order at most one. Flat uniqueness gives
+$w+Kz=0$ through the chosen exit. Extending $z$ by zero across
+the horizon gives the required full-domain gauge equality.
+
+\begin{lemma}[The stationary spherical physical modes]\label{lem:spectral-spherical}
+Let $a=0$, $|q|<M$. On the horizon-crossing exterior a stationary
+physical metric--potential pair in $S^{-\beta}$, $0<\beta<1$,
+is a mass, electric and three-component spin variation modulo
+a stationary gauge of sublinear conormal growth.
+\end{lemma}
+\begin{proof}
+Lemma~\ref{lem:spectral-canonical} includes this background.
+Differentiating \eqref{eq:s7-optical-advanced} at zero spin gives,
+for any Cartesian spin direction $\dot{\mathbf a}$, the spin part
+$2q_s[\dd r+(1-u_0)\dd v]$ with
+$q_s=-(\dot{\mathbf a}\times n)\cdot\dd n$.
+The spherical unit potential is $-\dd v/r$.
+In common regular advanced coordinates the electric monopole has
+\begin{equation}\label{eq:spectral-rn-charges}
+ p_v=-\dot q/r,\qquad h_{vv}=2\dot M/r-2q\dot q/r^2,\qquad
+ (4\pi)^{-1}\delta\!\int_{S_r}*F=\dot q .
+\end{equation}
+Indeed the background representative is $-q\,\dd v/r$ and
+$*(\dd r\wedge\dd v)|_{S_r}=r^2\dd\Omega$. The axial family
+potential has first variation $q\sin^2\theta\,\dd\phi/r$
+per unit spin. A magnetic variation is split off before passing
+to the global potential. The charge variations are those of both
+oriented periods: Hodge naturality makes the diffeomorphism
+variation of $*_g F$ a Lie derivative of the closed background
+dual, including the metric variation of the star. 
+
+The same global comparison and ray estimate remove a limiting
+round rotation, a true Killing field here, and give sublinear
+stationary vector and scalar gauges to the horizon.
+Lemma~\ref{lem:flat-inward} propagates the equality to the chosen exit.
+
+For comparison with the exact weights in
+\cite[Theorem~7.1(2)(i)--(iii)]{HeKN}, suppose the stationary
+metric and potential are in $H_b^{\infty,\ell}$ in the Cartesian
+frame with physical spatial density $r^2\,dr\,d\omega$, where
+$-3/2<\ell<-1/2$. Write $\tau=\log r$ and
+$\beta=\ell+3/2\in(0,1)$, so the weighted conormal derivatives of
+$e^{\beta\tau}(h,p)$ are square integrable in
+$d\tau\,d\omega$. The family terms $O(r^{-1})$ have this property.
+After removing the limiting rotation, write $Y=V/r$. The preceding
+ray and angular estimates bound $(Y,W)$ with conormal derivatives
+and give $W\to0$. Prolongation shows that $e^{\beta\tau}\partial_\tau W$
+and its conormal derivatives are in $L^2$: the error coefficients
+on $(Y,W)$ are $O(e^{-\tau})$, and the remaining source is controlled
+by $r\nabla h$. Backward integration from infinity uses the
+$L^1$ kernel $e^{-\beta t}$ on $t>0$ and gives
+$e^{\beta\tau}W\in L^2$. Forward integration of
+$(\partial_\tau+1)Y=NW+O(e^{-\tau})(Y,W)+O(h)$ uses
+$e^{-(1-\beta)t}$ and gives $e^{\beta\tau}Y\in L^2$.
+The same equations give the conormal derivatives. Integrating the
+radial component of $d\varphi=p-\iota_VF$ by the same forward
+estimate for $\varphi/r$ gives $V,\varphi\in H_b^{\infty,\ell-1}$.
+Replacing $\iota_VF$ by $\mathcal L_V A$ adjusts $\varphi$ by
+$\iota_V A$, which has the required order. On the spherical
+background the corresponding spherical-harmonic projections
+commute with the gauge map, giving a generator of the same
+harmonic type after the matching mass, charge or spin subtraction.
+\end{proof}
+
+\subsection{Independence of the six stationary directions}
+Existence of a family representative does not yet distinguish its
+parameters modulo the allowed gauges. The two fluxes, together with
+the leading monopole and dipole of the Weyl invariants, provide the
+required measurements in the fixed frame.
+
+At infinity the electric and magnetic variations are the two actual
+periods. They vanish on a diffeomorphism since the Lie derivative
+of either closed background two-form is exact. To separate mass
+and spin use the real and imaginary Weyl invariants proportional
+to $\Psi_2^2$, in the common asymptotic Cartesian coordinates.
+The real invariant has leading coefficient $M^2r^{-6}$;
+the leading imaginary invariant is, up to a fixed nonzero real
+factor, $M^2(\mathbf a\cdot\omega)r^{-7}$, as is seen from the
+displayed $\Psi_2$ in \S\ref{sec:stationary-weak-end}. Changes
+of the charge enter the imaginary part only at the next order.
+A stationary $V=O(r^{1-\beta'})$ changes these respective
+leading terms by $O(r^{-6-\beta'})$, $O(r^{-7-\beta'})$.
+The monopole first identifies $\dot M$ and the dipole then
+identifies all of $\dot{\mathbf a}$, including when $\mathbf a=0$.
+The family derivatives are smooth, horizon-regular physical
+solutions in the required weak end; in comparing different
+members one can keep the advanced frame fixed near the horizon
+and the asymptotic frame fixed near infinity. This gives the
+claimed independent six-dimensional quotient. A compensated
+background Killing field and an additive constant in the scalar
+gauge leave the physical pair unchanged. For the nonzero modes
+the time-prolongation formula controls the generator at infinity;
+the inward construction gives the same physical equality to
+the exit. This finishes Theorem~\ref{thm:physical-mode}.
+\subsection*{Disclosure}
+OpenAI's GPT-6.2 Astra model generated the mathematical reconstruction and exposition.
+\begin{thebibliography}{99}
+\bibitem{AHW} L.~Andersson, D.~H\"afner and B.~F.~Whiting, \emph{Mode analysis for the linearized Einstein equations on the Kerr metric: the large $a$ case}, J.~Eur.~Math.~Soc., doi:10.4171/JEMS/1544.
+\bibitem{AMPW} L.~Andersson, S.~Ma, C.~Paganini and B.~F.~Whiting, \emph{Mode stability on the real axis}, J.~Math.~Phys. 58 (2017), 072501, doi:10.1063/1.4991656.
+\bibitem{Civin} D.~Civin, \emph{Quantitative mode stability for the wave equation on the Kerr--Newman spacetime}, arXiv:1405.3620.
+\bibitem{ColeVK} M.~J.~Cole and J.~A.~Valiente Kroon, \emph{Killing spinors as a characterisation of rotating black hole spacetimes}, arXiv:1601.04666v2.
+\bibitem{HeKN} L.~He, \emph{The linear stability of weakly charged and slowly rotating Kerr--Newman family of charged black holes}, arXiv:2301.08557v2.
+\bibitem{HintzKNModes} P.~Hintz, \emph{Perturbations of Kerr--Newman black holes: separation and mode stability}, arXiv:2609.33661v1.
+\bibitem{MotohashiRadiative} H.~Motohashi, \emph{Charge-regular formulation and radiative amplitudes of Kerr--Newman perturbations}, arXiv:2610.10529v1.
+\bibitem{Teukolsky} S.~A.~Teukolsky, \emph{Perturbations of a rotating black hole. I. Fundamental equations for gravitational, electromagnetic, and neutrino-field perturbations}, Astrophys.~J. 185 (1973), 635--647, doi:10.1086/152444.
+
+\bibitem{MityaginSiegl} B.~Mityagin and P.~Siegl,
+\emph{Local form subordination without a power decay and a criterion
+of Riesz basesness}, Bol.~Soc.~Mat.~Mex. 31 (2025), 111,
+doi:10.1007/s40590-025-00751-7.
+\end{thebibliography}
+\end{document}
