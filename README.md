@@ -16,6 +16,10 @@ The three papers study the Einstein–Maxwell equations on strictly subextremal 
 
 **III. Nonlinear exterior stability.** The paper treats perturbations on regular horizon-crossing slices, allowing both electric and magnetic charges. It distinguishes the geometry of the initial slice from the asymptotic expansion of the perturbation and studies convergence on compact sets and radiation at the null end.
 
+## Related work
+
+[Uniqueness and classification of smooth stationary Einstein–Maxwell black holes](https://github.com/LeoLam233/einstein-maxwell-black-holes) studies which stationary exteriors can occur in four dimensions, including extremal Kerr–Newman solutions and Majumdar–Papapetrou solutions with multiple centers.
+
 ## Generative AI use
 
 OpenAI’s GPT-6.2 Astra generated the mathematical reconstruction and exposition of all three manuscripts.
