@@ -1,12 +1,14 @@
 # Stability of subextremal Kerr–Newman black holes
 
+**Dehao Lin** · School of Physics, Sun Yat-sen University · [ORCID 0009-0001-4551-8490](https://orcid.org/0009-0001-4551-8490)
+
 The three papers study the Einstein–Maxwell equations on strictly subextremal Kerr–Newman backgrounds.
 
 | Paper | Manuscript | Pages | LaTeX |
 | --- | --- | ---: | --- |
-| I | [Physical Mode Stability of Subextremal Kerr–Newman Black Holes](01-physical-mode-stability/physical-mode-stability.pdf) | 46 | [.tex](01-physical-mode-stability/physical-mode-stability.tex) |
-| II | [Linear Stability of the Subextremal Kerr–Newman Exterior for Finite-Regularity Cauchy Data](02-linear-stability/linear-stability.pdf) | 94 | [.tex](02-linear-stability/linear-stability.tex) |
-| III | [The Exterior Einstein–Maxwell Problem on Regular Asymptotically Euclidean Kerr–Newman Slices](03-nonlinear-stability/nonlinear-stability.pdf) | 261 | [.tex](03-nonlinear-stability/nonlinear-stability.tex) |
+| I | [Physical Mode Stability of Subextremal Kerr–Newman Black Holes](01-physical-mode-stability/physical-mode-stability.pdf) | 49 | [.tex](01-physical-mode-stability/physical-mode-stability.tex) |
+| II | [Linear Stability of the Subextremal Kerr–Newman Exterior for Finite-Regularity Cauchy Data](02-linear-stability/linear-stability.pdf) | 107 | [.tex](02-linear-stability/linear-stability.tex) |
+| III | [Nonlinear Exterior Stability of Subextremal Kerr–Newman Black Holes](03-nonlinear-stability/nonlinear-stability.pdf) | 270 | [.tex](03-nonlinear-stability/nonlinear-stability.tex) |
 
 ## Scope
 
@@ -22,4 +24,4 @@ The three papers study the Einstein–Maxwell equations on strictly subextremal 
 
 ## Generative AI use
 
-OpenAI’s GPT-6.2 Astra generated the mathematical reconstruction and exposition of all three manuscripts.
+OpenAI’s GPT-6.2 Astra and GPT-6.3 Astra were used in the research and writing of all three papers.
