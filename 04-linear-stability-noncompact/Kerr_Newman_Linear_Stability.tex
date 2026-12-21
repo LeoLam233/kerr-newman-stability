@@ -1,0 +1,3579 @@
+% !TeX program = pdflatex
+% !TeX encoding = UTF-8
+% Compile with pdflatex until the cross-references stabilize.
+% The bibliography is included at the end of this file.
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[a4paper,11pt,twoside]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newpxtext,newpxmath,mathrsfs}
+% Scale the script alphabet continuously across text and subscript sizes.
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127 }
+\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5>rsfs5 <6.5-8>rsfs7 <8->rsfs10}{}
+% Text extraction for tall delimiters and time derivatives.
+\ifdefined\pdfglyphtounicode
+  \pdfglyphtounicode{barex}{23D0}
+  \pdfglyphtounicode{bardblex}{2016}
+  \pdfglyphtounicode{dotacc}{02D9}
+  \pdfglyphtounicode{ddotacc}{00A8}
+\fi
+\usepackage{microtype}
+\usepackage[
+  textwidth=158.5mm,top=28mm,bottom=27mm,
+  headheight=22pt,headsep=13pt,footskip=28pt,
+  hcentering
+]{geometry}
+\usepackage{fancyhdr,titlesec,needspace,enumitem}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{173650}
+\definecolor{reference}{HTML}{195274}
+\definecolor{hairline}{HTML}{A6B4BD}
+\usepackage[unicode,bookmarksnumbered=true,bookmarksopen=true,
+  bookmarksopenlevel=1,bookmarksdepth=4,
+  colorlinks=true,linkcolor=ink,citecolor=reference,urlcolor=reference,
+  linktoc=all,pdfdisplaydoctitle=true]{hyperref}
+\usepackage{bookmark}
+\hypersetup{
+  pdflang={en},
+  pdfauthor={Dehao Lin},
+  pdftitle={Linear stability of strictly subextremal Kerr--Newman black holes for noncompact Cauchy data},
+  pdfsubject={Cauchy data, stationary estimates and local decay},
+  pdfkeywords={Kerr-Newman, Einstein-Maxwell, black holes, linear stability}
+}
+
+% Numbered statements and proofs
+\newtheoremstyle{result}{9pt plus 2pt minus 2pt}{8pt plus 2pt minus 2pt}
+  {\itshape}{}{\normalfont\bfseries}{.}{.55em}{}
+\theoremstyle{result}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+% Link the PDF outline directly to the current statement.
+\makeatletter
+\newcommand{\resultmark}[2]{%
+  \bookmark[level=#1,dest=\@currentHref]{#2 \@currentlabel}\ignorespaces}
+\makeatother
+\renewenvironment{proof}[1][\proofname]
+  {\par\pushQED{\qed}\addvspace{6pt plus 2pt minus 1pt}%
+   \normalfont\noindent\textit{#1.}\nobreak\hspace{.48em}\ignorespaces}
+  {\popQED\par\addvspace{6pt plus 2pt minus 1pt}\ignorespacesafterend}
+\newcommand{\runin}[1]{\par\addvspace{4pt plus 1pt minus 1pt}%
+  \noindent\textbf{#1}\nobreak\hspace{.35em}\ignorespaces}
+
+% Page layout
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt plus 0.6pt}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\predisplaypenalty=10000
+\postdisplaypenalty=300
+\brokenpenalty=800
+\setlist{topsep=4pt,itemsep=2pt,parsep=0pt,leftmargin=1.5em}
+\raggedbottom
+\frenchspacing
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{1}
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{ink}}{\thesection.}{.5em}{}
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}{\thesubsection.}{.5em}{}
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries\itshape}{}{0pt}{}
+\titlespacing*{\section}{0pt}{19pt plus 4pt minus 3pt}{8pt plus 2pt minus 1pt}
+\titlespacing*{\subsection}{0pt}{14pt plus 3pt minus 2pt}{6pt plus 1pt minus 1pt}
+\titlespacing*{\subsubsection}{0pt}{11pt plus 2pt minus 2pt}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection.\enspace #1}{}}
+\fancyhead[LE,RO]{\small\thepage}
+\fancyhead[RE]{\small\scshape Linear stability of Kerr--Newman black holes}
+\fancyhead[LO]{\small\itshape\nouppercase{\leftmark}}
+\renewcommand{\headrulewidth}{.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hairline}\leaders\hrule height .35pt\hfill}}
+
+% Title, abstract and contents
+\title{Linear stability of strictly subextremal\\
+  Kerr--Newman black holes\par\vspace{3pt}
+  {\normalfont\itshape\fontsize{15}{18}\selectfont for noncompact Cauchy data\par}}
+\author{Dehao Lin}
+\date{21 December 2026}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{plain}
+  \begingroup\centering\color{ink}
+    \fontsize{19}{23.5}\selectfont\bfseries
+    \@title\par
+    \vspace{9pt}
+    {\normalfont\large\@author\par}
+    \vspace{2pt}
+    {\normalfont\small School of Physics, Sun Yat-sen University\par}
+    \vspace{2pt}
+    {\normalfont\small
+      \href{https://orcid.org/0009-0001-4551-8490}{ORCID 0009-0001-4551-8490}%
+      \enspace\textperiodcentered\enspace\@date\par}
+  \endgroup
+  \vspace{13pt}}
+\makeatother
+\renewenvironment{abstract}
+  {\small\list{}{\leftmargin=2.1em\rightmargin=\leftmargin
+    \topsep=0pt\parsep=0pt\listparindent=1em}\item\relax
+    \textsc{Abstract.}\enspace\ignorespaces}
+  {\endlist}
+\makeatletter
+\renewcommand*\l@section[2]{%
+  \vskip 1.8pt plus .2pt\@dottedtocline{1}{0pt}{2em}{#1}{#2}}
+\renewcommand{\tableofcontents}{%
+  \par\addvspace{15pt}
+  \begingroup\small
+    \parindent=0pt
+    \noindent{\large\color{ink}\scshape Contents}\par\nobreak
+    \vspace{3pt}
+    \@starttoc{toc}
+  \endgroup\par\addvspace{4pt}}
+\makeatother
+
+\begin{document}
+\maketitle
+
+
+\begin{abstract}
+We prove linear stability of the exterior of every fixed strictly subextremal Kerr--Newman
+black hole for the Einstein--Maxwell equations. After subtraction of mass, charge and
+infinitesimal boost data we allow a metric tail of order $R^{-1-\epsilon}$ and second
+fundamental form and flux tails of order $R^{-2-\epsilon}$, with $0<\epsilon<1$. In a
+horizon-regular harmonic and Lorenz gauge we obtain a uniform derivative energy bound on
+ordinary spacelike slices and local decay at every rate $\langle T\rangle^{-\beta}$,
+$0<\beta<\epsilon$, after fitting the spin and a constant spatial translation. The gauge
+identities control the coupled polarization transport at trapping and give explicit dual states
+at zero frequency. A translation and its boost form a chain of length two. We identify the two
+source moments required by this chain in terms of the Cauchy data. Choosing the real part of
+the Laplace parameter to be the reciprocal of the truncation radius gives a uniform
+integrable bound for the remaining translation amplitude. In the prescribed gauge the
+translation profile is square integrable in time for all such data if $\epsilon>1/2$.
+For every $0<\epsilon\le1/2$ we construct smooth constrained data for which this fails.
+\end{abstract}
+
+\tableofcontents
+
+\Needspace{6\baselineskip}
+\section{The Cauchy problem and the stability statement}\label{sec:1}
+
+The distinction between a stationary perturbation and a change of inertial frame is
+particularly important for a rotating charged black hole. A spatial translation differentiates
+the stationary fields and gives a decaying spatial profile. A boost contains the same profile
+multiplied by ordinary time. In fact, by stationarity,
+\[
+  \partial_T\mathcal L_{T\partial_{x^j}+x^j\partial_T}(g,F)
+               =\mathcal L_{\partial_{x^j}}(g,F) .
+\]
+
+In the resolvent the two form a chain of length two. Even after its polynomial part has been
+removed, the response to noncompact data can be too large at low frequency for a direct use of
+Plancherel's theorem.
+
+Fix
+\[
+  M>0,\qquad |\mathbf J|^2/M^2+Q_e^2+Q_m^2<M^2 .
+\]
+
+We use the coordinates and radius $r$ of \S~\ref{sec:2}. Let $X_0=\{T=0,\ r\ge r_0\}$, where
+$M<r_0<r_+$, and denote the inclusion by $\iota$. Write $h=\delta g$ and $f=\delta F$ for the
+spacetime fields, and $\dot\star_h$ for the variation of the Hodge star. The data are the
+variations $h_X,k_X$ of the first and second fundamental forms and the two flux variations
+\[
+  \mathcal E=\iota^*(\star_g f+\dot\star_h F),\qquad
+  \mathcal B=\iota^* f .
+\]
+
+We require the linearized normal Einstein equations, equivalently the Hamiltonian and momentum
+constraints, and $d\mathcal E=d\mathcal B=0$. All data are smooth up to $r=r_0$. We take the
+second fundamental form to be half the Lie derivative of the induced metric along the future
+unit normal.
+
+The comparison fields allowed in the initial data are the derivatives of the Kerr--Newman
+family in mass and both charges and the field
+\[
+  (\mathcal L_{V_v}g,\mathcal L_{V_v}F),\qquad
+  V_v=T v^i\partial_{x^i}+(v\cdot x)\partial_T
+\]
+for a constant vector $v$. For a purely electric background of charge $Q\ne0$ a unit magnetic
+variation is $(0,\star_g F/Q)$ with the orientation fixed by the magnetic flux. At $Q=0$ use
+the dual of the unit electric variation. For general charges use the inverse of the fixed
+duality rotation in \S~\ref{sec:2}. Parameter variations are computed at fixed $X^I$.
+
+Suppose that after subtraction of the data of such fields the residual data satisfy, for some
+$0<\epsilon<1$,
+\begin{equation*}
+  h_X=O_b^N(R^{-1-\epsilon}),\qquad
+  (k_X,\mathcal E,\mathcal B)=O_b^N(R^{-2-\epsilon}),\qquad R=|x| .
+  \tag{1.1}\label{eq:1.1}
+\end{equation*}
+
+Here the same letters denote the residual data. Let $\mathcal D_N$ be the sum of the weighted
+supremum norms in \eqref{eq:1.1}, the ordinary $C^N$ norms in a fixed compact part and the
+absolute values of the comparison coefficients. The norms use Cartesian components with up to
+$N$ scaled spatial derivatives, as in \S~\ref{sec:2.1}. No angular momentum or center of mass
+integral is prescribed. Condition \eqref{eq:1.1} fixes the allowed order $R^{-1}$ term by the
+comparison family.
+
+\Needspace{4\baselineskip}
+\begin{theorem}\label{theorem:1.1}
+\resultmark{2}{Theorem}
+For every integer $k\ge0$ and every $0<\beta<\epsilon$ there is a finite
+$N=N(k,\epsilon,\beta,g)$ with the following property. For all smooth constrained data
+satisfying \eqref{eq:1.1} there is a global future solution of the linearized Einstein--Maxwell
+equations in the gauge of \S~\ref{sec:6.1}, unique up to the usual geometric and potential
+gauge choices. In addition to the comparison fields above, there are constant vectors
+$\delta\mathbf J$ and $a_{\mathrm{tr}}$ such that, on subtracting the spin derivative in
+direction $\delta\mathbf J$ and the Lie derivative along $a_{\mathrm{tr}}^j\partial_{x^j}$, the
+remainder $(h_{\mathrm r},f_{\mathrm r})$ satisfies
+\begin{equation*}
+  \begin{aligned}
+   \sup_{T\ge0}\sum_{|I|\le k}\int_{r\ge r_+}
+   \big(&|\partial\partial^I h_{\mathrm r}|^2+
+       \langle r\rangle^{-2}|\partial^I h_{\mathrm r}|^2
+                        +|\partial^I f_{\mathrm r}|^2\big)\,dx
+        \le C\mathcal D_N^2 ,
+  \end{aligned}
+  \tag{1.2}\label{eq:1.2}
+\end{equation*}
+\begin{equation*}
+  \begin{aligned}
+   \|(h_{\mathrm r},f_{\mathrm r})(T)\|_{C^k(r_+\le r\le R_0)}
+        &\le C_{R_0}\mathcal D_N\langle T\rangle^{-\beta}
+                           \qquad(R_0>r_+).
+  \end{aligned}
+  \tag{1.3}\label{eq:1.3}
+\end{equation*}
+
+Here $\partial$ runs over the ordinary $T,x$ derivatives, time derivatives are included in
+\eqref{eq:1.3}, and $\langle x\rangle=(1+|x|^2)^{1/2}$. The estimates extend through the
+horizon to a fixed smaller interior collar. All subtracted coefficients are bounded by
+$C\mathcal D_N$. Constants are allowed to depend on the fixed background. No uniformity at
+extremality is asserted.
+\end{theorem}
+
+\Needspace{4.5\baselineskip}
+\subsection{Relation to mode stability and earlier work}\label{sec:1.1}
+
+Giorgi \cite{G} proved linear stability in the full subextremal Reissner--Nordstr\"om range
+using coupled physical-space estimates. Lili He \cite{He} treated weakly charged, slowly
+rotating Kerr--Newman black holes by resolvent methods, following the approach of H\"afner,
+Hintz and Vasy \cite{V} to the vacuum problem. The full subextremal vacuum result \cite{HV}
+uses the geometric mode analysis of Andersson, H\"afner and Whiting \cite{A}. For nonzero
+charge the separation and real-frequency theorem of Hintz \cite{R} and the reconstruction and
+stationary classification of Xu, Sang and Dai \cite{X} provide the geometric input used in
+\S~\ref{sec:4}. Guo, Wang and Liu \cite{GWL} give a second growing-mode rigidity theorem for
+rotating charged backgrounds.
+
+The analysis at the horizon and at trapping in \S~\ref{sec:3} is inspired by Hintz \cite{H}. We
+prove the stationary estimates in fixed weighted spaces. An energy identity in the same
+spacelike time controls both the mixed derivatives and the term quadratic in frequency at
+infinity. To compute the index we keep the frequency fixed and deform to a scalar model. If a
+regular radial solution satisfies the condition at infinity, one compactly supported column
+restores free choice of the incoming coefficient.
+
+\Needspace{4.5\baselineskip}
+\subsection{Why eleven moments occur}\label{sec:1.2}
+
+After a constant duality rotation and subtraction of the magnetic variation, one can work with
+a global potential for the perturbation. In these variables \S\S~\ref{sec:4}--\ref{sec:5} give
+five parameter columns $H$ and three translations $Z$. If $L(z)$ is the reduced operator in the
+ordinary time phase $e^{zT}$, the boost column $B$ completes $Z$ to a chain. At zero frequency
+one has
+\[
+  L(z)H=O(z),\qquad L(z)(Z+zB)=O(z^2).
+\]
+
+The dual pairings in \S~\ref{sec:5} give the diagonal blocks
+\[
+  \mathsf A=16\pi\,\operatorname{diag}(-1,1,1,1,1),\qquad
+  \mathsf B=-16\pi M\,\operatorname{Id}_3 .
+\]
+
+In the outgoing time $s=T-f_b(r)$ the same chain has $B^+=B+f_b Z$ in place of $B$. Near zero
+the eight columns in \eqref{eq:5.9} and compact tests separating the stationary modes give a
+uniformly invertible finite rank modification. Undoing it gives the regular field $w$ plus
+\[
+  H\frac{p_S}{z}+(Z+zB^+)\frac{p_T}{z^2}.
+\]
+
+Thus the zeroth source moment matters in eight directions and the first moment in three. Of the
+eight zeroth moments, the constraints and decay force the time, scalar gauge and three spatial
+translation fluxes to vanish. The other three determine the spin. The three first-moment
+conditions then fix the constant translation. The six fitted coefficients are bounded even
+though \eqref{eq:1.1} prescribes no angular momentum or center of mass integral.
+
+The three first-moment conditions use the dual boost. In \S\S~\ref{sec:5.1} and \ref{sec:6.2}
+we extend harmonic functions regular at the past horizon by zero from the exterior. In the
+chart of \S~\ref{sec:2} we take distributional derivatives of the extensions across the future
+horizon. This retains the boundary terms in the transpose identities. Pairing the resulting
+dual states with the Cauchy jets recovers the three first moments. A finite Taylor extension to
+negative time, with two vanishing moments at each spatial point, makes the moments of its
+source explicit in \eqref{eq:6.6}.
+
+\Needspace{4.5\baselineskip}
+\subsection{Inversion for noncompact data}\label{sec:1.3}
+
+The past extension produces a source supported in $-\kappa_0r\le T\le0$. Truncating it at
+radius $D_0$ permits Laplace inversion but can destroy the moment cancellations. The key in
+\S~\ref{sec:7} is to use the full moments only in the Taylor expansion on $|z|r\le1$. On the
+line $\operatorname{Re}z=D_0^{-1}$ this region lies in $r\le D_0$, where the source has not
+changed. Testing with the dual states of \S\S~\ref{sec:5}--\ref{sec:6} gives
+\[
+  p_S=O(|z|),\qquad p_T=O(|z|^{1+\beta}),
+\]
+uniformly on these lines near zero and with one frequency dilation.
+
+Consequently the translation coefficient $d(z)=p_T/z^2$ is $O(|z|^{\beta-1})$ at low frequency,
+also after one application of $z\partial_z$. It is integrable in frequency for every $\beta>0$.
+For the regular outgoing field $w$ the stationary estimate controls $r^\beta w$. This suffices
+up to the radius $1/|z|$. Farther out the equation for $rw$ bounds its logarithmic radial
+derivative by a multiple of $|z|^{-1}r^{-\beta}$ at low frequency. Integration costs just
+$|z|^{\beta-1}$, the same power as the translation term.
+
+At a fixed observation point, the truncated solution agrees with the Cauchy solution for all
+sufficiently large $D_0$, by finite propagation. Passing to the imaginary axis gives a Fourier
+representation in $s=T-f_b(r)$. One integration by parts now gives both spacetime and slice
+estimates. For the field left after separating the low-frequency translation, we interpolate
+the two radius bounds on the amplitude before integration. The result is a pointwise bound by a
+multiple of $(r\langle s\rangle)^{-(1+\beta)/2}$, square integrable in $dr\,ds$ for every
+$\beta>0$.
+
+For the whole field a time derivative gives a full power of decay in $s$. The ordinary
+spacetime gradient on the end is bounded by a multiple of
+\[
+  r^{-2}\langle s\rangle^{-\beta}+r^{-1}\langle s\rangle^{-1} .
+\]
+
+Both terms have uniformly bounded $L^2(dx)$ norms on ordinary spacelike slices. It is this last
+estimate for the full remainder that yields \eqref{eq:1.2}. After proving the theorem,
+we show in Proposition~\ref{proposition:10.1} that a single superposition of truncated
+translations can force the time integral of the squared profile to diverge, even
+at $\epsilon=1/2$.
+
+\Needspace{6\baselineskip}
+\section{Harmonic coordinates and the Einstein--Maxwell operator}\label{sec:2}
+
+\Needspace{4.5\baselineskip}
+\subsection{The stationary family}\label{sec:2.1}
+
+We use signature $(-,+,+,+)$ and the normalization
+\begin{equation*}
+  G_{\mu\nu}=2T_{\mu\nu},\qquad
+  T_{\mu\nu}=F_{\mu\alpha}F_\nu{}^\alpha
+        -\tfrac14 g_{\mu\nu}F_{\alpha\beta}F^{\alpha\beta},
+  \qquad dF=d\star_gF=0.
+  \tag{2.1}\label{eq:2.1}
+\end{equation*}
+
+Orient the asymptotic chart by $dT\wedge dx^1\wedge dx^2\wedge dx^3$ and the spheres by the
+outward normal. The electric and magnetic charges are the integrals of $\star_gF$ and $F$,
+respectively, over a sphere, divided by $4\pi$. Duality acts by
+$F\mapsto F\cos\alpha+\star_gF\sin\alpha$. Since $\star_g^2=-1$ on two-forms, it takes
+$(Q_e,Q_m)$ to $(Q_e\cos\alpha-Q_m\sin\alpha,Q_m\cos\alpha+Q_e\sin\alpha)$. It preserves the
+stress tensor, commutes with pullback by orientation-preserving diffeomorphisms, and rotates
+the two closed flux forms on a Cauchy surface. We use one constant rotation to put the
+background in electric form and write $Q$ for the resulting electric charge. At zero charge we
+may take the identity. We differentiate the fields with the angle held fixed, including at zero
+charge. Thus the differential takes the field variation $f$ to
+\[
+  f\cos\alpha+(\star_g f+\dot\star_h F)\sin\alpha,\qquad h=\delta g .
+\]
+
+Write $b=(M,Q,\mathbf J)$, $\mathbf a=\mathbf J/M$, $a=|\mathbf a|$, and
+\[
+  \begin{gathered}
+   d_0=(M^2-a^2-Q^2)^{1/2}>0,\quad r_\pm=M\pm d_0,\quad D_+=r_+^2+a^2,\\
+   \Delta=(r-r_+)(r-r_-),\qquad \Sigma=r^2+a^2\cos^2\theta .
+  \end{gathered}
+\]
+
+With polar axis along $\mathbf J$ when $\mathbf J\ne0$, the Boyer--Lindquist expression for the
+metric is
+\[
+  g=-\frac{\Delta}{\Sigma}(dt-a\sin^2\theta\,d\phi)^2
+     +\frac{\Sigma}{\Delta}\,dr^2+\Sigma\,d\theta^2
+     +\frac{\sin^2\theta}{\Sigma}\big((r^2+a^2)d\phi-a\,dt\big)^2 .
+\]
+
+We need coordinates which are harmonic for each member of the family and regular at the future
+horizon. We also want the components of the gauge generator to satisfy scalar wave equations.
+Both requirements are met by the following choice of $X^I=(T,x^1,x^2,x^3)$ and Lorenz potential
+$A$.
+\begin{equation*}
+  \begin{gathered}
+   T=t+\int_\infty^r\frac{D_+}{\Delta(w)}\,dw,\qquad
+   \phi_+=\phi+\int_\infty^r\frac a{\Delta(w)}\,dw,\\
+   x^1+ix^2=(r-M+ia)e^{i\phi_+}\sin\theta,\qquad
+   x^3=(r-M)\cos\theta,\\
+   A=-\frac{Qr}{\Sigma}(dt-a\sin^2\theta\,d\phi)
+             -\frac{Qr_+}{\Delta}\,dr,\qquad F=dA .
+  \end{gathered}
+  \tag{2.2}\label{eq:2.2}
+\end{equation*}
+
+We first take the integrals for $r>r_+$. If $r_*'=(r^2+a^2)/\Delta$ and $v=t+r_*$, then
+$(T-v)'=-(r+r_+)/(r-r_-)$, and the coefficient of $dr$ in $A$ in the ingoing chart
+$(v,r,\theta,\phi_+)$ is $Q/(r-r_-)$. Thus all the expressions in \eqref{eq:2.2} extend across
+the future horizon. The equation
+\[
+  \frac{(x^1)^2+(x^2)^2}{(r-M)^2+a^2}
+           +\frac{(x^3)^2}{(r-M)^2}=1
+\]
+recovers $r>M$ uniquely on the image. Its left side has strictly negative $r$ derivative. The
+angular point is recovered by inverting $(r-M)\operatorname{Id}+\mathbf a\times$ on
+$\mathbb R^3$. This description also gives smooth dependence on the three Cartesian spin
+parameters at $\mathbf a=0$. Indeed the equation for $r$ after clearing denominators involves
+only $a^2$ and $(\mathbf a\cdot x)^2$ in addition to $|x|^2$ and $r-M$. In ingoing coordinates
+the factors $a\sin^2\theta\,d\phi_+$ and $a^2\cos^2\theta$ are
+$(\mathbf a\times\omega_+)\cdot d\omega_+$ and $(\mathbf a\cdot\omega_+)^2$, where $\omega_+$
+is the ingoing angular point. These formulas remove the apparent dependence on a choice of
+axis.
+
+\runin{Normalization.}
+We use the classical Kerr--Newman solution of the source-free equations \cite[\S1, (1)--(4),
+(9)--(11)]{Ca}. For the conventions in \eqref{eq:2.1} see also \cite[\S2.1]{X}. In
+Boyer--Lindquist coordinates the extra radial term in \eqref{eq:2.2} is exact on the exterior.
+With the usual exterior product our field is
+\[
+  \begin{aligned}
+  F=\frac{Q}{\Sigma^2}\big[&
+   (r^2-a^2\cos^2\theta)\,dr\wedge(dt-a\sin^2\theta\,d\phi)\\
+  &+2ar\cos\theta\sin\theta\,d\theta\wedge
+                        ((r^2+a^2)d\phi-a\,dt)\big] .
+  \end{aligned}
+\]
+
+This is \cite[(11)]{Ca} with $m=M$, $e=Q$, $\rho^2=\Sigma$, accounting for the factor $1/2$ in
+Carter's antisymmetrized tensor product. The leading term $Q\,dr\wedge dt/r^2$ gives electric
+flux $4\pi Q$ with our orientation. The trace of \eqref{eq:2.1} gives zero scalar curvature, so
+the Ricci and Einstein tensor versions of these equations agree. Smoothness gives the equations
+on the axes and also for $a=0$ or $Q=0$. They extend across the future horizon by real
+analyticity in the regular ingoing chart.
+
+The covector $dT$ is timelike, since
+\[
+  \Sigma g^{-1}(dT,dT)
+  =-\frac{(r+r_+)(r^2+a^2+D_+)}{r-r_-}+a^2\sin^2\theta<0 .
+\]
+
+We use $\Box_g=\nabla^\mu\nabla_\mu$ on functions. For $T$ and $x^3$ the harmonic coordinate
+equations reduce to $(\Delta(T-t)')'=0$ and $(\Delta(r-M)')'=2(r-M)$. For $x^1+ix^2$ the
+equation is
+\[
+  (\Delta u')'+(a^2/\Delta-2)u=0,\qquad
+  u=(r-M+ia)\exp\left(i\int_\infty^r a\,dw/\Delta(w)\right).
+\]
+
+Here $\Delta u'$ is the exponential times $\Delta+ia(r-M+ia)$, which verifies the equation. The
+Lorenz condition follows from $(\Delta A_r)'=0$ in Boyer--Lindquist coordinates. In particular
+each $U_b=(g_b,A_b)$ satisfies
+\begin{equation*}
+  -\Box_{g_b} X^I=0,\qquad
+  g_b^{IJ}\partial_I(A_b)_J=\operatorname{div}_{g_b}A_b=0.
+  \tag{2.3}\label{eq:2.3}
+\end{equation*}
+
+We differentiate $U_b$ with respect to $b$ at fixed numerical $X$, so that the functions $X^I$
+in \eqref{eq:2.3} are the same for all parameter values. We work down to a level of the
+reference radius strictly between $M$ and $r_+$. There $g^{-1}(dr,dr)=\Delta/\Sigma<0$ and
+$g^{-1}(dT,dr)=D_+/\Sigma>0$. Thus $dr(V)<0$ for every nonzero future causal vector $V$. This
+strict outflow property persists at the fixed boundary for all nearby parameters.
+
+Put $R=|x|$, $\omega=x/R$. We write $O_b(R^{-p})$ for bounds by $C_j R^{-p}$ after any $j$
+products of $R\partial_x$ at infinity, in Cartesian components. The subscript on $O_b$ refers
+to differentiation tangent to the radial compactification and is independent of the parameter
+$b$. A superscript $N$ restricts the bounds to $j\le N$. In a bounded region we use smooth
+local norms, and weights such as $R$ are replaced, if necessary, by smooth positive functions
+bounded away from zero. At infinity,
+\begin{equation*}
+  \begin{aligned}
+   g_{00}&=-1+2M/R+O_b(R^{-2}),\\
+   g_{ij}&=(1+2M/R)\delta_{ij}+O_b(R^{-2}),\\
+   g_{0j}&=\big(D_+\omega_j-2(\mathbf J\times\omega)_j\big)/R^2
+                          +O_b(R^{-3}),\\
+   A_0&=-Q/R+O_b(R^{-2}),\qquad A_j=O_b(R^{-2}).
+  \end{aligned}
+  \tag{2.4}\label{eq:2.4}
+\end{equation*}
+
+For example $r=R+M+O_b(R^{-1})$, and the rotation through $\int_\infty^r a/\Delta$ cancels the
+order $R^{-1}$ rotation of $r-M+ia$. Thus the leading shift in \eqref{eq:2.4} comes from
+$dt=dT-(D_+/\Delta)dr$ and the Boyer--Lindquist $t\phi$ component. All orders in \eqref{eq:2.4}
+are preserved by parameter differentiation on a small strictly subextremal neighborhood.
+
+\Needspace{4.5\baselineskip}
+\subsection{A wave operator with scalar residual gauge equations}\label{sec:2.2}
+
+A closed perturbing two-form of zero magnetic flux admits a global potential. The topology is
+that of an interval times $S^2$ on each slice. Exactness of a closed two-form is therefore
+equivalent to vanishing of its spherical period. Write $u=(h,b')$ for a metric and potential
+variation, and~put
+\[
+  E(U)=(-G+2T,\,4j),\qquad j_\nu=\nabla^\mu F_{\mu\nu},
+  \qquad P=dE_{U_b}.
+\]
+
+The pointwise pairing on pairs uses $g$ in each slot, with the metric density for integration.
+Gauge parameters are paired componentwise. We denote formal spacetime transposition by
+$\dagger$. In the complexified equations this transposition is bilinear. Positive Hermitian
+products used for estimates will be indicated separately.
+
+Define the trace reversal $\mathsf J h=h-\tfrac12g\operatorname{tr}_g h$, the gauge generator
+and the gauge differential by
+\begin{equation*}
+  \begin{aligned}
+   K(Y,\lambda)&=(\mathcal L_Yg,\mathcal L_YA+d\lambda),\\
+   \mathcal G(U)&=(-\Box_g X^I,\,g^{IJ}\partial_I A_J),\qquad
+   C=d\mathcal G_{U_b},\\
+   (C_g u)^I&=\nabla^\mu h_\mu{}^I-\tfrac12\nabla^I\operatorname{tr}_g h
+                       -\Gamma^I_{\mu\nu}h^{\mu\nu},\\
+   C_Au&=\operatorname{div}_g b'-h^{IJ}\partial_I A_J .
+  \end{aligned}
+  \tag{2.5}\label{eq:2.5}
+\end{equation*}
+
+The last line uses \eqref{eq:2.3}. We shall use $P$ for the physical equations, $L$ for the
+formally symmetric gauge-fixed equations and $\mathcal P$ for their wave normalization. Set
+\begin{equation*}
+  \begin{gathered}
+   \mathcal M=\begin{pmatrix}\operatorname{Id}_4&0\\ A_I&1\end{pmatrix},
+   \quad W=\operatorname{diag}(g_{IJ},4),\\
+   D=\operatorname{diag}(\tfrac12\mathsf J,4\operatorname{Id}),
+   \\
+   L=P-C^\dagger W C,\qquad \mathcal P=-D^{-1}L.
+  \end{gathered}
+  \tag{2.6}\label{eq:2.6}
+\end{equation*}
+
+\Needspace{4\baselineskip}
+\begin{lemma}\label{lemma:2.1}
+\resultmark{3}{Lemma}
+The operator $\mathcal P$ has principal part
+$-g^{IJ}\partial_I\partial_J\operatorname{Id}_{14}$. Moreover,
+\begin{equation*}
+  \begin{gathered}
+   P=P^\dagger,\quad L=L^\dagger,\quad PK=0,\quad K^\dagger P=0,\\
+   CK=\mathcal M\Box_g^{\oplus5},\qquad
+   K^\dagger L=-\Box_g^{\oplus5}\mathcal M^t W C .
+  \end{gathered}
+  \tag{2.7}\label{eq:2.7}
+\end{equation*}
+
+Here $\Box_g^{\oplus5}$ acts on the five scalar functions $(Y(X^0),\ldots,Y(X^3),\lambda)$. In
+particular there is no connection on the index $I$ of $Y(X^I)$. At infinity we have
+\begin{equation*}
+  \mathcal P=-g^{IJ}\partial_I\partial_J\operatorname{Id}_{14}
+                   +O_b(R^{-2})\partial+O_b(R^{-3}).
+  \tag{2.8}\label{eq:2.8}
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+Vary $\int(\operatorname{Scal}(g)-F_{\mu\nu}F^{\mu\nu})\,dV_g$ with respect to the covariant
+metric and potential. Its gradient for our pairing is $E$. The variation of the pairing
+vanishes from the Hessian at a solution. Symmetry of this Hessian gives the first identity and
+invariance gives the two identities involving $P,K$.
+
+For a fixed scalar $w$, variation of $\Box_g w$ along $\mathcal L_Yg$ gives
+$Y(\Box_g w)-\Box_g(Yw)$. The first term vanishes for $w=X^I$. For the last gauge equation
+write
+\[
+  g^{IJ}\partial_I A_J=\operatorname{div}_g A+A_I(-\Box_g X^I).
+\]
+
+The Lie variation of the divergence is zero by \eqref{eq:2.3}, while $d\lambda$ contributes
+$\Box_g\lambda$. The second term contributes $A_I\Box_g(YX^I)$, giving the lower row of
+$\mathcal M$ in \eqref{eq:2.7}. Transposing $CK$ and using $K^\dagger P=0$ gives the identity
+for $K^\dagger L$.
+
+At second order the gravitational component of $P$ is
+$\tfrac12\mathsf J\Box_g h-\mathsf J\nabla_{(\mu}(C_g u)_{\nu)}$ and the potential component is
+$4(\Box_g b'-d\operatorname{div}_g b')$. Integration by parts in the two rows of \eqref{eq:2.5}
+gives these same gradient terms in $C^\dagger WC$. Subtraction leaves $D\Box_g$ at top order.
+Since $\mathsf J^2=\operatorname{Id}$ in dimension four, multiplication by $-D^{-1}$ gives the
+stated principal part. The remaining first order coefficients contain a connection coefficient,
+$\partial A$, or $F$. Their derivatives, the curvature and quadratic lower order products give
+the final term of \eqref{eq:2.8}. This proves the lemma.
+\end{proof}
+
+If $Lu=0$, the five entries of $\mathcal M^t W C u$ therefore satisfy scalar wave equations.
+Vanishing of these entries gives $Cu=0$ by invertibility, hence $Pu=0$. We use this implication
+both for the Cauchy constraints and for the stationary kernel. In \S~\ref{sec:3.3} the same
+identities will determine the transport of polarizations along trapped rays.
+
+\Needspace{4.5\baselineskip}
+\subsection{Local evolution and the inner boundary}\label{sec:2.3}
+
+We specify the local Cauchy theory used for operators with the principal part in
+Lemma~\ref{lemma:2.1}. This also fixes the direction of the boundary estimates. In any
+spacelike time foliation with coordinate $\tau$ write
+\[
+  g=-N^2d\tau^2+\gamma_{ij}(dx^i+\beta^i d\tau)(dx^j+\beta^j d\tau),
+  \qquad D_\tau=\partial_\tau-\beta^i\partial_i .
+\]
+
+For each component set $\pi=N^{-1}D_\tau u$ and $w_i=\partial_i u$. The first order equations
+have principal~terms
+\[
+  \begin{gathered}
+   D_\tau u=N\pi,\qquad D_\tau\pi=N\gamma^{ij}\partial_iw_j+\text{lower order terms},
+   \\
+   D_\tau w_i=N\partial_i\pi+(\partial_iN)\pi+(\partial_i\beta^j)w_j .
+  \end{gathered}
+\]
+
+The last equation is the spatial derivative of the first. For a principal coefficient depending
+on $u$, replace its derivatives of $u$ by the new variables. Subtracting the differentiated
+first equation then gives a homogeneous transport system for $w_i-\partial_i u$. In particular
+compatible data stay compatible.
+
+The positive form
+\[
+  |u|^2+|\pi|^2+\gamma^{ij}w_i\cdot w_j
+\]
+symmetrizes the system. On smaller charts we extend the coefficients and the data to a torus,
+keeping $N$ positive and $\gamma$ positive definite. This puts the first order variables in the
+setting of \cite[\S\S5.1--5.2, Proposition 5.2.A]{T} at Sobolev order $>5/2$. On finite slabs
+one has continuation under a uniform $C^1$ bound for those variables while they stay in a
+compact subset of the hyperbolic region \cite[Proposition 5.1.E and \S5.2]{T}.
+
+To see that the extension does not affect the local solution, let $(\xi_0,\xi)$ be the outward
+conormal to a side of the domain. Relative to the time matrix the eigenvalues of the flux
+matrix there are
+\[
+  \xi_0-\beta\cdot\xi,\qquad
+  \xi_0-\beta\cdot\xi\ \pm N|\xi|_{\gamma^{-1}} .
+\]
+
+The extreme values are the minimum and maximum of the conormal on future causal vectors with
+$d\tau(V)=1$. At a future outflow side the flux is therefore nonnegative. This applies in
+particular to the inner boundary of \S~\ref{sec:2.1}, whose outward conormal is $-dr$. Dropping
+the flux in the integrated energy identity and using Gronwall's inequality gives uniqueness in
+the domain of dependence, with no data at that boundary.
+
+For higher estimates commute spatial derivatives through the first order equations. In each
+commutator at least one derivative falls on the coefficient, so the remaining differentiated
+unknown has at most the order of the energy being estimated. The Sobolev product estimate
+bounds that energy in terms of the data and source, with constants depending on a fixed low
+bound on the given finite time interval.
+
+\Needspace{6\baselineskip}
+\section{Stationary estimates}\label{sec:3}
+
+Our aim is Proposition~\ref{proposition:3.2}. We need an estimate uniform as the frequency
+tends to zero and an inverse with polynomial growth at high frequency. The former becomes an
+inverse bound at zero only after a finite rank correction. Identifying the kernel and choosing
+the correction are separate problems, taken up in \S\S~\ref{sec:4}--\ref{sec:5}.
+
+Two features of the estimate are particularly important for the coupled system. Along the
+trapped rays the first order coupling can be large compared with the normal expansion. The
+gauge identities give an invariant filtration on which the three quotient transports are
+isometries. Rescaling the pieces of this filtration makes the growth rate as small as needed.
+At infinity we test the equation for the radiation field against its radial transport
+derivative plus a multiple of the field. This combination controls the complex frequency
+itself, uniformly down to zero.
+
+We count frequency as one derivative in the local estimates. The loss at trapping then costs
+one power of the frequency, because the spatial momenta there are bounded by a multiple of it.
+The ambient weighted spaces in \S~\ref{sec:3.4} stay fixed as the frequency varies. The domain
+of the closed operator can vary.
+
+\Needspace{4.5\baselineskip}
+\subsection{The outgoing time and the two ends}\label{sec:3.1}
+
+Let $X_0=\{T=0,\ r\ge r_0\}$ with $M<r_0<r_+$. At $r_0$ we use restrictions of Sobolev fields
+defined across the boundary, with the quotient norm. Their duals are distributions supported in
+$r\ge r_0$. By the outflow sign in \S~\ref{sec:2.1}, no boundary value is prescribed there, and
+moving $r_0$ within the collar leaves the forward solution further out unchanged.
+
+Write $z=-i\sigma=d-iE$ with $d\ge0$ and $E$ real, so that $\operatorname{Im}\sigma=d$. For a
+stationary operator $P'$ we write $P'(z)=e^{-zT}P'e^{zT}|_{\partial_T=0}$. Choose a smooth
+function $f_b(r)$, zero on a sufficiently large compact part and nonnegative, and put
+\[
+  s=T-f_b,\qquad
+  f_b'=\frac{r^2+a^2+D_+}{\Delta}-\frac{\lambda_0}{r^2}
+  \quad\text{near infinity},\qquad \lambda_0>a^2/2 .
+\]
+
+Thus $s=t-r_*-\lambda_0/r+\mathrm{const}$ at infinity. In particular
+$f_b=R+2M\log R+\mathrm{const}+O_b(R^{-1})$. The constant can be fixed by a smooth choice of
+the transition. At large $r$,
+\[
+  \Sigma g^{-1}(ds,ds)=a^2\sin^2\theta
+        -2\lambda_0(r^2+a^2)/r^2+\lambda_0^2\Delta/r^4<0 .
+\]
+
+Interpolate the derivative with zero in this range. Convexity of $g^{-1}(dT-u\,dr,dT-u\,dr)$ in
+$u$ gives timelikeness throughout. Write
+\begin{equation*}
+  \widetilde P'(z)=e^{zf_b}P'(z)e^{-zf_b}.
+  \tag{3.1}\label{eq:3.1}
+\end{equation*}
+
+In particular the two spatial amplitudes in
+\[
+  e^{zT}u_T=e^{zs}u_s,\qquad u_s=e^{zf_b}u_T
+\]
+are written in the same coframe $(dT,dx)$. An outgoing wave is slowly varying at infinity in
+the $s$ representation. For $d>0$ the corresponding $T$ amplitude contains the decaying factor
+$e^{-df_b}$.
+
+Put $\rho=1/r$ and use Boyer--Lindquist angles near infinity. There $g^{sr}=-1+O_b(r^{-2})$,
+$g^{sA}=O_b(r^{-3})$, $g^{ss}=O_b(r^{-2})$. In particular the first of these identities has no
+term in $r^{-1}$. With $\mathrm{Diff}_b$ generated spatially by $\rho\partial_\rho$ and smooth
+sphere derivatives, \eqref{eq:2.8} gives
+\begin{equation*}
+  \begin{aligned}
+   \mathcal P&=-2\partial_s\,\rho(\rho\partial_\rho-1-S)
+            +\mathcal P(0)+Q_1\partial_s-g^{ss}\partial_s^2,\\
+   S&\in \rho C^\infty,\quad Q_1\in\rho^3\mathrm{Diff}_b^1,\qquad
+   \mathcal P(0)=-\Delta_{\mathbb R^3}\operatorname{Id}
+                          \pmod{\rho^3\mathrm{Diff}_b^2}.
+  \end{aligned}
+  \tag{3.2}\label{eq:3.2}
+\end{equation*}
+
+Indeed the scalar radial divergence gives $2/r$ in the coefficient of $\partial_s$, and the
+matrix corrections to this coefficient are $O_b(r^{-2})$. The spatial coordinate changes are
+smooth after radial compactification. Only derivatives of $f_b$ enter the coefficients, which
+have smooth expansions in $\rho$. The same formulas hold for $-\Box_g$. The order $\rho^3$ for
+the angular part of $Q_1$ refers to the Boyer--Lindquist angles. In the ingoing angles of
+\S~\ref{sec:3.4} the angular coefficient can be of order $\rho^2$. We keep that term in the
+transport field in \eqref{eq:3.10a}.
+
+For the horizon calculation take coordinates $(T,r,\theta,\phi_+)$ and covector
+$(-E,\xi,\eta_\theta,L_\phi)$. Temporarily write $G$ for the dual metric function. Define
+\[
+  P_r=(r^2+a^2)E-aL_\phi,\qquad P_+=D_+E-aL_\phi,\qquad
+  C_\theta=\eta_\theta^2+(L_\phi/\sin\theta-aE\sin\theta)^2 .
+\]
+
+The identity
+\begin{equation*}
+  \Sigma G=\Delta\xi^2-2P_+\xi+(P_+^2-P_r^2)/\Delta+C_\theta
+  \tag{3.3}\label{eq:3.3}
+\end{equation*}
+follows by substituting the Boyer--Lindquist radial momentum $\xi-P_+/\Delta$. At $E=0$ we have
+$C_\theta=|\eta|^2_{S^2}$. We choose a sufficiently large integer $m_H$ for the estimate that
+follows.
+
+\runin{Local operators and norms.}
+Put $\lambda=\langle z\rangle$, $K=(\lambda^2+|\zeta|^2)^{1/2}$ for spatial momentum $\zeta$.
+We use $H^j_\lambda$ with Fourier weight $K^j$. Inner products are linear in the first slot.
+For comparison with the following local calculus see \cite[Appendix E, (E.1.44)--(E.1.45),
+Propositions E.16--E.17 and E.22, Theorem~E.33]{DZ}.
+
+Use left quantization with $D_x=-i\partial_x$ and symbols satisfying
+\[
+  |\partial_x^\alpha\partial_\zeta^\beta a|\le C_{\alpha\beta}K^{l-|\beta|}
+\]
+at order $l$. Localize on bounded charts with compact base support. The Fourier kernel is
+bounded by $C_N\langle\xi-\zeta\rangle^{-N}K(\zeta)^l$. Since
+$K(\xi)/K(\zeta)\le 2\langle\xi-\zeta\rangle$, convolution bounds the map from $H^j_\lambda$ to
+$H^{j-l}_\lambda$. The product symbol for $a(x,D)b(x,D)$ is the integral, with Fourier
+inversion measure, of
+\[
+  e^{ix\cdot t}a(x,\zeta+t)\widehat b(t,\zeta).
+\]
+
+Taylor expansion gives the terms $\partial_\zeta^\alpha a\,D_x^\alpha b/\alpha!$ with the
+remainder after $|\alpha|<N$ of order $l_a+l_b-N$. Indeed all losses in $t$ in the
+differentiated integral remainder are polynomial by the same weight inequality. Likewise for an
+amplitude $c(x,y,\zeta)$ take the Fourier transform in $y$ and use $\widehat c(x,t,\zeta+t)$ in
+the integral. This gives principal symbol $c(x,x,\zeta)$ and the same order drop at each step.
+It proves the adjoint rule by interchanging the variables and taking conjugate transpose. Under
+a change of coordinates write the difference of the two images as a matrix times $x-y$ by
+integration along the segment. Near the diagonal change momentum by the transpose of that
+matrix. The Jacobians cancel on the diagonal, giving the cotangent transformation law.
+
+We take kernels supported close to the diagonal. Away from it integration by parts in $\zeta$
+gains arbitrary orders, including decay in $\lambda$. The same gains follow for products with
+separated symbol supports by the expansion. For an elliptic symbol, invert on a larger
+neighborhood and correct the error successively by the product rule. This gives local division
+to any fixed order, with an error estimated in any prescribed lower norm on a larger chart.
+These arguments require only finitely many symbol bounds for fixed estimates. They apply
+uniformly on translates of cylinder charts by bounded overlap. For scalar principal symbol $p$
+of order two, the order-one symbol in symmetric quantization on half-densities is the
+subprincipal symbol. In left coordinates it is the order-one term minus
+$\sum_j\partial_{\zeta_j}D_{x_j}p/2$, by the amplitude rule. Thus the subprincipal product rule
+adds $\{a,b\}/(2i)$ for principal symbols $a,b$ in that order, where $\{a,b\}=H_a b$.
+
+On half-densities the symmetric symbol through this order transforms by pullback under
+coordinate changes in a fixed bundle frame. Indeed the two square roots of the absolute
+Jacobians divided by the absolute determinant of the averaged differential form a symmetric
+factor equal to one on the diagonal. It differs from one by $O(|x-y|^2)$. The transformed
+midpoint and averaged differential likewise agree with their midpoint evaluations to that
+accuracy. Two integrations by parts in the momentum lower the order by two. Frame changes
+follow the product rule above.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{A local propagation estimate}
+
+We record the sign and the derivative count of the multiplier argument. The same estimate will
+be used at the horizon and for a two-component system at trapping. Consider an operator
+\[
+  Q=P+B+bC,\qquad b\ge0,
+\]
+where $P$ is diagonal with self-adjoint scalar blocks of order two and symbols $p_i$, and $B,C$
+have order one. Write $B_I,C_I$ for the Hermitian imaginary parts of their leading symbols. The
+nonnegative factor $b$ here is local to the estimate. It equals $d$ on compact sets and $d\,r$
+in an incoming region near infinity, with zero shift allowed. On the support in question
+$b\lesssim K$ and $1+b$ varies by bounded factors with bounded logarithmic derivatives on each
+chart.
+
+Take a scalar test $A$ with symbol $a/\sqrt{1+b}$, $a=\chi g k^{j-1/2}$, where $k\asymp K$ is a
+positive order-one symbol, $\chi$ a cutoff and $g$ a positive order-zero weight comparable to
+one. In $2\epsilon\operatorname{Im}\langle Qu,A^*Au\rangle$, $\epsilon=\pm1$, the leading terms
+are
+\begin{equation*}
+  \frac{\epsilon}{1+b}
+  \left(\operatorname{diag}\big(H_{p_i}(a^2)-a^2 H_{p_i}\log(1+b)\big)
+                       +2B_I a^2\right)
+        +\frac{2\epsilon b}{1+b}\,C_I a^2 .
+  \tag{3.3a}\label{eq:3.3a}
+\end{equation*}
+
+Indeed, with the first slot linear the self-adjoint term is the quadratic form of $i[P,A^*A]$.
+Its leading diagonal is $H_{p_i}(a^2/(1+b))$. The remaining leading terms come from products.
+Differentiating the symbol of $A$ leaves its factor $(1+b)^{-1/2}$ intact up to bounded symbol
+factors. The two copies of $A$ thus pay for the entire multiplier $b$ even in the error terms,
+all of order at most $2j-1$.
+
+Freeze $\chi$ when evaluating \eqref{eq:3.3a}. Suppose the signed parenthesis divided by $a^2$,
+and also $2\epsilon C_I$ when $b>0$, are bounded above by $-c k$ as Hermitian forms. Their
+coefficients $1/(1+b)$ and $b/(1+b)$ add to one, so the resulting bound is $-c k a^2$ whatever
+the size of the shift. A cutoff derivative with $\epsilon H_{p_i}(\chi^2)\le0$ for each $i$ has
+the favorable sign. The other transitions, usually at the entrance to a flow box, must be
+estimated. For an order-zero localization $D$ where $\chi=1$ this~gives
+\begin{equation*}
+  \|D u\|_{H^j_\lambda}\le C\big(
+    \|G' Qu\|_{H^{j-1}_\lambda}+\|D_{\rm in} u\|_{H^j_\lambda}
+    +\|D' u\|_{H^{j-1/2}_\lambda}+\|\chi' u\|_{H^{j_0}_\lambda}\big).
+  \tag{3.3b}\label{eq:3.3b}
+\end{equation*}
+
+Here $D_{\rm in}$ covers the uncontrolled transitions, $D',G'$ cover a slightly larger
+neighborhood of the test and $\chi'$ is a larger base cutoff. We may prescribe any fixed lower
+order $j_0$. A transition elliptic for $Q$ is paid for by the source and the last term.
+
+To see this, reserve a fixed multiple of $k a^2$ for coercivity and take the positive matrix
+square root of each remaining strict bound with sign reversed. After dividing by $k$ the
+matrices range in a compact subset of the positive~cone. The scalar factors $(1+b)^{-1}$ and
+$b/(1+b)$ have uniformly bounded smooth square roots in the indicated variables, with zero
+allowed as a constant factor. Use products of cutoffs whose steps and absolute derivatives are
+smooth squares, for instance $f(t)/(f(t)+f(1-t))$ with $f(t)=\exp(-1/t)$ for $t>0$ and zero
+otherwise. Each favorable cutoff term factors into squares using the strict sign of the speed
+on its transition. Partition by squares into such regions and those covered by $D_{\rm in}$.
+Quantizing a symbol square as an operator square costs order $2j-1$, controlled by the squares
+of the last two norms in \eqref{eq:3.3b}.
+
+The reserved square controls $\|Du\|_{H^j_\lambda}^2$ by elliptic division and also
+$\|Au\|_{H^{1/2}_\lambda}^2$, modulo the same errors. To see the source order, use
+\[
+  |\langle G'Qu,A^*Au\rangle|
+  \le \|G'Qu\|_{H^{j-1}_\lambda}\|A^*Au\|_{H^{1-j}_\lambda}
+  \le C\|G'Qu\|_{H^{j-1}_\lambda}\|Au\|_{H^{1/2}_\lambda}.
+\]
+
+Here $G'$ is the identity near the test. In the complementary pairing, composition with $Q$
+still leaves an arbitrarily low order operator by separation of supports. We take the kernels
+close enough to the diagonal for $\chi'$ to cover these products. Absorbing a small multiple of
+the reserved square gives \eqref{eq:3.3b}. Nesting cutoffs at successive half orders reduces
+the third term to the last whenever the signs persist down to those orders.
+
+These are a priori estimates. On compact spatial charts away from the wall, at each fixed $z$,
+we may approximate a field of integer order $m$ with equation of order $m-1$ by smooth fields
+in both norms. Localize first, adding a first order commutator. For local convolution
+$J_\varepsilon$, $[a,J_\varepsilon]\partial_i$ with a smooth coefficient is bounded on $L^2$ by
+integration by parts and $|a(x)-a(y)|\le C|x-y|$, and tends strongly to zero by density. Apply
+this also to differentiated coefficients to see that $[Q,J_\varepsilon]u\to0$ in $H^{m-1}$ for
+a differential operator $Q$ of order two. It is the resulting estimate that is uniform in $z$.
+On bounded momentum sets we can also use finiteness at every order after localization for fixed
+$z$.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{Large spatial momenta}
+
+On compact sets take $Q=\Sigma\widetilde{\mathcal P}(z)$ or the corresponding scalar operator
+and separate the shift as $Q=Q|_{d=0}+dC$. Take for $P$ a scalar self-adjoint quantization of
+\[
+  p=\Sigma G(-E\,ds+\zeta),\qquad
+  C_I=-\Sigma H_Gs\big|_{-E\,ds+\zeta}.
+\]
+
+These formulas follow by replacing $E$ by $E+id$ in $p$. The quadratic term in $d$ is real.
+Outside a neighborhood of $d=0,p=0$ in joint directions the shifted symbol is elliptic. Indeed,
+if $d>0$, vanishing of its imaginary part makes the real covector orthogonal to $ds$, and the
+real part is then at least $-d^2\Sigma g^{ss}>0$.
+
+For $|\zeta|\gg\lambda$ it suffices to work near the spatial characteristic directions $E=0$.
+These lie where $s=T$. By \eqref{eq:3.3} we have $\xi\ne0$, $|\eta|\le C|\xi|$ and there
+\[
+  \frac{H_{\Sigma G}T}{2\xi}
+      =D_+-\frac{2Ma}{r-r_-}\frac{L_\phi}{\xi}
+      =D_++M(r-r_+)+\frac{M|\eta|^2}{(r-r_-)\xi^2}>0 .
+\]
+
+The second equality uses $\Delta\xi^2+2aL_\phi\xi+|\eta|^2=0$. On the inner collar
+$\xi H_{\Sigma G}r=\Delta\xi^2-|\eta|^2<0$ there. Also $H_{\Sigma G}\xi=-2(r-M)\xi^2$ at $E=0$.
+Hence on either sign $\epsilon$ of $\xi$, for $k=|\xi|$ and $k/\lambda$ sufficiently large in a
+fixed neighborhood,
+\[
+  \epsilon C_I\le-c k,\qquad
+  \epsilon H_p k\le-c k^2 .
+\]
+
+Use an increasing cutoff in $k/\lambda$ and another increasing in $r$ within a closed
+subinterval of $(r_0,r_+)$. Both have the favorable sign for $\epsilon H_p$. The derivative of
+the power $k^{2j-1}$ divided by that power is at most $-c(2j-1)k$. The remaining direction and
+outer radial cutoffs vary only in elliptic regions. Since $B_I=O(k)$, \eqref{eq:3.3b} holds for
+large $j$ uniformly, with no entrance term. For bounded sets of lower order coefficients of the
+spacetime wave operator the threshold for $j$ can be chosen uniformly. Fix $m_H$ large enough
+to allow the half steps down to $m_H-3$ here and in the incoming estimate below. Compare
+\cite[Propositions 9.9 and 9.25]{H}.
+
+\runin{The outflow slab.}
+Continue up to $r_0$ by \S~\ref{sec:2.3} with time $-r$ on a closed subinterval of $[r_0,r_+)$.
+The coefficient of $\partial_T$ in the symmetric system is positive definite since $dT$ and
+$-dr$ are timelike of the same orientation. Substitution of $z$ thus gives a nonnegative real
+term on the left.
+
+The first order variables include $u$ and its derivatives, in particular $zu$. For integer $j$
+apply up to $j-1$ angular derivatives after solving for $\partial_r$, multiplying each word of
+length $i$ by $\lambda^{j-1-i}$. Differentiating a coefficient costs at least one letter, which
+pays even for a factor $z$. For instance the term from differentiating a coefficient of $zu$ is
+weighted by $\lambda^{j-1-i}|z|\le\lambda^{j-1-(i-1)}$. The equations then recover the radial
+derivatives by induction. Integrating the energy inequality and averaging the initial level in
+the overlap bounds $\|u\|_{H^j_\lambda}$ on the slab by that norm on the overlap and
+$\|Qu\|_{H^{j-1}_\lambda}$ on the slab. For finite regularity stop short of the wall and smooth
+the differentiated first order system using the same convolution commutator. Then increase to
+the whole slab. Compare \cite[Proposition 9.35]{H}.
+
+\Needspace{4.5\baselineskip}
+\subsection{Trapping and escape}\label{sec:3.2}
+
+Normalize $E=1$ and use $L_\phi$ for the conserved axial angular momentum, $\xi_B$ for the
+Boyer--Lindquist radial covector and $y=\Delta\xi_B$. The other energy sign is obtained by
+reversing the covector. The angular constant $C_\theta$ in \eqref{eq:3.3} is conserved, since
+the other terms in $\Sigma G$ depend on the angular variables only through $L_\phi$. Holding
+both constants fixed gives on the characteristic~set
+\[
+  y^2=\mathcal R=P_r^2-\Delta C_\theta,\qquad
+  H_{\Sigma G}r=2y,\qquad H_{\Sigma G}y=\mathcal R'(r).
+\]
+
+For $r>r_+$ the allowed set is $P_r^2/\Delta\ge C_\theta$, and
+\[
+  (P_r^2/\Delta)'=P_r U/\Delta^2,\qquad
+  U=4r\Delta-\Delta' P_r.
+\]
+
+An accessible point with $P_r=0$ would have $C_\theta=0$ and $aL_\phi=r^2+a^2$, an
+impossibility. If $P_r<0$ then $U>0$. At any zero of $U$ one has
+\[
+  P_r=\frac{2r\Delta}{r-M},\qquad
+  U'=4\left((r-M)^2+\frac{M d_0^2}{r-M}\right)>0 .
+\]
+
+Thus the positive branch has at most one critical point, a strict minimum. A horizontal line at
+height $C_\theta$ can cut off a forbidden interval around this minimum, but it cannot enclose
+an allowed interval between two turning points. The branch $P_r<0$ is monotone. The only
+trapped orbits occur at double roots, where
+\begin{equation*}
+  \begin{aligned}
+   C_c&=\frac{4r_c^2\Delta_c}{(r_c-M)^2},\\
+   \mathcal R''(r_c)&=8r_c\left(r_c-M+\frac{M d_0^2}{(r_c-M)^2}\right)>0,\\
+   P_+&=(r_c-r_+)\left(r_c-r_++\frac{2r_cd_0}{r_c-M}\right)>0 .
+  \end{aligned}
+  \tag{3.4}\label{eq:3.4}
+\end{equation*}
+
+If $r_c\downarrow r_+$ then $C_c\to0$, contradicting the angular bound
+$|L_\phi|\le a+\sqrt{C_c}$ and $aL_\phi\to D_+$. If $r_c\to\infty$ then $aL_\phi\sim-r_c^2$
+whereas $C_c=O(r_c^2)$. These arguments include $a=0$ by the equation for $P_r$ itself. The
+normalized trapped set $\Gamma$ is compact and future directed, since half the Hamilton
+velocity of $t$ for $\Sigma G$ there is $\Sigma+(r^2+a^2-\Delta)P_r/\Delta>0$. When $P_+=0$ and
+$C_\theta>0$, $\mathcal R$ is negative just outside $r_+$. This rules out an additional
+exterior orbit asymptotic to the horizon in that case.
+
+We specify how the ends of these radial trajectories appear in the stationary cotangent bundle.
+In the horizon chart
+\[
+  \xi=\frac{P_++y}{\Delta},\qquad
+  \tfrac12 H_{\Sigma G}T=D_+\xi+
+        \frac{(r^2+a^2)P_r-D_+P_+}{\Delta}
+                          +a(L_\phi-aE\sin^2\theta).
+\]
+
+The quotient in the second formula extends smoothly at $r_+$. If $P_+\ne0$, the branch with
+$y\to-P_+$ crosses the horizon at finite momentum, since
+$\xi=(P_+^2-\mathcal R)/(\Delta(P_+-y))$ is smooth there. On the other branch
+$\xi\sim2P_+/\Delta$, the angular momenta are bounded and $dT/dr\sim2D_+/\Delta$. Thus this end
+tends to the radial set at fiber infinity with $T\to-\infty$. If $P_+=0$ the interior branch
+with $C_\theta>0$ has $|y|\sim\sqrt{-\Delta C_\theta}$ and $dT/dr\sim D_+/\Delta$ with the same
+time limit. A simultaneous zero of $P_+,C_\theta$ at nonzero energy is excluded by the angular
+inequality.
+
+In the interior, timelikeness of $dr$ gives motion strictly towards the outflow cap in the
+future. On a compact radial interval away from the horizon there is no other limiting motion
+except approach to a double root, since $\dot r=2y$ and $\dot y=\mathcal R'$ in the Hamilton
+parameter of $\Sigma G$. At the unbounded end $y\sim\pm r^2$ for $E=1$, yielding the incoming
+and outgoing radial directions at infinity. These alternatives apply to a past-directed
+covector by reversing it and the flow parameter. In particular the part of the stationary
+characteristic variety in the ergoregion cannot provide an additional trapped component.
+
+Near trapping $U=0$ determines $r_c=r_c(L_\phi)$ smoothly. Use the Boyer--Lindquist momenta
+here, at fixed $E=1$. The change of time coordinate translates the spatial covector by an exact
+differential and hence preserves the stationary Poisson bracket. Put
+\[
+  \begin{aligned}
+  \zeta&=(r-r_c)\sqrt{\frac{P_r^2/\Delta-C_c}{(r-r_c)^2}},
+  & J&=C_\theta-C_c,\\
+  \varphi_u&=\sqrt\Delta\,\xi_B-\zeta,
+  &\varphi_s&=\sqrt\Delta\,\xi_B+\zeta .
+  \end{aligned}
+\]
+
+The square root extends positively across $r_c$ by \eqref{eq:3.4}. Write $G_1=G|_{E=1}$. Here
+$J$ is the angular Hamiltonian on $T^*S^2$ pulled back to the stationary phase space. The
+radial functions depend on the angular variables only through $L_\phi$, which commutes with
+$J$. Hence throughout a neighborhood of trapping we have the exact factorization
+\begin{equation*}
+  \begin{aligned}
+   p=\Sigma G_1&=J+\varphi_s\varphi_u,\qquad
+                  \{J,\varphi_u\}=\{J,\varphi_s\}=0,\\
+   \nu&=\{\varphi_u,\varphi_s\}=2\sqrt\Delta\,\partial_r\zeta>0,\qquad
+   H_p\varphi_{u/s}=\mp\nu\varphi_{u/s}.
+  \end{aligned}
+  \tag{3.5}\label{eq:3.5}
+\end{equation*}
+
+The subscripts label the invariant manifolds. In the forward flow $\varphi_u$ contracts and
+$\varphi_s$ expands. Thus a trajectory staying near $\Gamma$ and approaching it in the past
+lies on $\{\varphi_u=0\}$. It is the transition away from this set that requires an entrance
+estimate below.
+
+The spatial momentum derivative of $G_1$ cannot vanish on its zero set. By homogeneity and
+$E=1$, the energy derivative of $G$ would then vanish too, contradicting nondegeneracy. At the
+intersection $dG_1$ annihilates $H_{\varphi_u}$ and $H_{\varphi_s}$, whereas the two defining
+functions pair nontrivially by \eqref{eq:3.5}. Thus $dG_1,d\varphi_u,d\varphi_s$ are
+independent. On the characteristic set $H_G=\Sigma^{-1}H_p$ at this normalization. Fix a
+positive lower bound $\nu_{\min}$ for $\nu/\Sigma$ near $\Gamma$.
+
+\Needspace{4.5\baselineskip}
+\subsection{The polarization flag}\label{sec:3.3}
+
+Nonzero charge couples the metric and Maxwell polarizations already at first order. Using only
+the size of those coefficients would require a smallness condition relative to the normal
+expansion rate. We exploit the action on gauge and physical polarizations separately.
+
+\Needspace{4\baselineskip}
+\begin{lemma}\label{lemma:3.1}
+\resultmark{3}{Lemma}
+Given $\varepsilon>0$, there is a stationary positive fiber metric on the pullback of the field
+bundle to the cotangent bundle, homogeneous of degree zero, in which the symmetric growth rate
+of the subprincipal transport of $\mathcal P$ on the normalized trapped set is bounded in
+absolute value by $\varepsilon$.
+\end{lemma}
+
+\begin{proof}
+Suppress common factors of $i$ in the first order symbols. For a nonzero real null covector
+$\xi$ they are
+\[
+  k_\xi(Y,\lambda)=(2\xi_{(\mu}Y_{\nu)},\xi(\lambda+A(Y))),
+  \qquad c_\xi(h,b')=(\xi\mathbin{\lrcorner}\mathsf J h,\xi\cdot b').
+\]
+
+Use the nondegenerate Hermitian form $[u,v]_D=\langle Du,v\rangle_g$ with complex conjugation
+in the second factor. We have a flag
+\begin{equation*}
+  0\subset \mathcal K_\xi=\operatorname{im}k_\xi
+  \subset\mathcal N_\xi=\ker c_\xi=\mathcal K_\xi^{\perp_D}
+  \subset\mathbb C^{14}.
+  \tag{3.6}\label{eq:3.6}
+\end{equation*}
+
+Indeed $k_\xi$ is injective, $c_\xi k_\xi=0$, and the pairing with $k_\xi$ tests precisely
+$c_\xi$, since $\lambda+A(Y)$ is freely adjustable. The two proper subspaces have dimensions
+five and nine. To see the sign on their quotient, complete $\xi$ to a null coframe
+$(\xi,\ell,e^1,e^2)$ with $\xi\cdot\ell=-1$. Modulo $\mathcal K_\xi$ we may set to zero all
+coefficients containing a factor $\xi$. Contraction with $\xi^\sharp$ then reads
+\[
+  h_{\ell\ell}=h_{\ell A}=0,\qquad
+  h_{11}+h_{22}=0,\qquad b'_\ell=0 ,
+\]
+where the indices are coframe labels. Indeed the coefficient of $\xi$ in
+$\xi\mathbin{\lrcorner}\mathsf J h$ is now $-\operatorname{tr}_g h/2$. The four remaining
+components carry the positive form
+\[
+  \tfrac12 |h^{\rm TF}_{AB}|^2+4|b'_A|^2 .
+\]
+
+Work on half-densities, using metric volume in both bundles. Put
+$G_s=-\Box_g\operatorname{Id}_5$. Equations \eqref{eq:2.6}--\eqref{eq:2.7} give
+\begin{equation*}
+  \mathcal P K=(-D^{-1} C^\dagger W\mathcal M)G_s=(K+E_0)G_s,
+                     \qquad E_0\in\mathrm{Diff}^0.
+  \tag{3.7}\label{eq:3.7}
+\end{equation*}
+
+To see the order of the difference, the gravitational principal symbol of $-D^{-1}C^\dagger W$
+is twice the symmetrized product with $\xi$, and its fifth input after $\mathcal M$ is
+$\lambda+A(Y)$. In the subprincipal product formula the term $E_0G_s$ has degree-two symbol
+zero on the characteristic set. The common degree-two terms containing the subprincipal symbol
+of $K$ cancel because both wave symbols are scalar. The two Poisson brackets occur with
+opposite signs before subtraction, giving
+\[
+  -iH_G k_\xi+\sigma_{\mathrm{sub}}(\mathcal P)k_\xi
+                  -k_\xi\sigma_{\mathrm{sub}}(G_s)=0 .
+\]
+
+Thus, after removal of scalar half-density transport, polarization transport sends $k_\xi e$ to
+$k_{\Phi_t\xi}e$ for any constant five-vector $e$, where $\Phi_t$ is the Hamilton flow.
+
+Moreover $D\mathcal P=-L$ is formally self-adjoint. In a local frame write $B_D$ for the matrix
+of $[\ ,\ ]_D$ and $S$ for the subprincipal symbol of $\mathcal P$. Then
+$S^*B_D-B_D S=iH_G B_D$ by the product rule. Thus for $\dot u=-iS u$, and similarly for $v$,
+the derivative of $[u,v]_D$ vanishes. Transport therefore preserves $\mathcal K_\xi$ by the
+first calculation and $\mathcal K_\xi^{\perp_D}$ by the second.
+
+Give $\mathcal K_\xi$ the norm transported from the five scalar components by $k_\xi/|E|$.
+Since $E$ is conserved this makes its transport isometric. The middle quotient carries the
+positive form computed above. The pairing with $\mathcal K_\xi$ has kernel exactly
+$\mathcal N_\xi$, so it identifies the last quotient with the conjugate dual of the first,
+again isometrically for the dual norm. In any smooth splitting the only additional terms in the
+transport are strictly upper triangular, with bounded blocks on the compact normalized set.
+Multiply the norms of the three summands by $\delta^2,\delta,1$, respectively. A block mapping
+summand $j$ into summand $i<j$ acquires the factor $\delta^{j-i}$. This makes the symmetric
+growth rate $O(\delta)$ in both directions. Choose $\delta$ small, extend the metric
+homogeneously near trapping and interpolate with a fixed positive metric away from it. Reversal
+and complex conjugation give the metric on the opposite branch.
+\end{proof}
+
+Conjugation by an elliptic quantization of the positive square root $A$ of this metric replaces
+$S$ by $A S A^{-1}+i(H_G A) A^{-1}$, the symbol of transport in the new frame. This gives
+strong trapping admissibility in the sense of \cite[Definition 5.8]{H}. We fix the metric
+before forming the commutator below.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{A local estimate at trapping}
+
+The bracket in \eqref{eq:3.5} will give a negative imaginary part in two equations, one for the
+field and one for the auxiliary unknown obtained by applying an operator with symbol
+$E\varphi_u$. Consider the future branch with $E>0$, $d/E$ small and $E$ large. Extend the
+functions in \eqref{eq:3.5} to this cone by evaluating them on the covector divided by $E$.
+Here $E\asymp K$. Conjugate $\widetilde{\mathcal P}(z)$ by the preceding elliptic change at
+real energy and sandwich the result between two factors $\Sigma^{1/2}$. Write
+\[
+  Qv=f,\qquad Q=Q_0+dC,\qquad
+  p_0=\sigma_2(Q_0)=E^2(J+\varphi_s\varphi_u).
+\]
+
+The imaginary part of $Q_0$ at order one has symbol $B_I\le E\nu/16$ on a small neighborhood,
+by Lemma~\ref{lemma:3.1} with $\varepsilon<\nu_{\min}/64$. The bound is unchanged by the
+symmetric placement of the factors, apart from multiplication by $\Sigma$. For $-\Box_g$ use
+the metric volume to identify half-densities, so the real-frequency operator has zero skew
+symbol. We still have $C_I\le-c E$ by timelikeness~of~$ds$.
+
+Let $\Phi_s,\Phi_u$ be scalar self-adjoint operators of order one, with symbols
+$a_s=E\varphi_s$, $a_u=E\varphi_u$. By \eqref{eq:3.5}
+\[
+  H_{p_0} a_u=-\nu E a_u,\qquad \{a_u,a_s\}=E\nu .
+\]
+
+The product rule gives $[Q_0,\Phi_u]=iN\Phi_u+R'$ with $\sigma_1(N)=E\nu$, $R'$ of order one.
+For a small fixed $\theta>0$ put $w=\theta\Phi_u v$. Subtracting half the ordered product from
+the first equation and commuting $\Phi_u$ in the second gives
+\begin{equation*}
+  \left[
+   \begin{pmatrix}
+       Q_0-\tfrac12\Phi_s\Phi_u & \Phi_s/(2\theta)\\
+       -\theta R' & Q_0-iN
+   \end{pmatrix}
+    +d\begin{pmatrix}
+      C & 0\\ \theta[\Phi_u,C]&C
+    \end{pmatrix}
+  \right]\binom{v}{w}=\binom{f}{\theta\Phi_u f}.
+  \tag{3.7a}\label{eq:3.7a}
+\end{equation*}
+
+All equations here are localized in the cone. Since $\Phi_u$ is scalar, $[\Phi_u,C]$ has order
+one. The imaginary part of $\Phi_s\Phi_u$ at order one is $E\nu/2$, by
+$\sigma_1([\Phi_s,\Phi_u])=iE\nu$. In particular the order of these two factors decides the
+sign. The two imaginary diagonal symbols in the first matrix are bounded above by
+$E(\nu/16-\nu/4)$ and $E(\nu/16-\nu)$ at that order. In the second matrix both are strictly
+negative of size $E$.
+
+On a fixed larger neighborhood the symbols of $R'$ and $[\Phi_u,C]$ are $O(E)$. Choose $\theta$
+small for the lower off-diagonal entries and then restrict $|\varphi_s|$ for the upper entry.
+Both signed bounds in \eqref{eq:3.3a} now hold with $\epsilon=1$, before differentiating the
+test.
+
+Use $k=E$ and fixed bumps decreasing in $|\varphi_u|,|\varphi_s|,|\Sigma G/E^2|$, equal to one
+near zero. For either real diagonal symbol $E$ is constant along the flow. The speeds of
+$\varphi_s$ are $E\nu\varphi_s/2$ and $E\nu\varphi_s$, so its cutoff is favorable for both
+rows. The transition in $\Sigma G/E^2$ is elliptic for the original $Q$. The only entrance to
+be estimated is on the transition away from $\varphi_u=0$.
+
+Thus for $D$ supported sufficiently close to $\Gamma$ and any fixed $j_0<j$,
+\begin{equation*}
+  \|D v\|_{H^j_\lambda}
+    \le C\big(\|G' f\|_{H^j_\lambda}
+        +\|D_{\rm in}v\|_{H^{j+1}_\lambda}
+        +\|\chi'v\|_{H^{j_0}_\lambda}\big).
+  \tag{3.7b}\label{eq:3.7b}
+\end{equation*}
+
+Here $G'$ is supported in a prescribed larger neighborhood, $D_{\rm in}$ in a closed entrance
+region disjoint on the cone from $\{\varphi_u=0\}$, and $\chi'$ on a larger compact spatial
+region. The source in \eqref{eq:3.7a} requires $f$ at order $j$ to give a pair at order $j-1$.
+At the entrance, controlling $(v,\theta\Phi_u v)$ at order $j$ requires $v$ at order
+$j+1$. Thus each of these two inputs to \eqref{eq:3.7b} requires one more derivative than in
+\eqref{eq:3.3b}. On the elliptic transition $f$ at order $j$ controls $v$ at $j+2$ up
+to lower errors.
+
+Apply \eqref{eq:3.3b} to the pair, nesting down to order $j_0-1$ so that the final error uses
+only $j_0$ derivatives of $v$. Terms with separated supports can be put at this same order.
+This proves \eqref{eq:3.7b} after undoing the elliptic changes of unknown. The opposite branch
+follows by conjugation. Compare \cite[\S9.3.4]{H}.
+
+\Needspace{4.5\baselineskip}
+\subsection{The outgoing graphs}\label{sec:3.4}
+
+Let $P'$ denote $-\Box_g$ or $\mathcal P$. For a large integer $m\ge m_H$ and $0<\vartheta<1$
+put
+\[
+  \alpha=\vartheta-3/2,\qquad
+  X^m=\bar H_b^{m,\alpha}(dx),\qquad Y^m=\bar H_b^{m-1,\alpha+2}(dx).
+\]
+
+In $H_b^{m,\alpha}$ we take the $L^2(dx)$ norm of $\langle R\rangle^\alpha$ times all
+derivatives through order $m$ by $r\partial_r$ and angular fields on the end, ordinary
+derivatives on compact sets. The overbar means extendibility at the inner boundary. A dot will
+denote support. Write $X^m[z],Y^m[z]$ for the corresponding norms using
+$H^m_\lambda,H^{m-1}_\lambda$ in the charts, with the same weights. Thus a word of length $i$
+at order $j$ carries the additional factor $\lambda^{j-i}$.
+
+The domain throughout this section is the maximal graph
+\[
+  \mathcal D^m(z)=\{u\in X^m:\widetilde P'(z)u\in Y^m\},\qquad
+  \|u\|_{\mathcal D^m(z)}=\|u\|_{X^m}+\|\widetilde P'(z)u\|_{Y^m}.
+\]
+
+The two ambient spaces $X^m,Y^m$ are independent of $z$. Requiring many derivatives along the
+compactified end excludes the incoming oscillation even on the boundary
+$\operatorname{Re} z=0$.
+
+\Needspace{4\baselineskip}
+\begin{proposition}[Stationary estimates]\label{proposition:3.2}
+\resultmark{3}{Proposition}
+The following assertions also hold with a smooth invertible stationary left matrix factor
+extending invertibly to spatial infinity.
+
+\par\noindent\textup{\textbf{(1)}}\enspace
+For $z\ne0$, $\operatorname{Re}z\ge0$, the graph operator $\widetilde P'(z)$ is Fredholm of
+index zero. Its null vectors are smooth through the horizon and $O_b(r^{-1})$. For each input
+in $\bigcap_{j\ge m}Y^j$, the inverse $\mathscr R(z)$ wherever defined away from zero gives a
+function with values in $\bigcap_{j\ge m}X^j$, holomorphic in the open half-plane with
+continuous derivatives up to the boundary.
+
+\par\noindent\textup{\textbf{(2)}}\enspace
+For $|z|$ large the family is invertible. For every $l$ and some finite $a_l,N_l$ we have
+\begin{equation*}
+  \|\mathscr R(z)G'\|_{H^l(K_0)}
+  \le C_l\langle z\rangle^{a_l}
+            \|\langle R\rangle^{N_l} G'\|_{H_b^{N_l}(dx)}
+  \tag{3.8}\label{eq:3.8}
+\end{equation*}
+on compact spatial sets $K_0$. In fact we have
+\begin{equation*}
+  \|\mathscr R(z)G'\|_{X^m[z]}
+                     \le C_m\lambda\|G'\|_{Y^m[z]}.
+  \tag{3.8a}\label{eq:3.8a}
+\end{equation*}
+
+\par\noindent\textup{\textbf{(3)}}\enspace
+The operator at zero has index zero on
+\begin{equation*}
+  \{u\in X^m:P'(0)u\in Y^m\}\longrightarrow Y^m.
+  \tag{3.9}\label{eq:3.9}
+\end{equation*}
+
+Its null vectors are smooth and $O_b(r^{-1})$.
+
+\par\noindent\textup{\textbf{(4)}}\enspace
+Let $E(z)=E_0+zE_1$ consist of $n$ smooth columns with $E_i=O_b(R^{-3}(1+\log R))$, and let
+$\Lambda$ consist of $n$ smooth compact test rows. If the indicated inverse exists at zero,
+then
+\begin{equation*}
+  \big(\widetilde P'(z)+E(z)\Lambda\big)^{-1}
+                    :Y^m\longrightarrow X^m
+  \tag{3.10}\label{eq:3.10}
+\end{equation*}
+is uniformly bounded for sufficiently small $|z|$, $\operatorname{Re}z\ge0$.
+\end{proposition}
+
+\begin{proof}
+Absorb the left factor into the source and the columns. We first derive an end estimate with
+one derivative of gain. At each fixed frequency we then deform to a scalar model. We solve the
+model on a dense set of sources after correcting any exceptional harmonics by a finite rank
+operator.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{The equation for the radiation field}
+
+In the end estimates of this section use ingoing angular variables, put $t_e=\log r$,
+$D_e=\partial_{t_e}$ and set $v=r u$. In the normalization $\Sigma\widetilde P'(z)$ the
+equation on the far end becomes
+\begin{equation*}
+  \begin{aligned}
+    \mathscr Q_z&=r\Sigma\widetilde P'(z)r^{-1}
+            =\mathscr Q_0+2zrY_e+zB_e+z^2 c_e,\\
+    \mathscr Q_0&=-D_e^2+D_e-\Delta_{S^2}+E_e,\qquad
+                   E_e\in r^{-1}\mathrm{Diff}_b^2,\\
+    Y_e&=D_e+O_b(r^{-1})\partial_{t_e,\omega_+},\qquad
+         B_e=O_b(1),\\
+    0\le c_e&=-\Sigma g^{ss}=O_b(1).
+   \end{aligned}
+  \tag{3.10a}\label{eq:3.10a}
+\end{equation*}
+
+Here $Y_e$ is a real vector field, $B_e$ a matrix of functions and $c_e$ scalar. The top order
+of $E_e$ is real scalar. Indeed the mixed derivatives give
+$Y_e=-\Sigma g^{sr}D_e/r^2-\Sigma g^{sA_+}\partial_{A_+}/r$. The change of angle in
+\eqref{eq:2.2} is $O_b(r^{-1})$, so $g^{sA_+}=O_b(r^{-2})$. The leading term $2z/r$ in
+\eqref{eq:3.2} cancels the leading derivative of $r^{-1}$, leaving the bounded matrix $B_e$ in
+this normalization. The sign of $c_e$ comes from the choice of $f_b$.
+
+Let $\|\cdot\|_{j,\lambda}$ use $D_e$ and round rotations $\Omega$ through order $j$ with the
+powers of $\lambda$ above in the measure
+\[
+  d\mu=w^2\,dt_e\,d\omega_+,\qquad w=r^{-\gamma},\qquad
+                         \gamma=1-\vartheta .
+\]
+
+Use $\|\cdot\|$ for the norm at order zero. Since $dx\asymp r^3\,dt_e\,d\omega_+$, the
+multipliers on $u$ and $\widetilde P'(z)u$ in cylinder measure are $r^\vartheta$ and
+$r^{2+\vartheta}$. In fact
+\[
+  wv=r^\vartheta u,\qquad
+  w\mathscr Q_zv=r^{2+\vartheta}(\Sigma/r^2)\widetilde P'(z)u .
+\]
+
+The same equivalence holds after differentiation. Thus the two graph norms with parameter are
+measured by $\|v\|_{m,\lambda}$ and $\|\mathscr Q_zv\|_{m-1,\lambda}$.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{Energy on the end}
+
+For $v$ supported in $r>A$ with $A$ sufficiently large we claim
+\begin{equation*}
+  \|v\|_{m,\lambda}\le C_m
+                  \|\mathscr Q_zv\|_{m-1,\lambda}.
+  \tag{3.11}\label{eq:3.11}
+\end{equation*}
+
+The essential point is to use the \emph{entire} transport $Y_e$ in the multiplier
+\[
+  Y_e V+\lambda_e z V/r .
+\]
+
+We take the real part of the pairing of $\mathscr Q_z V$ with this expression, conjugating the
+multiplier. We choose $\lambda_e$ large before fixing $A$. The first term keeps
+$r\operatorname{Re}z$ on a square. The second must still control $|z|^2\|V\|^2$ when
+$\operatorname{Re}z=0$.
+
+First consider the spatial part. Pairing $(-D_e^2+D_e-\Delta_{S^2})V$ with $D_eV$ gives
+\[
+  \vartheta\|D_eV\|^2+\gamma\|\nabla_\omega V\|^2 .
+\]
+
+The changes from $E_e$ and $Y_e-D_e$ cost $C A^{-1}\|V\|_{1,\lambda}^2$. In the second order
+terms integrate one derivative off $V$ and use symmetry to integrate a derivative of a real
+quadratic form. Pairing the spatial part with $\lambda_e zV/r$ gives a nonnegative gradient
+form with factor $\lambda_e \operatorname{Re} z/r$, up to
+$C_{\lambda_e} A^{-1}\|V\|_{1,\lambda}^2$ from lower terms and derivatives of coefficients or
+weights.
+
+For the two frequency terms $2zrY_eV$ and $z^2c_e V$, use $z^2=2dz-|z|^2$ with
+$d=\operatorname{Re}z$. The cross terms use
+\[
+  2\operatorname{Re}((Y_e V)\cdot\overline V)=Y_e|V|^2,\qquad
+  \operatorname{Re}(z^2\bar z)=d|z|^2.
+\]
+
+The terms proportional to $d$ combine pointwise into
+\[
+  \operatorname{Re}z\left(
+      2r\left|Y_eV+\frac{c_e z}{2r}V\right|^2+
+            \frac{c_e}{r}(\lambda_e-c_e/2)|zV|^2\right)\ge0 .
+\]
+
+The remaining real pairing from these two terms is
+\[
+  |z|^2\int(\lambda_e-c_e/2) Y_e |V|^2\,d\mu .
+\]
+
+Integration by parts in this last integral gives the coefficient
+\[
+  -(\lambda_e-c_e/2)\operatorname{div}_\mu Y_e+\tfrac12 Y_e c_e
+      =2\gamma\lambda_e+O(1)+O(\lambda_e/A)
+\]
+on $|zV|^2$. It is at least $\gamma\lambda_e$ for large $\lambda_e,A$, since $\gamma>0$. The
+term with $B_e$ costs at most $C|z|\|V\|\|Y_e V\|+C\lambda_e A^{-1}|z|^2\|V\|^2$. Cauchy's
+inequality absorbs the first product into the spatial energy and the frequency term, by the
+choice of $\lambda_e$. At frequency zero the missing estimate of $V$ follows from
+\[
+  \gamma\|V\|^2=\operatorname{Re}\langle D_eV,V\rangle .
+\]
+
+Together these bounds control $\|V\|_{1,\lambda}^2$. The multiplier has norm at most
+$C\|V\|_{1,\lambda}$.
+
+\runin{Higher derivatives.}
+Take $V=D_e^a\Omega^\mu v$ with $a+|\mu|=n\le m-1$, and apply $(D_e-1)^a\Omega^\mu$ to the
+source. This choice on the source cancels the only unbounded coefficient exactly,
+\[
+  (D_e-1)^a\Omega^\mu(2zrD_ev)=2zrD_e V .
+\]
+
+The remaining frequency terms have coefficients $O_b(|z|)$ at first order and $O_b(|z|+|z|^2)$
+at order zero. For $n>0$ their commutation errors cost at most $C_m\lambda\|v\|_{n,\lambda}$,
+since at least one derivative is lost in the difference. The error from $E_e$ costs
+$C_m A^{-1}\|v\|_{n+1,\lambda}$. For the flat spatial part the difference between the operator
+on $V$ and the commuted equation is
+\[
+  \big(D_e^a-(D_e-1)^a\big)
+                (-D_e^2+D_e-\Delta_{S^2})\Omega^\mu v .
+\]
+
+For $a>0$, the term $-aD_eV$ on the right increases the radial coefficient on the left from
+$\vartheta$ to $\vartheta+a$, up to $O_{m,\lambda_e}(A^{-1})$ errors. The only other term of
+order $n+1$ is $-aD_e^{a-1}\Delta_{S^2}\Omega^\mu v$. It is controlled by the angular gradient
+of words of length $n$ with $a-1$ radial factors. Lower terms cost $C_m\|v\|_{n,\lambda}$.
+
+Thus at fixed $n$ we start with $a=0$ and increase $a$ one at a time. For $n=0$ there are no
+commutators. For $n>0$ the induction at $n-1$ supplies
+\[
+  \lambda\|v\|_{n,\lambda}
+      \le C_m\lambda\|\mathscr Q_zv\|_{n-1,\lambda}
+      \le C_m\|\mathscr Q_zv\|_{n,\lambda}.
+\]
+
+After the finitely many estimates at each $n$ we absorb
+$C_{m,\lambda_e}A^{-1}\|v\|_{n+1,\lambda}$ by taking $A$ large. This proves \eqref{eq:3.11}.
+
+To justify the pairings on the maximal graph, use local spatial ellipticity, which gives $m+1$
+derivatives on bounded subcylinders. Multiply the \textbf{test} by a nonnegative smooth cutoff
+in $t_e/L$, equal to one on $|t_e|\le L$. In particular we never commute $zrY_e$ with this
+cutoff. The only integrand still carrying an unbounded factor $r$ belongs to the nonnegative
+square above and can be dropped before passage to the limit. All terms with differentiated
+cutoffs tend to zero by finiteness of the field norm. Letting $L\to\infty$ gives the asserted
+bound.
+
+Cutting a solution off to $r>A$ in \eqref{eq:3.11} costs its field norm on a fixed annulus,
+since $[\mathscr Q_z,\chi]$ there is of order one with parameter $\lambda$. We also use the
+following estimate in the ordinary norms, for fixed $z$,
+\begin{equation*}
+  \|r^{-1}v\|_{m+1,r>A}
+   \le C_{m,z}\left(\|r^{-1}\mathscr Q_zv\|_{m-1,r>A/2}
+                               +\|v\|_{m,r>A/2}\right).
+  \tag{3.11a}\label{eq:3.11a}
+\end{equation*}
+
+Apply interior elliptic regularity to $\mathscr Q_0$ on overlapping slabs of fixed length in
+$t_e$, putting the frequency terms on the right. Their coefficients grow at most like $r$.
+Multiply by the weight on each slab and sum the squares.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{From the local estimates to the global bound}
+
+We prove
+\begin{equation*}
+  \|u\|_{X^m[z]}\le C_m\big(\lambda\|F\|_{Y^m[z]}
+                        +\|\chi u\|_{L^2}\big),\qquad
+  F=\widetilde P'(z)u,
+  \tag{3.11b}\label{eq:3.11b}
+\end{equation*}
+with a compact cutoff $\chi$. For bounded $z$ the norms with parameter are equivalent to the
+ordinary ones. On the compact part apply \S~\ref{sec:3.1} at large spatial momenta and use
+ellipticity on the complementary high directions. Bounded momenta cost only a local $L^2$ norm.
+Continue to the wall by the outflow estimate and to infinity by \eqref{eq:3.11}, using a fixed
+overlapping annulus. Interpolating the compact remainders of order below $m$ against the left
+hand side proves the estimate in this range.
+
+For large $\lambda$ put
+\[
+  \mathfrak M=\|F\|_{Y^m[z]}+\|u\|_{X^{m-2}[z]} .
+\]
+
+Before reaching trapping we will bound the localized field at order $m$ by $C\mathfrak M$. This
+follows from \eqref{eq:3.3b} at large spatial momenta on compact sets above the last outflow
+slab, nesting four half steps. We take $m_H$ high enough for all the estimates down to $m-2$.
+It also holds on elliptic regions. We may take $E\ge0$ by conjugation. In joint directions with
+$d$ a positive fraction of $K$ on compact sets we have ellipticity by \S~\ref{sec:3.1}. The
+remaining directions close to the real characteristic set, outside the large spatial region,
+have $E\asymp K$ and $d/E$ small.
+
+\runin{Incoming rays.}
+We need the same bound on incoming rays at infinity. Use \eqref{eq:3.3b} on the cylinder for
+$wv$, where $w=r^{-\gamma}$, with $Q=w\mathscr Q_z w^{-1}$, $b=d\,r$. Write $\tau,\eta$ for the
+momenta dual to $t_e,\omega_+$. The real symbol at $d=0$ and the imaginary symbol after
+extracting $b$ are
+\[
+  \begin{aligned}
+   p&=Q_{\rm sp}+2Er y_e-E^2c_e,\qquad C_I=2y_e-2E c_e/r,\\
+   Q_{\rm sp}&=\tau^2+|\eta|^2+O_b(r^{-1})|(\tau,\eta)|^2,\qquad
+   y_e=\tau+O_b(r^{-1})|(\tau,\eta)|.
+  \end{aligned}
+\]
+
+Here $y_e$ is momentum paired with $Y_e$. Use a cutoff increasing from zero to one far out, a
+decreasing step on $-7/4<\tau/(Er)<-3/2$, and a cutoff to $|(\tau,\eta)|\le4Er$ equal to one up
+to $3Er$. The last varies only in an elliptic region. On the support
+$k=-\tau\asymp K\asymp Er$, $C_I\le-c k$, and
+\[
+  \begin{aligned}
+   H_p\tau&=-2Er\tau+O(k^2/r)\ge c k^2,\qquad
+   H_pt_e=2\tau+2Er+O(k/r)\le-c k,\\
+   H_p\big(\tau/(Er)\big)&=-4\tau-2\tau^2/(Er)+O(k/r).
+  \end{aligned}
+\]
+
+The last expression is strictly positive of size $k$ on the momentum step. Thus the cutoff
+signs are favorable with $\epsilon=1$. Both $B_I$ in \eqref{eq:3.3a} and $H_p\log(1+d\,r)$ cost
+$O(k)$, absorbed by the derivative of $k^{2j-1}$ for large $j$.
+
+For precision, the bounds on symbols here are needed only in a slightly enlarged band. On each
+fixed-length chart $r\asymp S$ the momentum scale on this band is $ES$. The coefficient $Er$ in
+\eqref{eq:3.10a} thus counts as one order, including after differentiation. On this chart and
+its fixed enlargements use the product rule of \S~\ref{sec:3.1} with parameter $ES$ in place of
+$\lambda$. The differential operator now has order two throughout the chart. Take $j_0=0$ for
+the separated errors in \eqref{eq:3.3b}. Within the enlarged band the two momentum weights are
+equivalent, and further separated errors can be taken of arbitrarily negative order in $ES$ by
+\S~\ref{sec:3.1}. Thus we can measure all the localized norms with parameter $\lambda$,
+including on the source. Compute the commutator before partitioning the resulting form on these
+charts and sum by bounded overlap. This also justifies elliptic division on the outer momentum
+transition.
+
+First truncate the test at radius $L$ with a smooth cutoff in $r/L$. The momentum support is
+then bounded. The extra transition costs at most a constant times the squared $H^j_\lambda$
+norm of $wv$ on a larger annulus, tending to zero at each fixed $z$ by the field norm. Letting
+$L\to\infty$ and nesting the estimates down to $m-2$ proves the bound $C\mathfrak M$ at order
+$m$ near $\tau/(Er)=-2,\ \eta/(Er)=0$ on the far end.
+
+\runin{Propagation on the compact part.}
+Now work on a fixed compact set. The real null flow at $E\ne0$ admits stationary flow boxes.
+Indeed if all spatial momentum derivatives of $p$ vanished, homogeneity and $p=0$ would give
+$\partial_Ep=0$, impossible for a nonzero null covector. In a flow box at $E\asymp K$ choose
+$\epsilon$ so that $\epsilon H_p$ is future directed. The sign of $\epsilon C_I$ is strictly
+negative by timelikeness~of~$ds$. Transport a transverse cutoff by $\epsilon H_p/E$, use for
+$g$ in \S~\ref{sec:3.1} a decreasing exponential of flow time and cut off at both ends. With
+$k=E$ the exponential dominates $B_I$ and the only uncontrolled transition in \eqref{eq:3.3b}
+is at the entrance. Thus the order-$m$ bound propagates along any finite segment, with the same
+lower norm by nesting. This estimate and the two endpoint estimates persist on neighborhoods of
+the indicated real directions for small $d/E$.
+
+First propagate to the entrance of \eqref{eq:3.7b}. On the characteristic set this
+entrance is separated from $\{\varphi_u=0\}$.
+A ray approaching $\Gamma$ in the past lies in $\{\varphi_u=0\}$ while near $\Gamma$
+by \eqref{eq:3.5}. Such a ray cannot leave and return to the entrance. Indeed its radial
+constants give the double root in \eqref{eq:3.4}, with $P_+>0$ at $E=1$. Then $P_r>0$
+throughout the exterior and the minimum of $P_r^2/\Delta$ at $r_c$ is its only critical
+point. There is no further turning point. Thus every backward ray from the entrance
+reaches the large spatial momentum region or the incoming band by \S~\ref{sec:3.2}.
+A finite cover of the normalized entrance by neighborhoods of these finite flow
+segments gives the bound $C\mathfrak M$ at order $m$ on a slightly enlarged entrance.
+
+The extra derivatives in \eqref{eq:3.7b} are needed only on a fixed compact part where
+$K\asymp\lambda$. In particular, we propagate at order $m$ out of the incoming band,
+where $K\asymp Er$, before raising the order. Choose an order-zero cutoff $D_{\rm ent}$ equal
+to the identity near the symbol support of $D_{\rm in}$ within the enlarged entrance.
+On this support $K/\lambda$ is a bounded symbol of order zero. The local calculus of
+\S~\ref{sec:3.1} and separation of supports give
+\[
+ \begin{aligned}
+   \|D_{\rm in}u\|_{H^{m+1}_\lambda}
+       &\le C\lambda\|D_{\rm ent}u\|_{H^m_\lambda}
+               +C\|u\|_{X^{m-2}[z]}\le C'\lambda\mathfrak M,\\
+   \|G'F\|_{H^m_\lambda}
+       &\le C\lambda\|F\|_{Y^m[z]} .
+ \end{aligned}
+\]
+The second inequality uses the order $m-1$ of the source on the compact part.
+These two bounds enter additively in \eqref{eq:3.7b} with $j=m$ and $j_0=m-2$.
+They give $C\lambda\mathfrak M$ near $\Gamma$ with a single factor of $\lambda$.
+
+We now propagate at order $m$ from this neighborhood and the two end regions.
+Every remaining real characteristic direction on the compact part reaches one
+of them in finite backward time by \S~\ref{sec:3.2}. A second finite cover gives
+the bound $C\lambda\mathfrak M$ throughout, since \eqref{eq:3.3b} uses the entrance
+at the same order as the output.
+
+Applying the outflow estimate and \eqref{eq:3.11} with a fixed cutoff now bounds
+$\|u\|_{X^m[z]}$ by $C_m\lambda\mathfrak M$. Since
+$\lambda\|u\|_{X^{m-2}[z]}\le C\lambda^{-1}\|u\|_{X^m[z]}$, absorption gives \eqref{eq:3.11b}
+without the compact term at large frequency.
+
+\runin{Closed range.}
+For each fixed frequency the last term in \eqref{eq:3.11b} is compact on bounded subsets of
+$X^m$. Consequently the kernel is finite dimensional and the range closed. Otherwise an
+orthonormal sequence in the kernel, or a sequence of unit vectors in its orthogonal complement
+with images tending to zero, has a convergent subsequence by applying the estimate to
+differences. The limit lies in the graph by distributional convergence.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{Reduction to a scalar model at fixed frequency}
+
+We compute the index at each fixed $z$ for $\Sigma\widetilde P'(z)$ with target $\Sigma Y^m$.
+This multiplication makes the field and source weights at infinity identical, namely
+$r^\vartheta$ in $dr\,d\omega_+/r$. The spatial orders are still $m$ and $m-1$.
+
+On each component compare with the operator
+\[
+  \begin{aligned}
+   \mathcal S_z&=-\partial_r(A\partial_r)-2a(1-\chi)\partial_\phi\partial_r
+                      -\Delta_{S^2}+2z\chi r\partial_r(r\,\cdot),\\
+                     A&=(1-\chi)\Delta+\chi r^2 .
+  \end{aligned}
+\]
+
+Here $\partial_\phi$ is the axial rotation in ingoing angles. Let $\chi$ increase smoothly from
+zero to one on a far annulus. The model is the static scalar equation near the horizon and the
+flat outgoing equation near infinity, including at $z=0$.
+
+Keep $z$ fixed throughout the deformation. We verify the estimate along the straight path from
+$\mathcal S_z$ to $\Sigma\widetilde P'(z)$ and then identify its domain. The estimate is
+\eqref{eq:3.11b} in the transformed norms. On the core the spatial principal part stays fixed.
+At fixed frequency the frequency-dependent first order part along the path is multiplied by
+some $t\in[0,1]$. Apply the large spatial estimate of \S~\ref{sec:3.1} with $b=td$.
+Equivalently, use frequency $tz$ and include the resulting zeroth order difference in the lower
+order error. The other first order terms at the horizon are uniformly bounded independently of
+$z$. Zeroth order terms may depend on this fixed frequency. The spatial principal part varies
+only in an elliptic region and remains positive definite there.
+
+On the end $r\mathcal S_z r^{-1}$ has the form in \eqref{eq:3.10a}, with $E_e=0$, $Y_e=D_e$,
+$B_e=c_e=0$. Convex interpolation preserves the coefficient bounds and $c_e\ge0$. The path
+therefore has the same estimates \eqref{eq:3.11}--\eqref{eq:3.11a}.
+
+For the domain, observe that the second order variation on the cylinder is in
+$r^{-1}\mathrm{Diff}_b^2$, bounded from each graph to the target by \eqref{eq:3.11a}. The
+unbounded term $2zrD_e$ does not vary, and the other frequency terms on the end are bounded
+from the field space to the target at fixed $z$. On the transition annuli use elliptic
+regularity, and further in the variation is only first order. On the outflow slab all such
+lower terms are bounded for fixed $z$ in the first order system of \S~\ref{sec:3.1}. Thus the
+domains coincide, with equivalent graph norms, and the path is continuous as a family of
+bounded maps on this domain.
+
+At any point of the path, split the domain into the kernel and a closed complement, and the
+target into the range and its orthogonal complement. The block from the domain complement to
+the range stays invertible locally. Eliminating it leaves a map from a finite-dimensional space
+to the original range complement. Thus finite codimension is a locally constant property and,
+when finite, the index is locally constant. Since the path is connected, it suffices to make
+$\mathcal S_z$ invertible by a finite rank perturbation.
+
+On the harmonic of degree $\ell$ and axial number $n$, the equation near the horizon is
+\[
+  -(\Delta y')'-2ian y'+\ell(\ell+1)y=F .
+\]
+
+The operator $\partial_r(\Delta\partial_r)+2ian\partial_r$ on polynomials is triangular with
+distinct diagonal entries $j(j+1)$. Its monic eigenpolynomial $p=p_{\ell n}$ of degree $\ell$
+is nonzero at $r_+$, since a zero of order $j>0$ would require $j(2d_0j+2ian)=0$. Put $x=r-r_+$
+and $H=(|x|/(r-r_-))^{ian/d_0}$, so $H'/H=2ian/\Delta$. For $y=p u$ the equation is
+\[
+  (H\Delta p^2 u')'=-HpF .
+\]
+
+The horizon value specifies the regular solution uniquely on both sides. $H\Delta p^2 u'$ has
+limit zero for a $C^1$ solution. For smooth $F$ integration from $x=0$ gives a smooth $u'$
+across the horizon. Indeed the substitution $x'=tx$ gives on both sides
+\[
+  u'(r_++x)=
+  -\frac{1}{(2d_0+x)p(r_++x)^2}
+  \int_0^1 t^{ian/d_0}
+  \left(\frac{2d_0+x}{2d_0+tx}\right)^{ian/d_0}(pF)(r_++tx)\,dt .
+\]
+
+The sole nonsmooth factor at $t=0$ has modulus one and is independent of $x$. This also proves
+existence for any prescribed value. Ordinary continuation suffices away from the horizon.
+
+At infinity $v=ry$ satisfies $-v''+2zv'+\ell(\ell+1)r^{-2}v=0$ for compactly supported $F$. For
+$z\ne0$ the two solutions are
+\[
+  P_z=\sum_{j=0}^{\ell}c_j r^{-j},\qquad e^{2zr}P_{-z},\qquad
+  c_0=1,\quad 2z(j+1)c_{j+1}=(\ell(\ell+1)-j(j+1))c_j .
+\]
+
+For $z=0$ use $r^{-\ell},r^{\ell+1}$. Only the first solution in each pair gives $y\in X^m$.
+Even for purely imaginary $z\ne0$ one logarithmic derivative of the second solution divided by
+$r$ violates the positive weight.
+
+For fixed $F$, write the coefficient of the second solution as
+$A_{\ell n}(F)+B_{\ell n}y(r_+)$. If $B_{\ell n}=0$, the solution with $F=0$ and horizon value
+one belongs to the kernel. Only finitely many harmonics have this property by \eqref{eq:3.11b}.
+On each exceptional harmonic let $w$ be the second solution divided by $r$, cut off to zero
+before the flat region. Although $w\notin X^m$, $\mathcal S_z w$ is smooth and compactly
+supported. Add to the radial operator the term
+\[
+  y(r_+)\,\mathcal S_z w .
+\]
+
+This operator has rank one and is bounded on the graph by the trace at $r_+$. The modified
+equation reads $\mathcal S_z(y+y(r_+)w)=F$. The sum has horizon value $y(r_+)$, so the second
+coefficient of $y$ itself is
+\[
+  A_{\ell n}(F)+(B_{\ell n}-1)y(r_+).
+\]
+
+On the modified harmonics its slope is now $-1$. All other slopes were nonzero. Thus each
+equation has a unique horizon value eliminating its second solution.
+
+The perturbed operator is injective by harmonic projection, since $m\ge m_H$ gives the required
+$C^1$ regularity for each coefficient. Its range contains the dense subspace of finite harmonic
+sums with smooth radially compact coefficients, allowed to meet the inner boundary. Its range
+is closed by \eqref{eq:3.11b}, with the finitely many continuous traces added to the compact
+remainder. This proves index zero.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{Null vectors and the low-frequency bound}
+
+As $m$ increases, the kernels can only shrink, whereas the dimensions of the annihilators can
+only increase, by restriction to the dense subspaces $Y^{m+1}\subset Y^m$. Index zero at every
+$m$ forces equality. Every null vector therefore has all orders in $X^m$. In particular it is
+smooth through the horizon.
+
+At nonzero frequency $v$ in \eqref{eq:3.10a} is $O_b(r^{1-\vartheta})$ by Sobolev embedding on
+slabs. The equation gives $D_e v=O_b(r^{-\vartheta})$. Integrating, also after angular
+differentiation, gives $v=O_b(1)$, hence $u=O_b(r^{-1})$.
+
+At zero frequency $u=O_b(R^{-\vartheta})$ by the same embedding. Cut $u$ off to the far end and
+extend by zero to $\mathbb R^3$, calling the result $u_e$. Then
+$F_e=-\Delta_{\mathbb R^3}u_e=O_b(R^{-3-\vartheta})$ by \eqref{eq:3.2}. Its Newton potential~is
+\[
+  \int_{\mathbb R^3}\frac{F_e(y)}{4\pi|x-y|}\,dy
+         =\frac1{4\pi R}\int_{\mathbb R^3}F_e(y)\,dy+O_b(R^{-1-\vartheta}).
+\]
+
+For $|y|\le R/2$ the difference of kernels is $O(|y|R^{-2})$, and for $|y|\ge R/2$ scale by $R$
+and use local integrability at $y=x$. These give the stated order since $0<\vartheta<1$.
+Rescaled interior elliptic estimates give all differentiated bounds on the error. The
+difference of $u_e$ and the potential is an entire harmonic function tending to zero, hence
+zero.
+
+For the columns in \eqref{eq:3.10} the cylindrical weight of $Y^m$ gives
+$O_b(R^{\vartheta-1}(1+\log R))$, square integrable in $dR/R$. The finite rank term thus
+preserves the graph domain and the index. Near zero it also preserves \eqref{eq:3.11b}, since
+its norm in $Y^m$ is bounded by a constant times the compact remainder with $\chi=1$ near the
+test supports. Invertibility at zero therefore implies \eqref{eq:3.10}. Otherwise a sequence of
+unit fields with images tending to zero and $z\to0$ would have a weak limit in $X^m$, nonzero
+by compactness of the remainder. Testing the equation against smooth compactly supported
+functions puts that limit in the kernel at zero.
+
+\Needspace{3.5\baselineskip}
+\subsubsection{Differentiating the inverse}
+
+By index zero the large-frequency estimate proves invertibility and \eqref{eq:3.8a}, hence also
+\eqref{eq:3.8} by conversion to ordinary derivatives on compact sets. At any invertible point,
+also for \eqref{eq:3.10}, invertibility at higher orders follows by inclusion of kernels and
+index zero. The inverses agree and are locally bounded by \eqref{eq:3.11b} and compactness, as
+explained in \S~\ref{sec:3.5}. To differentiate write
+\begin{equation*}
+  \widetilde P'(z)=P_0+zP_1+z^2P_2,\qquad
+  z\partial_z\widetilde P'(z)=\widetilde P'(z)-P_0+z^2P_2.
+  \tag{3.12}\label{eq:3.12}
+\end{equation*}
+
+Here $P_2=O_b(r^{-2})$ and $P_0:X^{m+1}\to Y^m$ by \eqref{eq:3.2}. Thus at $z\ne0$, $P_1$ on a
+solution with one extra order is in $Y^m$, by the equation itself. The identity
+\[
+  \mathscr R(z')-\mathscr R(z)=
+     \mathscr R(z')(\widetilde P'(z)-\widetilde P'(z'))\mathscr R(z)
+\]
+therefore holds on the intersection of the source spaces and proves continuity there, then
+complex differentiability and all further derivatives by iteration. The same argument applies
+to \eqref{eq:3.10} away from zero at points of invertibility. The extra terms in the difference
+quotient have range in the span of the smooth columns of $E_0,E_1$.
+\end{proof}
+
+\Needspace{4.5\baselineskip}
+\subsection{Dependence on the stationary parameters}\label{sec:3.5}
+
+We will use the following consequence of the estimates. It is useful when a mode theorem is
+available on the real axis, or with a restriction on the rotation parameter.
+
+\Needspace{4\baselineskip}
+\begin{lemma}\label{lemma:3.3}
+\resultmark{3}{Lemma}
+The estimates of Proposition~\ref{proposition:3.2} are locally uniform in $b$. For
+\eqref{eq:3.10} take the rows and columns to vary continuously in the indicated test function
+and symbol spaces, with invertibility at zero for the base parameter. In a compact subset of
+$0<|z|$, $\operatorname{Re}z\ge0$, invertibility is open in $(b,z)$. Where the graph operator
+or its perturbation as in \eqref{eq:3.10} is invertible, solutions for fixed smooth compact
+inputs depend continuously on the parameters and the frequency in the distribution topology.
+\end{lemma}
+
+\begin{proof}
+Identify nearby exteriors by the coordinate $r-r_+(b)$ in a collar, by $X$ in the far region
+and by smooth interpolation in between. Use the same component bundles and an inner cap in a
+common outflow region. In the far region one takes the stationary family in its own $s$
+coordinate. The conjugated coefficients in \eqref{eq:3.2} depend smoothly on the parameters. In
+particular variation of the logarithmic phase differentiates the coefficients of the
+differential operator through $df_b$. No multiplication of a spatial norm by a
+frequency-dependent exponential is required.
+
+All threshold and subprincipal inequalities in the proof have strict margins. The conjugation
+of Lemma~\ref{lemma:3.1} at one background works in a neighborhood, by compactness and
+\eqref{eq:3.4}. The escape estimates on the complement of fixed neighborhoods of the special
+sets use finitely many flow segments on compact subsets of the rescaled characteristic set.
+They persist as well. Take $m_H$ large enough for a whole neighborhood. The coefficient bounds
+in \eqref{eq:3.10a} are uniform there. Thus the estimates with compact remainders and the
+large-frequency estimates are uniform. At every frequency the index calculation applies
+separately to each member.
+
+Consider parameters and bounded frequencies converging to a point of invertibility, allowing
+also the perturbation in \eqref{eq:3.10}. A sequence of unit fields with images tending to zero
+would have a weak limit $u$ in the fixed space $X^m$. It is nonzero by the uniform estimate
+with compact remainder. Testing the equations against smooth compactly supported functions puts
+$u$ in the kernel of the limiting graph operator. Here the test rows on the sequence converge
+by weak convergence and continuity of the rows, and the columns converge in the source space.
+This contradiction gives the uniform inverse bound and openness by index zero. Applying the
+weak limit argument to solutions for fixed smooth compact inputs gives continuity by
+uniqueness.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\section{From geometric modes to the kernel in harmonic gauge}\label{sec:4}
+
+The geometric mode theorems classify fields modulo diffeomorphisms and electromagnetic gauge.
+To compute a kernel in the coordinates of \S~\ref{sec:2} we have to remove this ambiguity
+twice. We first show that a solution of the reduced equation satisfies the gauge condition.
+After geometric classification we then determine which generators can preserve that condition.
+The same scalar mode lemma serves both purposes.
+
+\Needspace{4.5\baselineskip}
+\subsection{Scalar modes and the horizon}\label{sec:4.1}
+
+We use one elementary uniqueness argument twice. Suppose $x\downarrow0$, $\tau=-\log x$ and a
+smooth solution on the sphere is flat at $x=0$. If the principal part is
+$\partial_\tau^2-c(x)x\Delta_{S^2}$, with $c$ smooth and $c(0)>0$, bounded coefficients on
+$\partial_\tau$ and the undifferentiated field, and $O(x)$ coefficients on first angular
+derivatives, then the solution vanishes near zero. Indeed, for
+\[
+  E=\|\partial_\tau u\|^2+c x\|\nabla_\omega u\|^2+\|u\|^2
+\]
+integration by parts gives $|E'|\le C E$. Consequently $E(\tau)\le e^{C(L-\tau)}E(L)\to0$ as
+$L\to\infty$. This also holds on a bundle using a smooth connection Laplacian.
+
+In particular an element of the homogeneous stationary graph which vanishes on the exterior
+vanishes through the inner collar. For each axial type take $x=r_+-r$ on the inside and
+multiply the wave equation in the ingoing chart by $x$. The only radial-angular mixed
+derivative in \eqref{eq:3.3} uses the axial generator and so gives a first order radial term on
+this type. The equation has the indicated form after division by a nonzero scalar factor, using
+an invariant connection at the axes. Apply flat uniqueness, then hyperbolic uniqueness in $r$
+up to the outflow cap.
+
+\Needspace{4\baselineskip}
+\begin{lemma}\label{lemma:4.1}
+\resultmark{3}{Lemma}
+Every mode of $\Box_g$ smooth up to the future horizon and polynomially conormal in the
+outgoing chart vanishes for $\sigma\ne0$, $\operatorname{Im}\sigma\ge0$. At zero frequency the
+only smooth solutions of growth $o(r^2)$ regular at the future horizon are linear combinations
+of $1,x^1,x^2,x^3$.
+\end{lemma}
+
+\begin{proof}
+Use the radial transform of Whiting \cite{W}, as developed for real frequencies in \cite{SR}
+and for Kerr--Newman in \cite[(16)]{C}. We keep the entire angular operator in the transform,
+as in the treatment of coupled spin systems in \cite[\S4]{X}. For $\sigma\ne0$ fix just the
+azimuthal number $m$. Write
+\[
+  \begin{gathered}
+   \delta_h=r_+-r_-,\quad y=(r-r_+)/\delta_h,\quad q=y(y+1),\\
+   k=\delta_h\sigma,\quad A=2M\sigma,\quad b_h=(D_+\sigma-am)/\delta_h,\\
+   P=\frac{(r^2+a^2)\sigma-am}{\delta_h}=kq+Ay+b_h,\qquad
+   C_\sigma=-\Delta_{S^2}+a^2\sigma^2\sin^2\theta-2am\sigma .
+  \end{gathered}
+\]
+
+Let $v$ be the amplitude in $e^{-i\sigma t+im\phi}v(r,\theta)$. The angular operator is
+understood on this azimuthal subspace. Multiplying the wave equation by $\Sigma$ gives
+\[
+  (qv')'+(P^2/q-C_\sigma)v=0 .
+\]
+
+For $S'=P/q$ we have $S=\sigma r_*-m\phi_*$ up to a constant, where $d\phi_*/dr=a/\Delta$. In
+the ingoing variables $(t+r_*,\phi+\phi_*)$ the amplitude is $e^{iS}v$. In the outgoing
+variables $(t-r_*,\phi-\phi_*)$ it is $U=e^{-iS}v$. The $O(1/r)$ change in \eqref{eq:3.1}
+leaves the conormal bounds unchanged. Thus $U$ is polynomially conormal at infinity, whereas at
+the horizon
+\[
+  U=e^{-2iS}(e^{iS}v)=y^{-2ib_h}U_0,\qquad U_0\ \text{smooth up to }y=0 .
+\]
+
+Extend $U$ by zero to $y<0$. The resulting distribution solves on the entire line
+\[
+  (qU')'+2iP U'+(iP'-C_\sigma)U=0 .
+\]
+
+Indeed, write the differential expression as $(qU'+2iP U)'-(iP'+C_\sigma)U$. The two boundary
+terms involve $qU$ and $qU'+2iP U$. The latter equals $q e^{-2iS}(e^{iS}v)'$ for $y>0$. Both
+are $O(y^{1+2\operatorname{Im} b_h})$, so no distribution supported at zero occurs. This also
+covers $b_h=0$.
+
+Now let $t$ denote a transform variable. For $t>0$ put
+\[
+  V(t)=\widehat U(2kt),\qquad
+  \widehat U(\zeta)=\int_0^\infty e^{i\zeta y}U(y)\,dy
+                 \quad(\operatorname{Im}\zeta>0).
+\]
+
+For real $k$ use the boundary value from above. Set $D_t=t(t-1)$ and $B_t=2kD_t-2At$. Under
+$\partial_y\mapsto-i\zeta$, $y\mapsto-i\partial_\zeta$, the coefficient of $\widehat U''$ is
+$\zeta(\zeta-2k)$. Substitution of $\zeta=2kt$ gives
+\[
+  (D_t V')'+iB_t V'+(4kb_h t-C_\sigma+\tfrac i2 B_t')V=0 ,
+\]
+with primes now denoting $t$ derivatives.
+
+The transform is smooth for $t>0$ and $V^{(j)}=O(t^{-1-j})$ as $t\to\infty$ with all angular
+derivatives. To see this, on $y\asymp L$ use a smooth dyadic partition and integrate by parts.
+For $L\le1$ the bound is $C_{j,N}L^{1+j}\langle\zeta L\rangle^{-N}$, and for $L\ge1$ it has an
+additional factor $L^d$ for some fixed $d$. Summation gives the assertions and continuity up to
+real intervals avoiding zero.
+
+For both real and growing frequencies there is a single current. Divide the equation by
+$\sigma$ before pairing with $\bar V$. Then $B_t/\sigma=2\delta_h D_t-4Mt$ is real and
+\[
+  \frac{4kb_h t-C_\sigma}{\sigma}
+        =\frac{\Delta_{S^2}}{\sigma}
+           +\sigma(4D_+t-a^2\sin^2\theta)+am(2-4t).
+\]
+
+In particular the imaginary part of the two terms involving $B_t$ is
+\[
+  \frac{d}{dt}\left(\frac{B_t}{2\sigma}\|V\|^2\right).
+\]
+
+Integrating by parts on the sphere and using
+$\operatorname{Im}(1/\sigma)=-\operatorname{Im}\sigma/|\sigma|^2$, we obtain
+\[
+  \begin{aligned}
+   J(t)&= D_t\operatorname{Im}\int_{S^2} V'\bar V/\sigma
+                      +(\delta_h D_t-2Mt)\|V\|^2,\\
+   J'(t)&=-(\operatorname{Im}\sigma)\int_{S^2}
+   \left(\frac{D_t|V'|^2+|\nabla_\omega V|^2}{|\sigma|^2}
+                 +(4D_+t-a^2\sin^2\theta)|V|^2\right)\le0
+                    \quad(t\ge1).
+  \end{aligned}
+\]
+
+Here and below the norms on the sphere use its round metric. Since $V=O(t^{-1})$ and
+$V'=O(t^{-2})$, the first term of $J$ tends to zero and the second is eventually nonnegative.
+But $J(1)=-2M\|V(1)\|^2$. Thus $0\le\liminf_{t\to\infty}J(t)\le J(1)\le0$, so $J=0$ on
+$[1,\infty)$ and $V(1)=0$.
+
+If $\operatorname{Im}\sigma>0$, the strictly positive coefficient of $|V|^2$ forces $V=0$ for
+$t>1$. The zeros of $\widehat U$ then contain a ray in the open upper half-plane.
+
+For real $\sigma$ we need an interval of boundary zeros. The equation at $t=1$ is regular
+singular. If $V$ had a first nonzero Taylor coefficient of degree $j\ge1$, its multiplier at
+degree $j-1$ would be $j(j-2iA)\ne0$. Thus $V$ is flat at $1$. On the side $t<1$ set $x=1-t$.
+Multiplication by $-x/t$ gives the flat uniqueness argument above with $c=1/t$, so $V$ vanishes
+on an interval to the left of $1$. The dyadic estimate gives continuity of $\widehat U$ up to
+the corresponding real interval even for $k<0$. After angular testing we may therefore reflect
+across the interval and apply the identity theorem.
+
+In both cases $\widehat U$ vanishes in the open upper half-plane. On any horizontal line of
+height $\eta>0$ this is the Fourier transform of $e^{-\eta y}U$, so $U=0$.
+
+At zero frequency the scalar equation in the ingoing angles is exactly the static radial
+equation of \S~\ref{sec:3.4} on the \emph{whole} exterior. Each spherical projection is
+therefore a multiple of $p_{\ell m}$ by horizon regularity and ordinary uniqueness away from
+the horizon. Growth $o(r^2)$ leaves only $\ell=0,1$, realized by $1,x^1,x^2,x^3$ in
+\eqref{eq:2.2}.
+\end{proof}
+
+\Needspace{4.5\baselineskip}
+\subsection{Reduction to geometric mode theorems}\label{sec:4.2}
+
+Suppose $\widetilde L(z)u=0$ on the outgoing graph, using \eqref{eq:3.9} at zero. Apply the
+spacetime identities to $e^{zs}u$ and suppress the exponential on the resulting amplitudes. By
+\eqref{eq:2.7}, $\mathcal M^tWCu$ is a scalar mode in each component.
+Proposition~\ref{proposition:3.2} gives polynomial outgoing bounds for $z\ne0$ and
+$Cu=O_b(r^{-2})$ at $z=0$. Lemma~\ref{lemma:4.1} implies $Cu=0$, hence $Pu=0$. The axial action
+is a constant rotation on the Cartesian components, so the reduced equation and the gauge are
+equivariant. We can work at fixed azimuthal number.
+
+\runin{Charged backgrounds.}
+Let $Q\ne0$. We check the geometric conditions of \cite[Definition 2.3]{X}. The pair $(h,b')$
+is smooth at the axes and through the future horizon in an ingoing frame. At $\sigma\ne0$ the
+time in that definition differs from $s$ by a constant and a smooth $O(1/r)$ term at infinity.
+The outgoing azimuth differs from the Boyer--Lindquist azimuth by a smooth radial change there.
+These changes multiply each mode by a smooth nonvanishing factor. Changing to the compactified
+coframe involves only a fixed polynomial growth in $r$, with the same power for all conormal
+derivatives. At $\sigma=0$ Proposition~\ref{proposition:3.2} gives the required Cartesian
+estimates $h,b'=O_b(r^{-1})$, hence $db'=O_b(r^{-2})$. The background potential differs from
+the ingoing representative by a stationary exact radial form by \eqref{eq:2.2}.
+
+For real $\sigma\ne0$, \cite[Lemma 5.1]{X} transfers these conditions to both radiative spin
+systems. In the notation of \cite[p. 2, (2)]{R} the radial factor is
+$H=e^{-i\sigma r_*+im\phi_*}$ up to a constant. Thus for a component of boost weight $b$ it is
+$H^{-1}\Delta^b$ times the amplitude that is regular at the horizon and $H$ times the amplitude
+that is polynomially conormal at infinity. The main theorem on p. 2 of \cite{R} gives vanishing
+of both systems. Reconstruction \cite[Theorem 3.2]{X} gives a global gauge generator smooth
+through the future horizon and of the same mode type. We use \cite[Theorem 3.3]{X} at zero in
+\S~\ref{sec:4.3}. The growing-mode results of \cite{X} and \cite{GWL} are independent of the
+continuation argument in \S~\ref{sec:5.6}.
+
+\runin{Vacuum backgrounds.}
+At $Q=0$ the potential equation in Lorenz gauge is the Hodge wave equation on one-forms and the
+physical metric equation is the linearized Ricci equation. For $0<a<M$ we use \cite[Theorems
+5.1 and 6.1]{A}, and for Schwarzschild \cite[Theorems 7.1 and 8.1]{V}. Reversing the signature
+by $(g,h)\mapsto(-g,-h)$ preserves the Ricci equation and changes just the overall sign of the
+one-form equation. The times of \cite[\S3]{A} and \cite[(3.9)]{V} have the same ingoing
+singular part at the horizon and the same $t-r_*$ part at infinity as $s$. Their differences
+from $s$ are smooth at both ends. Take the inner endpoint in a common outflow collar.
+
+In scattering coframes the estimates of Proposition~\ref{proposition:3.2} give
+$\bar H_b^{\infty,q}$ for $-3/2<q<-1/2$, since the squared radial integral is bounded by a
+constant times $\int_1^\infty r^{2q}\,dr$. Take $q=-1$ and differentiability order $m$
+arbitrarily large. Then $m+q>-1/2$. At nonzero frequency the zero right hand side belongs
+both to $\bar H_b^{m-1,q+2}$ in \cite[Theorem 5.1(1)]{A} and to $\bar H_b^{m,q+1}$ in
+\cite[Theorem 7.1(1)]{V}. Thus the potential vanishes.
+
+For the metric at nonzero frequency, \cite[Theorem 6.1(1)]{A} gives a pure gauge with a
+generator of the same frequency throughout $\operatorname{Im}\sigma\ge0$ on rotating Kerr.
+On Schwarzschild we use \cite[Theorem 8.1(1)]{V} only on the real axis, replacing $\sigma$
+there by $-\sigma$ to match $e^{-i\sigma t_*}$. At zero we use part (2) on the individual
+spherical types. These are the only metric and one-form classifications we need from
+\cite{V}. The correction \cite[pp.~477--479]{Vc} to Lemma~11.7 changes the low-frequency
+regularity used in Theorem~13.1 of that work. It leaves Theorems~7.1 and~8.1 unchanged.
+We construct the inverse at low frequency in \S~\ref{sec:5}.
+
+\runin{Growth of the generators.}
+A single identity will control the gauges at all frequencies. In the coordinates $X$, if
+$h'=\mathcal L_Vg$, write $v=g(V,\cdot)$ and $d_{IJ}=h'_{IJ}+2\Gamma^K_{IJ}v_K$. Then
+$d_{IJ}=\partial_Iv_J+\partial_Jv_I$, so
+\begin{equation*}
+  2\partial_I\partial_Jv_K
+    =\partial_I d_{JK}+\partial_J d_{IK}-\partial_K d_{IJ}.
+  \tag{4.1}\label{eq:4.1}
+\end{equation*}
+
+At nonzero frequency take $h'=h$ and the smooth generator of the same mode given above. Set
+$I=0$ and use $\partial_T v=zv$. On replacing $v$ by $z^{-1}\partial_Tv$ on the right, this is
+a system for $\partial v$ with matrix $2z\operatorname{Id}+O_b(R^{-2})$ at each fixed $z\ne0$.
+
+The outgoing amplitudes of $\partial h$ are polynomially conormal, since differentiating the
+phase costs a bounded conormal factor. Inversion near infinity gives the same property for $V$
+and its first derivatives.
+
+The remaining one-form $\gamma=b'-\mathcal L_V A$ is closed. Cartan's formula gives
+\begin{equation*}
+  \gamma=d\lambda,\qquad
+  \lambda=z^{-1}\iota_{\partial_T}\gamma .
+  \tag{4.1a}\label{eq:4.1a}
+\end{equation*}
+
+Thus $V,\lambda$ are modes with the same regularity at both ends. Since $CK(V,\lambda)=0$,
+\eqref{eq:2.7} and Lemma~\ref{lemma:4.1} make all five generators vanish. This proves
+invertibility at nonzero real $\sigma$ on all backgrounds, and at $\operatorname{Im}\sigma>0$
+on rotating vacuum backgrounds, by index zero.
+
+\Needspace{4.5\baselineskip}
+\subsection{The stationary states}\label{sec:4.3}
+
+Define
+\[
+  H=(H_M,H_Q,H_{J_1},H_{J_2},H_{J_3})=\partial_b U_b,\qquad
+  Z_j=K(\partial_{x^j},0),\qquad Z=(Z_1,Z_2,Z_3).
+\]
+
+All eight columns satisfy $Lu=Cu=0$ by \eqref{eq:2.3} and \eqref{eq:2.7}. The $H_{J_j}$ and
+$Z_j$ are $O_b(R^{-2})$, while $H_M,H_Q$ are $O_b(R^{-1})$.
+
+\Needspace{4\baselineskip}
+\begin{proposition}\label{proposition:4.2}
+\resultmark{3}{Proposition}
+The kernel in \eqref{eq:3.9} for $L(0)$ is exactly
+\begin{equation*}
+  \operatorname{span}\{H,Z\}.
+  \tag{4.2}\label{eq:4.2}
+\end{equation*}
+
+Its dimension is eight for every strictly subextremal background, including $a=0$ and $Q=0$.
+\end{proposition}
+
+\begin{proof}
+At $Q\ne0$, apply the stationary classification \cite[Theorem 3.3]{X} with the boundary
+conditions checked above. Modulo smooth geometric gauge it gives mass, charge and the axial
+spin when $a\ne0$, and the three spin components when $a=0$. A magnetic variation is excluded
+by the spherical period of an exact field.
+
+At $Q=0$ the one-dimensional stationary potential kernel from \cite[Theorem 5.1]{A} or
+\cite[Theorem 7.1]{V} is realized by $H_Q$. The metric classification from \cite[Theorem
+6.1]{A} or \cite[Theorem 8.1(2)]{V} supplies the Kerr variations and a gauge.
+
+\runin{Single-valuedness at the rotation axis.}
+We give the passage from local to global gauge in the stationary vacuum case $0<a<M$.
+This allows us to use the frame of \cite[(3.15), (4.2)--(4.3)]{AABKW} only on the open set
+$\mathcal O=\{r>r_+,\ 0<\theta<\pi\}$. The Killing fields $\partial_t$ and
+$a^2\partial_t+a\partial_\phi$ have Gram determinant $-a^2\Delta\sin^2\theta$ there.
+After subtraction of the Kerr variations in \cite[(6.32)]{A}, denote the smooth metric
+remainder by $h^\circ$. In the construction of \cite[Lemma 6.6, (6.18)--(6.29)]{A},
+the two scalar one-forms in the parallel Killing frame are closed on $\mathcal O$.
+Pull them back to the universal cover and take primitives there. The reconstruction
+in \cite[(6.28)]{A}, with the normalization of \eqref{eq:2.5}, gives a vector field $V$
+on the cover satisfying $2\nabla_{(a}V_{b)}=h^\circ_{ab}$.
+
+The deck group is generated by one turn about the axis. To compute its action, set
+$S_{ab}=\nabla_{[a}V_{b]}$ and use the transport system of \cite[Lemma 6.4]{X}.
+With $[\nabla_c,\nabla_a]V_b=-R^d{}_{bca}V_d$, differentiation and the first Bianchi
+identity give
+\[
+  \nabla_a V_b=S_{ab}+\tfrac12 h^\circ_{ab},\qquad
+  \nabla_c S_{ab}=R^d{}_{cab}V_d+
+           \tfrac12(\nabla_a h^\circ_{cb}-\nabla_b h^\circ_{ca}).
+\]
+Work in a smooth frame over a small transverse disk about a regular axis point with
+$r>r_+$. Along a lifted radius the pair $(V,S)$ stays bounded down to the puncture by
+the linear ODE, since the coefficients and forcing are bounded. A lifted circle of
+radius $\rho$ has length $O(\rho)$ in a smooth auxiliary Riemannian metric. Integration
+in the same frame therefore changes the pair by $O(\rho)$ over one turn.
+
+The difference of the two branches satisfies the homogeneous system along the radius,
+since $h^\circ$ is single-valued. Transport back to a fixed point on the radius is
+uniformly bounded as $\rho\downarrow0$. The difference at that point is thus zero,
+and uniqueness along paths proves invariance on the entire cover. Controlling $S$ here
+is essential since the axial Killing field itself vanishes on the axis.
+
+For the smooth extension, use a convex ingoing chart in which the axis is given by
+two vanishing transverse coordinates and the horizon, when present, by $r=r_+$.
+Transport from a fixed off-axis exterior point along straight coordinate segments.
+The result depends smoothly on the endpoint. It agrees with the descended pair on
+the dense set of exterior endpoints whose segment misses the axis, hence solves the
+system throughout the closed exterior in the chart. This also treats the intersections
+of the axis with the future horizon.
+
+\runin{Stationarity of the generator.}
+We compare the variations at fixed numerical $X$. A change of identification contributes a
+smooth Lie derivative, as follows by differentiating the coordinate transition in regular
+charts. Thus, after subtracting the parameter columns, we have a stationary pair
+\[
+  (h',f')=(\mathcal L_Vg,\mathcal L_VF),\qquad h'=O_b(R^{-1}),
+\]
+with a smooth generator up to the horizon. Here $f'$ is the residual variation of the field
+strength.
+
+Stationarity of the pair does not by itself give a stationary generator. We first obtain
+spatial bounds on each fixed time slice. By \eqref{eq:2.4} and \eqref{eq:4.1},
+\[
+  |\partial^2 v|\le C R^{-2}\big(1+|\partial v|+|v|/R\big).
+\]
+
+At fixed $T$ let $B_L$ be the supremum of $|\partial v|+|v|/R$ on $R_0\le R\le L$, with
+$\partial$ including $\partial_T$. Radial integration for $\partial v$ costs at most
+$C(1+B_L)/R_0$ beyond its value at $R_0$. Integrating the resulting bound once more for $v$ and
+dividing by $R$ gives $B_L\le C_{T,R_0}+CB_L/R_0$. Choose $R_0$ large and then let
+$L\to\infty$. Thus $V=O(R)$, $\partial V=O(1)$ and $\partial^2V=O(R^{-2})$.
+
+Since $g$ and $h'$ are stationary, both $Y=\partial_T V$ and $U=\partial_T Y$ are Killing.
+Applying \eqref{eq:4.1} to $Y$ with zero metric variation gives $\partial^2Y=O(R^{-3})$.
+Consequently $U=O(R^{-2})$, $\partial U=O(R^{-3})$. For $B=\sup_{R\ge R_0}(|U|+R|\partial U|)$
+the same identity now gives $|\partial^2U|\le C B R^{-3}$. Two radial integrations from
+infinity give $B\le CB/R_0$. Thus $U$ vanishes on the end and hence everywhere by uniqueness in
+\eqref{eq:4.1} along curves.
+
+It follows that $Y$ is a bounded stationary Killing field. The first four rows of
+\eqref{eq:2.7} alone give $\Box_g Y^I=0$, so Lemma~\ref{lemma:4.1} makes them constant. Letting
+$R\to\infty$ in $h'_{00}=V(g_{00})+2g_{0I}Y^I$ gives $Y^0=0$. The $R^{-2}$ coefficient of
+$0=Y(g_{00})$ is $-2M\omega_j Y^j$, so $Y=0$.
+
+Subtracting $\mathcal L_V A$ from the residual potential leaves a closed stationary one-form of
+size $O(R^{-1})$. Its time component is constant by closedness and hence zero. Since the
+exterior has vanishing first cohomology, this form has a stationary primitive
+$\lambda=O(\log R)$ by radial integration.
+
+Now $CK(V,\lambda)=0$, so Lemma~\ref{lemma:4.1} applies to the five scalar components. The
+scalar $\lambda$ is constant. In $V^I=c^I+D^I{}_j x^j$ the $0i$ and $ij$ equations at order one
+force $D^0{}_j=0$ and $D^i{}_j$ skew. The time translation acts trivially and the skew part
+rotates $\mathbf J$ by equivariance of \eqref{eq:2.2}, acting trivially at zero spin. The
+remaining spatial constants give $Z$.
+
+This argument on the exterior determines the solution on the collar by \S~\ref{sec:4.1}. It
+suffices to use it on each axial projection, and at Schwarzschild on each spherical type and
+parity. Indeed the equation and the gauge commute with the axial action, and at Schwarzschild
+with the full orthogonal action in the harmonic coordinates. The finite-dimensional kernel is a
+finite sum of types under the corresponding compact group, and the displayed span is invariant.
+
+For independence, the five parameter columns have the nonsingular pairing established in
+\eqref{eq:5.6} below, which vanishes on $Z$. The translation columns are independent because
+\[
+  (Zv)_{00}=-2M(v\cdot\omega)R^{-2}+O_b(R^{-3}) .
+\]
+
+The pairing computation uses only the explicit columns.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\section{Dual states, boosts and the boundary pairing}\label{sec:5}
+
+To invert near zero we must identify the order at which each kernel vector pairs nontrivially
+with the cokernel. For a parameter variation this occurs at first order. For a translation the
+first coefficient pairs to zero because the translation is the time derivative of a boost. We
+compute both pairings as fluxes through large spheres. The transpose is taken on the whole
+horizon-penetrating slice, including the distributions supported at the horizon.
+
+We use the complex bilinear pairing with stationary density and write
+\[
+  L(z)=L_0+zL_1+z^2L_2,\quad K(z)=K_0+zK_1,\quad
+  C(z)=C_0+zC_1
+\]
+in the $T$ phase, and use a superscript $t$ for spatial transposition. Thus $L_j^t=(-1)^jL_j$.
+
+\Needspace{4.5\baselineskip}
+\subsection{The supported zero states}\label{sec:5.1}
+
+Let $H_+=\mathbf 1_{\{r>r_+\}}$. On the open exterior define $x_-^j$ by replacing $ia$ by $-ia$
+and $\phi_+$ by $\phi-\int_\infty^r a\,dw/\Delta(w)$ in \eqref{eq:2.2}. Consider the
+five-component parameters
+\begin{equation*}
+  \Psi_*=\big(H_+(c^I+\Omega^I{}_j x_-^j),\,H_+\lambda_*\big),
+  \qquad \Omega^0{}_j=0,\qquad \Omega x=\varpi\times x .
+  \tag{5.1}\label{eq:5.1}
+\end{equation*}
+
+Here $\lambda_*$ is the constant scalar gauge parameter. These functions, extended by zero, are
+stationary harmonic distributions. To see why the choice of the opposite angle matters,
+consider a spherical harmonic of degree $\ell$ and axial number $n$ in the ingoing angles. The
+radial factor we use~is
+\[
+  f=H_+\,H^{-1}\overline{p_{\ell n}},\qquad
+  H=\exp\left(2ian\int_\infty^r\frac{du}{\Delta(u)}\right)
+                   \quad(r>r_+)
+\]
+with $p_{\ell n}$ from \S~\ref{sec:3.4}. Although $H^{-1}$ can oscillate at the horizon,
+$\Delta f$ extends continuously there by zero. Taking its distributional derivative and
+subtracting $\Delta'f$ gives
+\[
+  \Delta f'+2ian f=H_+ H^{-1}\Delta\overline{p'_{\ell n}} .
+\]
+
+The right hand side again has zero trace at the horizon. Its derivative is $\ell(\ell+1)f$ by
+the equation for $\overline{p_{\ell n}}$, with no delta term. For the constant and the axial
+coordinate take $p_{00}=1$ and $p_{10}=r-M$. The transverse coordinates use $p_{1n}=r-M+ina$,
+$n=\pm1$. The factor $H^{-1}$ changes the ingoing angle to the one defining $x_-$. This
+includes $a=0$.
+
+Order the eight inputs by $c^0,\lambda_*,\varpi$ and the three spatial constants. Let
+$W_*=K_0\Psi_*$ denote the corresponding collection of distributions, with the first five
+denoted by $W_S$ and the last three by $W_T$. We use the same symbols for their pairing rows.
+By \eqref{eq:2.7},
+\begin{equation*}
+  C_0W_*=0,\qquad L_0^t W_*=0,\qquad W_*=O_b(R^{-2})\quad(R\to\infty).
+  \tag{5.2}\label{eq:5.2}
+\end{equation*}
+
+For the decay, $x_-^j-x^j=O_b(R^{-2})$ because the two leading terms of
+$\int_\infty^r a/\Delta=-a/r-aM/r^2+O_b(r^{-3})$ cancel the twist in \eqref{eq:2.2}. An
+infinitesimal rotation of the leading mass and charge terms of \eqref{eq:2.4} vanishes. Near
+the horizon each $W_*$ is the sum of a locally square integrable term and first derivatives of
+such terms.
+
+For $m_H\ge3$ the rows lie in the dual of the target of \eqref{eq:3.9}. On a dyadic shell their
+squared weighted norms in $\dot H_b^{1-m_H,-\alpha-2}$ are $O(R^{-2-2\vartheta})$. The same
+bounds work for the dual of the less regular target of the differential map with loss of two
+derivatives. Consequently the distributional equations can be used by ordinary Sobolev
+approximation, without a density assertion for a variable graph norm. In particular we can pair
+$W_*$ with $L_0u$ for $u\in X^m$ before requiring $L_0u$ to have the extra derivative in $Y^m$.
+
+\Needspace{4.5\baselineskip}
+\subsection{The boost chain}\label{sec:5.2}
+
+For $v\in\mathbb R^3$ put
+\begin{equation*}
+  \begin{gathered}
+   V_v=T v^i\partial_i+(v\cdot x)\partial_T,\qquad
+   K(V_v,0)=T Zv+Bv,\\
+   Bv=K_1(v,0)+K_0((v\cdot x)\partial_T,0).
+  \end{gathered}
+  \tag{5.3}\label{eq:5.3}
+\end{equation*}
+
+In $K_1(v,0)$ we identify $v$ with the constant spatial vector field. The coordinate functions
+$T,x^i$ are harmonic, hence the full boost is a gauge solution with $C=0$. Thus
+\begin{equation*}
+  L_0B=-L_1Z,\qquad C_0B=-C_1Z,\qquad P_0B=-P_1Z .
+  \tag{5.4}\label{eq:5.4}
+\end{equation*}
+
+Here $P_j$ is the coefficient of $z^j$ in the physical Hessian $P(z)$. The constant tensor and
+potential parts of an infinitesimal boost of $(\eta,0)$ vanish, so $B=O_b(R^{-1})$ by
+\eqref{eq:2.4}.
+
+The inversion $(T,x)\mapsto(T,-x)$ preserves every electric member \eqref{eq:2.2} and the
+stationary density. It acts by the antipodal map in either set of regular angles and sends
+$x_-$ to $-x_-$. The operators in \eqref{eq:2.6} commute with this constant linear coordinate
+change. Under pullback, $H$ and $W_S$ are even, whereas $Z,B$ and $W_T$ are odd. For the
+rotation in \eqref{eq:5.1} the two signs from the linear coefficient and the spatial vector
+cancel. These statements include the supported parts of the rows since $H_+$ is invariant. Thus
+the two groups pair separately in either time phase, as $f_b$ is also even.
+
+\Needspace{4.5\baselineskip}
+\subsection{Evaluation at infinity}\label{sec:5.3}
+
+A single flux formula applies to both pairings. For Cauchy jets $u_0=u|_{T=0}$,
+$u_1=\partial_Tu|_{T=0}$ set
+\[
+  Q_u=L_1u_0+L_2u_1,\qquad J_u=P_1u_0+P_2u_1 .
+\]
+
+Suppose $Cu=0$ and the normal constraints hold at $T=0$, and $u_j=O_b(R^{-1-j})$ for $j=0,1$
+through the orders used. The coefficients of $K(-z)^tP(z)=0$ give
+\[
+  K_0^t J_u=K_1^t(P_0u_0+P_1u_1)=K_1^t(Pu)|_{T=0}=0 .
+\]
+
+Indeed $K_1^tP_2=0$, and $K_1(Y,\lambda)=(2dT\odot Y^\flat,(A(Y)+\lambda)dT)$, where $\odot$
+denotes the symmetric product with factor $1/2$. Thus the last test is precisely the normal
+constraints. For the gauge terms expand $L(z)-P(z)=-C(-z)^t WC(z)$ to get
+\[
+  Q_u-J_u=-C_0^t W C_1u_0+C_1^t W(C_0u_0+C_1u_1).
+\]
+
+The second term vanishes by the initial gauge condition. The first pairs to zero by $C_0W_*=0$,
+with boundary term $O(R^2R^{-2}R^{-1})$. We may now integrate $K_0$ by parts against $J_u$ on
+the full slice. For $\Psi_*=(Y_*,H_+\lambda_*)$ this~gives
+\begin{equation*}
+  \langle W_*,Q_u\rangle
+  =\lim_{R\to\infty}\int_{|x|=R}
+  \left[2Y_*^\nu(J_u)^i{}_\nu
+         +(A(Y_*)+\lambda_*)(J_u)^i_{\mathrm{em}}\right]
+                        \omega_i\sqrt{|\det g|}\,dS.
+  \tag{5.5}\label{eq:5.5}
+\end{equation*}
+
+For the potential this uses $\mathcal L_Y A=\iota_Y F+d(A(Y))$. There is no inner flux because
+$\Psi_*$ vanishes on the interior collar. Its distributional derivatives at the horizon are
+already included in $W_*$. The pairings on the left are absolutely convergent at infinity since
+$Q_u=O_b(R^{-2})$.
+
+\runin{Parameter variations.}
+Take $(u_0,u_1)=(U,0)$ with $U=(h,b')$ a column of $H$. The flat expressions for the indicated
+components are
+\[
+  \begin{aligned}
+   (P_1U)_{i0}&=(\partial_i h_{jj}-\partial_jh_{ji})/2,\\
+   (P_1U)_{ij}&=\partial_{(i}h_{j)0}-\delta_{ij}\partial^k h_{0k},\\
+   (P_1U)^i_{\mathrm{em}}&=4\partial_i b'_0.
+  \end{aligned}
+\]
+
+Thus the mass variation gives $-2\omega_i/R^2$ in the first line, and the charge variation
+gives $4\omega_i/R^2$ in the last line. For the rotations we need the tangential part of
+$\omega_i\sqrt{|\det g|}(P_1U)^i{}_j$ through order $R^{-3}$. The entire correction to the flat
+formula at this order is radial. Indeed $P_1$ consists of spatial first derivatives with
+coefficients algebraic in the metric, and terms of order zero linear in first derivatives of
+$g,A$ with metric coefficients. Thus the $R^{-3}$ correction, including index raising and
+density, involves only the $R^{-1}$ terms of $(g-\eta,A)$ and $U$ and their derivatives. These
+terms are invariant under all spatial rotations by \eqref{eq:2.4}. The resulting covector at
+$\omega$ is fixed by rotations about $\omega$ and hence is radial. The remaining error is
+$O_b(R^{-4})$. The electromagnetic flux contributes no limit here since
+$A(\varpi\times x)=O(R^{-1})$.
+
+The variation of $D_+$ in \eqref{eq:2.4} is radial and pairs to zero with $\varpi\times\omega$.
+For the spin term, differentiation of $-2(\delta\mathbf J\times x)_j/R^3$ gives
+$\omega_i(P_1 U)^i{}_j=3(\delta\mathbf J\times\omega)_j/R^3$ up to a radial term and the stated
+error. Thus the rotational part of \eqref{eq:5.5} is
+\[
+  6\int_{S^2}(\varpi\times\omega)\cdot(\delta\mathbf J\times\omega)\,d\omega
+      =16\pi\,\varpi\cdot\delta\mathbf J ,
+\]
+by $\int_{S^2}\omega_i\omega_j\,d\omega=(4\pi/3)\delta_{ij}$. Including the mass and charge
+contributions gives
+\begin{equation*}
+  \begin{aligned}
+   \langle W_S,L_1 H\rangle&=\mathsf A
+              =16\pi\,\operatorname{diag}(-1,1,\operatorname{Id}_3),\\
+   \langle W_T,L_1 H\rangle&=0,\qquad \langle W_*,L_1 Z\rangle=0 .
+  \end{aligned}
+  \tag{5.6}\label{eq:5.6}
+\end{equation*}
+
+The first zero follows from parity, and the last equality follows directly from \eqref{eq:5.4}
+and \eqref{eq:5.2}, since $B=O_b(R^{-1})$. This completes the independence argument in
+Proposition~\ref{proposition:4.2}.
+
+\runin{Translations.}
+For the second pairing use the boost \eqref{eq:5.3} in \eqref{eq:5.5}, so $(u_0,u_1)=(Bv,Zv)$
+and $J_u=P_1Bv+P_2Zv$. It suffices to use the translation rows. The required leading components
+are
+\[
+  \begin{gathered}
+   (Bv)_{0j}=4Mv_j/R+O_b(R^{-2}),\quad
+   (Zv)_{ij}=-2M(v\cdot\omega)\delta_{ij}/R^2+O_b(R^{-3}),
+   \\
+   (P_2 h)_{ij}^{\mathrm{flat}}=(\delta_{ij} h_{kk}-h_{ij})/2 .
+  \end{gathered}
+\]
+
+After contraction with $\omega_i$ the two terms give, through order $R^{-2}$,
+\[
+  \frac{2M}{R^2}\big((v\cdot\omega)\omega_j-v_j\big)
+              -\frac{2M}{R^2}(v\cdot\omega)\omega_j
+              =-\frac{2M}{R^2}v_j .
+\]
+
+The radial terms cancel. The factor two in \eqref{eq:5.5} and the area of the unit sphere now
+give
+\begin{equation*}
+  \langle W_T,L_2 Z+L_1B\rangle
+    =\mathsf B=-16\pi M\operatorname{Id}_3 .
+  \tag{5.7}\label{eq:5.7}
+\end{equation*}
+
+By parity the pairing of $W_S$ with the column in \eqref{eq:5.7} is zero. Thus the pairing
+matrix on the eight columns is $\operatorname{diag}(\mathsf A,\mathsf B)$, proving independence
+of the rows. These tests may be cut off and the cutoff removed by absolute convergence.
+
+For $L_0$ the annihilator of the range in the dual of the target of \eqref{eq:3.9} has
+dimension eight by Proposition~\ref{proposition:3.2}(3) and Proposition~\ref{proposition:4.2}.
+The eight rows $W_*$ in \eqref{eq:5.2} therefore form a basis of this annihilator.
+
+\Needspace{4.5\baselineskip}
+\subsection{Changing the time in the pairing}\label{sec:5.4}
+
+Set $B^+=B+f_b Z$, so that the boost in the outgoing chart is $sZ+B^+$. Since
+$\widetilde L_0=L_0$ and $\widetilde L_1=L_1+[f_b,L_0]$, the chain identity \eqref{eq:5.4}
+becomes
+\[
+  \widetilde L_1Z+L_0 B^+=0 .
+\]
+
+The coefficients that follow the vanishing terms on $H$ and $Z+z B^+$ are
+\begin{equation*}
+  \begin{aligned}
+   \widetilde L_1 H&=L_1H-L_0(f_b H),\\
+   \widetilde L_2Z+\widetilde L_1 B^+
+     &=L_2Z+L_1B-L_0(f_b B+\tfrac12 f_b^2 Z).
+  \end{aligned}
+  \tag{5.8}\label{eq:5.8}
+\end{equation*}
+
+These identities follow by expanding the two exponentials and using \eqref{eq:5.4}. Both
+arguments of $L_0$ in \eqref{eq:5.8} are $O_b(1)$, so their Green boundaries against $W_*$ are
+$O(R^{-1})$. The two diagonal blocks \eqref{eq:5.6}--\eqref{eq:5.7} are unchanged. In
+particular the eight columns $(\widetilde L_1H,\widetilde L_2Z+\widetilde L_1B^+)$ pair with
+$W_*$ in the same block diagonal matrix.
+
+\Needspace{4.5\baselineskip}
+\subsection{Uniform inversion with the eight explicit columns}\label{sec:5.5}
+
+The first nonzero pairings in \eqref{eq:5.6}--\eqref{eq:5.8} give five factors of $z$ and three
+factors of $z^2$. It is convenient to retain the corresponding columns at every $z$. Put
+\begin{equation*}
+  \begin{aligned}
+   \mathcal U(z)&=(H,Z+z B^+),\qquad
+   D_z=\operatorname{diag}(z\operatorname{Id}_5,z^2\operatorname{Id}_3),\\
+   \mathcal A(z)&=\widetilde L(z)\mathcal U(z)D_z^{-1}
+                        =\mathcal A_0+z\mathcal A_1 .
+  \end{aligned}
+  \tag{5.9}\label{eq:5.9}
+\end{equation*}
+
+Indeed the constant terms vanish, and so does the linear term on the last three columns by the
+chain identity in \S~\ref{sec:5.4}. Explicitly,
+\[
+  \mathcal A_0=(\widetilde L_1H,\widetilde L_2 Z+\widetilde L_1 B^+),
+  \qquad \mathcal A_1=(\widetilde L_2 H,\widetilde L_2 B^+).
+\]
+
+The coefficients of $\mathcal A$ are $O_b(R^{-3}(1+\log R))$. In fact the first-order term in
+$z$ of the normalized operator acts to leading order by $2(\partial_r+1/r)$, which vanishes on
+the leading $1/r$ coefficients of $H,B^+$. The quadratic coefficient is $O_b(r^{-2})$. These
+observations also apply after differentiation of the stationary parameters.
+
+Choose eight smooth compact tests $\Lambda$ with $\Lambda(H,Z)$ nonsingular. Such tests exist
+since they separate points in the finite-dimensional kernel of
+Proposition~\ref{proposition:4.2}. They still separate the columns at nearby parameters.
+
+\Needspace{4\baselineskip}
+\begin{proposition}\label{proposition:5.1}
+\resultmark{3}{Proposition}
+For $0<\vartheta<1$ the inverse
+\begin{equation*}
+  \mathscr R_{\rm reg}(z)=
+   \big(\widetilde L(z)+\mathcal A(z)\Lambda\big)^{-1}
+  \tag{5.10}\label{eq:5.10}
+\end{equation*}
+is uniformly bounded from $Y^m$ to $X^m$ for small $|z|$ and parameters near the given one. Put
+$w=\mathscr R_{\rm reg}(z)F'$ and $p=\Lambda w$. Then, for $0<|z|\ll1$,
+\begin{equation*}
+  \widetilde L(z)^{-1}F'=w+\mathcal U(z)D_z^{-1}p .
+  \tag{5.11}\label{eq:5.11}
+\end{equation*}
+\end{proposition}
+
+\begin{proof}
+At $z=0$ a null vector of the perturbed operator satisfies $\Lambda w=0$ by pairing with $W_*$,
+since $W_*\mathcal A_0$ is invertible by \eqref{eq:5.6}--\eqref{eq:5.8}. It therefore belongs
+to the original kernel and vanishes by the choice of $\Lambda$. Index zero and \eqref{eq:3.10}
+give the bound.
+
+For $z\ne0$ the columns of $\mathcal U(z)$ belong to $X^m$ since $\vartheta<1$, and
+\eqref{eq:5.9} puts their images in $Y^m$. In particular the correction in \eqref{eq:5.11}
+belongs to the graph. Its sign follows from
+\[
+  \widetilde L(z)w=F'-\mathcal A(z)p,\qquad
+  \widetilde L(z)\mathcal U(z)D_z^{-1}p=\mathcal A(z)p .
+\]
+
+This proves surjectivity, and index zero gives injectivity.
+\end{proof}
+
+\Needspace{4.5\baselineskip}
+\subsection{Exclusion of growing modes}\label{sec:5.6}
+
+\Needspace{4\baselineskip}
+\begin{corollary}\label{corollary:5.2}
+\resultmark{3}{Corollary}
+For every strictly subextremal background the outgoing operators for $L$ and the scalar wave
+equation are invertible for $z\ne0$, $\operatorname{Re}z\ge0$.
+\end{corollary}
+
+\begin{proof}
+At fixed $M$ join $(\mathbf J/M,Q)=((M/2)e_3,0)$ to the prescribed point by a line segment in
+the open ball of radius $M$. The segment is compact. The large-frequency bound of
+Proposition~\ref{proposition:3.2} is locally uniform by Lemma~\ref{lemma:3.3}.
+Proposition~\ref{proposition:5.1} gives a punctured neighborhood of zero at each point of the
+segment, uniform also for nearby parameters. Taking a finite cover we reduce the problem to a
+single closed half-annulus
+\[
+  \mathcal D=\{d\le|z|\le D,\ \operatorname{Re}z\ge0\}.
+\]
+
+Choose $d,D$ so the two semicircles lie in the regions of invertibility. The straight sides are
+covered by \S~\ref{sec:4.2}. The set of parameters where $\widetilde L_b$ is invertible
+throughout $\mathcal D$ is open by Lemma~\ref{lemma:3.3} and contains the initial member by
+\S~\ref{sec:4.2}.
+
+For closedness let such parameters $b_j$ tend to $b$. In the common charts of \S~\ref{sec:3.5}
+use the fixed spaces $X^m,Y^m$ of \S~\ref{sec:3.4}. At $b$ the inverse exists on
+$\partial\mathcal D$, so Lemma~\ref{lemma:3.3} and compactness give a uniform bound there for
+$\widetilde L_{b_j}(z)^{-1}:Y^m\to X^m$. We apply the maximum principle to scalar functions of
+frequency, so the varying domains of the graphs cause no difficulty. For smooth compact sources
+$F'$ and $\mu\in(X^m)^*$ the maximum modulus principle applied to
+\[
+  z\longmapsto\mu\widetilde L_{b_j}(z)^{-1}F'
+\]
+gives the same bound throughout $\mathcal D$ by duality. The scalar function is holomorphic in
+the interior and continuous on the boundary by Proposition~\ref{proposition:3.2}(1).
+
+Fix any $z$ there and take a weakly convergent subsequence of the solutions in $X^m$. Testing
+the equations against compactly supported smooth functions gives $\widetilde L_b(z)u=F'$ for
+the weak limit $u$, which thus belongs to the graph. The range contains a dense set and is
+closed, so the operator is onto. Index zero gives injectivity. This proves closedness and hence
+the assertion for $L$.
+
+For the scalar graph this is immediate from Lemma~\ref{lemma:4.1} and index zero.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\section{The Cauchy moments and a past extension}\label{sec:6}
+
+We now pass from the eight stationary modes to the eleven conditions on Cauchy data. The data
+of the mass, charge and boost fields in \S~\ref{sec:1} are removed first. Of the eleven
+conditions on the resulting field, five follow from the constraints, three fix the residual
+spin and three fix a constant translation. We impose them before constructing the source for
+the inverse in \S~\ref{sec:5.5}.
+
+\Needspace{4.5\baselineskip}
+\subsection{Completion of the initial data}\label{sec:6.1}
+
+In the fixed electric frame the residual magnetic period is zero. We choose the initial
+tangential part of the residual potential in \eqref{eq:2.5} by averaging. On the product of the
+radial interval and the regular ingoing sphere, let $\mathcal R\in\mathrm{SO}(3)$ act on the
+sphere alone. Join the identity to $\mathcal R$ by a one-parameter rotation $\mathcal R_t$,
+$0\le t\le1$, of angular speed at most $\pi$. Its generator $V_{\mathcal R}$ may be chosen
+measurably by taking the axis and angle in $[0,\pi]$, with either choice of axis at angle
+$\pi$. With probability Haar measure set
+\[
+  b'|_{X_0}=-\int_{\mathrm{SO}(3)}\int_0^1
+             \mathcal R_t^*(V_{\mathcal R}\mathbin{\lrcorner}\mathcal B)
+                          \,dt\,d\mathcal R .
+\]
+
+By closedness and Cartan's formula,
+$d_X b'=\mathcal B-\int\mathcal R^*\mathcal B\,d\mathcal R$. The average vanishes. Its mixed
+component would give an invariant one-form on the sphere and the tangential component a
+multiple of the area form with zero integral.
+
+In $dr,d\omega_+$ components the two parts of $\mathcal B$ have sizes $O_b^N(r^{-1-\epsilon})$
+and $O_b^N(r^{-\epsilon})$, respectively. All angular derivatives of the rotations and their
+generators are uniformly bounded. Thus $b'=O_b^N(r^{-1-\epsilon})$ in Cartesian components.
+Smoothness on compact sets uses only smoothness of the data at the same radii.
+
+Let $n$ be the background future unit normal. Prescribe $h(n,\cdot)=0$ and $b'(n)=0$ initially.
+The variation of the second fundamental form fixes the normal derivatives of the tangential
+components of $h$, and the electric flux determines $db'(n,\cdot)$ after including the known
+variation of the Hodge star. This fixes the normal derivatives of the tangential potential. In
+a normal orthonormal frame the remaining equations $Cu=0$ have diagonal normal coefficients of
+absolute values $1/2,1,1,1,1$ on $h_{nn},h_{ni},b'_n$. For example the time component of the
+lowered metric gauge contains $-\tfrac12\partial_n h_{nn}-\tfrac12\partial_n h_{ii}$, in
+addition to known terms. The data obtained satisfy
+\[
+  u|_{T=0}=O_b^{N-c}(R^{-1-\epsilon}),\qquad
+  \partial_Tu|_{T=0}=O_b^{N-c}(R^{-2-\epsilon})
+\]
+for a fixed finite loss $c$. All symbol estimates for data-dependent fields below use only a
+prescribed finite number of derivatives. The stationary coefficients and columns have symbol
+bounds of every order.
+
+The normally hyperbolic equation $Lu=0$ has a unique forward solution on each finite time slab
+by \S~\ref{sec:2.3}, with outflow at $r_0$. One may first solve on bounded domains of
+dependence and use uniqueness on overlaps.
+
+The normal constraints give $n\mathbin{\lrcorner} Pu=0$ on $X_0$. Since the tangential
+derivatives of $Cu$ vanish there, the normal projection of $C^\dagger WCu$ is an invertible
+algebraic multiple of $\nabla_n Cu$ (absolute diagonal entries $1/2$ in gravity and $4$ for the
+potential). Hence also $\nabla_nCu=0$. The last identity of \eqref{eq:2.7} yields $Cu=0$ and
+$Pu=0$ everywhere.
+
+For the gauge comparison with a different representative $u'$ of the same geometric data,
+choose a potential for the residual zero-period field and solve
+\[
+  \Box_g^{\oplus5}(Y^I,\lambda)=-\mathcal M^{-1}Cu',\qquad Y|_{X_0}=0 .
+\]
+
+Then $u'+K(Y,\lambda)$ obeys the gauge equation and has unchanged geometric data. The
+difference of tangential potentials for equal magnetic data is exact since $H^1(X_0)=0$, so the
+initial value of $\lambda$ can remove it. Choose $\partial_nY$ first to match $h(n,\cdot)$,
+then $\partial_n\lambda$ to match the normal component of the potential after this change. The
+completed Cauchy data now agree, proving the claimed gauge uniqueness.
+
+We shall use only the following uniform bound on propagation. There is $C_0>0$ such that along
+every causal curve
+\begin{equation*}
+  |dr/dT|\le C_0 .
+  \tag{6.1}\label{eq:6.1}
+\end{equation*}
+
+This follows from the speed formula of \S~\ref{sec:2.3} on the compact part and from
+\eqref{eq:2.4} on the end.
+
+\Needspace{4.5\baselineskip}
+\subsection{The generalized translation rows}\label{sec:6.2}
+
+To measure the coefficient of a translation we need the next element in the dual chain of
+\S~\ref{sec:5.1}. Put
+\[
+  T_-=T-2D_+\int_\infty^r\frac{dw}{\Delta(w)}\quad (r>r_+).
+\]
+
+For a constant spatial vector $v$ define $W_Bv$ by
+\[
+  K\big(H_+(T_- v^i\partial_i+(v\cdot x_-)\partial_T),0\big)
+                       =T W_Tv+W_Bv .
+\]
+
+All components of the generator are harmonic distributions. For $H_+x_-$ this is
+\S~\ref{sec:5.1}. For $H_+T_-$ the two terms of $\Sigma\Box_g$ that contribute are
+\[
+  \partial_r\big(\Delta\partial_r(H_+T_-)\big)
+               +2D_+\partial_r\partial_T(H_+T_-)
+               =-2D_+\delta_{r_+}+2D_+\delta_{r_+}=0 .
+\]
+
+Indeed $\Delta H_+T_-$ vanishes continuously at $r_+$, so $\Delta\partial_r(H_+T_-)=-2D_+ H_+$.
+Near the horizon $W_B$ has at most one distributional derivative of locally square integrable
+terms. Like $W_T$, $W_B$ is odd under the spatial inversion of \S~\ref{sec:5.2} since $T_-$ is
+invariant and $x_-$ is odd. At infinity $W_B=O_b(R^{-1})$ by \eqref{eq:5.3}, since
+$T_--T=O_b(R^{-1})$ and $x_--x=O_b(R^{-2})$.
+
+By \eqref{eq:2.7}, $L_0 W_B=-L_1 W_T$. As $L_0^t=L_0$ and $L_1^t=-L_1$, passing from columns to
+rows changes the sign on the right. Also $W_T L_0=0$, so $W_T[f_b,L_0]=W_T f_b L_0$. Thus
+\begin{equation*}
+  W_B L_0=W_T L_1,\qquad W_B^+L_0=W_T\widetilde L_1,
+                      \qquad W_B^+=W_B+f_b W_T .
+  \tag{6.2}\label{eq:6.2}
+\end{equation*}
+
+The identities \eqref{eq:6.2} hold on functions with any positive order of decay
+$O_b(R^{-\delta})$ and sufficiently many derivatives. In fact the Green boundary for $L_0$ on a
+sphere of radius $S$ is $O(S^{-\delta})$ and that for $\widetilde L_1$ satisfies the same
+bound. For the latter use $W_T=O_b(R^{-2})$ and $\widetilde L_1\in R^{-1}\mathrm{Diff}_b^1$.
+
+\Needspace{4\baselineskip}
+\begin{lemma}\label{lemma:6.1}
+\resultmark{3}{Lemma}
+Write $u_0=u(0)$, $u_1=\partial_Tu(0)$ and $Q_u=L_1u_0+L_2u_1$. There are unique coefficients
+$\delta\mathbf J,a_{\rm tr}$ of size at most $C\mathcal D_N$ such that after subtracting
+$H_J\delta\mathbf J+Za_{\rm tr}$,
+\begin{equation*}
+  W_*Q_u=0,\qquad W_T L_2u_0-W_B Q_u=0 .
+  \tag{6.3}\label{eq:6.3}
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+In the $T$ phase, $L_1\in R^{-2}\mathrm{Diff}_b^1$ and $L_2$ is bounded by \eqref{eq:2.4} and
+\eqref{eq:2.8}. Thus $Q_u=O_b(R^{-2-\epsilon})$. For the second moment the two products on a
+shell $R\sim S$ have the same bound, since
+\[
+  S^3\left(S^{-2}S^{-1-\epsilon}+S^{-1}S^{-2-\epsilon}\right)=2S^{-\epsilon}.
+\]
+
+This is summable, and the compact pairings are bounded by the regularity in \S\S~\ref{sec:5.1}
+and \ref{sec:6.2}.
+
+In \eqref{eq:5.5} the decay $J_u=O_b(R^{-2-\epsilon})$ gives zero flux for the time
+translation, the constant scalar gauge and the three spatial translations. These five
+generators are bounded. The other three generators, the rotations, grow linearly. Let
+$W_{\rm rot}$ denote their rows in $W_S$. Then for the data \emph{before} the two subtractions
+in the lemma,
+\[
+  \delta\mathbf J=(16\pi)^{-1} W_{\rm rot}Q_u,\qquad
+  a_{\rm tr}=\mathsf B^{-1}(W_T L_2u_0-W_BQ_u).
+\]
+
+Indeed the first formula follows from \eqref{eq:5.6}, and translations change none of the first
+eight moments. The last three rows vanish on spin derivatives by parity. On a translation they
+give
+\[
+  W_T L_2 Z-W_B L_1 Z=W_T(L_2 Z+L_1B)=\mathsf B
+\]
+by \eqref{eq:5.4}, \eqref{eq:6.2} and \eqref{eq:5.7}. This proves the lemma.
+\end{proof}
+
+\Needspace{4.5\baselineskip}
+\subsection{The source and its first two moments}\label{sec:6.3}
+
+Henceforth $u$ denotes the field after the subtractions in Lemma~\ref{lemma:6.1}. The data
+still satisfy the bounds of \S~\ref{sec:6.1} since $H_J,Z=O_b(R^{-2})$ and $\epsilon<1$.
+
+We want a retarded forcing whose zeroth and first time moments can be read off at $T=0$.
+Extending to negative times leaves the entire future evolution unaltered. An interval of length
+proportional to $r$ lets each time derivative gain the same radial decay as a spatial
+derivative. Choose $0<\kappa_0<1/(2C_0)$, take a smooth $\chi_0$ equal to one near zero and
+zero on $[1,\infty)$, and set
+\[
+  \chi(y)=\frac{1}{(m_c+2)!}\left(\frac{d}{dy}\right)^{m_c+2}
+                       (y^{m_c+2}\chi_0(y)).
+\]
+
+It has the same cutoff values, and $\int_0^\infty y^j\chi(y)\,dy=0$ for $0\le j\le m_c+1$ by
+integration by parts. Extend $u$ to $T<0$ by
+\begin{equation*}
+  u(T)=\chi\!\left(\frac{-T}{\kappa_0 r}\right)
+            \sum_{j=0}^{m_c}\frac{T^j}{j!}\,u_j,\qquad
+  u_{j+2}=-L_2^{-1}(L_0u_j+L_1u_{j+1}).
+  \tag{6.4}\label{eq:6.4}
+\end{equation*}
+
+The matrix $L_2$ is invertible since $dT$ is timelike. These are exactly the Taylor
+coefficients in derivative convention. Since $L_i\in r^{-2+i}\mathrm{Diff}_b^{2-i}$ on the end,
+induction gives $u_j=O_b(r^{-1-\epsilon-j})$ through any prescribed finite order.
+
+The Taylor degree $m_c$ is independent of the Sobolev order $m$ in \S~\ref{sec:3.4}. First fix
+the spatial orders and the number of inverse powers of frequency required in
+\S\S~\ref{sec:7}--\ref{sec:9}. Then take the Taylor degree sufficiently large for the indicated
+integrations by parts and finally choose $N$ to bound all the resulting jets by $C\mathcal D_N$
+in these estimates.
+
+The source $F_c=Lu$ is supported in $-\kappa_0 r\le T\le0$ and vanishes through order $m_c-2$
+at $T=0$. For $\widehat F_c(z)=\int e^{-zT}F_c(T)\,dT$ and $\operatorname{Re}z\ge0$ we have
+\begin{equation*}
+  \begin{aligned}
+   |\partial^j F_c|&\le C\mathcal D_N r^{-3-\epsilon-j},\\
+   |\partial_z^j\widehat F_c|_{b,l}
+     &\le C\mathcal D_N r^{-2-\epsilon+j}
+             \langle zr\rangle^{-n}e^{\kappa_0 r\operatorname{Re}z}.
+  \end{aligned}
+  \tag{6.5}\label{eq:6.5}
+\end{equation*}
+
+Here $|\cdot|_{b,l}$ sums up to $l$ scaled spatial derivatives. In the first bound on the zero
+extension take $j\le m_c-2$, and in the second take $n\le m_c-1$ with any prescribed finite
+$j,l$, choosing $N$ as above. Indeed $T=O(r)$ on the past support and each derivative of the
+cutoff gains $r^{-1}$. For the second estimate take spatial derivatives at fixed $T$ and
+integrate by parts $n$ times in $T/r$ when $|z|r>1$. Off the imaginary axis we will use the
+transform only after spatial truncation.
+
+The cutoff kills the two integrals $\int_{-\infty}^0 u\,dT$ and $\int_{-\infty}^0 Tu\,dT$ at
+each spatial point. Thus $L_0$ contributes to neither moment of $F_c$. Integration by parts
+gives
+\[
+  \int_{-\infty}^0 (\partial_Tu,\partial_T^2u)\,dT=(u_0,u_1),
+  \qquad
+  \int_{-\infty}^0 (-T)(\partial_Tu,\partial_T^2u)\,dT=(0,u_0).
+\]
+
+In particular the sign in the first frequency derivative is positive,
+\[
+  \widehat F_c(0)=Q_u,\qquad \widehat F_c'(0)=L_2u_0 .
+\]
+
+In the outgoing phase we obtain
+\begin{equation*}
+  \begin{aligned}
+  G(z)&=e^{zf_b}\widehat F_c(z),\\
+  G(0)&=Q_u,\qquad G'(0)=L_2u_0+f_bQ_u .
+  \end{aligned}
+  \tag{6.6}\label{eq:6.6}
+\end{equation*}
+
+These pointwise identities hold before any spatial pairing. In the combination dictated by
+\eqref{eq:6.2} the extra term from the change of phase cancels,
+\[
+  W_*G(0)=0,\qquad
+  W_TG'(0)-W_B^+G(0)=W_TL_2u_0-W_B Q_u=0 .
+\]
+
+A spatial cutoff on the source can destroy both identities. We next prove the bounds needed for
+inversion uniformly in that cutoff.
+
+\Needspace{6\baselineskip}
+\section{The eight coefficients and the radial amplitude}\label{sec:7}
+
+The inverse \eqref{eq:5.11} divides three coefficients by $z^2$. Our main task is to bound
+their numerators by $O(|z|^{1+\beta})$ as $z\to0$. The two moments at the end of \S~\ref{sec:6}
+apply to the full source. To use them for a truncated source we choose the inversion line and
+the truncation radius together.
+
+Fix a smooth cutoff $\psi$ equal to one on $[0,1]$ and zero from 2 onwards. For
+$1\le D_0\le\infty$ put
+\[
+  \begin{gathered}
+   z=D_0^{-1}+i\tau,\qquad q=|z|>0,\\
+   G_{D_0}(z)=\psi(r/D_0)G(z),\qquad
+         A_{D_0}(z)=\widetilde L(z)^{-1}G_{D_0}(z).
+  \end{gathered}
+\]
+
+For $D_0=\infty$ we mean $\psi=1$ and $z=i\tau$, so the full source is used only on the
+imaginary axis. For finite $D_0$ the same formulas for $G_{D_0},A_{D_0}$ define their
+extensions to $\operatorname{Re}z>0$. On the indicated lines with $D_0<\infty$,
+$|e^{zf_b}|e^{\kappa_0 r\operatorname{Re} z}$ is uniformly bounded on the truncated support,
+since $r\le2D_0$. We shall use
+\[
+  qr\le1\quad\Longrightarrow\quad r\le D_0 .
+\]
+
+Write $|\cdot|_l$ for the sum of the absolute values through $l$ spatial $b$ derivatives,
+ordinary derivatives on compact sets. Include also one application of
+$\mathscr D=(z/i)\partial_\tau$ to all these derivatives, keeping $D_0$ fixed. This is
+$z\partial_z$ on holomorphic families and $\tau\partial_\tau$ on the imaginary axis.
+
+\Needspace{4\baselineskip}
+\begin{proposition}\label{proposition:7.1}
+\resultmark{2}{Proposition}
+For fixed $l,n$ and sufficiently large $N$ one has uniformly in $D_0$
+\begin{equation*}
+  |rA_{D_0}|_l\le C_{l,n}\mathcal D_N q^{\beta-1}\langle q\rangle^{-n}
+               \qquad (q>0).
+  \tag{7.1}\label{eq:7.1}
+\end{equation*}
+
+More precisely, for $0<q<2q_0$ with $q_0$ sufficiently small, \eqref{eq:5.11} gives
+\begin{equation*}
+  \begin{gathered}
+  A_{D_0}=w+Hc+(Z+zB^+)d,\\
+  \sum_{j=0}^1\big(\|\mathscr D^jw\|_{\mathcal X}
+        +|\mathscr D^jc|+q^{1-\beta}|\mathscr D^jd|\big)
+                  \le C\mathcal D_N .
+  \end{gathered}
+  \tag{7.1a}\label{eq:7.1a}
+\end{equation*}
+
+Here $\mathcal X=X^m$, $\mathcal Y=Y^m$ in \eqref{eq:3.10} with $\vartheta=\beta$, for any
+fixed sufficiently large $m$ with $N$ chosen accordingly. The coefficient $d$ here is a
+three-vector. The real part of $z$ will be denoted by $\operatorname{Re}z$.
+\end{proposition}
+
+\begin{proof}
+We suppress $C\mathcal D_N$. All estimates include $\mathscr D$ at fixed spatial point. For
+$0<q<2q_0$ write
+\begin{equation*}
+  \widetilde L(z)w+\mathcal A(z)p=G_{D_0},\qquad
+  p=\Lambda w=(p_S,p_T).
+  \tag{7.2}\label{eq:7.2}
+\end{equation*}
+
+By Proposition~\ref{proposition:5.1} this equation has a unique solution $w$, and $c=p_S/z$,
+$d=p_T/z^2$.
+
+For $q>q_0$ we may instead take $w=A_{D_0}$ and $p=c=d=0$, keeping only the first equation of
+\eqref{eq:7.2}. We estimate the two representations on their respective open sets. The dilation
+of $A_{D_0}$ is independent of the representation in the overlap.
+
+One frequency dilation of the inverse in \eqref{eq:5.10} has the same uniform bound near zero,
+with one extra input order. Indeed $\widetilde L(z)w$ in \eqref{eq:3.12} is controlled by
+\eqref{eq:7.2}. The terms $L_0 w$ and $z^2\widetilde L_2 w$ there are bounded in $Y^m$ by the
+field norm in $X^{m+1}$ for bounded $z$. The differentiated column is bounded by
+\eqref{eq:5.9}. Apply the inverse identity of \S~\ref{sec:3.4}.
+
+For $q>q_0$ apply \eqref{eq:3.12} to the original inverse. Corollary~\ref{corollary:5.2},
+Lemma~\ref{lemma:3.3} and \eqref{eq:3.8a} give at most polynomial growth, including the powers
+of $\lambda$ in the source norm. The estimates with one derivative apply for inputs with the
+indicated finite orders by density.
+
+For small $q$ the cost of $G_{D_0}$ in $\mathcal Y$ on every shell $r\sim S$ is at most
+$S^{2+\beta}S^{-2-\epsilon}=S^{\beta-\epsilon}$ by \eqref{eq:6.5}, with $S=1$ including the
+compact part. Factors of $qS$ from differentiation of the phase are absorbed by the decay in
+\eqref{eq:6.5}. At high frequency this decay pays for any required fixed polynomial.
+Consequently $\|w\|_{\mathcal X}+|p|\lesssim\langle q\rangle^{-n}$ with any required fixed
+additional orders and one dilation, using sufficiently large $N$.
+
+\Needspace{4.5\baselineskip}
+\subsection{One expansion for all truncations}\label{sec:7.1}
+
+Sobolev embedding on rescaled shells, \eqref{eq:6.5} and \eqref{eq:5.9} give
+\begin{equation*}
+  |w|_{l+2}+|r^2(G_{D_0}-\mathcal A(z)p)|_l
+             \lesssim r^{-\beta}\langle q\rangle^{-n}.
+  \tag{7.3}\label{eq:7.3}
+\end{equation*}
+
+Indeed the multiplier on fields in normalized volume is $r^\beta$. For $q<2q_0\le1$ compare
+\[
+  \begin{aligned}
+    \mathcal K&=G_{D_0}-\widetilde L(z)w=\mathcal A(z)p,\\
+    \mathcal K_0&=Q_u-L_0w,\qquad
+    \mathcal K_1=L_2u_0+f_b Q_u-\widetilde L_1w .
+  \end{aligned}
+\]
+
+Here $w=w(z)$ carries the truncation. In $\mathcal K_0,\mathcal K_1$ the data $Q_u,u_0$ are
+untruncated. We claim that on every shell $r\sim S$, including the compact region with $S=1$,
+one has
+\begin{equation*}
+  |\mathcal K-\mathcal K_0|_l+(qS)^{-1}|\mathcal K-\mathcal K_0-z\mathcal K_1|_l
+                  \lesssim S^{-2-\beta}\min(qS,1).
+  \tag{7.4}\label{eq:7.4}
+\end{equation*}
+
+When $qr\le1$ the cutoff equals one. Introduce a second variable $\zeta$ and freeze the field
+at $z$,
+\[
+  \mathscr F(\zeta;z)=G(\zeta)-\widetilde L(\zeta)w(z).
+\]
+
+Thus $\mathscr F(z;z)=\mathcal K$, $\mathscr F(0;z)=\mathcal K_0$ and
+$\partial_\zeta\mathscr F(0;z)=\mathcal K_1$. Along the segment $[0,z]$ the derivatives of
+orders $j=0,1,2$ in $\zeta$ cost $C S^{-2-\beta+j}$ by \eqref{eq:6.5}, \eqref{eq:3.2} and
+\eqref{eq:7.3}, including the required spatial derivatives. Taylor's formula gives successively
+$S^{-2-\beta}qS$ and $S^{-2-\beta}(qS)^2$ for the two unscaled errors.
+
+For $\mathscr D$, the moving endpoint of the linear Taylor remainder contributes
+\[
+  z\big(\partial_\zeta\mathscr F(z;z)-\partial_\zeta\mathscr F(0;z)\big),
+\]
+with the same quadratic bound. The variation in the second argument simply replaces $w$ by
+$\mathscr D w$ in the operator term. The constant Taylor remainder is handled in the same way.
+This argument differentiates at fixed $D_0$.
+
+When $qr\ge1$, \eqref{eq:7.2}--\eqref{eq:7.3} and the bounds at zero give
+\[
+  |\mathcal K|_l+|\mathcal K_0|_l+S^{-1}|\mathcal K_1|_l
+                    \lesssim S^{-2-\beta}.
+\]
+
+This proves \eqref{eq:7.4} also on the part affected by truncation, without using a moment
+identity~there.
+
+The advantage of the frozen field is that the cancellations extend to it. In fact
+\eqref{eq:5.2}, \eqref{eq:6.2} and the last identities of \S~\ref{sec:6} give
+\[
+  W_*\mathcal K_0=0,\qquad W_T \mathcal K_1=W_B^+ \mathcal K_0 .
+\]
+
+For the second equality use $W_T\widetilde L_1 w=W_B^+L_0w$, justified by \eqref{eq:7.3}. The
+cost on a shell in normalized volume is $O(S)$ for $W_*$ and $O(S^2)$ for $W_B^+$. On the
+compact part take enough derivatives for the distributions. The relevant sum is
+\begin{equation*}
+  \sum_{S\ {\rm dyadic},\,S\ge1}
+         S^{-\beta}\min(qS,1)\lesssim q^\beta,
+  \tag{7.5}\label{eq:7.5}
+\end{equation*}
+by splitting at $qS=1$, since $0<\beta<1$. Thus \eqref{eq:7.4} gives
+\begin{equation*}
+   \begin{aligned}
+   \binom{W_S}{W_T-zW_B^+}\mathcal A(z)p
+     &=\binom{W_S(\mathcal K-\mathcal K_0)}
+        {W_T(\mathcal K-\mathcal K_0-z\mathcal K_1)-zW_B^+(\mathcal K-\mathcal K_0)}\\
+     &=\binom{O(q)}{O(q^{1+\beta})}.
+  \end{aligned}
+  \tag{7.6}\label{eq:7.6}
+\end{equation*}
+
+Indeed the first row costs $S^{-1-\beta}\min(qS,1)\le qS^{-\beta}$ on one shell. In the second
+row, $W_T$ applied to the linear Taylor remainder costs
+$S\cdot qS\cdot S^{-2-\beta}\min(qS,1)$. The term with $zW_B^+$ has exactly the same bound.
+Summing gives $O(q^{1+\beta})$ by \eqref{eq:7.5}. Each identity survives one dilation, since
+the moment equations hold for every value of the frozen field.
+
+The matrix multiplying $p$ in \eqref{eq:7.6} is polynomial by \eqref{eq:5.9} and absolute
+convergence. It is block diagonal by parity of the rows and columns, with invertible constant
+blocks $\mathsf A,\mathsf B$ by \S~\ref{sec:5.4}. Its inverse and one dilation of the inverse
+are bounded near zero. This proves $p_S=O(q)$ and $p_T=O(q^{1+\beta})$ there, also with one
+dilation. Division by $z$ and $z^2$ gives \eqref{eq:7.1a}.
+
+\Needspace{4.5\baselineskip}
+\subsection{The radial integral}\label{sec:7.2}
+
+Set $v=rw$ and take a fixed large radius $r_{\rm a}$. Up to $r=\max(r_{\rm a},1/q)$ the
+required bound on $v$ follows from \eqref{eq:7.3}.
+
+Beyond this radius solve \eqref{eq:3.10a} for $2zr D_e v$, using
+$Y_e-D_e=O_b(r^{-1})\partial_{t_e,\omega_+}$. By \eqref{eq:7.2} and \eqref{eq:7.3}, both
+$\mathscr Q_z v$ and $\mathscr Q_0 v$ are bounded by a multiple of
+$r^{1-\beta}\langle q\rangle^{-n}$ in $|\cdot|_l$. For the first use the source multiplied by
+$-r\Sigma D^{-1}$, and for the second use the two available derivatives of $v$. The remaining
+terms have at most an extra factor $C(q+q^2)$, paid for by increasing $n$ in \eqref{eq:7.3}.
+Thus
+\begin{equation*}
+  |D_e v|_l\lesssim q^{-1}r^{-\beta}\langle q\rangle^{-n},
+  \qquad r\ge\max(r_{\rm a},1/q).
+  \tag{7.7}\label{eq:7.7}
+\end{equation*}
+
+Put $r_{\rm in}(q)=\max(r_{\rm a},1/q)$. The initial value at this radius costs
+$r_{\rm in}(q)^{1-\beta}\langle q\rangle^{-n}$ by \eqref{eq:7.3}. The integral costs at most
+\[
+  \frac{\langle q\rangle^{-n}}q
+       \int_{r_{\rm in}(q)}^\infty r^{-\beta}\frac{dr}{r}
+  \le \beta^{-1}q^{\beta-1}\langle q\rangle^{-n}.
+\]
+
+For $q>1$ we can increase the initial $n$ to absorb the factor $q^{1-\beta}$ in the initial
+value estimate. All differentiated estimates follow by differentiating at fixed $r$
+\emph{before} evaluating at $r_{\rm in}(q)$ and integrating. This avoids any derivative of a
+moving endpoint. Finally $rH,rZ,rB^+$ have bounded spatial $b$ derivatives. Their coefficients
+satisfy \eqref{eq:7.1a} at low frequency and vanish in the other representation. This proves
+\eqref{eq:7.1}.
+\end{proof}
+
+\Needspace{6\baselineskip}
+\section{Identification of the retarded field}\label{sec:8}
+
+We first invert with the spatial truncation fixed and then remove it with the spacetime point
+fixed. The distinction matters because \eqref{eq:6.5} permits exponential growth in $r$ off the
+imaginary axis.
+
+\runin{Fixed truncation.}
+Let $D_0<\infty$. The source $\psi(r/D_0)F_c$ has compact support in spacetime, bounded below
+by some $s_{D_0}$ in outgoing time. Its retarded solution is
+\begin{equation*}
+  u_{D_0}(T,x)=\frac1{2\pi}\int_{\mathbb R}
+            e^{z(T-f_b)} A_{D_0}(z,x)\,d\tau ,
+  \qquad z=D_0^{-1}+i\tau .
+  \tag{8.1}\label{eq:8.1}
+\end{equation*}
+
+Indeed, applying $L$ gives the prescribed source by Fourier inversion. The integrand is
+holomorphic in the open right half-plane by \S~\ref{sec:3.4} and Corollary~\ref{corollary:5.2}.
+
+On compact spatial sets its norm for large $|z|$ is bounded by
+$C_{D_0,n}\langle z\rangle^{-n}e^{(T-s_{D_0})\operatorname{Re}z}$ by \eqref{eq:3.8},
+integration by parts in time and $f_b\ge0$. The estimates hold in each required local Sobolev
+norm with $n$ as large as needed, by the finite choice in \S~\ref{sec:6.3}. First move the
+contour to any fixed vertical line further to the right. For $n>1$ the horizontal integrals
+tend to zero by this estimate. Then send the new real part to infinity to obtain vanishing for
+$T<s_{D_0}$. Uniqueness in \S~\ref{sec:2.3} proves the assertion.
+
+\runin{Fixed observation point.}
+Now fix a spacetime point $(T,r,\omega)$, allowing also $T<0$ for the extension in
+\S~\ref{sec:6.3}. In its causal past every point $(T',r',\omega')$ in the support of that
+extension satisfies
+\[
+  r'\le r+C_0(T-T'),\qquad T'\ge-\kappa_0r',\qquad
+  (1-C_0\kappa_0)r'\le r+C_0T .
+\]
+
+Thus $r'$ is bounded and $T'$ bounded below. For $D_0$ sufficiently large the two sources agree
+throughout this past and both fields vanish sufficiently far back there. If $r+C_0T<0$, this
+past simply misses the support. Finite propagation gives $u=u_{D_0}$ in a neighborhood of the
+point, also for derivatives.
+
+For fixed $\tau\ne0$ the sources $G_{D_0}(D_0^{-1}+i\tau)$ converge to $G(i\tau)$ in each
+required $\mathcal Y$ norm by \eqref{eq:6.5} and the summable shell bound in \S~\ref{sec:7}.
+Thus $A_{D_0}$ converges to $A_\infty(i\tau)$ in the required orders by \eqref{eq:3.12} and the
+local inverse bounds.
+
+The integrands on compact spacetime sets, with any prescribed finite set of derivatives, are
+bounded by $C\mathcal D_N|\tau|^{\beta-1}\langle\tau\rangle^{-2}$ by \eqref{eq:7.1}, since
+$|\tau|\le q\le\langle\tau\rangle$. The factor $|\tau|^{\beta-1}$ is integrable at zero for the
+entire range $\beta>0$. Dominated convergence gives
+\begin{equation*}
+  u(T,x)=\frac1{2\pi}\int_{\mathbb R}
+              e^{i\tau s} A_\infty(i\tau,x)\,d\tau ,
+  \qquad s=T-f_b(r).
+  \tag{8.2}\label{eq:8.2}
+\end{equation*}
+
+\Needspace{4.5\baselineskip}
+\subsection{A pointwise estimate for both energy bounds}\label{sec:8.1}
+
+The constant $a_{\mathrm{tr}}$ of Lemma~\ref{lemma:6.1} has already been removed from $u$. A
+decaying translation profile remains in \eqref{eq:8.2}. We retain it in the slice estimate
+\eqref{eq:1.2} and separate it for the spacetime estimate~\eqref{eq:8.4}.
+
+Take real spatial tests and a real even cutoff $\chi$ supported in $|\tau|<q_0$, equal to one
+near zero. Put
+\[
+  m_{\mathrm{tr}}(s)=\frac1{2\pi}\int e^{i\tau s}\chi(\tau)d(i\tau)\,d\tau ,
+  \qquad v=u-Zm_{\mathrm{tr}}(s),
+\]
+using \eqref{eq:7.1a} with $D_0=\infty$. Here $d(i\tau)$ is the translation coefficient in that
+formula. The profile is real for real data by conjugation symmetry. For $V^J$ a product of
+spatial $b$ derivatives at fixed $s$, put $\alpha=(1+\beta)/2$. We use ordinary spatial
+derivatives on the compact part, down to any $r_1$ with $r_0<r_1<r_+$. Then, suppressing
+$C_{j,J}\mathcal D_N$,
+\begin{equation*}
+  \begin{aligned}
+    |m_{\mathrm{tr}}|+r|V^J u|&\lesssim\langle s\rangle^{-\beta},\\
+    |V^J v|&\lesssim (r\langle s\rangle)^{-\alpha},\\
+    |m_{\mathrm{tr}}^{(j)}|+r|\partial_s^j V^J u|
+              +r|\partial_s^j V^J v|&\lesssim\langle s\rangle^{-1},\qquad j\ge1.
+  \end{aligned}
+  \tag{8.2a}\label{eq:8.2a}
+\end{equation*}
+
+Indeed write $q=|\tau|$ and include one Euler derivative $\tau\partial_\tau$ in the following
+bounds. The amplitudes of $m_{\mathrm{tr}}$ and $r V^J u$ are bounded by
+$q^{\beta-1}\langle q\rangle^{-n}$ by \eqref{eq:7.1}--\eqref{eq:7.1a}. For $V^J v$ we have
+\[
+  |V^J(A_\infty-Z\chi d)|\lesssim
+     \min(r^{-\beta},r^{-1}q^{\beta-1})\langle q\rangle^{-n}
+        \le r^{-\alpha}q^{\alpha-1}\langle q\rangle^{-n}.
+\]
+
+Near zero the term $Zd$ has been removed. The remaining columns $Hc$ and $zB^+d$ are bounded by
+$C/r$, so \eqref{eq:7.3} gives the first bound in the minimum. Away from zero the second bound
+implies the first. The geometric mean gives the stated power of $r$ and $q$.
+
+For any of these powers $q^{\nu-1}$, $\nu=\beta,\alpha$, use
+\[
+  e^{i\tau s}=(1+i\tau s)^{-1}\partial_\tau(\tau e^{i\tau s})
+\]
+in the integral with $j$ time derivatives. The boundary terms vanish on both rays since $\nu>0$
+and we take $n>j+2$. The Euler derivative of the reciprocal factor is bounded by its modulus.
+Apart from the radius factor the bound is thus
+\[
+  \int_0^\infty\frac{q^{\nu-1+j}\langle q\rangle^{-n}}{1+q|s|}\,dq
+  \ \lesssim\
+  \begin{cases}
+   \langle s\rangle^{-\nu},&j=0,\\
+   \langle s\rangle^{-1},&j\ge1.
+  \end{cases}
+\]
+
+For $|s|\ge1$ change variables to $q|s|$ in the first case and use $q/(1+q|s|)\le |s|^{-1}$ in
+the second. For the $j\ge1$ estimate on $v$ with its full factor $r$, apply the estimate for
+$u$ and use boundedness of $rV^J Z$. This proves \eqref{eq:8.2a}.
+
+Here $m_{\mathrm{tr}}\in C_0\cap L^\infty$ and $m_{\mathrm{tr}}^{(j)}\in C_0\cap L^2$ for every
+$j\ge1$ with bounds $C_j\mathcal D_N$. Indeed $\chi d$ is integrable in $\tau$ and
+$(i\tau)^j\chi d$ is also square integrable for $j\ge1$. At $j=0$ the square of the
+majorant $|\tau|^{\beta-1}$ fails to be integrable at zero for $\beta\le1/2$. The
+question of square integrability for actual data is settled in \S~\ref{sec:10}.
+On every compact spatial region $K$ we have $s=T+O_K(1)$, so $\alpha>1/2$ gives,
+for any fixed orders with $N$ large enough,
+\begin{equation*}
+  \|u-Zm_{\mathrm{tr}}(T-f_b)\|_{H_T^j H^l(K)}
+                      \le C_{j,l,K}\mathcal D_N .
+  \tag{8.3}\label{eq:8.3}
+\end{equation*}
+
+To estimate derivatives on ordinary slices we use
+\[
+  \partial_{x^i}|_T=\partial_{x^i}|_s-(\partial_{x^i}f_b)\partial_s .
+\]
+
+The first term is $r^{-1}$ times a bounded combination of spatial $b$ derivatives on the end.
+The coefficient of $\partial_s$ is bounded. For the Euclidean tangential gradient
+$\nabla_\perp$ on $|x|=R$ this coefficient is $O_b(r^{-2})$, since only the $O_b(R^{-1})$
+remainder of $f_b=R+2M\log R+\mathrm{const}+O_b(R^{-1})$ varies on a sphere. Consequently, with
+$D_1=(r\langle s\rangle)^{-1}$,
+\begin{equation*}
+  \begin{aligned}
+    |\partial^I v|+r|\nabla_\perp\partial^I v|&\lesssim D_1^\alpha,\\
+    |\partial\partial^I v|&\lesssim r^{-1}D_1^\alpha+D_1,\\
+    |\partial\partial^I u|+r^{-1}|\partial^I u|&\lesssim
+                            r^{-2}\langle s\rangle^{-\beta}+D_1 .
+  \end{aligned}
+  \tag{8.3a}\label{eq:8.3a}
+\end{equation*}
+
+Indeed any term with a time derivative has the last bound in \eqref{eq:8.2a}. In the other
+terms each ordinary spatial derivative gains $r^{-1}$.
+
+\Needspace{4.5\baselineskip}
+\subsection{An integrated estimate}\label{sec:8.2}
+
+For $0<p<1$ and each fixed $k$, increasing $N$ if necessary, we have
+\begin{equation*}
+   \begin{aligned}
+    \sum_{|I|\le k}\int_{\mathbb R}\int_{r\ge r_1}
+      \Big(&r^{-1-p}|\partial\partial^I v|^2
+         +|\nabla_\perp\partial^I v|^2+r^{-2}|\partial^I v|^2\\
+         &\quad+r^{1+p}|\partial^I Lv|^2\Big)\,dx\,dT
+                          \le C_{k,p,r_1}\mathcal D_N^2 .
+  \end{aligned}
+  \tag{8.4}\label{eq:8.4}
+\end{equation*}
+
+Here $u$ includes the extension \eqref{eq:6.4} at negative times. In particular the estimate on
+$T\ge0$ uses the Cauchy solution itself in the definition of $v$.
+
+The first two lines of \eqref{eq:8.3a} suffice for the field terms on the end. At fixed spatial
+point $dT=ds$, and $D_1^{2\alpha}$ is integrable in $dr\,ds$ since $2\alpha=1+\beta$. The term
+$D_1$ in the second line costs at most $C\int^\infty r^{-1-p}\,dr$ after squaring and
+integrating in time and angles. On the compact part use~\eqref{eq:8.3}.
+
+Finally
+\[
+  Lv=F_c-(\widetilde L_1 Z)m_{\mathrm{tr}}'(s)
+              -(\widetilde L_2 Z)m_{\mathrm{tr}}''(s).
+\]
+
+The two coefficients are $O_b(r^{-3})$ and $O_b(r^{-4})$ by \eqref{eq:3.2} in the outgoing
+phase. Their products have the asserted bound by the positive-order time estimates for
+$m_{\mathrm{tr}}$. For $F_c$ the support and \eqref{eq:6.5} give the convergent end integral
+$\int^\infty r^{-2+p-2\epsilon}\,dr$. This proves \eqref{eq:8.4}.
+
+\Needspace{6\baselineskip}
+\section{Local decay and energy on ordinary spacelike slices}\label{sec:9}
+
+Take the estimates in \S~\ref{sec:8} through order $k+1$, allowing the extra derivative for the
+field strength. The full field $u$ there consists of the corrected metric $h_{\mathrm r}$ and
+potential $b'$ in the electric frame. At fixed $x$ in a compact set, $s=T+O(1)$ and the
+derivatives at fixed $T$ are bounded combinations of the derivatives in \eqref{eq:8.2a}. The
+first and third lines therefore give \eqref{eq:1.3}, including the collar inside $r_+$.
+
+For the energy we use the last line of \eqref{eq:8.3a}, which retains the translation profile.
+We now integrate in $r$ at fixed $T$.
+
+The first term $r^{-2}\langle s\rangle^{-\beta}$ is dominated by $r^{-2}$, square integrable
+against $r^2\,dr$ on the end. For $D_1=r^{-1}\langle s\rangle^{-1}$ the same volume factor
+cancels $r^{-2}$ after squaring. We~have
+\[
+  \int_{r_{\rm a}}^\infty\langle T-f_b(r)\rangle^{-2}\,dr
+           \le 2\int_{\mathbb R}\langle s\rangle^{-2}\,ds
+\]
+after increasing $r_{\rm a}$ so that $f_b'\ge1/2$. This proves the ordinary energy estimate for
+the corrected field and potential.
+
+Taking $f_{\mathrm r}=db'$ costs one potential derivative. Upon undoing the fixed duality
+rotation of \S~\ref{sec:2.1}, the extra Hodge-star variation applied to the stationary electric
+field has size $O(r^{-2})|h_{\mathrm r}|$ with the corresponding differentiated bounds. It is
+controlled by the Hardy term. This proves \eqref{eq:1.2}--\eqref{eq:1.3} and completes the
+proof of Theorem~\ref{theorem:1.1}.\qed
+
+\Needspace{8\baselineskip}
+\section{Square integrability of the translation profile}\label{sec:10}
+
+The bound in \eqref{eq:7.1a} depends on the chosen decay rate $\beta$. Whether the
+entire data class gives a square integrable profile depends on the tail exponent
+$\epsilon$. We distinguish these two exponents by following a truncated translation
+on a fixed annulus until the truncation can first affect it.
+
+\Needspace{5\baselineskip}
+\begin{proposition}\label{proposition:10.1}
+\resultmark{2}{Proposition}
+Fix any strictly subextremal background as in Theorem~\ref{theorem:1.1}. Use the
+completion of \S~\ref{sec:6.1}, the subtractions of Lemma~\ref{lemma:6.1} and the
+profile $m_{\rm tr}$ of \S~\ref{sec:8.1}.
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2em]
+\item If $1/2<\epsilon<1$, then for each $0<\beta<\epsilon$ and sufficiently
+large finite $N$ the data of Theorem~\ref{theorem:1.1} satisfy
+$\|m_{\rm tr}\|_{L^2(\mathbb R)}\le C\mathcal D_N$.
+\item For each $0<\epsilon\le1/2$ there are smooth constrained data satisfying
+\eqref{eq:1.1} to every finite order, with zero comparison coefficients, for which
+$m_{\rm tr}\notin L^2(0,\infty)$ for every $0<\beta<\epsilon$. These data can be
+obtained by an infinitesimal spatial diffeomorphism of the background data.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We work in the electric frame of \S~\ref{sec:2.1}. The fixed duality rotation commutes
+with spatial pullback and leaves the metric unchanged.
+
+\runin{Detection on a fixed annulus.}
+Let $P_{\rm sp}$ select the spatial metric components with the Frobenius norm.
+Write $Z_{\rm sp}=P_{\rm sp}Z$ and take $\Omega=\{R_*\le R\le 2R_*\}$ with $R_*$ large
+and fixed. By the translation expansion of \S~\ref{sec:5.3}, for $e\in\mathbb R^3$,
+\[
+  (Z_{\rm sp}e)_{ij}=-2M(e\cdot\omega)\delta_{ij}R^{-2}+O(R^{-3})|e|,\qquad
+  G_\Omega=\int_\Omega Z_{\rm sp}^*Z_{\rm sp}\,dx
+           =\frac{8\pi M^2}{R_*}\operatorname{Id}_3+O(R_*^{-2}).
+\]
+Indeed $\sum_{ij}\delta_{ij}^2=3$ and
+$\int_{S^2}\omega_i\omega_j\,d\omega=(4\pi/3)\delta_{ij}$. Thus $G_\Omega$ is positive
+definite. For any interval $I$ change variables at each fixed $x$ to get
+\[
+  \int_\Omega\int_{T-f_b(r)\in I}
+      |Z_{\rm sp}(x)m_{\rm tr}(T-f_b(r))|^2\,dT\,dx
+    =\int_I m_{\rm tr}(s)^*G_\Omega m_{\rm tr}(s)\,ds .
+\]
+For $I=(-\infty,-C_\Omega)$ with $C_\Omega$ sufficiently large, the extension
+\eqref{eq:6.4} vanishes on the region of integration. Hence \eqref{eq:8.3} controls
+this integral by $C\mathcal D_N^2$. On bounded intervals use \eqref{eq:8.2a}.
+Taking $I=\mathbb R$ and using \eqref{eq:8.3} again gives
+\begin{equation*}
+  m_{\rm tr}\in L^2(0,\infty)
+  \quad\Longleftrightarrow\quad
+  P_{\rm sp}u\in L^2([0,\infty)\times\Omega).
+  \tag{10.1}\label{eq:10.1}
+\end{equation*}
+Each norm is bounded by a constant times the other plus $C\mathcal D_N$.
+
+For (i) choose $1/2<\beta_*<\epsilon$ and $N$ sufficient for both the given
+decomposition and \eqref{eq:1.3} at rate $\beta_*$ with $k=0$. Completion and fitting
+precede the past extension, so the future field is the same. Integrating
+\eqref{eq:1.3} gives the right side of \eqref{eq:10.1}.
+
+\runin{Moments of compact data.}
+For (ii) write $U$ for the field before fitting, $U_j=\partial_T^j U|_{T=0}$ and
+$Q_U=L_1U_0+L_2U_1$. The fit is determined by the two blocks
+\[
+   W_{\rm rot}Q_U,\qquad W_T L_2 U_0-W_B Q_U .
+\]
+Both vanish if $PU=CU=0$ and $U_0,U_1$ are compactly supported.
+
+To prove this take $\mathcal W=W_{\rm rot}$ or $\mathcal W=TW_T+W_B$ column by column.
+Sections~\ref{sec:5.1} and~\ref{sec:6.2} give $\mathcal W=K\Psi$ and $C\mathcal W=0$ distributionally
+across the horizon. Choose a smooth nondecreasing step $\eta$ from zero to one with
+$\eta'$ supported in $(0,\delta)$ and extend $\eta U$ by zero to the past.
+Both $P(\eta U)$ and $C(\eta U)$ have compact support by finite propagation.
+The generators vanish near the inner boundary. By \eqref{eq:2.6}--\eqref{eq:2.7}
+the spacetime pairing satisfies
+\[
+  \langle\mathcal W,L(\eta U)\rangle
+   =\langle\Psi,K^\dagger P(\eta U)\rangle-\langle C\mathcal W,W C(\eta U)\rangle=0 .
+\]
+Expand $[L,\eta]U=\eta'(L_1 U+2L_2\partial_T U)+\eta'' L_2 U$ and integrate
+the last term once in time. With $\mathcal W(T)$ now denoting the spatial pairing row,
+\[
+  0=\int\eta'(T)
+     \big[\mathcal W(T)(L_1 U+L_2\partial_T U)-(\partial_T\mathcal W)L_2U\big]\,dT .
+\]
+Letting $\delta\downarrow0$ gives the first block and the negative of the second,
+respectively.
+
+\runin{Completing a translation.}
+Fix a unit vector $e$ and identify it with $e^i\partial_{x^i}$. On the stationary
+jets of $Ze=K(e,0)$ the coefficient functionals of Lemma~\ref{lemma:6.1} give $(0,e)$
+by \eqref{eq:5.6} and \eqref{eq:5.7}. We check that completing the geometric data
+of $Ze$ as in \S~\ref{sec:6.1} leaves this fit unchanged.
+
+The prescribed tangential potential differs from that of $Ze$ by $d_X\ell$ since
+the difference is closed and $H^1(X_0)=0$. We have $d_X\ell=O_b(R^{-2})$ since
+the averaging formula loses at most one power on the $O_b(R^{-3})$ magnetic
+variation. Radial integration gives a limit of $\ell$, independent of direction
+since its oscillation on spheres is $O(R^{-1})$. Subtract it to get $\ell=O_b(R^{-1})$.
+
+Solve the five scalar wave equations for $(Y,\lambda)$ with initial values
+$(0,\ell)$. Choose $y=\partial_TY|_0$ to cancel the normal metric components of $Ze$.
+In covector variables the map $y^\flat\mapsto dT(n)y^\flat+y^\flat(n)dT$ has determinant
+$2dT(n)^4$ and bounded inverse on the end, so $y=O_b(R^{-2})$.
+Using $\mathcal L_Y A|_0=A(y)dT$, choose
+$\partial_T\lambda|_0=O_b(R^{-2})$ to cancel the normal potential.
+Since $Y|_0=0$ the geometric data are unchanged. By \eqref{eq:2.7} and uniqueness
+in \S~\ref{sec:6.1}, the completed solution is $Ze+K(Y,\lambda)$.
+
+Multiply the scalar Cauchy data by a cutoff equal to one for $r\le S$ and zero for
+$r\ge2S$, smooth in $r/S$, and solve again. The resulting gauge fields have compact
+jets, uniformly $O_b(R^{-2})$ and $O_b(R^{-3})$ at orders zero and one in time.
+Indeed each scalar $w$ satisfies
+\[
+  g^{00}\partial_T^2w=-2g^{0i}\partial_i\partial_Tw-g^{ij}\partial_i\partial_jw
+\]
+in the harmonic coordinates, so $\partial_T^2w|_0=O_b(R^{-3})$ uniformly.
+The gauge jets agree with the original ones for $r<S$. Their moment errors are
+$O(S^{-1})$, since $W_T,W_{\rm rot}=O_b(R^{-2})$, $W_B=O_b(R^{-1})$ and the
+corresponding $Q_U$ are $O_b(R^{-3})$. Passing to the limit in the compact-data
+calculation proves that the correction has zero fit.
+
+\runin{A sequence of spatial cutoffs.}
+Take a smooth $\psi(r)$ vanishing near $r_0$ and equal to one for $r\ge r_+$.
+For a smooth $\rho$ equal to one on $[0,1]$ and zero on $[2,\infty)$ put
+\[
+   V_\infty=\psi(r)e,\qquad V_S=\rho(r/S)V_\infty .
+\]
+Let $\mathfrak d_\infty,\mathfrak d_S$ be the Lie derivatives of the two fundamental
+forms and the two flux forms along these spatial vectors. They satisfy the
+linearized constraints by covariance. Denote the corresponding completed fields
+before fitting by $U_\infty,U_S$. Completion is linear and local in $r$, since
+the averaging in \S~\ref{sec:6.1} acts on individual spheres. Thus $U_S$ has compact
+Cauchy jets and zero fit. The data of $U_\infty$ differ from the completed translation
+only on a compact set, so its fit is $(0,e)$. In particular \eqref{eq:1.3} gives
+\begin{equation*}
+   P_{\rm sp}U_\infty(T)\longrightarrow Z_{\rm sp}e
+                    \quad\text{in }L^2(\Omega).
+   \tag{10.2}\label{eq:10.2}
+\end{equation*}
+
+Use $\mathcal D_N^{(\gamma)}$ for the data norm with exponent $\gamma$ and zero
+comparison coefficients. On the end the background second fundamental form and
+both flux forms are $O_b(R^{-2})$ by stationarity and \eqref{eq:2.4}. For the
+uncut translation the metric variation is $O_b(R^{-2})$ and the other three
+variations are $O_b(R^{-3})$. On $S\le r\le2S$ the cutoff costs
+$\partial_x V_S=O_b(S^{-1})$, giving bounds $O_b(S^{-1})$ and $O_b(S^{-3})$,
+respectively. Hence for all fixed $N$ and $0<\gamma<1$,
+\[
+    \mathcal D_N^{(\gamma)}(\mathfrak d_S)\le C_{N,\gamma}S^\gamma .
+\]
+
+\runin{One datum at all scales.}
+Fix $0<\epsilon\le1/2$, take $S_j=2^{2^j}$ starting at a large $j_0$ and set
+\[
+    \mathfrak d=\sum_{j\ge j_0}S_j^{-\epsilon}\mathfrak d_{S_j}.
+\]
+On each compact set the tail is a convergent scalar multiple of $\mathfrak d_\infty$.
+The transition annuli are disjoint. At any radius the uncut terms sum to a bounded
+multiple of the uncut data and the one possible transition term obeys
+\eqref{eq:1.1} at exponent $\epsilon$. Thus $\mathfrak d$ has all the asserted
+bounds and is induced by the smooth vector $\sum_j S_j^{-\epsilon}V_{S_j}$.
+The series converges in every $\mathcal D_N^{(\epsilon/2)}$ by the preceding norm
+estimate. Continuity of the moment functionals in Lemma~\ref{lemma:6.1} at this
+weaker weight gives zero fit for $\mathfrak d$.
+
+Take $c>0$ so small that $2cC_0<1/2$ in \eqref{eq:6.1}. For
+$T\in I_n=[cS_n,2cS_n]$ and $n$ large the causal past of $\{T\}\times\Omega$
+meets $X_0$ only in $r<S_n$. All the fields with indices $j\ge n$ have the
+same initial jets there. By finite propagation, on $\Omega$ the corrected field is
+\[
+  u(T)=\sum_{j_0\le j<n} S_j^{-\epsilon}U_{S_j}(T)+a_n U_\infty(T),
+  \qquad a_n=\sum_{j\ge n} S_j^{-\epsilon}\ge S_n^{-\epsilon}.
+\]
+Apply \eqref{eq:1.3} to the compact data with fixed exponents $\gamma=3/4$ in
+the data norm and $2/3$ in the decay estimate. The spatial metric part of the
+first sum has $L^2(\Omega)$ norm at most
+\[
+  C S_n^{-2/3}\sum_{j_0\le j<n}S_j^{3/4-\epsilon}
+      \le C n S_n^{-2/3+(3/4-\epsilon)/2}=o(S_n^{-\epsilon}),
+\]
+since $S_{n-1}=S_n^{1/2}$ and $-2/3+3/8+\epsilon/2\le-1/24$.
+By \eqref{eq:10.2} the corresponding norm of the second term is at least
+$\tfrac12 S_n^{-\epsilon}\|Z_{\rm sp}e\|_{L^2(\Omega)}$ for all large $n$.
+The intervals are disjoint, so
+\[
+   \int_0^\infty\|P_{\rm sp}u(T)\|_{L^2(\Omega)}^2\,dT
+      \ \gtrsim\ \sum_{n\ {\rm large}} S_n^{1-2\epsilon}=\infty .
+\]
+At $\epsilon=1/2$ each interval still contributes a fixed positive amount.
+The same datum works for every allowed $\beta$ by \eqref{eq:10.1}.
+\end{proof}
+
+For the data in part \textup{(ii)}, Plancherel gives
+$\int_{|\tau|<a} |d(i\tau)|^2\,d\tau=\infty$ for every $0<a<q_0$.
+Indeed $\chi=1$ near zero and $\chi d\in L^2(|\tau|\ge a)$ for every $a>0$
+by \eqref{eq:7.1a}. This divergence in the prescribed gauge is compatible with
+the uniform slice bound \eqref{eq:1.2}.
+
+\Needspace{4\baselineskip}
+\subsection*{Generative AI use}
+The author used OpenAI models to develop and check mathematical arguments and
+to draft and revise the manuscript. Google Gemini also assisted with the review
+of the manuscript.
+
+\Needspace{9\baselineskip}
+\begingroup
+\footnotesize
+\phantomsection
+\addcontentsline{toc}{section}{\refname}
+\markboth{\refname}{}
+\begin{thebibliography}{AABKW}
+\setlength{\itemsep}{2pt plus .5pt minus .9pt}
+\bibitem[A]{A}
+L. Andersson, D. H\"afner and B. F. Whiting. \href{https://doi.org/10.4171/JEMS/1544}{Mode
+analysis for the linearized Einstein equations on the Kerr metric --- the large $\mathfrak a$
+case}. \emph{J. Eur. Math. Soc.} \textbf{28} (2026), 3919--3981.
+
+\bibitem[AABKW]{AABKW}
+S. Aksteiner, L. Andersson, T. B\"ackdahl, I. Khavkine and B. Whiting.
+\href{https://doi.org/10.1007/s00220-021-04078-y}{Compatibility complex for black hole
+spacetimes}. \emph{Comm. Math. Phys.} \textbf{384} (2021), 1585--1614.
+Equation numbers refer to \href{https://arxiv.org/abs/1910.08756v2}{arXiv:1910.08756v2}.
+
+\bibitem[C]{C}
+D. Civin. \href{https://arxiv.org/abs/1405.3620v1}{Quantitative mode stability for the wave
+equation on the Kerr--Newman spacetime}. arXiv:1405.3620v1 (2014).
+
+\bibitem[Ca]{Ca}
+B. Carter. \href{https://doi.org/10.1103/PhysRev.174.1559}{Global structure of the Kerr family
+of gravitational fields}. \emph{Phys. Rev.} \textbf{174} (1968), 1559--1571.
+
+\bibitem[DZ]{DZ}
+S. Dyatlov and M. Zworski. \href{https://math.mit.edu/~dyatlov/res/res_final.pdf}{Mathematical
+Theory of Scattering Resonances}. \emph{Graduate Studies in Mathematics} \textbf{200}, American
+Mathematical Society, 2019. The Appendix E numbering refers to the authors' version of August
+19, 2022.
+
+\bibitem[G]{G}
+E. Giorgi. \href{https://doi.org/10.1007/s00220-020-03893-z}{The linear stability of
+Reissner--Nordstr\"om spacetime --- the full subextremal range}. \emph{Comm. Math. Phys.}
+\textbf{380} (2020), 1313--1360.
+
+\bibitem[GWL]{GWL}
+R.-Z. Guo, B.-Z. Wang and K. Liu. \href{https://arxiv.org/abs/2612.18145v1}{Growing-mode
+rigidity for coupled Kerr--Newman perturbations}. arXiv:2612.18145v1 (2026).
+
+\bibitem[H]{H}
+P. Hintz. \href{https://arxiv.org/abs/2606.28008v1}{(Non-)Linear waves on asymptotically flat
+spacetimes. II. Trapping, bound states, nonlinear applications}. arXiv:2606.28008v1 (2026).
+
+\bibitem[He]{He}
+L. He. \href{https://arxiv.org/abs/2301.08557v2}{The linear stability of weakly charged and
+slowly rotating Kerr--Newman family of charged black holes}. arXiv:2301.08557v2 (2023).
+
+\bibitem[HV]{HV}
+D. H\"afner, P. Hintz and A. Vasy. \href{https://arxiv.org/abs/2506.21183v1}{Linear stability
+of Kerr black holes in the full subextremal range}. arXiv:2506.21183v1 (2025).
+
+\bibitem[R]{R}
+P. Hintz. \href{https://arxiv.org/abs/2609.33661v1}{Perturbations of Kerr--Newman black holes
+--- separation and mode stability}. arXiv:2609.33661v1 (2026).
+
+\bibitem[SR]{SR}
+Y. Shlapentokh-Rothman. \href{https://doi.org/10.1007/s00023-014-0315-7}{Quantitative mode
+stability for the wave equation on the Kerr spacetime}. \emph{Ann. Henri Poincar\'e}
+\textbf{16} (2015), 289--345.
+
+\bibitem[T]{T}
+M. E. Taylor. \href{https://doi.org/10.1007/978-1-4612-0431-2}{Pseudodifferential Operators and
+Nonlinear PDE}. \emph{Progress in Mathematics} \textbf{100}, Birkh\"auser, Boston, 1991.
+\href{https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2018/04/NLIN.pdf\#page=107}{Chapter
+5, \S\S5.1--5.2}.
+
+\bibitem[V]{V}
+D. H\"afner, P. Hintz and A. Vasy. \href{https://doi.org/10.1007/s00222-020-01002-4}{Linear
+stability of slowly rotating Kerr black holes}. \emph{Invent. Math.} \textbf{223} (2021),
+1227--1406. Theorem numbers refer to
+\href{https://arxiv.org/abs/1906.00860v2}{arXiv:1906.00860v2}.
+
+\bibitem[Vc]{Vc}
+D. H\"afner, P. Hintz and A. Vasy. \href{https://doi.org/10.1007/s00222-024-01240-w}{Correction
+to Linear stability of slowly rotating Kerr black holes}. \emph{Invent. Math.} \textbf{236}
+(2024), 477--481.
+
+\bibitem[W]{W}
+B. F. Whiting. \href{https://doi.org/10.1063/1.528308}{Mode stability of the Kerr black hole}.
+\emph{J. Math. Phys.} \textbf{30} (1989), 1301--1305.
+
+\bibitem[X]{X}
+Y. Xu, H. Sang and B. Dai. \href{https://arxiv.org/abs/2612.14297v1}{Closed-upper-half-plane
+mode stability for the linearized Einstein--Maxwell equations on subextremal Kerr--Newman black
+holes}. arXiv:2612.14297v1 (2026).
+\end{thebibliography}
+\endgroup
+\end{document}
